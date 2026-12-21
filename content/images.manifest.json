@@ -173,13 +173,13 @@
     "timeOfDay": "evening",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Maria Square, tram stop. A Timiș 2 tram on the left. Street entrance centre. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Edit the supplied generated morning plate of Piața Maria to evening. Deep December evening after dark. Restrained blue-grey ambient light, sparse amber sodium streetlights reflected unevenly in wet stone, nearly all windows dark. Keep midtones and shadow textures legible. No neon, light trails, fog, snow or dramatic flare. Preserve camera, street entrance in center, ochre buildings and tram shelter. On left the worn cream and mustard yellow Timiș 2 tram has warm interior lights and fogged glass, dark window seals and narrow folding door panels. On the right keep a beige 1970s Dacia 1300 Renault 12 shape and a faded brick red Oltcit Club three-door hatchback. Change the commuters, a few in dark wool coats and caps heading into the side street. Single full-bleed wide landscape 16:9 photograph. Candid, lived-in, restrained and optically detailed. Anonymous fictional people seen from behind only, no visible faces, no archival photograph imitation, no readable writing, overlays, baked grain or vignette.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
-      "ro": "Seară · Piața Maria, stația de tramvai",
-      "en": "Evening · Maria Square, tram stop"
+      "ro": "Seară în Piața Maria. Tramvaiul luminat se află în stânga, iar dincolo de șine se deschide strada Cipariu.",
+      "en": "Evening in Maria Square. A lit tram stands to the left. Cipariu Street opens across the tracks."
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "maria_square_1_evening",
@@ -191,13 +191,13 @@
     "timeOfDay": "evening",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. A Timiș 2 tram rounding the bend.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Edit the supplied evening tram plate of Piața Maria. Deep December evening after dark. Restrained blue-grey ambient light, sparse amber sodium streetlights reflected unevenly in wet stone, nearly all windows dark. Keep midtones and shadow textures legible. No neon, light trails, fog, snow or dramatic flare. Preserve the tram and street exactly, particularly the big square tram windscreen and two rectangular headlights, overhead wires, wet reflections, leafless trees, buildings and the beige sedan with its red tail lamps. Darken the sky to deep muted slate navy. Key correction ONLY on the small red car: make this a genuine 1980s Romanian Oltcit Club, identical to a Citroën Axel three-door hatch. The side visible to us has ONE SINGLE very long door with ONE handle in the middle of the car body, no second handle or seam. Large single trapezoidal fixed side window behind that door, slanted rear hatch, squat wide rectangular headlights, black grille, parked and unlit. Every street figure must face away from the viewer, no visible faces even in the windows. Single full-bleed wide landscape 16:9 photograph. Candid, lived-in, restrained and optically detailed. Anonymous fictional people seen from behind only, no visible faces, no archival photograph imitation, no readable writing, overlays, baked grain or vignette.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
-      "ro": "Seară · Tramvai Timiș 2 în curbă",
-      "en": "Evening · A Timiș 2 tram rounding the bend"
+      "ro": "Un tramvai Timiș 2 intră în curbă. În stânga se văd o mașină bej și una roșie, lângă copacii desfrunziți.",
+      "en": "A Timiș 2 tram rounds the bend. A beige car and a red car are parked by the bare trees on the left."
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "maria_square_2_evening",
@@ -209,13 +209,13 @@
     "timeOfDay": "evening",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Maria Square facing old townhouses.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Edit the supplied generated morning plate of Piața Maria to evening. Deep December evening after dark. Restrained blue-grey ambient light, sparse amber sodium streetlights reflected unevenly in wet stone, nearly all windows dark. Keep midtones and shadow textures legible. No neon, light trails, fog, snow or dramatic flare. Preserve the exact perspective across the tracks to the row of weathered plaster houses, leafless trees and overhead tram wires. Keep the cropped side and narrow folding doors of a warm dimly lit cream and mustard Timiș 2 tram on the extreme right. Replace the elderly couple with a single departing commuter in a charcoal wool overcoat, carrying a plain tan satchel. A few people on the far pavement. Single full-bleed wide landscape 16:9 photograph. Candid, lived-in, restrained and optically detailed. Anonymous fictional people seen from behind only, no visible faces, no archival photograph imitation, no readable writing, overlays, baked grain or vignette.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
-      "ro": "Seară · Piața Maria, spre case",
-      "en": "Evening · Maria Square facing old townhouses"
+      "ro": "Din dreptul tramvaiului se văd fațadele de peste drum și luminile felinarelor pe pavajul ud.",
+      "en": "Beside the tram, the view takes in the houses across the street and streetlights reflected on wet cobbles."
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "cipariu_street_0_evening",
