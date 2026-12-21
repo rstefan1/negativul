@@ -6,6 +6,8 @@ Generated from OpenStreetMap data by `tools/osm/fetch_osm.py` + `tools/osm/build
 **Data © OpenStreetMap contributors, ODbL 1.0.** The game must show the attribution as plain text (no link):
 „Hartă desenată pe baza datelor © OpenStreetMap contributors (ODbL). Rețeaua de străzi este cea de azi; unele străzi pot diferi de cele din 1989.”
 
+> **Do not open `timisoara-base.svg` or `timisoara-base.geojson` in full** (~210 KB and ~850 KB: hundreds of thousands of tokens). This README describes their structure; inspect them with `head -c`, `grep` or a script if needed.
+
 ## Files
 
 | File | Content |
