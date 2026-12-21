@@ -3,7 +3,7 @@
 > RO: Harta de bază a orașului, generată din datele OpenStreetMap. Codex o stilizează în stilul jocului; nu trebuie regenerată.
 
 Generated from OpenStreetMap data by `tools/osm/fetch_osm.py` + `tools/osm/build_base_map.py`.
-**Data © OpenStreetMap contributors, ODbL 1.0.** The game must show the attribution as plain text (no link):
+**Data © OpenStreetMap contributors, ODbL 1.0.** The game shows the attribution as plain text on the About page, not on the map:
 „Hartă desenată pe baza datelor © OpenStreetMap contributors (ODbL). Rețeaua de străzi este cea de azi; unele străzi pot diferi de cele din 1989.”
 
 > **Do not open `timisoara-base.svg` or `timisoara-base.geojson` in full** (~210 KB and ~850 KB: hundreds of thousands of tokens). This README describes their structure; inspect them with `head -c`, `grep` or a script if needed.
@@ -36,8 +36,9 @@ Four buildings have an `id` and `class="key-landmark"` (checked against their OS
 
 ## Coverage and projection
 
-- Bounding box: south 45.722, west 21.192, north 45.788, east 21.268 (city centre, Calea Girocului, Calea Lipovei, Calea Buziașului, Calea Aradului, the North Station).
-- SVG size: 2400 × 2987.1 user units.
+- Download box: south 45.722, west 21.192, north 45.788, east 21.268 (`tools/osm/fetch_osm.py`).
+- Map crop: south 45.7285, west 21.2005, north 45.7705, east 21.266 (`CROP` in `tools/osm/build_base_map.py`), a few hundred metres around every place in `content/history/places.json`. Widen it if a new place falls outside.
+- SVG size: 2400 × 2205.4 user units.
 - Projection (scaled equirectangular), values in `map-meta.json`:
 
 ```js

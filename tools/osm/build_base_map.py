@@ -15,14 +15,16 @@ import json
 import math
 import pathlib
 
-from fetch_osm import BBOX  # (south, west, north, east)
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 RAW = ROOT / "tools" / "osm" / "raw" / "osm.json"
 OUT = ROOT / "assets" / "map"
 
 WIDTH = 2400.0  # SVG width in user units; height follows the projection
-SOUTH, WEST, NORTH, EAST = BBOX
+# The game shows only the area around its places: the download covers more of the city.
+# Keep this crop a few hundred metres around content/history/places.json.
+CROP = (45.7285, 21.2005, 45.7705, 21.2660)  # (south, west, north, east)
+SOUTH, WEST, NORTH, EAST = CROP
 LAT0 = (SOUTH + NORTH) / 2
 KX = math.cos(math.radians(LAT0))
 SCALE = WIDTH / ((EAST - WEST) * KX)
@@ -131,7 +133,7 @@ def main():
             continue
         for ring in rings_of(el):
             pts = [project(p["lat"], p["lon"]) for p in ring]
-            if len(pts) < 2:
+            if len(pts) < 2 or not any(-50 <= x <= WIDTH + 50 and -50 <= y <= HEIGHT + 50 for x, y in pts):
                 continue
             tol = TOLERANCE if cls not in ("landmark", "square") else 0.4
             pts = simplify_ring(pts, tol) if cls in AREA_CLASSES else simplify(pts, tol)
@@ -154,14 +156,14 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     style = """
     .water, .park, .square, .landmark { stroke: none; }
-    .water { fill: #9db7c9; } .park { fill: #c9d6b3; } .square { fill: #e3dccb; }
-    .landmark { fill: #cfc6b4; } .landmark .key-landmark { fill: #5b4a3a; }
-    .waterway { fill: none; stroke: #9db7c9; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
-    .road-minor { fill: none; stroke: #bdb6a8; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
-    .road-medium { fill: none; stroke: #9a9284; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-    .road-major { fill: none; stroke: #6f675a; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; }
-    .tram { fill: none; stroke: #7b5d4a; stroke-width: 1; stroke-dasharray: 4 3; }
-    .rail { fill: none; stroke: #444; stroke-width: 2; stroke-dasharray: 10 6; }
+    .water { fill: #7fa6c2; } .park { fill: #b9cc9c; } .square { fill: #e8dcc0; }
+    .landmark { fill: #b9ab92; } .landmark .key-landmark { fill: #4a3a2c; }
+    .waterway { fill: none; stroke: #6f99b8; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .road-minor { fill: none; stroke: #a89f8e; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .road-medium { fill: none; stroke: #7d7466; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .road-major { fill: none; stroke: #4f473c; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .tram { fill: none; stroke: #8a4b2e; stroke-width: 1.6; stroke-dasharray: 5 3; }
+    .rail { fill: none; stroke: #2e2a26; stroke-width: 3; stroke-dasharray: 12 6; }
     """
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH:.0f} {HEIGHT}" width="{WIDTH:.0f}" height="{HEIGHT}">',

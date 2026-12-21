@@ -32,7 +32,7 @@ Povestea se poate juca până la final pe traseul fotografic, în română sau e
 
 ### Stadiul Capitolului 2
 
-Sâmbătă, 16 decembrie, se deschide după fișa de arhivă a Capitolului 1. Ochiul, încrederea, textul cerut de Bârsan și ascunzătoarea trec în ziua următoare. Traseul fotografic merge din Piața Maria, peste Podul Michelangelo, la Comitetul Județean de Partid, apoi pe o stradă laterală până la laboratorul Ilonei. Vorbești cu Dragan, vatmanul, credinciosul baptist, milițianul și Ilona. Alegi dacă tânărul care strigă apare cu fața în fotografie. Zvonurile Z-1 și Z-2 rămân zvonuri. Cele nouă scene și schița din jurnal au imagini generate. Nu există încă un traseu 3D pentru această zi. Coordonatele Comitetului lipsesc din harta locală, deci punctul nu apare pe hartă.
+Sâmbătă, 16 decembrie, se deschide după fișa de arhivă a Capitolului 1. Ochiul, încrederea, textul cerut de Bârsan și ascunzătoarea trec în ziua următoare. Traseul fotografic merge din Piața Maria, peste Podul Michelangelo, la Comitetul Județean de Partid, apoi pe o stradă laterală până la laboratorul Ilonei. Vorbești cu Dragan, vatmanul, credinciosul baptist, milițianul și Ilona. Alegi dacă tânărul care strigă apare cu fața în fotografie. Zvonurile Z-1 și Z-2 rămân zvonuri. Cele nouă scene și schița din jurnal au imagini generate. Nu există încă un traseu 3D pentru această zi. Comitetul Județean apare pe hartă la Palatul Administrativ.
 
 ### Stadiul Capitolului 3
 
@@ -59,7 +59,7 @@ Joi și vineri, 21–22 decembrie. La gară vorbești cu un om adus cu trenul di
 „Ce rămâne” se deschide de la finalul Capitolului 7 sau din meniul Capitole. Alegi 4–6 informații din carnetul tuturor zilelor, fiecare cu starea ei (confirmat, neconfirmat, zvon), și 1–3 fotografii dintre cele aduse la masa de scris. Recenzia redacției libere dă trei note din 10: exactitate, protecția oamenilor, curaj și perseverență. Fiecare notă își arată motivele: zvonurile publicate, fețele și numele expuse, declarația, percheziția, încrederea. Urmează unul dintre cele patru finaluri: Martorul, Senzaționalistul, Cel care a ars puntea, Tăcutul. Apoi lecția despre cifrele umflate (mai scurtă la Gimnaziu), harta cu toate locurile, un minut de liniște opțional cu o lumânare desenată din cod și cinci întrebări. Epilogul nu are imagini noi. Regulile și textele sunt în `content/epilogue.json`, iar calculul notelor e în `js/epilogue.mjs`.
 
 
-După ultimul ecran al epilogului, pagina „Developarea” arată ce a ieșit la lumină după 22 decembrie: bilanțul victimelor după fiecare sursă, operațiunea „Trandafirul”, procesele de la Timișoara și condamnările definitive din 2008, decizia CEDO din 2013 și trimiterea în judecată a Dosarului Revoluției în 2019. Fiecare paragraf își arată sursele (F-3.10, F-4.7, F-8.5, F-9.1–F-9.4). Textul e mai scurt la Gimnaziu și stă în `content/epilogue.json`, la `development`.
+După ultimul ecran al epilogului, pagina „Developarea” arată ce a ieșit la lumină după 22 decembrie: bilanțul victimelor după fiecare sursă, operațiunea „Trandafirul”, procesele de la Timișoara și condamnările definitive din 2008, decizia CEDO din 2013 și trimiterea în judecată a Dosarului Revoluției în 2019. Faptele din spate sunt F-3.10, F-4.7, F-8.5 și F-9.1–F-9.4; sursele lor stau în `content/history/facts.json`, nu pe ecran. Textul e mai scurt la Gimnaziu și stă în `content/epilogue.json`, la `development`.
 ### Testarea unui capitol
 
 `?dev=true&chapter=3` deschide direct capitolul 3 (`chapter=0` deschide prologul), cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Pentru o reluare de la zero folosește Meniu → Resetează progresul. Această acțiune golește doar salvarea de test.
@@ -78,7 +78,7 @@ Fișierele WebP sunt comune ambelor limbi. Prompturile, textele alternative și 
 
 ### Hartă și publicare
 
-Planul folosește SVG-ul inclus, cu filtru sepia, contrast și suprapunere pe hârtie în CSS. Geometria și proiecția din `map-meta.json` sunt păstrate. `node tools/geocode-places.mjs` caută din nou toate locurile în Nominatim, rescrie coordonatele și resetează verificarea. Deschide `?dev=1&places=1` pe pagina jocului. Verifică punctele, corectează dacă este cazul și marchează manual `status` ca `verified` în `content/history/places.json`. Folosește tragere sau săgeți, + / − și butonul de centrare.
+Planul cuprinde doar zona locurilor din joc (decupajul `CROP` din `tools/osm/build_base_map.py`) și e desenat la mărimea zoomului, ca liniile să rămână clare. Proiecția e în `map-meta.json`. Pe hartă nu apare text; mențiunea © OpenStreetMap contributors (ODbL) e în pagina Despre, cum cere licența. Coordonatele celor 13 locuri au fost verificate pe OpenStreetMap. `node tools/geocode-places.mjs` caută din nou toate locurile în Nominatim, rescrie coordonatele și resetează verificarea. Deschide `?dev=1&places=1` pe pagina jocului. Verifică punctele, corectează dacă este cazul și marchează manual `status` ca `verified` în `content/history/places.json`. Folosește tragere sau săgeți, + / − și butonul de centrare.
 
 Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Deploy from a branch → main → / (root) → Save. Păstrează fișierul gol `.nojekyll`.
 
@@ -112,7 +112,7 @@ Remaining work includes reviewing the architecture and characters, checking coor
 
 ### Chapter 2 status
 
-Saturday, 16 December, opens once Chapter 1 reaches its archive file. The Eye, trust, Bârsan’s article and the hiding place carry over. The photo route runs from Maria Square across Michelangelo Bridge to the County Party Committee, then down a side street to Ilona’s darkroom. You talk to Dragan, the tram driver, the Baptist churchgoer, the militiaman and Ilona, and decide whether the shouting youth’s face is in your photo. Rumours Z-1 and Z-2 stay rumours. Its nine scenes and the notebook sketch have generated images. There is no 3D route for this day yet. The Committee has no coordinates in the local map data, so it is not shown on the map.
+Saturday, 16 December, opens once Chapter 1 reaches its archive file. The Eye, trust, Bârsan’s article and the hiding place carry over. The photo route runs from Maria Square across Michelangelo Bridge to the County Party Committee, then down a side street to Ilona’s darkroom. You talk to Dragan, the tram driver, the Baptist churchgoer, the militiaman and Ilona, and decide whether the shouting youth’s face is in your photo. Rumours Z-1 and Z-2 stay rumours. Its nine scenes and the notebook sketch have generated images. There is no 3D route for this day yet. The County Committee is shown on the map at the Administrative Palace.
 
 ### Chapter 3 status
 
@@ -139,7 +139,7 @@ Thursday and Friday, 21–22 December. At the station you talk to a man brought 
 “What remains” opens from the end of Chapter 7 or from the Chapters menu. You pick 4–6 facts from your notebook across every day, each shown with its status (confirmed, unconfirmed, rumour), and 1–3 of the photographs that reached your desk. The free newsroom’s review gives three marks out of 10: accuracy, protecting people, and courage and persistence. Each mark lists its reasons: rumours printed, faces and names exposed, the statement, the search, people’s trust. One of four endings follows: The witness, The sensationalist, The one who burned the bridge, The silent one. Then come the lesson on inflated death tolls (shorter at middle-school level), the map of every place, an optional minute of silence with a candle drawn in code, and five questions. The epilogue has no new images. Rules and texts live in `content/epilogue.json`; the marks are worked out in `js/epilogue.mjs`.
 
 
-After the epilogue's last screen, the “Developing” page shows what came to light after 22 December: the death toll according to each source, Operation “Rose”, the Timișoara trials and the final sentences of 2008, the 2013 ECHR ruling and the 2019 indictment in the Revolution Case. Every paragraph shows its sources (F-3.10, F-4.7, F-8.5, F-9.1–F-9.4). The text is shorter at middle-school level and lives in `content/epilogue.json`, under `development`.
+After the epilogue's last screen, the “Developing” page shows what came to light after 22 December: the death toll according to each source, Operation “Rose”, the Timișoara trials and the final sentences of 2008, the 2013 ECHR ruling and the 2019 indictment in the Revolution Case. It rests on facts F-3.10, F-4.7, F-8.5 and F-9.1–F-9.4; their sources live in `content/history/facts.json`, not on screen. The text is shorter at middle-school level and lives in `content/epilogue.json`, under `development`.
 ### Testing a chapter
 
 `?dev=true&chapter=3` opens Chapter 3 directly (`chapter=0` opens the prologue) on a save kept apart from the normal one. Earlier days count as finished. Carried-over choices can be set in the address, e.g. `&article=write&faces=face`. Add `&explore=photo` for the photo route. Menu → Reset progress starts over and only clears the test save.
@@ -156,7 +156,7 @@ Both languages use the same WebP files. See `content/images.manifest.json` for p
 
 ### Map and deployment
 
-The supplied SVG is styled with sepia, contrast and paper blending in CSS. The projection uses `map-meta.json`. Run `node tools/geocode-places.mjs` to replace coordinates via Nominatim and reset verification. Inspect `?dev=1&places=1`, adjust as necessary and set each reviewed entry to `verified` in `content/history/places.json`. Drag or use arrows, plus/minus and Centre. For GitHub Pages publish the root with the empty `.nojekyll` file and select Settings → Pages → Deploy from a branch → main → / (root) → Save.
+The plan covers only the area around the game's places (the `CROP` in `tools/osm/build_base_map.py`) and is drawn at the zoomed size so lines stay sharp. The projection is in `map-meta.json`. The map carries no text; the © OpenStreetMap contributors (ODbL) notice is on the About page, as the licence requires. The coordinates of all 13 places were checked against OpenStreetMap. Run `node tools/geocode-places.mjs` to replace coordinates via Nominatim and reset verification. Inspect `?dev=1&places=1`, adjust as necessary and set each reviewed entry to `verified` in `content/history/places.json`. Drag or use arrows, plus/minus and Centre. For GitHub Pages publish the root with the empty `.nojekyll` file and select Settings → Pages → Deploy from a branch → main → / (root) → Save.
 
 ## Teste / Tests
 

@@ -17,7 +17,7 @@
     "lat": 45.7483085,
     "lon": 21.2187369,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "house",
@@ -38,7 +38,7 @@
     "lat": 45.7480458,
     "lon": 21.2185798,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "bridge",
@@ -53,7 +53,7 @@
     "lat": 45.7502521,
     "lon": 21.2347461,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "committee",
@@ -73,7 +73,7 @@
     "lat": 45.7560744,
     "lon": 21.2376091,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "cathedral",
@@ -91,7 +91,7 @@
     "lat": 45.7506678,
     "lon": 21.2242374,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "liberty",
@@ -106,7 +106,7 @@
     "lat": 45.7557012,
     "lon": 21.2270466,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "decebal",
@@ -121,7 +121,7 @@
     "lat": 45.7560728,
     "lon": 21.2408539,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "lipovei",
@@ -136,10 +136,10 @@
     "factIds": [
       "F-3.7"
     ],
-    "lat": 45.7717443,
-    "lon": 21.2312377,
+    "lat": 45.7677,
+    "lon": 21.226099,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "giroc",
@@ -159,7 +159,7 @@
     "lat": 45.7316555,
     "lon": 21.2373855,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "hospital",
@@ -176,7 +176,7 @@
     "lat": 45.7372326,
     "lon": 21.2426847,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "elba",
@@ -190,10 +190,10 @@
       "F-5.3",
       "F-5.4"
     ],
-    "lat": null,
-    "lon": null,
+    "lat": 45.7485789,
+    "lon": 21.2058673,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "buziasului",
@@ -205,10 +205,10 @@
     "factIds": [
       "F-5.1"
     ],
-    "lat": 45.73143,
-    "lon": 21.26218,
+    "lat": 45.73253,
+    "lon": 21.26066,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   },
   {
     "id": "opera",
@@ -231,6 +231,6 @@
     "lat": 45.7539,
     "lon": 21.2259,
     "coordsSource": "OpenStreetMap",
-    "status": "needs_verification"
+    "status": "verified"
   }
 ]
