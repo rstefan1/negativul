@@ -54,7 +54,7 @@ def run(browser, touch=False, fallback=False):
                   return type==='webgl2'?null:context.call(this,type,...args)
                 }""")
         # The prologue has no walk: open chapter one directly.
-        page.goto(url+'?dev=1&chapter=1')
+        page.goto(url+'?dev=1&chapter=1&explore=3d')
         select('button[lang='+lang+']')
         select('.primary')
         if touch: select('button:has-text("'+t['senior']+'")')
@@ -69,14 +69,6 @@ def run(browser, touch=False, fallback=False):
         page.wait_for_timeout(700)
         assert t['touchHint' if touch else 'walkHint'] in page.inner_text('.bar')
         shot('station')
-        if not touch:
-            for target in ['.view','.street canvas']:
-                press('Escape')
-                select('button:has-text("'+t['settings']+'")')
-                select('[data-setting="photoOnly"]')
-                press('Escape')
-                press('Escape')
-                page.wait_for_selector(target)
         press('e')
         assert page.locator('.street').count()
         walk('w',"!document.querySelector('.inspect').hidden")

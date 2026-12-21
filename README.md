@@ -6,7 +6,7 @@ Probă statică: prologul, Capitolele 1–7 și epilogul. Din rădăcină ruleaz
 
 Progresul se salvează în browser (`localStorage`) după fiecare pas și rămâne și după închiderea browserului. Se pierde doar într-o fereastră privată sau dacă browserul șterge datele site-urilor. La revenire, jocul deschide direct ecranul de reluare. Meniu → Șterge tot progresul șterge, după confirmare, toate zilele, fotografiile, carnetul, finalul și setările și pornește jocul de la zero. La prima vizită, alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
-Capitolul 1 pornește implicit în varianta hibridă: planșe fotografice plus o stradă 3D la 8:30. Strada folosește Three.js local cu WebGL 2. Fără WebGL 2 jocul trece singur pe planșe. Din Setări, „Doar planșe fotografice” oprește mersul 3D, iar `?explore=photo` în adresă face același lucru.
+Jocul rulează implicit în 2D, pe planșe. Prototipul de mers 3D din Capitolul 1, o stradă la 8:30, se deschide doar cu `?explore=3d` în adresă. Folosește Three.js local cu WebGL 2. Fără WebGL 2 jocul trece singur pe planșe.
 
 ### Strada 3D de dimineață
 
@@ -62,7 +62,7 @@ Joi și vineri, 21–22 decembrie. La gară vorbești cu un om adus cu trenul di
 După ultimul ecran al epilogului, pagina „Developarea” arată ce a ieșit la lumină după 22 decembrie: bilanțul victimelor după fiecare sursă, operațiunea „Trandafirul”, procesele de la Timișoara și condamnările definitive din 2008, decizia CEDO din 2013 și trimiterea în judecată a Dosarului Revoluției în 2019. Faptele din spate sunt F-3.10, F-4.7, F-8.5 și F-9.1–F-9.4; sursele lor stau în `content/history/facts.json`, nu pe ecran. Textul e mai scurt la Gimnaziu și stă în `content/epilogue.json`, la `development`.
 ### Testarea unui capitol
 
-`?dev=true&chapter=3` deschide direct capitolul 3 (`chapter=0` deschide prologul), cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Meniu → Șterge tot progresul golește și salvarea de test, și pe cea normală.
+`?dev=true&chapter=3` deschide direct capitolul 3 (`chapter=0` deschide prologul), cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Meniu → Șterge tot progresul golește și salvarea de test, și pe cea normală.
 
 ### Imagini și sunet
 
@@ -88,7 +88,7 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 Static trial of the prologue, Chapters 1–7 and the epilogue. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Progress is saved in the browser (`localStorage`) after every step and stays there when the browser is closed; it is lost only in a private window or if the browser clears site data. A returning player goes straight to the resume screen. Menu → Delete all progress, after a confirmation, deletes every day, photo, notebook entry, the ending and the settings, and starts the game over. On a first visit, choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
-Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
+The game runs in 2D on photo views by default. The Chapter 1 3D walking prototype, a street at 8:30, opens only with `?explore=3d` in the URL. It uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views.
 
 ### Morning 3D street
 
@@ -144,7 +144,7 @@ Thursday and Friday, 21–22 December. At the station you talk to a man brought 
 After the epilogue's last screen, the “Developing” page shows what came to light after 22 December: the death toll according to each source, Operation “Rose”, the Timișoara trials and the final sentences of 2008, the 2013 ECHR ruling and the 2019 indictment in the Revolution Case. It rests on facts F-3.10, F-4.7, F-8.5 and F-9.1–F-9.4; their sources live in `content/history/facts.json`, not on screen. The text is shorter at middle-school level and lives in `content/epilogue.json`, under `development`.
 ### Testing a chapter
 
-`?dev=true&chapter=3` opens Chapter 3 directly (`chapter=0` opens the prologue) on a save kept apart from the normal one. Earlier days count as finished. Carried-over choices can be set in the address, e.g. `&article=write&faces=face`. Add `&explore=photo` for the photo route. Menu → Delete all progress clears both the test save and the normal one.
+`?dev=true&chapter=3` opens Chapter 3 directly (`chapter=0` opens the prologue) on a save kept apart from the normal one. Earlier days count as finished. Carried-over choices can be set in the address, e.g. `&article=write&faces=face`. Menu → Delete all progress clears both the test save and the normal one.
 
 ### Media
 

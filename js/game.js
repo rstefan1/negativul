@@ -17,7 +17,8 @@ const facts=index(history),places=index(locations),images=index(manifest)
 const query=new URLSearchParams(location.search)
 const testing=['1','true'].includes(query.get('dev'))
 const dev=testing && query.get('places')==='1'
-const requested=!dev && query.get('explore')!=='photo'
+// The game is 2D by default. The 3D walk in Chapter 1 is a prototype, loaded only with ?explore=3d.
+const requested=!dev && query.get('explore')==='3d'
 let walk,unmount
 if(requested){
   try{
@@ -214,7 +215,6 @@ function settings(){
   <h2>${t.mode}</h2>${choice('mode',['junior','senior'])}
   <h2>${t.film}</h2>${choice('film',['on','reduced','off'])}
   ${setting('size','range','min="16" max="23"')}${setting('volume','range','min="0" max="100"')}
-  ${walk?setting('photoOnly'):''}
   ${setting('motion')}${setting('points')}${setting('captions')}
   ${document.fullscreenEnabled?button(t.full,()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})):''}`
 }
@@ -315,7 +315,7 @@ function spot(a){
     `data-kind="${a.kind}" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;--shape:polygon(${path})"`)
 }
 function hybrid(){
-  return walk && !prefs.photoOnly && ch.walk && ch.walk.time===s?.time
+  return walk && ch.walk && ch.walk.time===s?.time
 }
 function walking(){
   return hybrid() && !s.walk?.board && !overlayVisible()
