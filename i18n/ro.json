@@ -54,10 +54,10 @@
   "frames": "Cadre rămase",
   "frame": "Cadru",
   "empty": "Nicio însemnare încă.",
-  "roll": "Rola e plină.",
+  "roll": "Nu mai ai film.",
   "hint0": "Întoarce-te cu A / D, săgeți sau glisând.",
   "hint1": "Atinge strada sau folosește Tab și Enter pentru a merge.",
-  "hint2": "Caută „Fotografiază”. Ai o singură rolă.",
+  "hint2": "Caută „Fotografiază”. Ai două role pentru toate zilele.",
   "hint3": "Deschide carnetul ca să compari sursele.",
   "guide": "Urmărește punctele de interes din prima vedere.",
   "night": "Noapte",
@@ -126,5 +126,6 @@
   "background": "Timișoara, 1989",
   "skip": "Sari peste",
   "words": "Cuvinte",
-  "back": "Înapoi"
+  "back": "Înapoi",
+  "filmLeft": "Cadre rămase pentru zilele următoare:"
 }

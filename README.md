@@ -16,6 +16,8 @@ Cele două variante împart salvarea. Folosește o fereastră privată pentru o 
 
 ### Prologul
 
+Filmul e unul pentru tot jocul: două role de 12 cadre (`FILM` în `js/state.mjs`). Fiecare fotografie și fiecare cadru voalat sau confiscat ca urmare a Ochiului se scad din aceeași rezervă. La sfârșitul zilei vezi câte cadre ți-au rămas. Când filmul se termină, ziua se poate încheia oricum: validatorul nu folosește fotografiile ca să ajungă la final.
+
 Înaintea prologului, ecranul „Timișoara, 1989” arată în cam un minut cum se trăia atunci: mâncarea raționalizată și cozile, frigul și curentul întrerupt, televizorul de două ore, informatorii Securității. Textul e mai scurt la Gimnaziu. Fiecare afirmație are sursă (F-0.1, F-0.3–F-0.5). Ecranul se poate sări și se redeschide din Meniu → Despre. Textele sunt în `content/background.json`.
 
 Cuvintele epocii (Securitate, miliție, Gărzile Patriotice, prim-secretar, stare de necesitate, cartelă, grevă generală…) sunt subliniate în dialoguri, cartonașe, cronologie și fișele de arhivă. Selectate cu mouse-ul, la atingere sau cu tastatura, deschid o explicație scurtă, fără să închidă dialogul. Toate stau în carnet, la „Cuvinte”. Explicațiile care afirmă un fapt citează fișa din `facts.json`. Glosarul e în `content/history/glossary.json`, iar validatorul verifică trimiterile și faptul că fiecare cuvânt apare în joc, în ambele limbi.
@@ -93,6 +95,8 @@ At 8:30, hold W until you reach the group on the right. Move with WASD and look 
 Both routes share a save. Use a private window to try a fresh morning if your save is further along. The facades, stop, tram, cars and people are artistic reconstructions. Positions based on the present-day map © OpenStreetMap contributors (ODbL) need review. Render resolution decreases on slower devices. Three.js r180 and its MIT license are in `vendor/three`.
 
 ### Prologue
+
+There is one film for the whole game: two rolls of 12 frames (`FILM` in `js/state.mjs`). Every photograph, and every frame spoiled or confiscated because of the Eye, comes out of the same supply. At the end of each day you see how many frames are left. When the film runs out, the day can still be finished: the validator reaches every ending without photographs.
 
 Before the prologue, the “Timișoara, 1989” screen shows in about a minute what life was like then: rationed food and queues, cold homes and power cuts, two hours of television, the Securitate’s informers. The text is shorter at middle-school level. Every statement has a source (F-0.1, F-0.3–F-0.5). The screen can be skipped and reopened from Menu → About. Its texts live in `content/background.json`.
 

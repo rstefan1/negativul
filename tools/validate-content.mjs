@@ -109,6 +109,7 @@ function validate(ch){
   const days=[undefined,{flags:{watched:true},eye:0,trust:0},{flags:{},eye:0,trust:-3},{flags:{},eye:0,trust:8}]
   const queue=['junior','senior'].flatMap(mode=>days.map(prev=>({...start(ch,prev),mode}))),visited=new Set()
   for(const rule of ch.enter??[])if(rule.text)assert(rule.summary,ch.id+' consequence without summary')
+  // Photographs are not explored: every ending must stay reachable once the film has run out.
   let won=false
   for(const s of queue){
     if(s.page==='quiz'||s.page==='paper'){won=true;continue}

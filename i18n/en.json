@@ -54,10 +54,10 @@
   "frames": "Frames left",
   "frame": "Frame",
   "empty": "No entries yet.",
-  "roll": "The roll is full.",
+  "roll": "You have no film left.",
   "hint0": "Turn with A / D, the arrows or a swipe.",
   "hint1": "Tap the street or use Tab and Enter to walk.",
-  "hint2": "Look for “Photograph”. You have one roll.",
+  "hint2": "Look for “Photograph”. You have two rolls for every day to come.",
   "hint3": "Open your notebook to compare sources.",
   "guide": "Follow the points of interest in the first view.",
   "night": "Night",
@@ -126,5 +126,6 @@
   "background": "Timișoara, 1989",
   "skip": "Skip",
   "words": "Words",
-  "back": "Back"
+  "back": "Back",
+  "filmLeft": "Frames left for the days ahead:"
 }

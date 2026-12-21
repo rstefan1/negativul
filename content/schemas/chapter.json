@@ -44,7 +44,8 @@
       "minLength": 1
     },
     "frames": {
-      "type": "number"
+      "type": "number",
+      "description": "Film for a day played without the days before it (a separate trial). Otherwise the film comes from the previous day."
     },
     "threshold": {
       "type": "number"
@@ -808,7 +809,6 @@
     "title",
     "date",
     "start",
-    "frames",
     "threshold",
     "warning",
     "context",

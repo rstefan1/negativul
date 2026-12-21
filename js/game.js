@@ -453,7 +453,7 @@ function end(){
   return page(head(t.subtitle,menu())+`<h1>${ch.id==='ch0'?t.prologueEnd:t.end+' '+ch.id.slice(2)}</h1>
     ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>typed(local(v[s.flags[k]]),ch.id+':end:'+k,'p')).join('')}
     ${s.consequence!==undefined?typed(local(ch.enter[s.consequence].summary),ch.id+':end:followed','p'):''}
-    ${typed(t.photos+' · '+s.photos.length+' / '+frames(ch,s),ch.id+':end:photos','p')}
+    ${typed(t.photos+' · '+s.photos.length+' · '+t.filmLeft+' '+(frames(ch,s)-s.photos.length),ch.id+':end:photos','p')}
     <div data-after><p class="lead">${local(ch.lesson)}</p></div>`+
     foot(book()+button(t.archive,()=>advance('archive')),
       following()?primary(t.nextChapter,()=>enter(following())):primary(t.epilogue,enterEpilogue)))

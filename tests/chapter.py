@@ -156,8 +156,11 @@ def run(browser, lang, junior, method='keyboard'):
         assert state('ch0')['flags']['hide']=='icon'
         assert state('ch0')['flags']['queue']==('lowered' if junior else 'shelves')
         assert len(state('ch0')['photos'])==(0 if junior else 1)
+        assert t['filmLeft'] in page.inner_text('body')
         label('nextChapter')
         begin()
+        # The film is one supply for the whole game: the first day starts with what the prologue left.
+        assert state('ch1')['film']==24-len(state('ch0')['photos'])
         assert chapter['intro'][lang] in page.inner_text('body')
         click('.primary')
         assert page.locator('html').get_attribute('lang')==lang

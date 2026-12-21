@@ -9,7 +9,6 @@
     "en": "Thursday, 14 December 1989"
   },
   "start": "newsroom",
-  "frames": 12,
   "threshold": 30,
   "warning": {
     "ro": "O femeie de la coadă se uită lung la aparatul tău și șoptește ceva vecinei. Oricine poate povesti mai departe ce a văzut.",
@@ -17,8 +16,8 @@
   },
   "context": [],
   "intro": {
-    "ro": "Ești reporter la „Steagul Banatului”, un ziar județean fictiv. E joi seara, 14 decembrie 1989. În redacție e frig, iar redactorul-șef te cheamă la biroul lui. Uită-te în jur, ascultă și notează. Aparatul foto e în geantă.",
-    "en": "You report for Steagul Banatului, a fictional county newspaper. It is Thursday evening, 14 December 1989. The newsroom is cold, and the editor-in-chief calls you over to his desk. Look around, listen and take notes. Your camera is in your bag."
+    "ro": "Ești reporter la „Steagul Banatului”, un ziar județean fictiv. E joi seara, 14 decembrie 1989. În redacție e frig, iar redactorul-șef te cheamă la biroul lui. Uită-te în jur, ascultă și notează. Aparatul foto e în geantă, cu două role de film care trebuie să-ți ajungă pentru toate zilele.",
+    "en": "You report for Steagul Banatului, a fictional county newspaper. It is Thursday evening, 14 December 1989. The newsroom is cold, and the editor-in-chief calls you over to his desk. Look around, listen and take notes. Your camera is in your bag, with two rolls of film that must last you through every day to come."
   },
   "nodes": {
     "newsroom": {
