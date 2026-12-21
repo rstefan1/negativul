@@ -169,5 +169,37 @@
     "lon": 21.2426847,
     "coordsSource": "OpenStreetMap",
     "status": "needs_verification"
+  },
+  {
+    "id": "elba",
+    "name1989": {
+      "ro": "Fabrica ELBA",
+      "en": "ELBA factory"
+    },
+    "nameToday": null,
+    "factIds": [
+      "F-5.2",
+      "F-5.3",
+      "F-5.4"
+    ],
+    "lat": null,
+    "lon": null,
+    "coordsSource": "OpenStreetMap",
+    "status": "needs_verification"
+  },
+  {
+    "id": "buziasului",
+    "name1989": {
+      "ro": "Calea Buziașului",
+      "en": "Calea Buziașului"
+    },
+    "nameToday": null,
+    "factIds": [
+      "F-5.1"
+    ],
+    "lat": 45.73143,
+    "lon": 21.26218,
+    "coordsSource": "OpenStreetMap",
+    "status": "needs_verification"
   }
 ]

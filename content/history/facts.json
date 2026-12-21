@@ -516,12 +516,12 @@
   {
     "id": "F-5.1",
     "text": {
-      "ro": "8:00 — pe Calea Buziașului, muncitorii de la Electrotimiș opresc lucrul.",
-      "en": "Electrotimiș workers stop work."
+      "ro": "Pe Calea Buziașului, muncitorii de la Electrotimiș opresc lucrul.",
+      "en": "On Calea Buziașului, the workers at Electrotimiș stop work."
     },
     "date": "1989-12-19",
     "time": "8:00",
-    "place": null,
+    "place": "buziasului",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
     ],
@@ -530,12 +530,12 @@
   {
     "id": "F-5.2",
     "text": {
-      "ro": "9:00 — la ELBA vine un camion cu soldați înarmați să ridice armamentul Gărzilor Patriotice din fabrică; angajații nu îl predau, ca să nu fie folosit împotriva demonstranților.",
-      "en": "ELBA workers refuse to surrender weapons to soldiers for fear they will be used against protesters."
+      "ro": "La ELBA vine un camion cu soldați înarmați, ca să ridice armamentul Gărzilor Patriotice din fabrică. Angajații nu îl predau, ca să nu fie folosit împotriva demonstranților.",
+      "en": "An army lorry with armed soldiers arrives at ELBA to collect the Patriotic Guards’ weapons kept in the factory. The workers refuse to hand them over, so that they cannot be used against the demonstrators."
     },
     "date": "1989-12-19",
     "time": "9:00",
-    "place": null,
+    "place": "elba",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
     ],
@@ -544,12 +544,12 @@
   {
     "id": "F-5.3",
     "text": {
-      "ro": "10:40 — se deschide focul lângă ELBA; câteva persoane sunt rănite.",
-      "en": "Several people are wounded near ELBA."
+      "ro": "Se deschide focul lângă ELBA. Câteva persoane sunt rănite.",
+      "en": "Shots are fired near ELBA. Several people are wounded."
     },
     "date": "1989-12-19",
     "time": "10:40",
-    "place": null,
+    "place": "elba",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
     ],
@@ -558,12 +558,12 @@
   {
     "id": "F-5.4",
     "text": {
-      "ro": "14:00 — generalul Ștefan Gușă primește ordin să meargă la ELBA ca să-l scoată de acolo pe prim-secretarul Radu Bălan, venit să vorbească muncitorilor.",
-      "en": "General Gușă is ordered to escort Radu Bălan out of ELBA."
+      "ro": "Generalul Ștefan Gușă primește ordin să meargă la ELBA, ca să-l scoată de acolo pe prim-secretarul Radu Bălan, venit să vorbească muncitorilor.",
+      "en": "General Ștefan Gușă is ordered to go to ELBA to bring out the county’s First Secretary, Radu Bălan, who had come to speak to the workers."
     },
     "date": "1989-12-19",
     "time": "14:00",
-    "place": null,
+    "place": "elba",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
     ],
@@ -572,8 +572,8 @@
   {
     "id": "F-5.5",
     "text": {
-      "ro": "Apelul la grevă generală se răspândește de la om la om.",
-      "en": "Word of a general strike spreads."
+      "ro": "Chemarea la grevă generală se răspândește de la om la om.",
+      "en": "The call for a general strike spreads from person to person."
     },
     "date": "1989-12-19",
     "time": null,
