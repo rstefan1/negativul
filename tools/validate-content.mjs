@@ -168,6 +168,7 @@ assert.deepEqual(notes(chapters,visited,'house'),[{chapter:'ch1',claims:[{claim:
   photos:visited.ch1.photos}])
 assert.deepEqual(notes(chapters,visited,'square')[0].claims.map(c=>c.claim),['watch'])
 assert.deepEqual(notes(chapters,visited,'opera'),[])
+assert.deepEqual(notes(chapters,{ch1:{cards:{vigil:[{source:'woman',node:'newsroom'}]},photos:[]}},null)[0].claims[0].claim,'vigil')
 const context=load('content/background')
 for(const item of context.items)assert(facts[item.fact]&&item.junior&&item.senior,item.fact)
 // The glossary: each word explains itself, cites what it states and appears somewhere in the game.

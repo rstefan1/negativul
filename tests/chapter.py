@@ -543,6 +543,9 @@ def run(browser, lang, junior, method='keyboard'):
         # Facts from several days show their day before the hour; one with neither starts with its text.
         assert ('15 decembrie, 8:30' if lang=='ro' else '15 December, 8:30').upper() in compare, compare
         assert not page.locator('.compare p').filter(has_text='Mineu').first.inner_text().startswith('·')
+        # The prologue happens away from the map, so its notes are gathered under the map.
+        other=page.inner_text('.elsewhere').upper()
+        assert t['otherNotes'].upper() in other and t['prologue'].upper() in other, other
         label('silence')
         assert page.locator('.silence .candle').count()==1
         if method=='keyboard':

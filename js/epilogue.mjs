@@ -33,11 +33,12 @@ function origins(ch) {
 }
 // What the reporter noted at one place of the map, day by day: the claims with the sources heard there,
 // each with its verdict for the whole day, and the photographs taken there.
+// With place null, what was noted where the map has no place: the newsroom, home, the streets between.
 export function notes(chapters,runs,place) {
   return Object.entries(chapters).flatMap(([id,ch])=>{
     const run=runs[id]
     if(!run)return []
-    const at=node=>ch.nodes[node]?.place===place
+    const at=node=>(ch.nodes[node]?.place??null)===place
     let where
     const here=(claim,e)=>e.node?at(e.node):[...((where??=origins(ch))[claim+'/'+e.source]??[])].some(at)
     const claims=Object.entries(run.cards).map(([claim,entries])=>({claim,verdict:status(ch,entries),

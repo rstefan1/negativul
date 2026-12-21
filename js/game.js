@@ -538,7 +538,9 @@ function placeNotes(place){
 }
 function epiloguePresent(){
   const p=epilogue.present
-  return page(epilogueHead()+`<h1>${local(p.title)}</h1><p class="lead">${local(p.text)}</p>${mapHTML}
+  const other=placeNotes(null)
+  return page(epilogueHead()+`<h1>${local(p.title)}</h1><p class="lead">${local(p.text)}</p>${mapHTML}`+
+    (other?`<section class="compare elsewhere"><div><h2>${t.otherNotes}</h2><p>${t.otherNotesLead}</p>${other}</div></section>`:'')+`
     <p>${local(p.silence)}</p>${button(t.silence,()=>quiet(true))}`+
     (silence?`<div class="silence" role="dialog" aria-label="${t.silence}"><div class="candle ${prefs.motion?'still':''}"><i></i></div><p>${local(p.silence)}</p>
       ${button(t.close,()=>quiet(false))}</div>`:'')+
