@@ -1,5 +1,6 @@
 import {start,allows,available,imageAt,apply,status} from './state.mjs'
 import {mountMap} from './map.js'
+import {typeset} from './type.js'
 
 const app=document.querySelector('#app')
 const json=async path=>(await fetch(path+'.json')).json()
@@ -62,10 +63,14 @@ function button(label,fn,cls='',attrs=''){
 const primary=(label,fn)=>button(label+' →',fn,'primary')
 const pressed=value=>'aria-pressed="'+value+'"'
 const stamp=label=>`<span class="stamp">${label}</span>`
+// Text struck on a typewriter the first time it is shown; without a key it only carries the uneven ink.
+const typed=(text,key='',tag='span')=>`<${tag} class="typed" data-typed="${key}">${text}</${tag}>`
 const head=(label,extra='')=>`<header><span class="eyebrow">${label}</span>${extra}</header>`
 const foot=(left,right)=>`<footer>${left}${right}</footer>`
 const page=(html,wide=false)=>`<section class="sheet ${wide?'':'narrow'}">${html}</section>`
 const title=()=>heading()+' · '+local(ch.date)
+// The first page of a chapter strikes its date.
+const opening=()=>heading()+' · '+typed(local(ch.date),ch.id+':date')
 const menu=()=>button(t.menu,()=>openPanel('menu'))
 const book=()=>button('▤ '+t.book,()=>openPanel('book'))
 const close=()=>button(t.close+' ×',dismiss)
@@ -126,12 +131,12 @@ function setup(){
     foot(heading(),primary(t.next,()=>enter())))
 }
 function notice(){
-  return page(head(title(),menu())+`<h1>${local(ch.title)}</h1>
+  return page(head(opening(),menu())+`<h1>${local(ch.title)}</h1>
     <div class="warning"><p class="lead">${t.warning}</p><p>${local(ch.notice)}</p></div>`+
     foot(stamp(name()),primary(t.next,()=>advance('context'))))
 }
 function context(){
-  return page(head(title(),menu())+`<h1>${local(ch.title)}</h1>
+  return page(head(opening(),menu())+`<h1>${local(ch.title)}</h1>
     ${ch.context.map((id,i)=>`<p class="${i?'':'lead'}">${local(facts[id].text)}</p>`).join('')}
     <p class="${ch.context.length?'':'lead'}">${local(ch.intro)}</p>`+
     foot(stamp(name()),primary(t.start,()=>advance('play'))))
@@ -363,7 +368,7 @@ function paper(){
   const p=ch.paper
   return page(head(t.paper,menu())+`<div class="columns"><div class="press">
     <h2>${p.name}</h2><hr><h3>${local(p.headline)}</h3><p>${local(p.body)}</p>
-    ${p.variants.filter(v=>allows(s,v.when)).map(v=>'<p>'+local(v.text)+'</p>').join('')}</div>
+    ${p.variants.filter(v=>allows(s,v.when)).map((v,i)=>typed(local(v.text),ch.id+':paper:'+i,'p')).join('')}</div>
     <div><h2>${t.notes}</h2>${cards(true)}</div></div>`+
     foot(book(),primary(t.archive,()=>{s.unlocked=true;advance('archive')})),true)
 }
@@ -372,13 +377,13 @@ function archive(review=false){
   return page(head(t.archive,review?close():menu())+stamp(local(c.date))+'<h1>'+local(c.title)+'</h1>'+
     c.archive.facts.map(id=>{
       const f=facts[id]
-      return `<article><time>${f.time??id}</time><p>${local(f.text)}</p><small>${f.sources.join(' · ')}</small></article>`
+      return `<article>${typed(f.time??id,review?'':c.id+':archive:'+id,'time')}<p>${local(f.text)}</p><small>${f.sources.join(' · ')}</small></article>`
     }).join('')+'<h2>'+t.map+'</h2>'+mapHTML+sketch(c)+
     (review?'':foot(local(c.date),primary(t.next,()=>advance('end')))),true)
 }
 function end(){
   return page(head(t.subtitle,menu())+`<h1>${ch.id==='ch0'?t.prologueEnd:t.end+' '+ch.id.slice(2)}</h1><p class="lead">${local(ch.lesson)}</p>
-    ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>'<p>'+local(v[s.flags[k]])+'</p>').join('')}
+    ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>typed(local(v[s.flags[k]]),ch.id+':end:'+k,'p')).join('')}
     <p>${t.photos} · ${s.photos.length} / ${ch.frames}</p>${following()?'':'<p class="red">'+t.demo+'</p>'}`+
     foot(book()+button(t.archive,()=>advance('archive')),following()?primary(t.nextChapter,()=>enter(following())):''))
 }
@@ -424,6 +429,7 @@ function render(keep=false){
   const target=keep&&focused!==undefined?app.querySelector('[data-action="'+focused+'"]'):null
   ;(target??app.querySelector('.dialog button')??app).focus({preventScroll:true})
   window.scrollTo(0,keep?scroll:0)
+  typeset(app,{still:prefs.motion,volume:prefs.volume})
   sound();save()
 }
 function overlayVisible(){return dialog||message||report||s?.alert}
