@@ -1,0 +1,2075 @@
+{
+  "id": "ch4",
+  "carry": [
+    "article",
+    "hide",
+    "stash",
+    "faces",
+    "help"
+  ],
+  "title": {
+    "ro": "Orașul tăcut",
+    "en": "The silent city"
+  },
+  "date": {
+    "ro": "Luni, 18 decembrie 1989",
+    "en": "Monday, 18 December 1989"
+  },
+  "start": "patrol_street",
+  "frames": 12,
+  "threshold": 90,
+  "warning": {
+    "ro": "La ieșirea din spital, un bărbat cu căciulă te urmează două străzi. Apoi dispare.",
+    "en": "As you leave the hospital, a man in a fur hat follows you for two streets. Then he is gone."
+  },
+  "context": [
+    "F-4.1"
+  ],
+  "intro": {
+    "ro": "Luni dimineață, orașul pare gol. La colțuri stau soldați. Doina, o asistentă de la Spitalul Județean pe care o știi din cartier, ți-a trimis vorbă să treci pe la ea diseară.",
+    "en": "On Monday morning the city looks empty. Soldiers stand on the corners. Doina, a nurse at the County Hospital whom you know from your neighbourhood, has sent word for you to come and see her this evening."
+  },
+  "nodes": {
+    "patrol_street": {
+      "name": {
+        "ro": "Stradă cu patrulă",
+        "en": "Street with a patrol"
+      },
+      "report": true,
+      "views": [
+        {
+          "images": {
+            "morning": "ch4_patrol_street_0_morning"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  10,
+                  44
+                ],
+                [
+                  28,
+                  44
+                ],
+                [
+                  28,
+                  80
+                ],
+                [
+                  10,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu femeia de la coada de pâine",
+                "en": "Talk to the woman in the bread queue"
+              },
+              "when": {
+                "time": "F-4.2",
+                "unless": "queue"
+              },
+              "effects": [],
+              "dialog": "queue"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  40,
+                  30
+                ],
+                [
+                  66,
+                  30
+                ],
+                [
+                  66,
+                  58
+                ],
+                [
+                  40,
+                  58
+                ]
+              ],
+              "label": {
+                "ro": "Oprește-te la marginea cordonului",
+                "en": "Stop at the edge of the cordon"
+              },
+              "when": {
+                "time": "F-4.2"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "patrols"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "patrols",
+                    "self",
+                    false
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "groups"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "groups",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "La colț stau soldați și un camion militar. Un ofițer le cere unor trecători să meargă mai departe, câte unul.",
+                "en": "Soldiers and an army lorry stand at the corner. An officer tells some passers-by to move on, one at a time."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  70,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  82
+                ],
+                [
+                  70,
+                  82
+                ]
+              ],
+              "label": {
+                "ro": "Mergi spre Spitalul Județean",
+                "en": "Head for the County Hospital"
+              },
+              "when": {
+                "time": "F-4.2",
+                "flag": "queue"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-4.3"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "hospital_gate"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "hospital_gate": {
+      "name": {
+        "ro": "Poarta Spitalului Județean",
+        "en": "County Hospital gate"
+      },
+      "report": true,
+      "views": [
+        {
+          "images": {
+            "morning": "ch4_hospital_gate_0_morning"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  66,
+                  28
+                ],
+                [
+                  66,
+                  58
+                ],
+                [
+                  38,
+                  58
+                ]
+              ],
+              "label": {
+                "ro": "Privește intrarea",
+                "en": "Watch the entrance"
+              },
+              "when": {
+                "time": "F-4.3"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "hospital"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "hospital",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "La poartă, militari și bărbați în civil opresc pe oricine. O ambulanță așteaptă să fie lăsată să intre.",
+                "en": "At the gate, soldiers and plain-clothes men stop everyone. An ambulance waits to be let in."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  10,
+                  44
+                ],
+                [
+                  28,
+                  44
+                ],
+                [
+                  28,
+                  80
+                ],
+                [
+                  10,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bărbatul care așteaptă",
+                "en": "Talk to the man who is waiting"
+              },
+              "when": {
+                "time": "F-4.3",
+                "unless": "father"
+              },
+              "effects": [],
+              "dialog": "father"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  70,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  82
+                ],
+                [
+                  70,
+                  82
+                ]
+              ],
+              "label": {
+                "ro": "Mergi la Catedrală",
+                "en": "Go to the Cathedral"
+              },
+              "when": {
+                "time": "F-4.3",
+                "flag": "father"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-4.5"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "cathedral"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cathedral": {
+      "name": {
+        "ro": "Treptele Catedralei",
+        "en": "Cathedral steps"
+      },
+      "views": [
+        {
+          "images": {
+            "dusk": "ch4_cathedral_0_dusk"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  36,
+                  48
+                ],
+                [
+                  64,
+                  48
+                ],
+                [
+                  64,
+                  74
+                ],
+                [
+                  36,
+                  74
+                ]
+              ],
+              "label": {
+                "ro": "Privește lumânările de pe trepte",
+                "en": "Look at the candles on the steps"
+              },
+              "when": {
+                "time": "F-4.5"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "candles"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "candles",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Pe trepte ard lumânări. Oamenii stau aproape unii de alții și cântă.",
+                "en": "Candles burn on the steps. People stand close together and sing."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  10,
+                  40
+                ],
+                [
+                  28,
+                  40
+                ],
+                [
+                  28,
+                  76
+                ],
+                [
+                  10,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu tânăra cu steagul",
+                "en": "Talk to the young woman with the flag"
+              },
+              "when": {
+                "time": "F-4.5",
+                "unless": "youth"
+              },
+              "effects": [],
+              "dialog": "youth"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  70,
+                  60
+                ],
+                [
+                  92,
+                  60
+                ],
+                [
+                  92,
+                  84
+                ],
+                [
+                  70,
+                  84
+                ]
+              ],
+              "label": {
+                "ro": "Rămâi pe trepte",
+                "en": "Stay on the steps"
+              },
+              "when": {
+                "time": "F-4.5",
+                "flag": "youth"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "cathedral_dark"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "images": {
+            "dusk": "ch4_cathedral_1_dusk"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  40,
+                  16
+                ],
+                [
+                  62,
+                  16
+                ],
+                [
+                  62,
+                  42
+                ],
+                [
+                  40,
+                  42
+                ]
+              ],
+              "label": {
+                "ro": "Privește steagul",
+                "en": "Look at the flag"
+              },
+              "when": {
+                "time": "F-4.5"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "flag"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "flag",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "În mijlocul tricolorului e o gaură rotundă: stema a fost tăiată.",
+                "en": "There is a round hole in the middle of the tricolour: the emblem has been cut out."
+              }
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  66,
+                  16
+                ],
+                [
+                  90,
+                  16
+                ],
+                [
+                  90,
+                  42
+                ],
+                [
+                  66,
+                  42
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Steagul cu stema decupată",
+                "en": "Photograph · The flag with the emblem cut out"
+              },
+              "when": {
+                "time": "F-4.5"
+              },
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 10
+                }
+              ],
+              "photo": "flag"
+            }
+          ]
+        }
+      ]
+    },
+    "cathedral_dark": {
+      "name": {
+        "ro": "Lângă Catedrală",
+        "en": "Near the Cathedral"
+      },
+      "dark": true,
+      "text": {
+        "ro": "Mulțimea cântă. Dinspre parc se aud focuri. Oamenii fug. Fugi și tu, pe o stradă laterală, fără să te uiți înapoi.",
+        "en": "The crowd is singing. Shots ring out from the direction of the park. People run. You run too, down a side street, without looking back."
+      },
+      "views": [
+        {
+          "images": {},
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  8,
+                  62
+                ],
+                [
+                  34,
+                  62
+                ],
+                [
+                  34,
+                  76
+                ],
+                [
+                  8,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Notează ora",
+                "en": "Note the time"
+              },
+              "when": {
+                "unless": "noted"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "noted",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "fired"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "fired",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Sprijinit de un zid, cu mâna tremurând, scrii: Catedrala, 16:30, focuri, oamenii fug.",
+                "en": "Leaning on a wall, your hand shaking, you write: Cathedral, 16:30, shots, people running."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  66,
+                  62
+                ],
+                [
+                  92,
+                  62
+                ],
+                [
+                  92,
+                  76
+                ],
+                [
+                  66,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Mergi la spital, la Doina",
+                "en": "Go to the hospital to find Doina"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-4.6"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "hospital_hall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "hospital_hall": {
+      "name": {
+        "ro": "Holul spitalului",
+        "en": "Hospital corridor"
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch4_hospital_hall_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  40,
+                  30
+                ],
+                [
+                  60,
+                  30
+                ],
+                [
+                  60,
+                  72
+                ],
+                [
+                  40,
+                  72
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu Doina",
+                "en": "Talk to Doina"
+              },
+              "when": {
+                "unless": "doina"
+              },
+              "effects": [],
+              "dialog": "doina"
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  10,
+                  56
+                ],
+                [
+                  34,
+                  56
+                ],
+                [
+                  34,
+                  80
+                ],
+                [
+                  10,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Ia copia de la Doina",
+                "en": "Take the copy from Doina"
+              },
+              "when": {
+                "flag": "doina",
+                "unless": "copy"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "copy",
+                    true
+                  ]
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "fired",
+                    "register",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "O pagină copiată de mână dintr-un registru de internări: ore și o coloană „proveniență”. Scrisul e al Doinei. Dacă cineva vede foaia, o poate recunoaște.",
+                "en": "A handwritten copy of a page from an admissions register: times, and a column headed “brought from”. The handwriting is Doina’s. Anyone who sees the sheet could trace it to her."
+              }
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  10,
+                  56
+                ],
+                [
+                  34,
+                  56
+                ],
+                [
+                  34,
+                  80
+                ],
+                [
+                  10,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Notează sursa fără numele ei",
+                "en": "Note the source without her name"
+              },
+              "when": {
+                "flag": "copy",
+                "unless": "source"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "source",
+                    "anonymous"
+                  ]
+                },
+                {
+                  "op": "changeTrust",
+                  "value": 1
+                }
+              ],
+              "message": {
+                "ro": "În carnet scrii doar: „o sursă din spital”.",
+                "en": "In your notebook you write only: “a source at the hospital”."
+              }
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  38,
+                  76
+                ],
+                [
+                  62,
+                  76
+                ],
+                [
+                  62,
+                  94
+                ],
+                [
+                  38,
+                  94
+                ]
+              ],
+              "label": {
+                "ro": "Întreab-o dacă poți folosi copia",
+                "en": "Ask her whether you may use the copy"
+              },
+              "when": {
+                "flag": "copy",
+                "unless": "source"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "source",
+                    "asked"
+                  ]
+                },
+                {
+                  "op": "changeTrust",
+                  "value": 2
+                }
+              ],
+              "message": {
+                "ro": "Doina se gândește. „Folosește ce scrie, nu foaia. Și nu acum.”",
+                "en": "Doina thinks it over. “Use what it says, not the sheet itself. And not yet.”"
+              }
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  66,
+                  56
+                ],
+                [
+                  90,
+                  56
+                ],
+                [
+                  90,
+                  80
+                ],
+                [
+                  66,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Scrie-i numele în carnet",
+                "en": "Write her name in your notebook"
+              },
+              "when": {
+                "flag": "copy",
+                "unless": "source"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "source",
+                    "named"
+                  ]
+                },
+                {
+                  "op": "changeTrust",
+                  "value": -2
+                },
+                {
+                  "op": "changeEye",
+                  "value": 10
+                }
+              ],
+              "message": {
+                "ro": "Îi scrii numele lângă ore. Doina vede și se albește.",
+                "en": "You write her name next to the times. Doina sees it and goes pale."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  66,
+                  56
+                ],
+                [
+                  90,
+                  56
+                ],
+                [
+                  90,
+                  80
+                ],
+                [
+                  66,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Urcă pe scara de serviciu",
+                "en": "Take the service stairs"
+              },
+              "when": {
+                "flag": "source"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "service_corridor"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "service_corridor": {
+      "name": {
+        "ro": "Coridorul spre morgă",
+        "en": "Corridor to the morgue"
+      },
+      "caption": {
+        "ro": "Miros de clor. Un bec bâzâie.",
+        "en": "A smell of chlorine. A light bulb hums."
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch4_service_corridor_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  56,
+                  50
+                ],
+                [
+                  56,
+                  74
+                ],
+                [
+                  30,
+                  74
+                ]
+              ],
+              "label": {
+                "ro": "Privește registrul de pe masă",
+                "en": "Look at the register on the table"
+              },
+              "when": {
+                "unless": "pages"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "pages",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "pages"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "pages",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Pe o masă, un registru deschis. Câteva pagini au fost rupte. Nu știi ce scria pe ele.",
+                "en": "An open register lies on a table. Several pages have been torn out. You do not know what was written on them."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  62,
+                  24
+                ],
+                [
+                  82,
+                  24
+                ],
+                [
+                  82,
+                  68
+                ],
+                [
+                  62,
+                  68
+                ]
+              ],
+              "label": {
+                "ro": "Încearcă ușa",
+                "en": "Try the door"
+              },
+              "when": {
+                "level": "senior",
+                "unless": "door"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "door",
+                    true
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": 25
+                }
+              ],
+              "message": {
+                "ro": "Ușa e încuiată. Miroase a clor. Pe hol se apropie pași. Pleci repede.",
+                "en": "The door is locked. It smells of chlorine. Footsteps are coming down the corridor. You leave quickly."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  8,
+                  60
+                ],
+                [
+                  28,
+                  60
+                ],
+                [
+                  28,
+                  84
+                ],
+                [
+                  8,
+                  84
+                ]
+              ],
+              "label": {
+                "ro": "Pleacă acasă",
+                "en": "Go home"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "home_kitchen"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "home_kitchen": {
+      "name": {
+        "ro": "Bucătăria bunicii",
+        "en": "Grandmother’s kitchen"
+      },
+      "audio": "night",
+      "caption": {
+        "ro": "Televizorul, cu sonorul dat la minimum.",
+        "en": "The television, with the sound turned right down."
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch4_home_kitchen_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  40,
+                  32
+                ],
+                [
+                  60,
+                  32
+                ],
+                [
+                  60,
+                  72
+                ],
+                [
+                  40,
+                  72
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bunica",
+                "en": "Talk to Grandma"
+              },
+              "when": {
+                "unless": "asked"
+              },
+              "effects": [],
+              "dialog": "grandmother"
+            },
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  8,
+                  56
+                ],
+                [
+                  32,
+                  56
+                ],
+                [
+                  32,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Borcanul de zahăr",
+                "en": "Sugar jar"
+              },
+              "when": {
+                "flag": "asked"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "jar"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            },
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  38,
+                  76
+                ],
+                [
+                  62,
+                  76
+                ],
+                [
+                  62,
+                  94
+                ],
+                [
+                  38,
+                  94
+                ]
+              ],
+              "label": {
+                "ro": "În spatele icoanei",
+                "en": "Behind the icon"
+              },
+              "when": {
+                "flag": "asked"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "icon"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            },
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  68,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  68,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Cusut în căptușeala paltonului",
+                "en": "Sewn into your coat lining"
+              },
+              "when": {
+                "flag": "asked"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "coat"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "times": [
+    {
+      "fact": "F-4.2",
+      "period": "morning",
+      "audio": "city",
+      "report": true,
+      "clock": {
+        "ro": "Dimineața",
+        "en": "Morning"
+      },
+      "caption": {
+        "ro": "Pași rari. La colț, un camion militar.",
+        "en": "Few footsteps. An army lorry at the corner."
+      }
+    },
+    {
+      "fact": "F-4.3",
+      "period": "morning",
+      "audio": "city",
+      "report": true,
+      "caption": {
+        "ro": "Motorul unei ambulanțe care nu e lăsată să intre.",
+        "en": "The engine of an ambulance that is not let in."
+      }
+    },
+    {
+      "fact": "F-4.5",
+      "period": "dusk",
+      "audio": "singing",
+      "report": false,
+      "caption": {
+        "ro": "Mulțimea cântă pe trepte.",
+        "en": "The crowd sings on the steps."
+      }
+    },
+    {
+      "fact": "F-4.6",
+      "period": "evening",
+      "audio": "night",
+      "report": false,
+      "clock": {
+        "ro": "Seara",
+        "en": "Evening"
+      },
+      "caption": {
+        "ro": "Pași grăbiți pe hol.",
+        "en": "Hurried footsteps in the corridor."
+      }
+    }
+  ],
+  "claims": {
+    "patrols": {
+      "ro": "Militari păzesc colțurile străzilor.",
+      "en": "Soldiers guard the street corners."
+    },
+    "groups": {
+      "ro": "Oamenii nu au voie să stea în grup pe stradă.",
+      "en": "People are not allowed to stand together in the street."
+    },
+    "hospital": {
+      "ro": "Accesul la Spitalul Județean e blocat.",
+      "en": "Access to the County Hospital is blocked."
+    },
+    "questioned": {
+      "ro": "Răniții sunt anchetați în spital.",
+      "en": "The wounded are being questioned in hospital."
+    },
+    "candles": {
+      "ro": "Oamenii aprind lumânări pe treptele Catedralei.",
+      "en": "People are lighting candles on the Cathedral steps."
+    },
+    "flag": {
+      "ro": "Tinerii au un steag cu stema decupată.",
+      "en": "The young people carry a flag with the emblem cut out."
+    },
+    "fired": {
+      "ro": "S-a tras asupra oamenilor de la Catedrală.",
+      "en": "Shots were fired at the people at the Cathedral."
+    },
+    "morgue": {
+      "ro": "La noapte, trupuri vor fi scoase de la morgă.",
+      "en": "Tonight, bodies will be taken from the morgue."
+    },
+    "pages": {
+      "ro": "Din registrul de pe coridor lipsesc pagini.",
+      "en": "Pages are missing from the register in the corridor."
+    },
+    "abroad": {
+      "ro": "Televiziunile străine vorbesc despre Timișoara.",
+      "en": "Foreign television is reporting on Timișoara."
+    }
+  },
+  "sources": {
+    "queue": {
+      "name": {
+        "ro": "Femeia de la coada de pâine",
+        "en": "Woman in the bread queue"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să nu aibă probleme.",
+        "en": "She wants to stay out of trouble."
+      }
+    },
+    "father": {
+      "name": {
+        "ro": "Tatăl de la poarta spitalului",
+        "en": "Father at the hospital gate"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să afle dacă fiul lui trăiește.",
+        "en": "He wants to know if his son is alive."
+      }
+    },
+    "nurse_word": {
+      "name": {
+        "ro": "Ce i-a spus o asistentă tatălui",
+        "en": "What a nurse told the father"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Asistenta riscă dacă vorbește deschis.",
+        "en": "The nurse takes a risk if she speaks openly."
+      }
+    },
+    "youth": {
+      "name": {
+        "ro": "Tânăra cu steagul",
+        "en": "Young woman with the flag"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să se știe de ce au venit.",
+        "en": "She wants people to know why they came."
+      }
+    },
+    "doina": {
+      "name": {
+        "ro": "O sursă din spital",
+        "en": "A source at the hospital"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Riscă slujba și libertatea dacă e recunoscută.",
+        "en": "She risks her job and her freedom if she is identified."
+      }
+    },
+    "register": {
+      "name": {
+        "ro": "Copia din registrul de internări",
+        "en": "Copy from the admissions register"
+      },
+      "kind": "document",
+      "interest": {
+        "ro": "Un document păstrează orele, dar o poate expune pe cea care l-a copiat.",
+        "en": "A document keeps the times, but can expose the person who copied it."
+      }
+    },
+    "grandmother": {
+      "name": {
+        "ro": "Bunica, de la televizor",
+        "en": "Grandma, from the television"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să știi că nu ești singur.",
+        "en": "She wants you to know you are not alone."
+      }
+    },
+    "self": {
+      "name": {
+        "ro": "Însemnarea mea",
+        "en": "My notes"
+      },
+      "kind": "direct",
+      "interest": {
+        "ro": "Am nevoie de o știre.",
+        "en": "I need a story."
+      }
+    }
+  },
+  "photos": {
+    "flag": {
+      "title": {
+        "ro": "Steagul cu stema decupată",
+        "en": "The flag with the emblem cut out"
+      },
+      "claim": "flag"
+    }
+  },
+  "dialogs": {
+    "queue": {
+      "name": {
+        "ro": "Femeie la coada de pâine",
+        "en": "Woman in the bread queue"
+      },
+      "line": {
+        "ro": "Nu stați lângă mine, că ne iau la întrebări. Mai mult de doi nu e voie.",
+        "en": "Don’t stand next to me, they’ll start asking questions. No more than two together."
+      },
+      "extra": {
+        "ro": "Pâine tot nu e. Dar soldați sunt destui.",
+        "en": "Still no bread. Plenty of soldiers, though."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "De când e așa?",
+            "en": "Since when?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "patrols"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "patrols",
+                "queue",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "groups"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "groups",
+                "queue",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "queue",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "De azi-dimineață. Soldați la fiecare colț. Mi-au spus să nu stau cu vecina pe trotuar.",
+            "en": "Since this morning. Soldiers on every corner. They told me not to stand on the pavement with my neighbour."
+          }
+        },
+        {
+          "label": {
+            "ro": "Cine v-a spus asta? Vreau un nume.",
+            "en": "Who told you that? I want a name."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "addClaim",
+              "value": "patrols"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "patrols",
+                "queue",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "groups"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "groups",
+                "queue",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "queue",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Un soldat cu pușca, asta vă ajunge? Lăsați-mă în pace.",
+            "en": "A soldier with a rifle, is that enough for you? Leave me alone."
+          }
+        }
+      ]
+    },
+    "father": {
+      "name": {
+        "ro": "Bărbat care așteaptă la poartă",
+        "en": "Man waiting at the gate"
+      },
+      "line": {
+        "ro": "Fiul meu e înăuntru. Nu ne lasă nici să-l vedem.",
+        "en": "My son is in there. They won’t even let us see him."
+      },
+      "extra": {
+        "ro": "Am adus o pătură. Nici pe ea n-au primit-o.",
+        "en": "I brought him a blanket. They wouldn’t even take that."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce știți despre el?",
+            "en": "What do you know about him?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "hospital"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "hospital",
+                "father",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "questioned"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "questioned",
+                "nurse_word",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "father",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "O asistentă mi-a spus pe ascuns că îi întreabă pe răniți, chiar și pe cei din pat, de unde au venit și cu cine.",
+            "en": "A nurse whispered to me that they’re questioning the wounded, even the ones in bed: where they came from and who they were with."
+          }
+        },
+        {
+          "label": {
+            "ro": "Aveți vreo dovadă că e aici?",
+            "en": "Do you have any proof he’s here?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addClaim",
+              "value": "hospital"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "hospital",
+                "father",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "father",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Dovadă? Nu-mi spun nici măcar dacă trăiește. Plecați, dacă nu ajutați.",
+            "en": "Proof? They won’t even tell me if he’s alive. Go away if you’re not going to help."
+          }
+        }
+      ]
+    },
+    "youth": {
+      "name": {
+        "ro": "Tânără cu steagul",
+        "en": "Young woman with the flag"
+      },
+      "line": {
+        "ro": "Am decupat stema. Steagul ăsta e al nostru, nu al lor.",
+        "en": "We cut out the emblem. This flag is ours, not theirs."
+      },
+      "extra": {
+        "ro": "Suntem vreo treizeci, din cartiere diferite. Ne-am găsit aici.",
+        "en": "There are about thirty of us, from different neighbourhoods. We found each other here."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "De ce ați venit, deși e interzis?",
+            "en": "Why did you come, when it’s forbidden?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "candles"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "candles",
+                "youth",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "flag"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "flag",
+                "youth",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "youth",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Pentru cei de ieri. Auziți ce strigă? „Nu plecăm acasă, morții nu ne lasă!”",
+            "en": "For the ones from yesterday. Hear what they’re shouting? “Nu plecăm acasă, morții nu ne lasă!” (“We won’t go home, the dead won’t let us!”)"
+          }
+        },
+        {
+          "label": {
+            "ro": "Țineți steagul sus, vă fotografiez.",
+            "en": "Hold the flag up, I’ll take your photo."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "addClaim",
+              "value": "flag"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "flag",
+                "youth",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "youth",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Fără fețe! Fotografiați steagul, dacă vreți, nu pe noi.",
+            "en": "No faces! Photograph the flag if you like, not us."
+          }
+        }
+      ]
+    },
+    "doina": {
+      "name": {
+        "ro": "Doina · asistentă la Spitalul Județean",
+        "en": "Doina · nurse at the County Hospital"
+      },
+      "line": {
+        "ro": "Repede, aici. Nu stăm mult. Pe saloane umblă oameni în civil.",
+        "en": "Quick, in here. We can’t stay long. There are plain-clothes men going round the wards."
+      },
+      "extra": {
+        "ro": "Eu n-am văzut nimic. Așa să scrii, dacă scrii ceva.",
+        "en": "I didn’t see anything. Write that, if you write anything."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce se întâmplă cu răniții?",
+            "en": "What is happening to the wounded?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "addClaim",
+              "value": "questioned"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "questioned",
+                "doina",
+                false
+              ]
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "fired",
+                "doina",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "morgue"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "morgue",
+                "doina",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "doina",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Îi întreabă pe toți, și pe cei operați, de unde au venit și cu cine. Azi au adus răniți de la Catedrală. Și ni s-a spus să golim coridorul spre morgă până la noapte. Vine o mașină frigorifică.",
+            "en": "They question every one of them, even those just out of surgery: where they came from, who they were with. Today they brought in wounded from the Cathedral. And we’ve been told to clear the corridor to the morgue before tonight. A refrigerated lorry is coming."
+          }
+        },
+        {
+          "label": {
+            "ro": "Am nevoie de nume și de cifre.",
+            "en": "I need names and numbers."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -2
+            },
+            {
+              "op": "changeEye",
+              "value": 10
+            },
+            {
+              "op": "addClaim",
+              "value": "questioned"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "questioned",
+                "doina",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "morgue"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "morgue",
+                "doina",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "doina",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nume? Vrei să-mi pierd slujba, sau mai rău? Îți spun doar atât: răniții sunt anchetați, iar la noapte vine o mașină la morgă.",
+            "en": "Names? Do you want me to lose my job, or worse? I’ll tell you this much: the wounded are being questioned, and tonight a lorry is coming to the morgue."
+          }
+        }
+      ]
+    },
+    "grandmother": {
+      "name": {
+        "ro": "Bunica Veta",
+        "en": "Grandmother Veta"
+      },
+      "line": {
+        "ro": "Am prins televiziunea iugoslavă. Vorbesc despre Timișoara.",
+        "en": "I’ve got Yugoslav television. They’re talking about Timișoara."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce spun?",
+            "en": "What are they saying?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "abroad"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "abroad",
+                "grandmother",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Că s-a tras în oameni. Cifre sigure nu dau. Dar afară se știe, nu mai e un secret.",
+            "en": "That people were shot. They don’t give any firm numbers. But they know abroad. It’s no secret any more."
+          }
+        },
+        {
+          "label": {
+            "ro": "Dă mai încet, bunico.",
+            "en": "Turn it down, Grandma."
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "abroad"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "abroad",
+                "grandmother",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Dau. Dar să știi că afară se știe.",
+            "en": "I will. But you should know: they know abroad."
+          }
+        }
+      ]
+    }
+  },
+  "archive": {
+    "facts": [
+      "F-4.1",
+      "F-4.2",
+      "F-4.3",
+      "F-4.4",
+      "F-4.5",
+      "F-4.8",
+      "F-4.6"
+    ],
+    "places": [
+      "hospital",
+      "cathedral"
+    ],
+    "sketch": "ch4_cathedral_0_sketch",
+    "annotation": "F-4.5"
+  },
+  "timeline": [
+    {
+      "fact": "F-4.2",
+      "label": {
+        "ro": "Soldați la colțurile străzilor",
+        "en": "Soldiers on the street corners"
+      }
+    },
+    {
+      "fact": "F-4.3",
+      "label": {
+        "ro": "Spitalul Județean e păzit",
+        "en": "The County Hospital is guarded"
+      }
+    },
+    {
+      "fact": "F-4.5",
+      "label": {
+        "ro": "Lumânări și focuri la Catedrală",
+        "en": "Candles and shots at the Cathedral"
+      }
+    },
+    {
+      "fact": "F-4.6",
+      "label": {
+        "ro": "Televiziunile străine vorbesc despre Timișoara",
+        "en": "Foreign television reports on Timișoara"
+      }
+    }
+  ],
+  "paper": {
+    "name": "Steagul Banatului",
+    "headline": {
+      "ro": "Vizită oficială de prietenie în Iran",
+      "en": "Official friendship visit to Iran"
+    },
+    "body": {
+      "ro": "A început vizita oficială în Republica Islamică Iran. În județul Timiș, oamenii muncii raportează îndeplinirea ritmică a planului.",
+      "en": "The official visit to the Islamic Republic of Iran has begun. In Timiș County, working people report steady progress on the plan."
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "article",
+          "equals": "write"
+        },
+        "text": {
+          "ro": "Pe ultima pagină, un apel cere cetățenilor „ordine și disciplină”. Nu spune de ce.",
+          "en": "On the back page, an appeal calls on citizens to keep “order and discipline”. It does not say why."
+        }
+      },
+      {
+        "when": {
+          "flag": "article",
+          "equals": "delay"
+        },
+        "text": {
+          "ro": "Despre spital și Catedrală, ziarul nu scrie nimic.",
+          "en": "The paper says nothing about the hospital or the Cathedral."
+        }
+      }
+    ]
+  },
+  "summary": {
+    "source": {
+      "anonymous": {
+        "ro": "Ai notat-o pe Doina doar ca „o sursă din spital”.",
+        "en": "You recorded Doina only as “a source at the hospital”."
+      },
+      "asked": {
+        "ro": "Ai întrebat-o pe Doina cum poți folosi copia. Ți-a cerut să aștepți.",
+        "en": "You asked Doina how you could use the copy. She asked you to wait."
+      },
+      "named": {
+        "ro": "Ai scris numele Doinei în carnet. Dacă e găsit, o poate pune în pericol.",
+        "en": "You wrote Doina’s name in your notebook. If it is found, it could put her in danger."
+      }
+    },
+    "door": {
+      "true": {
+        "ro": "Ai încercat ușa morgii. Pași s-au apropiat pe hol.",
+        "en": "You tried the morgue door. Footsteps came down the corridor."
+      }
+    },
+    "hide": {
+      "jar": {
+        "ro": "Rola și copia sunt în borcanul de zahăr.",
+        "en": "The film and the copy are in the sugar jar."
+      },
+      "icon": {
+        "ro": "Rola și copia sunt în spatele icoanei.",
+        "en": "The film and the copy are behind the icon."
+      },
+      "coat": {
+        "ro": "Rola și copia sunt cusute în căptușeala paltonului.",
+        "en": "The film and the copy are sewn into your coat lining."
+      }
+    },
+    "checked": {
+      "true": {
+        "ro": "Un bărbat cu căciulă te-a urmărit de la spital.",
+        "en": "A man in a fur hat followed you from the hospital."
+      }
+    }
+  },
+  "lesson": {
+    "ro": "Pe 18 decembrie, regimul a încercat să ascundă ce se întâmplase: spitalul păzit, răniții anchetați, pagini rupte din registre. Afirmația despre morgă rămâne neconfirmată. Un reporter nu publică ce nu poate încă dovedi, chiar dacă bănuiește că e adevărat, și își protejează sursele.",
+    "en": "On 18 December, the regime tried to hide what had happened: a guarded hospital, the wounded questioned, pages torn from registers. The claim about the morgue remains unconfirmed. A reporter does not publish what cannot yet be proved, even when suspecting it is true, and protects their sources."
+  }
+}

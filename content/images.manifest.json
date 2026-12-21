@@ -702,5 +702,149 @@
       "en": "Calea Girocului, stopped tanks seen from afar"
     },
     "status": "planned"
+  },
+  {
+    "id": "ch4_patrol_street_0_morning",
+    "type": "scene",
+    "path": "assets/images/ch4_patrol_street_0_morning.webp",
+    "chapter": "ch4",
+    "node": "patrol_street",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Grey Monday morning on an almost empty city street, soldiers in winter uniforms and an army lorry at the corner, a short bread queue of a few people standing apart.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Stradă goală, soldați la colț",
+      "en": "Morning · Empty street, soldiers at the corner"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch4_hospital_gate_0_morning",
+    "type": "scene",
+    "path": "assets/images/ch4_hospital_gate_0_morning.webp",
+    "chapter": "ch4",
+    "node": "hospital_gate",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Grey morning at the gate of a large 1970s county hospital, soldiers and plain-clothes men blocking the entrance, an old ambulance waiting, a few relatives standing outside.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Poarta spitalului, acces blocat",
+      "en": "Morning · Hospital gate, entry blocked"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch4_cathedral_0_dusk",
+    "type": "scene",
+    "path": "assets/images/ch4_cathedral_0_dusk.webp",
+    "chapter": "ch4",
+    "node": "cathedral",
+    "view": 0,
+    "timeOfDay": "dusk",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Dusk on the wide steps of a large Orthodox cathedral, many small candles burning on the steps, a crowd of anonymous people seen from behind, singing.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Amurg · Lumânări pe treptele Catedralei",
+      "en": "Dusk · Candles on the Cathedral steps"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch4_cathedral_1_dusk",
+    "type": "scene",
+    "path": "assets/images/ch4_cathedral_1_dusk.webp",
+    "chapter": "ch4",
+    "node": "cathedral",
+    "view": 1,
+    "timeOfDay": "dusk",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Dusk, a Romanian tricolour flag held up above a crowd, with a round hole cut out of the centre where the emblem was, faces not visible.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Amurg · Steagul cu stema decupată",
+      "en": "Dusk · The flag with the emblem cut out"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch4_hospital_hall_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch4_hospital_hall_0_evening.webp",
+    "chapter": "ch4",
+    "node": "hospital_hall",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening in a dim 1980s hospital corridor, green painted walls, a nurse in a white uniform seen from behind near a doorway, an empty trolley, no patients visible.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Holul spitalului, o asistentă lângă o ușă",
+      "en": "Evening · Hospital corridor, a nurse by a door"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch4_service_corridor_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch4_service_corridor_0_evening.webp",
+    "chapter": "ch4",
+    "node": "service_corridor",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening, an empty narrow service corridor in an old hospital basement, a bare light bulb, a closed metal door at the end, an open register on a small table, nothing else.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Coridor gol, o ușă închisă și un registru",
+      "en": "Evening · Empty corridor, a closed door and a register"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch4_home_kitchen_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch4_home_kitchen_0_evening.webp",
+    "chapter": "ch4",
+    "node": "home_kitchen",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night in a cold apartment kitchen, a small black-and-white television showing a blurred newsreader, an elderly woman seen from behind, a sugar jar on the shelf.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Bucătăria bunicii, televizorul aprins",
+      "en": "Evening · Grandmother’s kitchen, the television on"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch4_cathedral_0_sketch",
+    "type": "sketch",
+    "path": "assets/images/ch4_cathedral_0_sketch.webp",
+    "chapter": "ch4",
+    "node": "cathedral",
+    "view": 0,
+    "timeOfDay": "sketch",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. The wide steps of a cathedral at dusk with many small candles, a few anonymous silhouettes, a flag with a hole in its centre.",
+    "negative": "no photograph, no photorealism, no color, no text, no letters, no numbers, no recognizable real people, no faces in detail, no blood, no weapons pointed at the viewer, no watermark.",
+    "alt": {
+      "ro": "Treptele Catedralei cu lumânări",
+      "en": "The Cathedral steps with candles"
+    },
+    "status": "planned"
   }
 ]
