@@ -954,5 +954,131 @@
       "en": "The ELBA workshop with idle machines"
     },
     "status": "planned"
+  },
+  {
+    "id": "ch6_column_0_morning",
+    "type": "scene",
+    "path": "assets/images/ch6_column_0_morning.webp",
+    "chapter": "ch6",
+    "node": "column",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Cold winter morning, a long column of factory workers in overalls and winter coats walking down a wide boulevard, seen from behind, a few hand-made banners, a young soldier standing at a street corner with his rifle slung.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Coloana muncitorilor pe bulevard",
+      "en": "Morning · The workers’ column on the boulevard"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch6_opera_edge_0_afternoon",
+    "type": "scene",
+    "path": "assets/images/ch6_opera_edge_0_afternoon.webp",
+    "chapter": "ch6",
+    "node": "opera_edge",
+    "view": 0,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Afternoon at the edge of a vast square in front of a neo-baroque opera house, armoured personnel carriers with people climbing on them waving flags, soldiers standing still beside them.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Oameni pe blindate în fața Operei",
+      "en": "Afternoon · People on armoured carriers in front of the Opera"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch6_opera_edge_1_afternoon",
+    "type": "scene",
+    "path": "assets/images/ch6_opera_edge_1_afternoon.webp",
+    "chapter": "ch6",
+    "node": "opera_edge",
+    "view": 1,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Afternoon, close view of several Romanian tricolour flags with round holes cut in their centres, raised above a crowd, faces not visible.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Steaguri cu stema decupată",
+      "en": "Afternoon · Flags with the emblem cut out"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch6_foyer_0_afternoon",
+    "type": "scene",
+    "path": "assets/images/ch6_foyer_0_afternoon.webp",
+    "chapter": "ch6",
+    "node": "foyer",
+    "view": 0,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Afternoon inside an opera house foyer with marble columns and a wide staircase, a few young people around a table with sheets of paper and a typewriter, coats on chairs.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Foaierul Operei, organizatorii la o masă",
+      "en": "Afternoon · The Opera foyer, organisers at a table"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch6_balcony_0_afternoon",
+    "type": "scene",
+    "path": "assets/images/ch6_balcony_0_afternoon.webp",
+    "chapter": "ch6",
+    "node": "balcony",
+    "view": 0,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Afternoon, view from a tall window beside an opera balcony looking down on an immense crowd filling a long square up to a distant cathedral, flags everywhere, no speakers visible.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Piața plină, văzută de lângă balcon",
+      "en": "Afternoon · The full square, seen from beside the balcony"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch6_square_evening_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch6_square_evening_0_evening.webp",
+    "chapter": "ch6",
+    "node": "square_evening",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening in a crowded square lit by candles and street lamps, people holding candles and flags, the lit facade of the opera house in the background.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Piața Operei cu lumânări",
+      "en": "Evening · Opera Square with candles"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch6_opera_edge_0_sketch",
+    "type": "sketch",
+    "path": "assets/images/ch6_opera_edge_0_sketch.webp",
+    "chapter": "ch6",
+    "node": "opera_edge",
+    "view": 0,
+    "timeOfDay": "sketch",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. A vast square in front of an opera house with armoured carriers covered in people and flags with holes.",
+    "negative": "no photograph, no photorealism, no color, no text, no letters, no numbers, no recognizable real people, no faces in detail, no blood, no weapons pointed at the viewer, no watermark.",
+    "alt": {
+      "ro": "Piața Operei cu oameni pe blindate",
+      "en": "Opera Square with people on armoured carriers"
+    },
+    "status": "planned"
   }
 ]

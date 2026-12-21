@@ -1,0 +1,2041 @@
+{
+  "id": "ch6",
+  "carry": [
+    "article",
+    "hide",
+    "stash",
+    "faces",
+    "help",
+    "source",
+    "found",
+    "drawer",
+    "statement",
+    "exposed"
+  ],
+  "enter": [
+    {
+      "when": {
+        "flag": "statement",
+        "equals": "refused"
+      },
+      "effects": [
+        {
+          "op": "changeEye",
+          "value": 100
+        }
+      ]
+    }
+  ],
+  "title": {
+    "ro": "Primul oraș liber",
+    "en": "The first free city"
+  },
+  "date": {
+    "ro": "Miercuri, 20 decembrie 1989",
+    "en": "Wednesday, 20 December 1989"
+  },
+  "start": "column",
+  "frames": 12,
+  "threshold": 90,
+  "warning": {
+    "ro": "Pe trotuarul de vizavi, omul cu căciulă merge în pas cu coloana. Apoi îl pierzi în mulțime.",
+    "en": "On the opposite pavement, the man in the fur hat keeps pace with the column. Then you lose him in the crowd."
+  },
+  "context": [
+    "F-6.2"
+  ],
+  "intro": {
+    "ro": "Miercuri dimineață. Pe la zece, porțile fabricilor se deschid și muncitorii ies în stradă. Nea Petru te așteaptă la colțul de lângă ELBA.",
+    "en": "Wednesday morning. Around ten, the factory gates open and the workers pour into the street. Uncle Petru is waiting for you at the corner near ELBA."
+  },
+  "nodes": {
+    "column": {
+      "name": {
+        "ro": "Coloana muncitorilor",
+        "en": "The workers’ column"
+      },
+      "views": [
+        {
+          "images": {
+            "morning": "ch6_column_0_morning"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  34,
+                  30
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  64,
+                  58
+                ],
+                [
+                  34,
+                  58
+                ]
+              ],
+              "label": {
+                "ro": "Privește coloana",
+                "en": "Look at the column"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "column"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "column",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Mii de oameni în salopete merg spre centru. Din fiecare stradă laterală se mai adaugă câțiva.",
+                "en": "Thousands of people in overalls walk towards the centre. More join from every side street."
+              }
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  66,
+                  18
+                ],
+                [
+                  90,
+                  18
+                ],
+                [
+                  90,
+                  42
+                ],
+                [
+                  66,
+                  42
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Coloana, din spate",
+                "en": "Photograph · The column, from behind"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 5
+                }
+              ],
+              "photo": "column"
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  8,
+                  42
+                ],
+                [
+                  26,
+                  42
+                ],
+                [
+                  26,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu nea Petru",
+                "en": "Talk to Uncle Petru"
+              },
+              "when": {
+                "unless": "petru"
+              },
+              "effects": [],
+              "dialog": "petru"
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  70,
+                  46
+                ],
+                [
+                  88,
+                  46
+                ],
+                [
+                  88,
+                  82
+                ],
+                [
+                  70,
+                  82
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu soldatul de la colț",
+                "en": "Talk to the soldier at the corner"
+              },
+              "when": {
+                "flag": "petru",
+                "unless": "soldier"
+              },
+              "effects": [],
+              "dialog": "soldier"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  66
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  64,
+                  88
+                ],
+                [
+                  40,
+                  88
+                ]
+              ],
+              "label": {
+                "ro": "Mergi cu coloana spre Operă",
+                "en": "March with the column towards the Opera"
+              },
+              "when": {
+                "flag": "soldier"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-6.3"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "opera_edge"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opera_edge": {
+      "name": {
+        "ro": "Marginea Pieței Operei",
+        "en": "Edge of Opera Square"
+      },
+      "views": [
+        {
+          "images": {
+            "afternoon": "ch6_opera_edge_0_afternoon"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  34,
+                  34
+                ],
+                [
+                  66,
+                  34
+                ],
+                [
+                  66,
+                  60
+                ],
+                [
+                  34,
+                  60
+                ]
+              ],
+              "label": {
+                "ro": "Privește blindatele",
+                "en": "Look at the armoured carriers"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "carriers"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "carriers",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Soldații stau lângă transportoare și nu înaintează. Oamenii urcă pe ele cu steaguri.",
+                "en": "The soldiers stand by the carriers and do not advance. People climb onto them with flags."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  8,
+                  42
+                ],
+                [
+                  26,
+                  42
+                ],
+                [
+                  26,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu femeia de pe trotuar",
+                "en": "Talk to the woman on the pavement"
+              },
+              "when": {
+                "unless": "woman"
+              },
+              "effects": [],
+              "dialog": "woman"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  66,
+                  66
+                ],
+                [
+                  92,
+                  66
+                ],
+                [
+                  92,
+                  86
+                ],
+                [
+                  66,
+                  86
+                ]
+              ],
+              "label": {
+                "ro": "Mergi pe culoarul spre Operă",
+                "en": "Take the passage towards the Opera"
+              },
+              "when": {
+                "flag": "woman"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-6.5"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "foyer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "images": {
+            "afternoon": "ch6_opera_edge_1_afternoon"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  36,
+                  14
+                ],
+                [
+                  64,
+                  14
+                ],
+                [
+                  64,
+                  40
+                ],
+                [
+                  36,
+                  40
+                ]
+              ],
+              "label": {
+                "ro": "Privește steagurile",
+                "en": "Look at the flags"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "flags"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "flags",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Aproape fiecare steag are o gaură în mijloc. Stema a fost tăiată din toate.",
+                "en": "Nearly every flag has a hole in the middle. The emblem has been cut out of all of them."
+              }
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  66,
+                  14
+                ],
+                [
+                  90,
+                  14
+                ],
+                [
+                  90,
+                  40
+                ],
+                [
+                  66,
+                  40
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Steagurile pe blindat",
+                "en": "Photograph · Flags on a carrier"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 5
+                }
+              ],
+              "photo": "flags"
+            }
+          ]
+        }
+      ]
+    },
+    "foyer": {
+      "name": {
+        "ro": "Foaierul Operei",
+        "en": "Opera foyer"
+      },
+      "views": [
+        {
+          "images": {
+            "afternoon": "ch6_foyer_0_afternoon"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  40,
+                  30
+                ],
+                [
+                  60,
+                  30
+                ],
+                [
+                  60,
+                  72
+                ],
+                [
+                  40,
+                  72
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu organizatorul",
+                "en": "Talk to the organiser"
+              },
+              "when": {
+                "unless": "organiser"
+              },
+              "effects": [],
+              "dialog": "organiser"
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  8,
+                  62
+                ],
+                [
+                  34,
+                  62
+                ],
+                [
+                  34,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Dă-le fotografiile",
+                "en": "Give them your photographs"
+              },
+              "when": {
+                "flag": "found",
+                "equals": "safe",
+                "unless": "handed"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "handed",
+                    "photos"
+                  ]
+                },
+                {
+                  "op": "changeTrust",
+                  "value": 2
+                }
+              ],
+              "message": {
+                "ro": "Organizatorul ține negativele în lumină. „Asta. Asta trebuie să vadă lumea.” Le copiază și ți le dă înapoi.",
+                "en": "The organiser holds the negatives up to the light. “This. People need to see this.” He has them copied and hands them back."
+              }
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  38,
+                  78
+                ],
+                [
+                  62,
+                  78
+                ],
+                [
+                  62,
+                  94
+                ],
+                [
+                  38,
+                  94
+                ]
+              ],
+              "label": {
+                "ro": "Dă-le cronologia din carnet",
+                "en": "Give them the timeline from your notebook"
+              },
+              "when": {
+                "flag": "organiser",
+                "unless": "handed"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "handed",
+                    "notes"
+                  ]
+                },
+                {
+                  "op": "changeTrust",
+                  "value": 1
+                }
+              ],
+              "message": {
+                "ro": "Copiază orele tale pe o foaie de manifest: duminică, luni, marți. Fără nume.",
+                "en": "He copies your times onto a sheet for a leaflet: Sunday, Monday, Tuesday. No names."
+              }
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  66,
+                  62
+                ],
+                [
+                  92,
+                  62
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  66,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Păstrează totul pentru articol",
+                "en": "Keep everything for your article"
+              },
+              "when": {
+                "flag": "organiser",
+                "unless": "handed"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "handed",
+                    "none"
+                  ]
+                },
+                {
+                  "op": "changeTrust",
+                  "value": -1
+                }
+              ],
+              "message": {
+                "ro": "Organizatorul ridică din umeri. „Fiecare cu frica lui.”",
+                "en": "The organiser shrugs. “Everyone has their own fears.”"
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  66,
+                  62
+                ],
+                [
+                  92,
+                  62
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  66,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Urcă spre balcon",
+                "en": "Go up towards the balcony"
+              },
+              "when": {
+                "flag": "handed"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-6.6"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "balcony"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "balcony": {
+      "name": {
+        "ro": "Lângă balconul Operei",
+        "en": "By the Opera balcony"
+      },
+      "views": [
+        {
+          "images": {
+            "afternoon": "ch6_balcony_0_afternoon"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  30,
+                  40
+                ],
+                [
+                  70,
+                  40
+                ],
+                [
+                  70,
+                  70
+                ],
+                [
+                  30,
+                  70
+                ]
+              ],
+              "label": {
+                "ro": "Privește piața",
+                "en": "Look down at the square"
+              },
+              "when": {
+                "time": "F-6.6"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "crowd"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "crowd",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Piața e plină de la Operă până la Catedrală. Nu vezi pavajul, doar capete și steaguri.",
+                "en": "The square is full from the Opera to the Cathedral. You cannot see the paving, only heads and flags."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  8,
+                  42
+                ],
+                [
+                  26,
+                  42
+                ],
+                [
+                  26,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Întreabă cât de mulți sunt",
+                "en": "Ask how many there are"
+              },
+              "when": {
+                "time": "F-6.6",
+                "level": "senior",
+                "unless": "count"
+              },
+              "effects": [],
+              "dialog": "count"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  70,
+                  20
+                ],
+                [
+                  92,
+                  20
+                ],
+                [
+                  92,
+                  44
+                ],
+                [
+                  70,
+                  44
+                ]
+              ],
+              "label": {
+                "ro": "Ascultă cuvântările",
+                "en": "Listen to the speeches"
+              },
+              "when": {
+                "time": "F-6.6",
+                "unless": "speeches"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "speeches",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "speeches"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "speeches",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Din balcon vorbesc pe rând oameni pe care nu-i cunoști. Piața răspunde: „Libertate!”",
+                "en": "One after another, people you do not know speak from the balcony. The square answers: “Libertate!” (“Freedom!”)"
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  74
+                ],
+                [
+                  64,
+                  74
+                ],
+                [
+                  64,
+                  92
+                ],
+                [
+                  40,
+                  92
+                ]
+              ],
+              "label": {
+                "ro": "Rămâi lângă fereastră",
+                "en": "Stay by the window"
+              },
+              "when": {
+                "time": "F-6.6",
+                "flag": "speeches"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-6.7"
+                },
+                {
+                  "op": "addClaim",
+                  "value": "front"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "front",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Din balcon se anunță că s-a format un Front Democrat Român. Aplauzele nu se mai opresc.",
+                "en": "From the balcony it is announced that a Romanian Democratic Front has been formed. The applause goes on and on."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  74
+                ],
+                [
+                  64,
+                  74
+                ],
+                [
+                  64,
+                  92
+                ],
+                [
+                  40,
+                  92
+                ]
+              ],
+              "label": {
+                "ro": "Coboară în piață",
+                "en": "Go down into the square"
+              },
+              "when": {
+                "time": "F-6.7"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-6.9"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "square_evening"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "square_evening": {
+      "name": {
+        "ro": "Piața Operei",
+        "en": "Opera Square"
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch6_square_evening_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  8,
+                  42
+                ],
+                [
+                  26,
+                  42
+                ],
+                [
+                  26,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bărbatul abia eliberat",
+                "en": "Talk to the man who has just been released"
+              },
+              "when": {
+                "time": "F-6.9",
+                "unless": "released"
+              },
+              "effects": [],
+              "dialog": "released"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  66
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  64,
+                  86
+                ],
+                [
+                  40,
+                  86
+                ]
+              ],
+              "label": {
+                "ro": "Ascultă ce se citește din balcon",
+                "en": "Listen to what is read from the balcony"
+              },
+              "when": {
+                "time": "F-6.9",
+                "flag": "released"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-6.8"
+                },
+                {
+                  "op": "addClaim",
+                  "value": "demands"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "demands",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Se citesc revendicările. Prima: demisia lui Ceaușescu. Apoi demisia Guvernului și alegeri libere. Piața scandează.",
+                "en": "The demands are read out. The first: Ceaușescu’s resignation. Then the Government’s resignation, and free elections. The square chants."
+              }
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  66,
+                  14
+                ],
+                [
+                  90,
+                  14
+                ],
+                [
+                  90,
+                  40
+                ],
+                [
+                  66,
+                  40
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Lumânări în piață",
+                "en": "Photograph · Candles in the square"
+              },
+              "when": {
+                "time": "F-6.8"
+              },
+              "effects": [],
+              "photo": "candles"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  66,
+                  66
+                ],
+                [
+                  92,
+                  66
+                ],
+                [
+                  92,
+                  86
+                ],
+                [
+                  66,
+                  86
+                ]
+              ],
+              "label": {
+                "ro": "Mergi acasă",
+                "en": "Go home"
+              },
+              "when": {
+                "time": "F-6.8"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-6.10"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "television"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "television": {
+      "name": {
+        "ro": "Acasă, la televizor",
+        "en": "At home, by the television"
+      },
+      "dark": true,
+      "text": {
+        "ro": "Ecranul pâlpâie, imaginea se pierde în bruiaj. Rămâne vocea lui Ceaușescu, întors din Iran. Spune că „câteva grupuri de elemente huliganice au organizat o serie de manifestări și incidente, trecând la atacarea unor instituții de stat”. Vorbește despre „cercuri reacționare imperialiste, iredentiste, șoviniste și cu serviciile de spionaj din diferite țări străine”.",
+        "en": "The screen flickers and the picture dissolves into static. What remains is the voice of Ceaușescu, back from Iran. He says that “a few groups of hooligan elements organised a series of demonstrations and incidents, going as far as attacking state institutions”. He speaks of “reactionary, imperialist, irredentist, chauvinist circles and the espionage services of various foreign countries”. (Translated from Romanian.)"
+      },
+      "views": [
+        {
+          "images": {},
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  8,
+                  62
+                ],
+                [
+                  38,
+                  62
+                ],
+                [
+                  38,
+                  76
+                ],
+                [
+                  8,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Compară cu notițele tale",
+                "en": "Compare it with your notes"
+              },
+              "when": {
+                "unless": "compared"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "compared",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "hooligans"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "hooligans",
+                    "tv",
+                    false
+                  ]
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "hooligans",
+                    "self",
+                    true
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "În carnet ai muncitori în salopete, soldați care nu trag și o piață plină. Nimic din ce ai văzut nu seamănă cu ce spune el.",
+                "en": "Your notebook holds workers in overalls, soldiers who did not shoot and a square full of people. Nothing you saw resembles what he describes."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  62,
+                  62
+                ],
+                [
+                  92,
+                  62
+                ],
+                [
+                  92,
+                  76
+                ],
+                [
+                  62,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Închide televizorul",
+                "en": "Switch off the television"
+              },
+              "when": {
+                "flag": "compared"
+              },
+              "effects": [
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "times": [
+    {
+      "fact": "F-6.1",
+      "period": "morning",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Pași mulți, în același ritm. Cineva fluieră.",
+        "en": "Many feet, keeping step. Someone whistles."
+      }
+    },
+    {
+      "fact": "F-6.3",
+      "period": "afternoon",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Motoare oprite. Oameni care urcă pe blindate.",
+        "en": "Engines switched off. People climbing onto the armoured carriers."
+      }
+    },
+    {
+      "fact": "F-6.5",
+      "period": "afternoon",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Piața se aude înfundat, prin ziduri.",
+        "en": "The square is muffled, heard through the walls."
+      }
+    },
+    {
+      "fact": "F-6.6",
+      "period": "afternoon",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "O voce în megafon, apoi piața răspunde.",
+        "en": "A voice through a loudhailer, then the square answers."
+      }
+    },
+    {
+      "fact": "F-6.7",
+      "period": "afternoon",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Aplauze lungi.",
+        "en": "Long applause."
+      }
+    },
+    {
+      "fact": "F-6.9",
+      "period": "evening",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Lumânări și voci răgușite.",
+        "en": "Candles and hoarse voices."
+      }
+    },
+    {
+      "fact": "F-6.8",
+      "period": "evening",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "„Azi în Timișoara, mâine-n toată țara!”",
+        "en": "“Azi în Timișoara, mâine-n toată țara!” (“Today in Timișoara, tomorrow in the whole country!”)"
+      }
+    },
+    {
+      "fact": "F-6.10",
+      "period": "evening",
+      "audio": "night",
+      "report": false,
+      "clock": {
+        "ro": "Seara",
+        "en": "Evening"
+      },
+      "caption": {
+        "ro": "Bruiaj și o voce cunoscută.",
+        "en": "Static and a familiar voice."
+      }
+    }
+  ],
+  "claims": {
+    "column": {
+      "ro": "Muncitorii merg în coloane spre centru.",
+      "en": "Workers are marching in columns to the centre."
+    },
+    "noshoot": {
+      "ro": "Soldații au primit ordin să nu tragă.",
+      "en": "The soldiers have been ordered not to shoot."
+    },
+    "withdrawn": {
+      "ro": "Armata s-a retras din centrul orașului.",
+      "en": "The army has pulled out of the city centre."
+    },
+    "carriers": {
+      "ro": "Soldații din fața Operei nu înaintează.",
+      "en": "The soldiers in front of the Opera do not advance."
+    },
+    "flags": {
+      "ro": "Steagurile din piață au stema decupată.",
+      "en": "The flags in the square have the emblem cut out."
+    },
+    "crowd": {
+      "ro": "Piața Operei e plină de oameni.",
+      "en": "Opera Square is full of people."
+    },
+    "count": {
+      "ro": "În piață sunt 100.000 de oameni.",
+      "en": "There are 100,000 people in the square."
+    },
+    "speeches": {
+      "ro": "Din balconul Operei se țin cuvântări.",
+      "en": "Speeches are made from the Opera balcony."
+    },
+    "front": {
+      "ro": "S-a format un Front Democrat Român.",
+      "en": "A Romanian Democratic Front has been formed."
+    },
+    "released": {
+      "ro": "O parte dintre cei arestați au fost eliberați.",
+      "en": "Some of those arrested have been released."
+    },
+    "demands": {
+      "ro": "Prima revendicare a pieței este demisia lui Ceaușescu.",
+      "en": "The square’s first demand is Ceaușescu’s resignation."
+    },
+    "hooligans": {
+      "ro": "Cei din piață sunt „elemente huliganice” plătite din străinătate.",
+      "en": "The people in the square are “hooligan elements” paid from abroad."
+    }
+  },
+  "sources": {
+    "petru": {
+      "name": {
+        "ro": "Nea Petru, muncitor la ELBA",
+        "en": "Uncle Petru, ELBA worker"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea ca fabrica lui să fie văzută.",
+        "en": "He wants his factory to be seen."
+      }
+    },
+    "soldier": {
+      "name": {
+        "ro": "Soldatul în termen",
+        "en": "The young conscript"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să ajungă acasă și să nu fie recunoscut.",
+        "en": "He wants to get home and not be identified."
+      }
+    },
+    "son_word": {
+      "name": {
+        "ro": "Ce i-a spus fiul femeii",
+        "en": "What the woman’s son told her"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Femeia nu a văzut cu ochii ei.",
+        "en": "The woman did not see it herself."
+      }
+    },
+    "high": {
+      "name": {
+        "ro": "Bărbatul de la fereastră",
+        "en": "The man at the window"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea ca ziua să pară cât mai mare.",
+        "en": "He wants the day to seem as big as possible."
+      }
+    },
+    "low": {
+      "name": {
+        "ro": "Celălalt bărbat de la fereastră",
+        "en": "The other man at the window"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Nu vrea să exagereze.",
+        "en": "He does not want to exaggerate."
+      }
+    },
+    "released": {
+      "name": {
+        "ro": "Bărbatul eliberat",
+        "en": "The released man"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Încă se teme că îl pot lua din nou.",
+        "en": "He still fears they could take him again."
+      }
+    },
+    "tv": {
+      "name": {
+        "ro": "Discursul de la televizor",
+        "en": "The television speech"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Regimul vrea să-i acuze pe cei din stradă.",
+        "en": "The regime wants to put the blame on the people in the streets."
+      }
+    },
+    "self": {
+      "name": {
+        "ro": "Însemnarea mea",
+        "en": "My notes"
+      },
+      "kind": "direct",
+      "interest": {
+        "ro": "Am nevoie de o știre.",
+        "en": "I need a story."
+      }
+    }
+  },
+  "photos": {
+    "column": {
+      "title": {
+        "ro": "Coloana muncitorilor, din spate",
+        "en": "The workers’ column, from behind"
+      },
+      "claim": "column"
+    },
+    "flags": {
+      "title": {
+        "ro": "Steaguri pe un blindat",
+        "en": "Flags on an armoured carrier"
+      },
+      "claim": "flags"
+    },
+    "candles": {
+      "title": {
+        "ro": "Lumânări în piață",
+        "en": "Candles in the square"
+      },
+      "claim": "crowd"
+    }
+  },
+  "dialogs": {
+    "petru": {
+      "name": {
+        "ro": "Nea Petru · muncitor la ELBA",
+        "en": "Uncle Petru · ELBA worker"
+      },
+      "line": {
+        "ro": "Ai venit! Azi nu mai stăm la poartă. Mergem în centru, toată fabrica.",
+        "en": "You came! Today we’re not staying at the gate. The whole factory is going into town."
+      },
+      "extra": {
+        "ro": "Copiii sunt la soacră-mea. Dacă mi se întâmplă ceva, știi unde stau.",
+        "en": "The children are with my mother-in-law. If anything happens to me, you know where I live."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Mergem împreună.",
+            "en": "Let’s go together."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "column"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "column",
+                "petru",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "petru",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ține-te aproape. Și ascunde aparatul până ajungem.",
+            "en": "Stay close. And keep the camera hidden till we get there."
+          }
+        },
+        {
+          "label": {
+            "ro": "Câți sunteți?",
+            "en": "How many of you are there?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "column"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "column",
+                "petru",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "petru",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Toată fabrica. Și de la alte fabrici vin. Uită-te în spate.",
+            "en": "The whole factory. And people from other factories are coming too. Look behind you."
+          }
+        }
+      ]
+    },
+    "soldier": {
+      "name": {
+        "ro": "Soldat în termen",
+        "en": "Young conscript"
+      },
+      "line": {
+        "ro": "Nu vă temeți. Nu mai trage nimeni.",
+        "en": "Don’t be afraid. Nobody is shooting any more."
+      },
+      "extra": {
+        "ro": "Am nouăsprezece ani. Vreau acasă, la Craiova.",
+        "en": "I’m nineteen. I want to go home, to Craiova."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "De unde știi?",
+            "en": "How do you know?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "noshoot"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "noshoot",
+                "soldier",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "soldier",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ne-au spus azi-dimineață: armele rămân în cureaua umărului. Și nici n-aș trage.",
+            "en": "They told us this morning: rifles stay slung on our shoulders. And I wouldn’t shoot anyway."
+          }
+        },
+        {
+          "label": {
+            "ro": "Pot să-ți fac o fotografie?",
+            "en": "Can I take your photo?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addClaim",
+              "value": "noshoot"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "noshoot",
+                "soldier",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "soldier",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu! Dacă se schimbă ceva, mă găsesc după poză.",
+            "en": "No! If things change, they’ll find me from the photo."
+          }
+        }
+      ]
+    },
+    "woman": {
+      "name": {
+        "ro": "Femeie în mulțime",
+        "en": "Woman in the crowd"
+      },
+      "line": {
+        "ro": "Au plecat! Soldații din centru au plecat. Au rămas doar ăștia, și nu se mișcă.",
+        "en": "They’ve gone! The soldiers in the centre have gone. Only these are left, and they aren’t moving."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ați văzut când au plecat?",
+            "en": "Did you see them leave?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "withdrawn"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "withdrawn",
+                "son_word",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "woman",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu eu. Fiul meu zice că au urcat în camioane pe la prânz.",
+            "en": "Not me. My son says they got into lorries around midday."
+          }
+        },
+        {
+          "label": {
+            "ro": "Cine a dat ordinul?",
+            "en": "Who gave the order?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "withdrawn"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "withdrawn",
+                "son_word",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "woman",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ce contează? Uită-te în jur.",
+            "en": "What does it matter? Look around you."
+          }
+        }
+      ]
+    },
+    "organiser": {
+      "name": {
+        "ro": "Organizator · student la Politehnică",
+        "en": "Organiser · Polytechnic student"
+      },
+      "line": {
+        "ro": "Ești reporterul? Avem nevoie de dovezi. Ce s-a întâmplat duminică, luni, ieri. Le punem pe manifeste.",
+        "en": "Are you the reporter? We need evidence. What happened on Sunday, on Monday, yesterday. We’re putting it on leaflets."
+      },
+      "extra": {
+        "ro": "Pe manifest punem doar ce e sigur. Dacă greșim o dată, nu ne mai crede nimeni.",
+        "en": "We only print what is certain. If we get it wrong once, nobody will believe us again."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce faceți cu ele?",
+            "en": "What will you do with it?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "organiser",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Le copiem și le dăm din mână în mână. Cu ce ai tu, oamenii văd că nu s-a inventat nimic.",
+            "en": "We copy it and pass it from hand to hand. With what you have, people will see nothing was made up."
+          }
+        },
+        {
+          "label": {
+            "ro": "Și dacă mâine se întorc soldații?",
+            "en": "And if the soldiers come back tomorrow?"
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "organiser",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Atunci să rămână măcar ce am scris. Fără nume, nu te teme.",
+            "en": "Then at least what we wrote will remain. No names, don’t worry."
+          }
+        }
+      ]
+    },
+    "count": {
+      "name": {
+        "ro": "Doi oameni lângă fereastră",
+        "en": "Two people by the window"
+      },
+      "line": {
+        "ro": "— O sută de mii, cel puțin! — Ce o sută? Nici jumătate.",
+        "en": "— A hundred thousand at least! — A hundred? Not even half that."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Notezi amândouă cifrele.",
+            "en": "Note down both figures."
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "count"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "count",
+                "high",
+                false
+              ]
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "count",
+                "low",
+                true
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "count",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Se uită la tine. „Scrie «o mulțime». Asta e sigur.”",
+            "en": "They look at you. “Write ‘a huge crowd’. That much is certain.”"
+          }
+        },
+        {
+          "label": {
+            "ro": "Notezi „o sută de mii”.",
+            "en": "Write down “a hundred thousand”."
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "count"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "count",
+                "high",
+                false
+              ]
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "count",
+                "low",
+                true
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "count",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Celălalt clatină din cap. „Scrie ce vrei.”",
+            "en": "The other shakes his head. “Write what you like.”"
+          }
+        }
+      ]
+    },
+    "released": {
+      "name": {
+        "ro": "Bărbat abia eliberat",
+        "en": "Man just released"
+      },
+      "line": {
+        "ro": "Ne-au dat drumul acum o oră. Pe câțiva. Pe alții încă îi țin.",
+        "en": "They let us go an hour ago. A few of us. They’re still holding others."
+      },
+      "extra": {
+        "ro": "Nu ne-au spus de ce ne-au luat. Nici de ce ne-au lăsat.",
+        "en": "They never told us why they took us. Or why they let us go."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Unde ați fost ținut?",
+            "en": "Where were you held?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "released"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "released",
+                "released",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "released",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu știu sigur. Ne-au dus cu dubă, cu ochii în pământ.",
+            "en": "I don’t know for sure. They took us in a van, eyes on the floor."
+          }
+        },
+        {
+          "label": {
+            "ro": "Vă pot scrie numele?",
+            "en": "Can I write your name?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "released"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "released",
+                "released",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "released",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Mâine, poate. Azi încă nu știu ce e azi.",
+            "en": "Tomorrow, maybe. Today I still don’t know what today is."
+          }
+        }
+      ]
+    }
+  },
+  "archive": {
+    "facts": [
+      "F-6.1",
+      "F-6.2",
+      "F-6.3",
+      "F-6.4",
+      "F-6.5",
+      "F-6.6",
+      "F-6.7",
+      "F-6.9",
+      "F-6.8",
+      "F-6.10",
+      "F-6.11"
+    ],
+    "places": [
+      "opera",
+      "committee"
+    ],
+    "sketch": "ch6_opera_edge_0_sketch",
+    "annotation": "F-6.3"
+  },
+  "timeline": [
+    {
+      "fact": "F-6.1",
+      "label": {
+        "ro": "Coloanele pleacă din fabrici",
+        "en": "The columns leave the factories"
+      }
+    },
+    {
+      "fact": "F-6.3",
+      "label": {
+        "ro": "Cordonul din fața Operei cedează",
+        "en": "The cordon in front of the Opera gives way"
+      }
+    },
+    {
+      "fact": "F-6.6",
+      "label": {
+        "ro": "Încep cuvântările din balcon",
+        "en": "The speeches from the balcony begin"
+      }
+    },
+    {
+      "fact": "F-6.7",
+      "label": {
+        "ro": "Se formează Frontul",
+        "en": "The Front is formed"
+      }
+    },
+    {
+      "fact": "F-6.8",
+      "label": {
+        "ro": "Se citesc revendicările",
+        "en": "The demands are read out"
+      }
+    }
+  ],
+  "paper": {
+    "name": "Steagul Banatului",
+    "headline": {
+      "ro": "Încheierea vizitei oficiale în Iran",
+      "en": "Official visit to Iran concludes"
+    },
+    "body": {
+      "ro": "Ziarul de azi a fost tipărit aseară. Despre Timișoara nu scrie nimic.",
+      "en": "Today’s paper was printed last night. It says nothing about Timișoara."
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "handed",
+          "equals": "notes"
+        },
+        "text": {
+          "ro": "Lângă ziar, pe masă, un manifest scris de mână. Recunoști orele tale.",
+          "en": "Next to the paper on the table lies a handwritten leaflet. You recognise your own times."
+        }
+      },
+      {
+        "when": {
+          "flag": "handed",
+          "equals": "photos"
+        },
+        "text": {
+          "ro": "Lângă ziar, pe masă, un manifest cu o fotografie copiată. E fotografia ta.",
+          "en": "Next to the paper on the table lies a leaflet with a copied photograph. It is yours."
+        }
+      }
+    ]
+  },
+  "summary": {
+    "handed": {
+      "photos": {
+        "ro": "Le-ai dat organizatorilor fotografiile. Au ajuns pe manifeste.",
+        "en": "You gave the organisers your photographs. They ended up on leaflets."
+      },
+      "notes": {
+        "ro": "Le-ai dat organizatorilor cronologia ta, fără nume.",
+        "en": "You gave the organisers your timeline, with no names."
+      },
+      "none": {
+        "ro": "Ai păstrat totul pentru articolul tău.",
+        "en": "You kept everything for your own article."
+      }
+    },
+    "statement": {
+      "refused": {
+        "ro": "Pentru că ai refuzat declarația, ai fost urmărit toată ziua.",
+        "en": "Because you refused to sign, you were followed all day."
+      },
+      "signed": {
+        "ro": "Declarația semnată ieri e încă la ei.",
+        "en": "The statement you signed yesterday is still in their hands."
+      }
+    },
+    "compared": {
+      "true": {
+        "ro": "Ai pus discursul de la televizor alături de notițele tale. Nu se potrivesc.",
+        "en": "You set the television speech beside your notes. They do not match."
+      }
+    }
+  },
+  "lesson": {
+    "ro": "Pe 20 decembrie, zeci de mii de oameni au ieșit împreună în stradă, iar armata nu a mai tras. Timișoara s-a declarat primul oraș liber din România. În aceeași seară, la televizor, Ceaușescu i-a numit „elemente huliganice”. Când discursul oficial contrazice ce ai văzut și notat, ai nevoie de dovezi ca să arăți diferența.",
+    "en": "On 20 December, tens of thousands of people took to the streets together, and the army no longer fired. Timișoara declared itself the first free city in Romania. That same evening, on television, Ceaușescu called them “hooligan elements”. When the official version contradicts what you saw and noted down, you need evidence to show the difference."
+  }
+}
