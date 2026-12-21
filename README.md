@@ -6,6 +6,8 @@ Probă statică, doar Capitolul 1. Din rădăcină rulează `python3 -m http.ser
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
+Explorarea 3D din Capitolul 1 poate folosi WebGL. Proba folosește Three.js local cu WebGL 2. Traseul A/D rămâne disponibil fără accelerare 3D.
+
 ### Imagini și sunet
 
 Cele trei vederi de dimineață din Piața Maria sunt reconstituiri generate. Celelalte 17 scene și schița au substitute temporare separate pe limbi. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
@@ -25,6 +27,8 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 ## English · Negative — Timișoara, December 1989
 
 Static Chapter 1 trial. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
+
+Chapter 1 allows WebGL for 3D exploration. The prototype uses a local copy of Three.js with WebGL 2. The A/D route remains available without 3D acceleration.
 
 ### Media
 
