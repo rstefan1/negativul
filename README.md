@@ -6,11 +6,11 @@ Probă statică, doar Capitolul 1. Din rădăcină rulează `python3 -m http.ser
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
-Explorarea 3D din Capitolul 1 poate folosi WebGL. Proba folosește Three.js local cu WebGL 2. Traseul A/D rămâne disponibil fără accelerare 3D.
+Capitolul 1 pornește implicit în varianta hibridă: planșe fotografice plus o stradă 3D la 8:30. Strada folosește Three.js local cu WebGL 2. Fără WebGL 2 jocul trece singur pe planșe. Din Setări, „Doar planșe fotografice” oprește mersul 3D, iar `?explore=photo` în adresă face același lucru.
 
-### Proba 3D de dimineață
+### Strada 3D de dimineață
 
-Adaugă `?dev=1&explore=3d` la adresa jocului. La 8:30 mergi drept înainte cu W până la grupul din dreapta. Folosește WASD pentru mers, săgețile sau tragerea cu mouse-ul pentru privire. Pe tabletă ține apăsată o săgeată de pe ecran și trage pe stradă pentru a privi. Apasă E sau atinge butonul de observare lângă enoriașa cu basma vișinie. Pe planșă folosește A/D sau glisează. E te aduce înapoi pe trotuar. După conversație poți continua ziua în prima vedere, pe traseul fotografic.
+La 8:30 mergi drept înainte cu W până la grupul din dreapta. Folosește WASD pentru mers, săgețile sau tragerea cu mouse-ul pentru privire. Pe tabletă ține apăsată o săgeată de pe ecran și trage pe stradă pentru a privi. Apasă E sau atinge butonul de observare lângă enoriașa cu basma vișinie. Pe planșă folosește A/D sau glisează. E te aduce înapoi pe trotuar. După conversație poți continua ziua în prima vedere, pe traseul fotografic.
 
 Cele două variante împart salvarea. Folosește o fereastră privată pentru o probă nouă dacă ai trecut de dimineață. Fațadele, stația, tramvaiul, automobilele și personajele sunt reconstituiri artistice. Pozițiile se bazează pe harta actuală © OpenStreetMap contributors (ODbL) și necesită verificare. Rezoluția scade la randare lentă. Biblioteca Three.js r180 și licența MIT sunt în `vendor/three`.
 
@@ -40,11 +40,11 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 Static Chapter 1 trial. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
-Chapter 1 allows WebGL for 3D exploration. The prototype uses a local copy of Three.js with WebGL 2. The A/D route remains available without 3D acceleration.
+Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
 
-### Morning 3D prototype
+### Morning 3D street
 
-Append `?dev=1&explore=3d` to the game URL. At 8:30, hold W until you reach the group on the right. Move with WASD and look with arrow keys or mouse drag. On a tablet hold an on-screen arrow and drag on the street to look around. Press E or tap the observation button near the parishioner in a burgundy scarf. Switch views with A/D or swipe. Press E to return to the pavement. After the conversation, use the first view to continue into the afternoon on the photo route.
+At 8:30, hold W until you reach the group on the right. Move with WASD and look with arrow keys or mouse drag. On a tablet hold an on-screen arrow and drag on the street to look around. Press E or tap the observation button near the parishioner in a burgundy scarf. Switch views with A/D or swipe. Press E to return to the pavement. After the conversation, use the first view to continue into the afternoon on the photo route.
 
 Both routes share a save. Use a private window to try a fresh morning if your save is further along. The facades, stop, tram, cars and people are artistic reconstructions. Positions based on the present-day map © OpenStreetMap contributors (ODbL) need review. Render resolution decreases on slower devices. Three.js r180 and its MIT license are in `vendor/three`.
 

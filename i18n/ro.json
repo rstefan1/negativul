@@ -86,6 +86,7 @@
   "demo": "Versiune de probă — capitolele următoare vor continua povestea",
   "saved": "Progres salvat",
   "volatile": "Salvarea locală nu este disponibilă.",
+  "photoOnly": "Doar planșe fotografice (fără mers 3D)",
   "walkTag": "Reconstituire 3D · prototip",
   "walkHint": "WASD · Privește cu săgețile sau trage pe ecran. Mergi spre casa parohială.",
   "forward": "Înainte",

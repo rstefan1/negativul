@@ -12,7 +12,7 @@ const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))
 const facts=index(history),places=index(locations),images=index(manifest)
 const query=new URLSearchParams(location.search)
 const dev=query.get('dev')==='1' && query.get('places')==='1'
-const requested=query.get('dev')==='1' && query.get('explore')==='3d'
+const requested=!dev && query.get('explore')!=='photo'
 let walk,unmount
 if(requested){
   try{
@@ -120,6 +120,7 @@ function settings(){
   <h2>${t.mode}</h2>${choice('mode',['junior','senior'])}
   <h2>${t.film}</h2>${choice('film',['on','reduced','off'])}
   ${setting('size','range','min="16" max="23"')}${setting('volume','range','min="0" max="100"')}
+  ${walk?setting('photoOnly'):''}
   ${setting('motion')}${setting('points')}${setting('captions')}
   ${document.fullscreenEnabled?button(t.full,()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})):''}`
 }
@@ -211,7 +212,7 @@ function spot(a){
     `style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;clip-path:polygon(${path})"`)
 }
 function hybrid(){
-  return walk && ch.walk && ch.walk.time===s?.time
+  return walk && !prefs.photoOnly && ch.walk && ch.walk.time===s?.time
 }
 function walking(){
   return hybrid() && !s.walk?.board && !overlayVisible()
@@ -266,7 +267,7 @@ function play(){
     <img class="view" src="${pathFor(img)}" alt="${local(img.alt)}"><div class="shade"></div><div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     ${hud(line,local(n.name))}
-    <small class="tag">${requested&&!walk?t.noGL+' · ':''}${mark(img)}</small>
+    <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${mark(img)}</small>
     ${!layer && hybrid()?button('E · '+t.resumeWalk,inspectStreet,'inspect'):''}
     ${!layer?spots.map(spot).join(''):''}
     ${!layer&&n.views.length>1?[-1,1].map(d=>button(d<0?'‹':'›',()=>turn(d),'turn '+(d<0?'prev':'next'),'aria-label="'+(d<0?t.left:t.right)+'"')).join(''):''}

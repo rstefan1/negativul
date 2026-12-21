@@ -73,7 +73,7 @@ def run(browser, lang, junior, method='keyboard'):
         return page.evaluate("JSON.parse(localStorage['negative.save']).runs.ch1")
 
     try:
-        page.goto(url)
+        page.goto(url+'?explore=photo')
         page.wait_for_selector('.primary')
         label('Română' if lang=='ro' else 'English')
         inspect('warning')
