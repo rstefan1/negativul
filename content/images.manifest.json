@@ -449,7 +449,7 @@
       "ro": "Seară · Piața plină, tramvaie oprite la rând",
       "en": "Evening · The square is full, trams stopped in a line"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch2_bridge_0_evening",
@@ -467,7 +467,7 @@
       "ro": "Seară · Coloana trece Podul Michelangelo",
       "en": "Evening · The column crosses Michelangelo Bridge"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch2_committee_0_night",
@@ -485,7 +485,7 @@
       "ro": "Noapte · Fața Comitetului Județean, mulțime în față",
       "en": "Night · The County Committee front, crowd outside"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch2_committee_1_night",
