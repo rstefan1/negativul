@@ -80,6 +80,12 @@ def run(browser, lang, junior, method='keyboard'):
     def state(id='ch1'):
         return page.evaluate("JSON.parse(localStorage['negative.save']).runs."+id)
 
+    def check_view(name):
+        image=page.locator('img.view')
+        image.evaluate('img=>img.decode()')
+        assert image.get_attribute('src')=='assets/images/'+name+'.webp'
+        assert t['scene'] in page.locator('.tag').inner_text()
+
     try:
         page.goto(url+'?explore=photo')
         page.wait_for_selector('.primary')
@@ -152,7 +158,23 @@ def run(browser, lang, junior, method='keyboard'):
         spot(photo)
         click('.next')
         spot(photo)
-        click('.prev')
+        if method=='keyboard':
+            click('.prev')
+        else:
+            # Revisit the stop without changing the report or spending more film.
+            evening=state()
+            spot()
+            check_view('cipariu_street_0_evening')
+            click('.next')
+            check_view('cipariu_street_1_evening')
+            spot('stație' if lang=='ro' else 'tram stop')
+            for i in range(3):
+                check_view(f'maria_square_{i}_evening')
+                click('.next')
+            spot()
+            spot()
+            check_view('parish_house_0_evening')
+            assert state()==dict(evening,view=0)
         spot('Apropie' if lang=='ro' else 'Move')
         talk()
         for _ in range(3):
@@ -162,8 +184,11 @@ def run(browser, lang, junior, method='keyboard'):
         assert t['confirmed'] in page.inner_text('body')
         label('photos')
         assert page.locator('.print').count()==4
+        inspect('prints')
         label('timeline')
         assert page.locator('.sketch').count()==1
+        assert t['sketch'] in page.locator('.sketch').inner_text()
+        inspect('sketch')
         label('map')
         inspect('map')
         click('.pin:nth-of-type(2)')
