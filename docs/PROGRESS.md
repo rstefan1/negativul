@@ -4,4 +4,6 @@ Rulare din rădăcină cu `python3 -m http.server`. Verificări la livrare cu `n
 Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, deci folosim substitute. Coordonatele necesită verificare umană.
 - [x] Bază statică, fonturi locale și unealtă Nominatim
 
-În lucru / urmează — date istorice, imagini, capitol, motor, teste și livrare
+- [x] Fapte F și Z, locuri pentru 15 decembrie
+
+În lucru / urmează — imagini, capitol, motor, teste și livrare

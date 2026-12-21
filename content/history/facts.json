@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "F-0.1",
+    "text": {
+      "ro": "Din 1985, Televiziunea Română și-a redus programul la aproximativ două ore pe zi, în contextul crizei de energie; programul era dominat de propaganda despre familia Ceaușescu.",
+      "en": "In 1985, during the energy crisis, Romanian television cut its schedule to about two hours a day. Propaganda about the Ceaușescu family dominated the broadcasts."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Știrile ProTV, „100 de ani în 100 de zile — 1985”; Evenimentul Zilei, „Fotbal la TV în anii '80”."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-0.2",
+    "text": {
+      "ro": "Pastorul László Tőkés fusese mutat de episcopul reformat de Oradea în satul Mineu (județul Sălaj) și refuza plecarea; autoritățile urmau să-l evacueze.",
+      "en": "The Reformed bishop of Oradea had transferred Pastor László Tőkés to Mineu in Sălaj County. He refused to leave and the authorities planned to evict him."
+    },
+    "date": null,
+    "time": null,
+    "place": "house",
+    "sources": [
+      "[M] 15 dec.; Mediafax, „15 decembrie 1989, Timișoara. Drumul spre libertate a început în Piața Sfânta Maria”."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-1.1",
+    "text": {
+      "ro": "În fața locuinței pastorului din strada Timotei Cipariu nr. 1 sunt 20–25 de persoane, care spun că îl păzesc ca să nu fie evacuat; locuința era supravegheată de Securitate.",
+      "en": "Outside the pastor’s home at 1 Timotei Cipariu Street, 20–25 people say they are standing guard to prevent his eviction. The Securitate is watching the house."
+    },
+    "date": "1989-12-15",
+    "time": "8:30",
+    "place": "house",
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 15 dec.",
+      "Tinu, 1990; Damian, 1999"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-1.2",
+    "text": {
+      "ro": "Circa 100 de persoane, pașnice.",
+      "en": "About 100 people have gathered peacefully."
+    },
+    "date": "1989-12-15",
+    "time": "16:00",
+    "place": "square",
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 15 dec.",
+      "PT, III"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-1.3",
+    "text": {
+      "ro": "300–400 de credincioși aprind lumânări.",
+      "en": "Between 300 and 400 worshippers light candles."
+    },
+    "date": "1989-12-15",
+    "time": "18:00",
+    "place": "square",
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 15 dec.",
+      "Sima, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-1.3b",
+    "text": {
+      "ro": "Pastorul le spune celor din fața locuinței că urmează să fie evacuat a doua zi; mulțimea îi promite că îl va sprijini și se va opune evacuării.",
+      "en": "The pastor tells the people outside that he faces eviction the next day. They promise to stand by him and oppose the eviction."
+    },
+    "date": "1989-12-15",
+    "time": "18:20",
+    "place": "house",
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 15 dec.",
+      "Milin, 1997"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-1.4",
+    "text": {
+      "ro": "Pastorul le mulțumește de la geam în română și maghiară; mulțimea cântă „Deșteaptă-te, române!”.",
+      "en": "From the window, the pastor thanks them in Romanian and Hungarian. The crowd sings “Deșteaptă-te, române!” (“Awaken, Romanian!”)."
+    },
+    "date": "1989-12-15",
+    "time": "19:30–20:00",
+    "place": "house",
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 15 dec.",
+      "Milin, 1997"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-1.5",
+    "text": {
+      "ro": "Peste 1.000 de oameni cu lumânări aprinse în fața locuinței.",
+      "en": "More than 1,000 people hold lit candles outside the house."
+    },
+    "date": "1989-12-15",
+    "time": "21:00",
+    "place": "square",
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 15 dec.",
+      "Timișoara 16–22 decembrie 1989, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-1.6",
+    "text": {
+      "ro": "Primarul și un secretar al Comitetului Județean de partid îl asigură pe pastor că nu va fi evacuat; până la miezul nopții oamenii se împrăștie.",
+      "en": "The mayor and a county party secretary assure the pastor he will not be evicted. By midnight the crowd has dispersed."
+    },
+    "date": "1989-12-15",
+    "time": "22:30–23:00",
+    "place": "house",
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 15 dec.",
+      "Mioc, 2002"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.1",
+    "text": {
+      "ro": "În jurul bisericii se adună tot mai mulți oameni „de diferite religii”; pastorul iese de mai multe ori la fereastră și le cere să plece, mulțumindu-le pentru solidaritate (între 17:15 și 18:00, de patru ori; Suciu, 1990).",
+      "en": "People of different faiths gather. The pastor repeatedly thanks them and asks them to leave."
+    },
+    "date": "1989-12-16",
+    "time": "17:15, 18:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "între 17:15 și 18:00, de patru ori; Suciu, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.2",
+    "text": {
+      "ro": "18:00 — un medic se înțelege cu pastorul bisericii baptiste ca, după slujbă, credincioșii baptiști să vină la biserica reformată (Suciu, 2008).",
+      "en": "A doctor arranges for Baptists to join the gathering after their service."
+    },
+    "date": "1989-12-16",
+    "time": "18:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "Suciu, 2008"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.3",
+    "text": {
+      "ro": "17:30–18:00 — sunt blocate primele tramvaie în stația din Piața Maria; în jurul orei 17:55, de pe tamponul unui tramvai, se strigă pentru prima dată în decembrie 1989 „Jos Ceaușescu!”; se scandează „Libertate!” și se cântă „Hora Unirii” și „Deșteaptă-te, române!” (Suciu și Bogdan, 2011; Milin, 1997). Sursele dau ore ușor diferite (17:55–18:30).",
+      "en": "Trams are blocked at Maria Square. People call for freedom and the fall of Ceaușescu and sing together. Accounts differ on the timing."
+    },
+    "date": "1989-12-16",
+    "time": "17:30–18:00, 17:55, 17:55–18:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "Suciu și Bogdan, 2011; Milin, 1997"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.4",
+    "text": {
+      "ro": "19:00 — circa 2.000 de demonstranți în Piața Maria; o coloană pornește spre Comitetul Județean de Partid, peste Podul Michelangelo (PT, III; Milin, 1997).",
+      "en": "About 2,000 people gather. A column heads across Michelangelo Bridge to the county party headquarters."
+    },
+    "date": "1989-12-16",
+    "time": "19:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "PT, III; Milin, 1997"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.5",
+    "text": {
+      "ro": "20:26–20:30 — coloana ajunge la Comitetul Județean de Partid; se sparg geamuri de la parter și vitrina Librăriei „Facla”; pompierii primesc ordin să intervină cu jeturi de apă (PT, III–IV).",
+      "en": "Windows are broken as the column arrives. Firefighters are ordered to use water jets."
+    },
+    "date": "1989-12-16",
+    "time": "20:26–20:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "PT, III–IV"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.6",
+    "text": {
+      "ro": "21:30–21:45 — trupe de intervenție ale Ministerului de Interne, cu căști, scuturi și bastoane, și mașini de pompieri cu tunuri de apă împrăștie mulțimea (Medeleț și Ziman, 1990; Milin, 1990).",
+      "en": "Interior Ministry troops and fire engines disperse the crowd."
+    },
+    "date": "1989-12-16",
+    "time": "21:30–21:45",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "Medeleț și Ziman, 1990; Milin, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.7",
+    "text": {
+      "ro": "22:30 — Piața Maria e blocată din toate părțile; nimeni nu trece fără să fie legitimat. 23:15 — raport: 16 persoane reținute, alte 34 urmau să fie aduse, 75 de demonstranți identificați de ofițeri de Securitate (Nota IJTMI). Bilanțul zilei: „sunt reținute sute de persoane”.",
+      "en": "The square is sealed off. A report lists 16 detainees, 34 more expected and 75 demonstrators identified. Hundreds are detained that day."
+    },
+    "date": "1989-12-16",
+    "time": "22:30, 23:15",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "Nota IJTMI"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-2.8",
+    "text": {
+      "ro": "În jurul orei 23:30, circa 10–12.000 de demonstranți ajung în fața Catedralei (Medeleț și Ziman, 1990).",
+      "en": "About 10,000–12,000 demonstrators reach the cathedral."
+    },
+    "date": "1989-12-16",
+    "time": "23:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
+      "Medeleț și Ziman, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.1",
+    "text": {
+      "ro": "În jurul orei 4:00 — pastorul Tőkés și soția sunt urcați cu forța într-un autoturism și duși sub escortă la Mineu (Sălaj).",
+      "en": "The pastor and his wife are taken by force to Mineu."
+    },
+    "date": "1989-12-17",
+    "time": "4:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.2",
+    "text": {
+      "ro": "Dimineața (10:10–11:30) — unități militare defilează prin oraș cu drapelul de luptă, cu armament dar fără muniție; mulțimea îi huiduie pe militari.",
+      "en": "Military units march through the city without ammunition. The crowd jeers."
+    },
+    "date": "1989-12-17",
+    "time": "10:10–11:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.3",
+    "text": {
+      "ro": "13:23 — circa 4.000 de manifestanți se îndreaptă spre Comitetul Județean de Partid; la prânz clădirea e ocupată pentru câteva minute, apoi mulțimea e respinsă; armata intră în stare de luptă; sunt scoase tancuri și TAB-uri.",
+      "en": "Some 4,000 march on party headquarters. The army goes on alert and armoured vehicles appear."
+    },
+    "date": "1989-12-17",
+    "time": "13:23",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.4",
+    "text": {
+      "ro": "16:15–16:30 — în Piața Libertății se deschide focul asupra demonstranților, din sediul Diviziei 18 Mecanizate; aici cad primele victime (PT, IV).",
+      "en": "Troops fire on demonstrators from the division headquarters in Liberty Square. The first casualties occur here."
+    },
+    "date": "1989-12-17",
+    "time": "16:15–16:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec.",
+      "PT, IV"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.5",
+    "text": {
+      "ro": "17:15 — teleconferință în care Nicolae Ceaușescu ordonă folosirea armamentului cu muniție de război (D 24/1991).",
+      "en": "Ceaușescu orders the use of live ammunition."
+    },
+    "date": "1989-12-17",
+    "time": "17:15",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec.",
+      "D 24/1991"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.6",
+    "text": {
+      "ro": "18:35 — pe Calea Girocului, la intersecția cu strada Lidia, sunt blocate cinci tancuri care mergeau spre centru.",
+      "en": "Six tanks heading downtown are blocked at Lidia Street."
+    },
+    "date": "1989-12-17",
+    "time": "18:35",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.7",
+    "text": {
+      "ro": "Se deschide focul: 19:10 în fața Catedralei; 19:50 la Podul Decebal; 20:30–21:30 pe Calea Lipovei; 21:20 pe Calea Girocului, unde militarii trag în mulțime (bărbați, femei, copii, bătrâni) și spre blocuri, intrând uneori în scările de bloc.",
+      "en": "Troops open fire at the cathedral, Decebal Bridge, Lipovei and Girocului, including inside apartment buildings."
+    },
+    "date": "1989-12-17",
+    "time": "19:10, 19:50, 20:30–21:30, 21:20",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.8",
+    "text": {
+      "ro": "21:03 — pe Calea Girocului ard magazine; tramvaie și troleibuze cu geamuri sparte sunt blocate.",
+      "en": "Shops burn and damaged trams and trolleybuses block Girocului."
+    },
+    "date": "1989-12-17",
+    "time": "21:03",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.9",
+    "text": {
+      "ro": "Armata și trupele Ministerului de Interne trag inclusiv asupra ambulanțelor; cei mai mulți răniți ajung la Urgențe la Spitalul Județean.",
+      "en": "Troops also fire on ambulances. Most of the wounded go to the county hospital."
+    },
+    "date": "1989-12-17",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-3.10",
+    "text": {
+      "ro": "Pentru 17–18 decembrie, rechizitoriul din Dosarul Revoluției reține 66 de persoane ucise prin împușcare și 196 de răniți. Sursă: Europa Liberă, „Cum este descrisă 17 decembrie 1989 … în rechizitoriul din Dosarul Revoluției”; ziare.com.",
+      "en": "The indictment records 66 people shot dead and 196 wounded on 17–18 December."
+    },
+    "date": "1989-12-17",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Europa Liberă, „Cum este descrisă 17 decembrie 1989 … în rechizitoriul din Dosarul Revoluției”; ziare.com."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.1",
+    "text": {
+      "ro": "9:30 — Nicolae Ceaușescu pleacă în Iran; conducerea țării rămâne la Elena Ceaușescu și Manea Mănescu (Oșca, 2011). Vizita era programată pentru 18–20 decembrie.",
+      "en": "Ceaușescu leaves for Iran. Elena Ceaușescu and Manea Mănescu take charge."
+    },
+    "date": "1989-12-18",
+    "time": "9:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec.",
+      "Oșca, 2011"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.2",
+    "text": {
+      "ro": "Opt dispozitive militare sunt amplasate în punctele-cheie ale orașului ca să împiedice adunarea oamenilor.",
+      "en": "Eight military positions are set up to prevent gatherings."
+    },
+    "date": "1989-12-18",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.3",
+    "text": {
+      "ro": "Spitalul Județean e înconjurat de militari și de persoane în civil care blochează accesul; 11:00 — ofițeri de Securitate interoghează în spital persoane rănite.",
+      "en": "Troops surround the county hospital. Officers question wounded patients."
+    },
+    "date": "1989-12-18",
+    "time": "11:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.4",
+    "text": {
+      "ro": "12:47 — la granița cu Iugoslavia se interzice intrarea unor cetățeni străini, printre care ziariști care voiau să ajungă la Timișoara.",
+      "en": "Some foreigners, including journalists, are denied entry."
+    },
+    "date": "1989-12-18",
+    "time": "12:47",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.5",
+    "text": {
+      "ro": "16:30 — oameni adunați în fața Catedralei aprind lumânări și scandează; se deschide focul asupra lor.",
+      "en": "People light candles and chant at the cathedral. Shots are fired at them."
+    },
+    "date": "1989-12-18",
+    "time": "16:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.6",
+    "text": {
+      "ro": "Seara — televiziuni din străinătate relatează despre Timișoara (Duțu, 2006).",
+      "en": "Foreign television stations report on Timișoara."
+    },
+    "date": "1989-12-18",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec.",
+      "Duțu, 2006"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.7",
+    "text": {
+      "ro": "Operațiunea „Trandafirul”: de la 23:00 (18 dec.) până la 5:00 (19 dec.), 43 de trupuri sunt încărcate de la morga Spitalului Județean într-o autofrigorifică și duse la București (Sentința nr. 6, 1991); sunt incinerate la crematoriul „Cenușa”, iar cenușa e aruncată într-un canal la Popești-Leordeni. Surse suplimentare: HotNews, „Operațiunea Trandafirul, dispariția morților Timișoarei”; TVR Info, comemorarea celor 43 de martiri la Popești-Leordeni.",
+      "en": "During Operation Rose, 43 bodies are taken to Bucharest for cremation. The ashes are discarded near Popești-Leordeni."
+    },
+    "date": "1989-12-18",
+    "time": "23:00, 5:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec.",
+      "HotNews, „Operațiunea Trandafirul, dispariția morților Timișoarei”; TVR Info, comemorarea celor 43 de martiri la Popești-Leordeni.",
+      "Sentința nr. 6, 1991"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-4.8",
+    "text": {
+      "ro": "Detaliu la F-4.5: printre cei de la Catedrală se află un grup de circa 30 de tineri, adunați deși circulația în grup era interzisă, cu un steag tricolor din care fusese decupată stema comunistă; cântă „Deșteaptă-te, române!”. Surse: Newsweek România, „Acum 30 de ani, tinerii mureau pe treptele Catedralei din Timișoara” (2019); Observator, „«Nu plecăm acasă, morții nu ne lasă!» 18 decembrie '89, Timișoara”. Câți oameni li s-au alăturat diferă între surse; jocul nu dă o cifră.",
+      "en": "About 30 young people carry a flag with the emblem cut out and sing the national song. Accounts differ on how many join them."
+    },
+    "date": "1989-12-18",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Newsweek România, „Acum 30 de ani, tinerii mureau pe treptele Catedralei din Timișoara” (2019); Observator, „«Nu plecăm acasă, morții nu ne lasă!» 18 decembrie '89, Timișoara”. Câți oameni li s-au alăturat diferă între surse; jocul nu dă o cifră."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-5.1",
+    "text": {
+      "ro": "8:00 — pe Calea Buziașului, muncitorii de la Electrotimiș opresc lucrul.",
+      "en": "Electrotimiș workers stop work."
+    },
+    "date": "1989-12-19",
+    "time": "8:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-5.2",
+    "text": {
+      "ro": "9:00 — la ELBA vine un camion cu soldați înarmați să ridice armamentul Gărzilor Patriotice din fabrică; angajații nu îl predau, ca să nu fie folosit împotriva demonstranților.",
+      "en": "ELBA workers refuse to surrender weapons to soldiers for fear they will be used against protesters."
+    },
+    "date": "1989-12-19",
+    "time": "9:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-5.3",
+    "text": {
+      "ro": "10:40 — se deschide focul lângă ELBA; câteva persoane sunt rănite.",
+      "en": "Several people are wounded near ELBA."
+    },
+    "date": "1989-12-19",
+    "time": "10:40",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-5.4",
+    "text": {
+      "ro": "14:00 — generalul Ștefan Gușă primește ordin să meargă la ELBA ca să-l scoată de acolo pe prim-secretarul Radu Bălan, venit să vorbească muncitorilor.",
+      "en": "General Gușă is ordered to escort Radu Bălan out of ELBA."
+    },
+    "date": "1989-12-19",
+    "time": "14:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-5.5",
+    "text": {
+      "ro": "Apelul la grevă generală se răspândește de la om la om.",
+      "en": "Word of a general strike spreads."
+    },
+    "date": "1989-12-19",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.1",
+    "text": {
+      "ro": "După ora 10:00 muncitorii ies din fabrici și merg în coloane spre centru.",
+      "en": "Workers leave factories and march downtown."
+    },
+    "date": "1989-12-20",
+    "time": "10:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.2",
+    "text": {
+      "ro": "11:00 — se repetă ordinul de interzicere totală a uzului de armă; până la ora 12:00 militarii sunt retrași din centrul orașului, cu mici excepții (Duțu, 2010). 13:55 — ordin ca toate trupele să se retragă în cazărmi.",
+      "en": "Orders against firing are repeated. Most troops leave the centre by noon and all are later ordered back to barracks."
+    },
+    "date": "1989-12-20",
+    "time": "11:00, 12:00, 13:55",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Duțu, 2010"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.3",
+    "text": {
+      "ro": "În jurul orei 13:00 dispozitivul militar din fața Operei e copleșit; soldații refuză să înainteze, oamenii urcă pe transportoarele blindate cu steaguri.",
+      "en": "The military cordon outside the opera house gives way. Soldiers refuse to advance and people climb onto armoured vehicles."
+    },
+    "date": "1989-12-20",
+    "time": "13:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.4",
+    "text": {
+      "ro": "13:11 — aterizează avionul cu prim-ministrul Constantin Dăscălescu și cu Emil Bobu (ora sosirii lor la Comitetul Județean variază în surse între 13:00 și 14:40).",
+      "en": "The plane carrying Dăscălescu and Bobu lands. Accounts differ about when they reach headquarters."
+    },
+    "date": "1989-12-20",
+    "time": "13:11, 13:00, 14:40",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.5",
+    "text": {
+      "ro": "13:30 — Lorin Fortuna și alți demonstranți intră în clădirea Operei (Suciu și Bogdan, 2011).",
+      "en": "Lorin Fortuna and other demonstrators enter the opera house."
+    },
+    "date": "1989-12-20",
+    "time": "13:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Suciu și Bogdan, 2011"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.6",
+    "text": {
+      "ro": "14:10 — încep cuvântările din balconul Operei; în piață sunt aproximativ 100.000 de oameni (Milin, 1990). Alte surse dau estimări între 50.000 și 150.000.",
+      "en": "Speeches begin from the balcony. Crowd estimates range from 50,000 to 150,000."
+    },
+    "date": "1989-12-20",
+    "time": "14:10",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Milin, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.7",
+    "text": {
+      "ro": "14:35–14:40 — se formează comitetul de inițiativă al „Frontului Democrat Român” (numit apoi Frontul Democratic Român), cu Lorin Fortuna președinte (Suciu și Bogdan, 2011; Balint, 2007).",
+      "en": "A committee forms under Lorin Fortuna, later known as the Romanian Democratic Front."
+    },
+    "date": "1989-12-20",
+    "time": "14:35–14:40",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Suciu și Bogdan, 2011; Balint, 2007"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.8",
+    "text": {
+      "ro": "Negocierile delegației manifestanților cu Dăscălescu la Comitetul Județean de Partid nu duc la niciun rezultat; 19:00 — se citește lista revendicărilor, începând cu: 1. Demisia președintelui Ceaușescu; 2. Demisia Guvernului; 3. Alegeri libere (Milin, 1990).",
+      "en": "Talks fail. Demands include Ceaușescu’s resignation, the government’s resignation and free elections."
+    },
+    "date": "1989-12-20",
+    "time": "19:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Milin, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.9",
+    "text": {
+      "ro": "18:00 — o parte dintre cei arestați sunt eliberați (Duțu, 2010). Vestea declarării Timișoarei oraș liber e transmisă în străinătate prin Consulatul Iugoslaviei.",
+      "en": "Some detainees are freed. News of the city’s liberation reaches other countries via the Yugoslav consulate."
+    },
+    "date": "1989-12-20",
+    "time": "18:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Duțu, 2010"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.10",
+    "text": {
+      "ro": "Seara, discursul televizat al lui Nicolae Ceaușescu, întors din Iran. Citate exacte (transcrierile de pe historia.ro și flagrantct.ro coincid cuvânt cu cuvânt): - „câteva grupuri de elemente huliganice au organizat o serie de manifestări și incidente, trecând la atacarea unor instituții de stat” - „cercuri reacționare imperialiste, iredentiste, șoviniste și cu serviciile de spionaj din diferite țări străine” Surse: Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”; flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”. Ora exactă a difuzării nu e confirmată de aceste surse; în joc: „seara”.",
+      "en": "Back from Iran, Ceaușescu gives a televised evening speech. He blames groups of hooligans and foreign interests. The broadcast time remains uncertain."
+    },
+    "date": "1989-12-20",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”; flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-6.11",
+    "text": {
+      "ro": "20:30 — Ceaușescu semnează decretul privind starea de necesitate în județul Timiș (interzicerea întrunirilor și a circulației în grupuri mai mari de cinci persoane).",
+      "en": "Ceaușescu signs an emergency decree banning meetings and movement in groups of more than five."
+    },
+    "date": "1989-12-20",
+    "time": "20:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.1",
+    "text": {
+      "ro": "21 dec., 5:30–8:30 — sosesc trenuri cu detașamente ale Gărzilor Patriotice din județele Olt, Vâlcea și Dolj: „circa 16.000 de oameni înarmați cu bâte” (Duțu, 2010). Alte surse dau peste 20.000 și adaugă județul Mehedinți (Adevărul, „21 decembrie 1989. Planul «Tunetul» și «Fulgerul»”).",
+      "en": "Trains bring Patriotic Guards carrying clubs. Sources differ on numbers and counties of origin."
+    },
+    "date": "1989-12-21",
+    "time": "5:30–8:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Duțu, 2010",
+      "Adevărul, „21 decembrie 1989. Planul «Tunetul» și «Fulgerul»”"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.2",
+    "text": {
+      "ro": "Manifestanții îi întâmpină la gări; mulți sunt aduși în Piața Operei „să afle adevărul” și primesc de mâncare; gărzile de la Gara de Sud se alătură manifestanților (11:42); la cererea comandantului represiunii, oamenii din trenuri nu sunt debarcați și pleacă acasă.",
+      "en": "Demonstrators bring guards to the square and feed them. Some join the protesters and others go home."
+    },
+    "date": "1989-12-21",
+    "time": "11:42",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.3",
+    "text": {
+      "ro": "Proclamația „A căzut tirania!” e redactată în noaptea de 20 spre 21 decembrie de grupul din balconul Operei. Sursă: HotNews, „20 decembrie 1989. «Huliganii» îl sfidează pe Ceaușescu…”.",
+      "en": "The balcony group drafts a proclamation announcing the fall of tyranny overnight."
+    },
+    "date": "1989-12-21",
+    "time": null,
+    "place": null,
+    "sources": [
+      "HotNews, „20 decembrie 1989. «Huliganii» îl sfidează pe Ceaușescu…”."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.4",
+    "text": {
+      "ro": "21 dec., 19:30 — circa 2.500 de oameni încearcă să intre în tipografia orașului ca să tipărească ziarul Frontului (Coman, 1990).",
+      "en": "About 2,500 people try to enter the printing works to print the Front’s newspaper."
+    },
+    "date": "1989-12-21",
+    "time": "19:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Coman, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.5",
+    "text": {
+      "ro": "22 dec., 10:30 — se răspândește manifestul FDR „A căzut tirania!”, publicat în patru limbi: română, maghiară, germană și sârbă (Medeleț și Ziman, 1990).",
+      "en": "The Front’s manifesto circulates in Romanian, Hungarian, German and Serbian."
+    },
+    "date": "1989-12-21",
+    "time": "10:30",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Medeleț și Ziman, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.6",
+    "text": {
+      "ro": "22 dec., 12:06 — Nicolae și Elena Ceaușescu părăsesc cu elicopterul sediul Comitetului Central din București (Duțu, 2010).",
+      "en": "Nicolae and Elena Ceaușescu leave party headquarters by helicopter."
+    },
+    "date": "1989-12-21",
+    "time": "12:06",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Duțu, 2010"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.7",
+    "text": {
+      "ro": "22 dec., 12:50 — un comandant militar declară în fața a peste 100.000 de manifestanți că „Armata este a poporului” (Duțu, 2010).",
+      "en": "A military commander tells more than 100,000 demonstrators that the army belongs to the people."
+    },
+    "date": "1989-12-21",
+    "time": "12:50",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Duțu, 2010"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.8",
+    "text": {
+      "ro": "22 dec., după-amiaza — revoluționarii intră în sediile Inspectoratului de Interne și al Securității; o parte din documente fuseseră distruse.",
+      "en": "Revolutionaries enter police and Securitate offices. Some documents have been destroyed."
+    },
+    "date": "1989-12-21",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.9",
+    "text": {
+      "ro": "22 dec., seara — persoane necunoscute deschid focul în oraș, armata răspunde; încep „vânătoarea de teroriști” și confuzia; teroriștii nu vor fi găsiți, dar mulți timișoreni sunt uciși sau răniți.",
+      "en": "Shooting resumes amid confusion over alleged terrorists. None are found. Many residents are killed or wounded."
+    },
+    "date": "1989-12-21",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-7.10",
+    "text": {
+      "ro": "Ziarul județean „Drapelul Roșu” a devenit „Renașterea bănățeană”; în aceeași perioadă a apărut „Luptătorul bănățean”. Sursă: Jurnalul Național, „Război civil în presa timișoreană”. Data exactă nu a fost confirmată — în joc schimbarea de nume a ziarului fictiv nu primește dată.",
+      "en": "Drapelul Roșu becomes Renașterea bănățeană. Luptătorul bănățean also appears. The date remains uncertain."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Jurnalul Național, „Război civil în presa timișoreană”."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-8.1",
+    "text": {
+      "ro": "22 dec., în jurul orei 11:00 — rude ale celor dispăruți merg la Cimitirul Săracilor, unde încep dezgroparea celor înmormântați acolo. [M] 22 dec.",
+      "en": "Relatives searching for missing people begin exhumations at the Paupers’ Cemetery."
+    },
+    "date": "1989-12-22",
+    "time": "11:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-8.2",
+    "text": {
+      "ro": "Ziariștii străini, care așteptaseră două zile la frontieră, sunt duși la Cimitirul Săracilor; imaginile sunt distribuite „fără discernământ”, „cea mai mare eroare mediatică legată de Revoluția română din 1989”. [M] 22 dec. Potrivit unui procuror de atunci, medicii legiști au stabilit că trupurile erau ale unor oameni morți înainte de revoltă; un studiu academic notează că situația acestor morți nu a fost lămurită complet (Sfera Politicii, „Sindromul Timișoara 1989: adevăr și imaginar”). Sursă: Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”.",
+      "en": "Foreign journalists distribute images from the cemetery without checking them. Accounts of the burials differ."
+    },
+    "date": "1989-12-22",
+    "time": null,
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec.",
+      "Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”.",
+      "Sfera Politicii, „Sindromul Timișoara 1989: adevăr și imaginar”"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-8.3",
+    "text": {
+      "ro": "Cifre umflate în presa străină: 2.500 de morți (Bild, 21 decembrie 1989); 4.700 de morți (Magyar Hírlap, 23 decembrie 1989); cifra de „4.632” de morți a circulat intens. Sursă: Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014).",
+      "en": "Foreign newspapers report inflated death tolls including 2,500 and 4,700. A figure of 4,632 spreads widely."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014).",
+      "Bild, 21 decembrie 1989",
+      "Magyar Hírlap, 23 decembrie 1989"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-8.4",
+    "text": {
+      "ro": "21 dec., 7:00 — se ordonă predarea către familii a morților rămași la morga Spitalului Județean; se pregătesc întâi 21 de sicrie, apoi încă 4, pentru că rămăseseră 25 de morți (Bălan, 1990). [M] 21 dec.",
+      "en": "Orders are given to release bodies to families. There are 25 left in the morgue."
+    },
+    "date": "1989-12-21",
+    "time": "7:00",
+    "place": null,
+    "sources": [
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Bălan, 1990"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-8.5",
+    "text": {
+      "ro": "Bilanțul real diferă după sursă și după perioada numărată — și asta e o lecție în sine: - sentința procesului de la Timișoara: 72 de morți și 253 de răniți (325 de victime) în perioada 16 decembrie – 22 decembrie, ora 13:00 (Adevărul, „Piramida structurilor de represiune…”); - Enciclopedia Revoluției din Timișoara (Memorialul Revoluției): 93 de morți și 291 de răniți, inclusiv după 22 decembrie (debanat.ro, „Remember 17 decembrie 1989”); - reprezentanți ai Memorialului: 73 de morți și 296 de răniți în 16–22 decembrie, plus 20 de morți și 77 de răniți după 22 decembrie (ziare.com). În joc: „zeci de morți și sute de răniți”, iar Fișa de arhivă prezintă toate cele trei cifre, cu explicația diferențelor.",
+      "en": "The trial judgment counts 72 dead and 253 wounded through early afternoon on 22 December. The encyclopedia includes later casualties and gives 93 and 291. Memorial representatives report 73 and 296 through 22 December and another 20 and 77 later."
+    },
+    "date": null,
+    "time": "13:00",
+    "place": null,
+    "sources": [
+      "Adevărul, „Piramida structurilor de represiune…”",
+      "debanat.ro, „Remember 17 decembrie 1989”",
+      "ziare.com"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "Z-1",
+    "text": {
+      "ro": "„Pastorul va fi arestat și lichidat” — zvon care circula pe 16 decembrie, ora 9:00 [M] 16 dec. (Pastorul a fost evacuat, nu ucis.)",
+      "en": "A rumour claimed the pastor would be arrested and killed. He was evicted."
+    },
+    "date": "1989-12-16",
+    "time": "9:00",
+    "place": null,
+    "sources": [
+      "[M] 16 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "Z-2",
+    "text": {
+      "ro": "„Un militar a fost omorât de demonstranți” — informație raportată pe 16 decembrie, ora 22:20, și consemnată de cronologie ca falsă [M] 16 dec.",
+      "en": "A false report claimed demonstrators had killed a soldier."
+    },
+    "date": "1989-12-16",
+    "time": "22:20",
+    "place": null,
+    "sources": [
+      "[M] 16 dec."
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "Z-3",
+    "text": {
+      "ro": "„Mii de morți la Timișoara” / „4.632 de morți” / „gropi comune” — F-8.2, F-8.3.",
+      "en": "Stories circulated about thousands of deaths and mass graves."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "F-8.2, F-8.3"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "Z-4",
+    "text": {
+      "ro": "„Demonstranții sunt agenți străini și huligani” — versiunea oficială (F-6.10), contrazisă de tot ce vede jucătorul.",
+      "en": "The official account portrayed demonstrators as foreign agents and hooligans."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "F-6.10"
+    ],
+    "status": "verified"
+  }
+]
