@@ -845,6 +845,10 @@
       },
       "noClock": true,
       "period": "dawn",
+      "clock": {
+        "ro": "Zori · 18 decembrie",
+        "en": "Dawn · 18 December"
+      },
       "caption": {
         "ro": "Liniște. Pași rari pe trotuar.",
         "en": "Silence. A few footsteps on the pavement."
@@ -985,6 +989,10 @@
       "noClock": true,
       "period": "dawn",
       "audio": "night",
+      "clock": {
+        "ro": "Zori · 18 decembrie",
+        "en": "Dawn · 18 December"
+      },
       "caption": {
         "ro": "Radioul e închis.",
         "en": "The radio is switched off."

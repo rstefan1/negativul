@@ -50,7 +50,8 @@ const junior=()=>prefs.mode==='junior'
 const number=()=>ids.indexOf(ch.id)+1
 const moment=()=>ch.times.find(m=>m.fact===s.time)
 const node=()=>ch.nodes[s.node]
-const clock=id=>facts[id].time
+// Facts without an attested hour use the moment's own label, such as “Evening”.
+const clock=id=>facts[id].time??(ch.times.find(m=>m.fact===id)?.clock?local(ch.times.find(m=>m.fact===id).clock):'')
 function save(){
   try{localStorage.setItem(key,JSON.stringify(data))}catch{volatile=true}
 }
@@ -289,7 +290,7 @@ function play(){
   const active=prefs.film!=='off'
   const leak=active&&!prefs.motion&&prefs.film==='on'&&Date.now()-lastTransition>1300
   if(leak)lastTransition=Date.now()
-  const line=n.noClock?t.night:clock(s.time)
+  const line=n.clock?local(n.clock):n.noClock?t.night:clock(s.time)
   return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
     ${n.dark?`<div class="view dark"><p>${local(n.text)}</p></div>`:picture(img,'','view')}<div class="shade"></div><div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>

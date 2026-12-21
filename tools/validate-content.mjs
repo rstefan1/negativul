@@ -60,7 +60,7 @@ function validate(ch){
   for(const id of [...ch.context,...a.facts,...times,a.annotation])assert(facts[id],id)
   for(const id of a.places)assert(places[id],id)
   assert(images[a.sketch]?.type==='sketch'&&places[facts[a.annotation].place])
-  for(const m of ch.times)statSync('assets/audio/'+m.audio+'.wav')
+  for(const m of ch.times){statSync('assets/audio/'+m.audio+'.wav');assert(facts[m.fact].time||m.clock,m.fact)}
   for(const [i,event] of ch.timeline.entries()){
     assert(times.includes(event.fact)&&(!i||times.indexOf(event.fact)>times.indexOf(ch.timeline[i-1].fact)),event.fact)
   }
