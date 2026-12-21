@@ -565,8 +565,12 @@ def run(browser, lang, junior, method='keyboard'):
         assert state('ch5')['cards']['weapons']
         label('menu')
         label('reset')
+        assert t['sure'] in page.inner_text('body')
         click('.primary')
-        assert page.evaluate("Object.keys(JSON.parse(localStorage['negative.save']).runs).length")==0
+        # Everything is deleted, settings included, and the game starts again from the language choice.
+        page.wait_for_selector('button[lang]')
+        assert page.evaluate("Object.keys(JSON.parse(localStorage['negative.save']??'{\"runs\":{}}').runs).length")==0
+        assert page.evaluate("localStorage['negative.dev']")==None
         page.goto(url+'?dev=true&chapter=3&explore=photo&article=write')
         label('Română' if lang=='ro' else 'English')
         click('.primary')

@@ -59,7 +59,10 @@ const moment=()=>ch.times.find(m=>m.fact===s.time)
 const node=()=>ch.nodes[s.node]
 // Facts without an attested hour use the moment's own label, such as “Evening”.
 const clock=id=>facts[id].time??(ch.times.find(m=>m.fact===id)?.clock?local(ch.times.find(m=>m.fact===id).clock):'')
+// After “Delete all progress” nothing is written again, not even by the street view as the page unloads.
+let wiped=false
 function save(){
+  if(wiped)return
   try{localStorage.setItem(key,JSON.stringify(data))}catch{volatile=true}
 }
 function button(label,fn,cls='',attrs=''){
@@ -222,7 +225,7 @@ function menuPage(){
   return page(head(t.subtitle,stamp(t.title))+`<h1>${resume?local(last.title):t.menu}</h1>
     ${s?'<p>'+name()+' · '+local(last.date)+'</p>':''}
     <nav>${primary(t.next,resume?(finale()?enterEpilogue:()=>enter()):dismiss)}
-    ${['settings','chapters','archives','about',...(s?['reset']:[])].map(id=>button(t[id],()=>openPanel(id))).join('')}</nav>`)
+    ${['settings','chapters','archives','about','reset'].map(id=>button(t[id],()=>openPanel(id))).join('')}</nav>`)
 }
 function panelPage(){
   if(panel==='menu')return menuPage()
@@ -230,9 +233,11 @@ function panelPage(){
   if(panel==='archive')return archive(true)
   const contents={
     settings,about,background:backgroundText,
+    // Deletes everything the game keeps in this browser, the test save included, and starts again from the language choice.
     reset:()=>`<p class="lead">${t.sure}</p>${button(t.cancel,dismiss)} ${button(t.reset,()=>{
-      data.runs={};data.epilogue=undefined;data.active=ids[0];ch=chapters[data.active];s=null
-      screen='setup';panel=back='';hint=0;tab='cards';wrong=false;render()
+      wiped=true
+      try{localStorage.removeItem('negative.save');localStorage.removeItem('negative.dev')}catch{}
+      location.replace(location.pathname)
     },'primary')}`,
     chapters:()=>ids.filter(open).map(id=>button(heading(chapters[id])+' · '+local(chapters[id].title),
       ()=>{if(s)enter(id);else dismiss()})).join('')+
