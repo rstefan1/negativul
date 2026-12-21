@@ -1001,9 +1001,66 @@
     "time": null,
     "place": null,
     "sources": [
-      "Jurnalul Național, „Revoluția: Timișoara, motivele condamnării generalilor” (2009)",
-      "Adevărul, „CEDO a decis: Guvernul României este obligat să…” (2013)",
-      "Cotidianul, „«Trandafirii» arși pe rugul Revoluției” (2016)"
+      "Miruna Pasa Petru, „Revoluția Timișoara. Motivele condamnării generalilor”, Jurnalul Național, 28 ianuarie 2009",
+      "Vali Silaghi, „CEDO a decis: Guvernul României este obligat să plătească 350.000 de euro despăgubiri victimelor Revoluției de la Timișoara”, Adevărul, 26 martie 2013",
+      "Vasile Surcel, „«Trandafirii» arși pe rugul Revoluției”, Cotidianul, 17 decembrie 2016"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-9.1",
+    "text": {
+      "ro": "În anii ’90, procesul de la Timișoara a condamnat câțiva conducători ai partidului și ofițeri de miliție, dar un singur ofițer de Securitate: colonelul Traian Sima, șeful Securității Timiș. În 1991 a primit 20 de ani de închisoare pentru omor. Pedeapsa i-a fost redusă la 15 ani în 1997, iar el a executat șase.",
+      "en": "In the 1990s, the Timișoara trial convicted a few Party leaders and militia officers, but only one Securitate officer: Colonel Traian Sima, head of the Timiș Securitate. In 1991 he was sentenced to 20 years in prison for murder. The sentence was cut to 15 years in 1997, and he served six."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Mădălin Hodor, „Securitatea și Revoluția, 29 de ani de diversiune”, Newsweek România, 17 decembrie 2018"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-9.2",
+    "text": {
+      "ro": "În 2008, Înalta Curte de Casație și Justiție i-a condamnat definitiv pe generalii Mihai Chițac și Victor Atanasie Stănculescu la câte 15 ani de închisoare, pentru omor și tentativă de omor: ei organizaseră și coordonaseră represiunea de la Timișoara.",
+      "en": "In 2008, the High Court of Cassation and Justice gave generals Mihai Chițac and Victor Atanasie Stănculescu final sentences of 15 years each for murder and attempted murder: they had organised and coordinated the crackdown in Timișoara."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Vali Silaghi, „CEDO a decis: Guvernul României este obligat să plătească 350.000 de euro despăgubiri victimelor Revoluției de la Timișoara”, Adevărul, 26 martie 2013",
+      "Miruna Pasa Petru, „Revoluția Timișoara. Motivele condamnării generalilor”, Jurnalul Național, 28 ianuarie 2009"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-9.3",
+    "text": {
+      "ro": "Curtea Europeană a Drepturilor Omului a decis că procedurile judiciare despre represiunea de la Timișoara au durat prea mult. Pe 26 martie 2013, statul român a fost obligat să plătească despăgubiri de aproximativ 350.000 de euro pentru 72 de victime.",
+      "en": "The European Court of Human Rights ruled that the court proceedings over the Timișoara crackdown had taken too long. On 26 March 2013, the Romanian state was ordered to pay about 350,000 euros in damages to 72 victims."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Vali Silaghi, „CEDO a decis: Guvernul României este obligat să plătească 350.000 de euro despăgubiri victimelor Revoluției de la Timișoara”, Adevărul, 26 martie 2013"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-9.4",
+    "text": {
+      "ro": "Dosarul Revoluției a fost trimis în judecată abia în aprilie 2019, la aproape 30 de ani de la evenimente. Ion Iliescu, Gelu Voican Voiculescu și Iosif Rus au fost acuzați de infracțiuni contra umanității.",
+      "en": "The Revolution Case was only sent to trial in April 2019, almost 30 years after the events. Ion Iliescu, Gelu Voican Voiculescu and Iosif Rus were charged with crimes against humanity."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Virgil Burlă, „Cum este descrisă 17 decembrie 1989, ziua în care s-a tras la Timișoara, în rechizitoriul din Dosarul Revoluției”, Europa Liberă, 17 decembrie 2019"
     ],
     "status": "verified"
   },

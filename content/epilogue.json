@@ -770,5 +770,92 @@
   "final": {
     "ro": "Povestea reporterului e inventată. Oamenii din Piața Maria, de pe Calea Girocului, de la Catedrală, din fabrici și din Piața Operei au existat. Fișele de arhivă îți arată ce se știe despre ei și de unde se știe.",
     "en": "The reporter’s story is invented. The people in Maria Square, on Calea Girocului, at the Cathedral, in the factories and in Opera Square were real. The archive files show what is known about them and how we know it."
+  },
+  "development": {
+    "title": {
+      "ro": "Developarea",
+      "en": "Developing"
+    },
+    "lead": {
+      "ro": "Un negativ nu arată nimic până nu e developat. Ce s-a întâmplat în decembrie 1989 la Timișoara a ieșit la lumină încet, în anii de după.",
+      "en": "A negative shows nothing until it is developed. What happened in Timișoara in December 1989 came to light slowly, in the years that followed."
+    },
+    "sections": [
+      {
+        "heading": {
+          "ro": "Morții",
+          "en": "The dead"
+        },
+        "facts": [
+          "F-3.10",
+          "F-8.5"
+        ],
+        "junior": {
+          "ro": "La Timișoara au murit câteva zeci de oameni și au fost răniți peste două sute. Sursele dau cifre puțin diferite, după zilele pe care le numără.",
+          "en": "In Timișoara, several dozen people died and more than two hundred were wounded. The sources give slightly different figures, depending on which days they count."
+        },
+        "senior": {
+          "ro": "Câți oameni au murit depinde de sursă și de zilele numărate. Rechizitoriul din Dosarul Revoluției reține 66 de oameni uciși prin împușcare și 196 de răniți numai în după-amiaza de 17 decembrie și în noaptea care a urmat. Procesul de la Timișoara a reținut 72 de morți și 253 de răniți prin împușcare pentru 17–20 decembrie, iar raportul procurorilor militari numără 71 de morți și 253 de răniți între 17 și 22 decembrie.",
+          "en": "How many people died depends on the source and on the days counted. The indictment in the Revolution Case records 66 people shot dead and 196 wounded on the afternoon of 17 December and the night that followed alone. The Timișoara trial recorded 72 dead and 253 wounded by gunfire for 17–20 December, while the military prosecutors’ report counts 71 dead and 253 wounded between 17 and 22 December."
+        }
+      },
+      {
+        "heading": {
+          "ro": "Trupurile ascunse",
+          "en": "The hidden bodies"
+        },
+        "facts": [
+          "F-4.7"
+        ],
+        "junior": {
+          "ro": "Ca să ascundă ce făcuse, regimul a dus în secret la București trupurile a 43 de oameni uciși și le-a ars. Cenușa lor a fost aruncată într-un canal.",
+          "en": "To hide what it had done, the regime secretly took the bodies of 43 people who had been killed to Bucharest and burned them. Their ashes were thrown into a canal."
+        },
+        "senior": {
+          "ro": "În noaptea de 18 spre 19 decembrie, trupurile a 43 de oameni uciși au fost încărcate de la morga Spitalului Județean într-o autofrigorifică și duse la București. Au fost incinerate la crematoriul „Cenușa”, iar cenușa a fost aruncată într-un canal la Popești-Leordeni. Acțiunea a rămas cunoscută sub numele „Trandafirul”.",
+          "en": "During the night of 18 to 19 December, the bodies of 43 people who had been killed were loaded from the County Hospital morgue into a refrigerated lorry and driven to Bucharest. They were cremated at the “Cenușa” crematorium, and the ashes were thrown into a canal at Popești-Leordeni. The operation became known as “Rose”."
+        }
+      },
+      {
+        "heading": {
+          "ro": "Procesele",
+          "en": "The trials"
+        },
+        "facts": [
+          "F-9.1",
+          "F-9.2"
+        ],
+        "junior": {
+          "ro": "În anii ’90, câțiva vinovați au fost judecați și condamnați. Doi generali care au condus represiunea au primit pedeapsa definitivă abia în 2008.",
+          "en": "In the 1990s, a few of those responsible were tried and convicted. Two generals who led the crackdown only received final sentences in 2008."
+        },
+        "senior": {
+          "ro": "În anii ’90, procesul de la Timișoara a condamnat câțiva conducători ai partidului și ofițeri de miliție, dar un singur ofițer de Securitate: colonelul Traian Sima, șeful Securității Timiș, condamnat în 1991 la 20 de ani pentru omor. Pedeapsa i-a fost redusă la 15 ani, iar el a executat șase. Generalii Mihai Chițac și Victor Atanasie Stănculescu, care organizaseră și coordonaseră represiunea, au fost condamnați definitiv abia în 2008, la câte 15 ani.",
+          "en": "In the 1990s, the Timișoara trial convicted a few Party leaders and militia officers, but only one Securitate officer: Colonel Traian Sima, head of the Timiș Securitate, sentenced in 1991 to 20 years for murder. His sentence was cut to 15 years, and he served six. Generals Mihai Chițac and Victor Atanasie Stănculescu, who had organised and coordinated the crackdown, only received final sentences in 2008, of 15 years each."
+        }
+      },
+      {
+        "heading": {
+          "ro": "Dreptatea care întârzie",
+          "en": "Justice delayed"
+        },
+        "facts": [
+          "F-9.3",
+          "F-9.4"
+        ],
+        "junior": {
+          "ro": "Procesele au durat atât de mult încât o curte europeană a obligat statul român să plătească despăgubiri victimelor. Dosarul Revoluției a ajuns în instanță abia în 2019.",
+          "en": "The trials took so long that a European court ordered the Romanian state to pay damages to the victims. The Revolution Case only reached court in 2019."
+        },
+        "senior": {
+          "ro": "Curtea Europeană a Drepturilor Omului a decis că procedurile au durat prea mult. În 2013, statul român a fost obligat să plătească aproximativ 350.000 de euro pentru 72 de victime ale represiunii de la Timișoara. Dosarul Revoluției a fost trimis în judecată abia în aprilie 2019, la aproape 30 de ani de la evenimente.",
+          "en": "The European Court of Human Rights ruled that the proceedings had taken too long. In 2013, the Romanian state was ordered to pay about 350,000 euros for 72 victims of the Timișoara crackdown. The Revolution Case was only sent to trial in April 2019, almost 30 years after the events."
+        }
+      }
+    ],
+    "closing": {
+      "ro": "Adevărul despre decembrie 1989 s-a developat în arhive, în procese și în mărturii. A avut nevoie de oameni care să-l caute și să-l verifice, exact ca munca unui reporter.",
+      "en": "The truth about December 1989 was developed in archives, trials and testimonies. It needed people to look for it and check it, just like a reporter’s work."
+    }
   }
 }

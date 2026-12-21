@@ -543,11 +543,21 @@ function epilogueQuiz(){
 }
 function epilogueFinal(){
   return page(epilogueHead()+`<h1>${local(epilogue.title)}</h1><p class="lead">${local(epilogue.final)}</p>
-    <nav>${button(t.archives,()=>openPanel('archives'))}${button(t.again,()=>openPanel('reset'))}</nav>`+foot(stamp(name()),''))
+    <nav>${button(t.archives,()=>openPanel('archives'))}${button(t.again,()=>openPanel('reset'))}</nav>`+
+    foot(stamp(name()),primary(local(epilogue.development.title),()=>go('development'))))
+}
+// “Developing”: what came to light after 22 December, each paragraph with the records it rests on.
+function epilogueDevelopment(){
+  const d=epilogue.development,level=junior()?'junior':'senior'
+  return page(epilogueHead()+`<h1>${local(d.title)}</h1><p class="lead">${local(d.lead)}</p>`+
+    d.sections.map(x=>`<section class="developed"><h2>${local(x.heading)}</h2><p>${gloss(local(x[level]))}</p>
+      <small>${t.sources} · ${[...new Set(x.facts.flatMap(id=>facts[id].sources))].join(' · ')}</small></section>`).join('')+
+    `<p class="lead">${local(d.closing)}</p>`+
+    foot(button(t.back,()=>go('final')),button(t.archives,()=>openPanel('archives'))))
 }
 function epiloguePage(){
   return {intro:epilogueIntro,article:epilogueArticle,review:epilogueReview,lesson:epilogueLesson,
-    present:epiloguePresent,quiz:epilogueQuiz,final:epilogueFinal}[data.epilogue.page]()
+    present:epiloguePresent,quiz:epilogueQuiz,final:epilogueFinal,development:epilogueDevelopment}[data.epilogue.page]()
 }
 function render(keep=false){
   const focused=document.activeElement?.dataset.action,scroll=window.scrollY

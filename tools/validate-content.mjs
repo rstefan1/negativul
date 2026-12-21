@@ -181,5 +181,9 @@ for(const lang of ['ro','en']){
   for(const g of Object.keys(glossary))assert(found.has(g),'glossary word never shown: '+g+' ('+lang+')')
 }
 console.log('glossary',Object.keys(glossary).length,'words')
+for(const x of epi.development.sections){
+  assert(x.facts.length&&x.junior&&x.senior,'development section without records')
+  for(const id of x.facts)assert(facts[id],id)
+}
 console.log('epilogue',epi.endings.length,'endings,',epi.quiz.length,'questions')
 console.log(Object.keys(facts).length,'facts,',Object.keys(images).length,'images. OK')
