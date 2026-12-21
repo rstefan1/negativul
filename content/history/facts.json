@@ -255,12 +255,12 @@
   {
     "id": "F-3.1",
     "text": {
-      "ro": "În jurul orei 4:00 — pastorul Tőkés și soția sunt urcați cu forța într-un autoturism și duși sub escortă la Mineu (Sălaj).",
-      "en": "The pastor and his wife are taken by force to Mineu."
+      "ro": "Pastorul Tőkés și soția sunt urcați cu forța într-un autoturism și duși sub escortă la Mineu (Sălaj).",
+      "en": "Pastor Tőkés and his wife are forced into a car and driven under escort to Mineu, in Sălaj County."
     },
     "date": "1989-12-17",
     "time": "4:00",
-    "place": null,
+    "place": "house",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
     ],
@@ -269,8 +269,8 @@
   {
     "id": "F-3.2",
     "text": {
-      "ro": "Dimineața (10:10–11:30) — unități militare defilează prin oraș cu drapelul de luptă, cu armament dar fără muniție; mulțimea îi huiduie pe militari.",
-      "en": "Military units march through the city without ammunition. The crowd jeers."
+      "ro": "Unități militare defilează prin oraș cu drapelul de luptă, cu armament, dar fără muniție. Mulțimea îi huiduie pe militari.",
+      "en": "Army units parade through the city with their battle flag, armed but without ammunition. The crowd jeers at the soldiers."
     },
     "date": "1989-12-17",
     "time": "10:10–11:30",
@@ -283,12 +283,12 @@
   {
     "id": "F-3.3",
     "text": {
-      "ro": "13:23 — circa 4.000 de manifestanți se îndreaptă spre Comitetul Județean de Partid; la prânz clădirea e ocupată pentru câteva minute, apoi mulțimea e respinsă; armata intră în stare de luptă; sunt scoase tancuri și TAB-uri.",
-      "en": "Some 4,000 march on party headquarters. The army goes on alert and armoured vehicles appear."
+      "ro": "Circa 4.000 de manifestanți se îndreaptă spre Comitetul Județean de Partid. La prânz clădirea e ocupată pentru câteva minute, apoi mulțimea e respinsă. Armata intră în stare de luptă; sunt scoase tancuri și TAB-uri.",
+      "en": "About 4,000 demonstrators head for the County Party Committee. Around midday they occupy the building for a few minutes before being driven out. The army is put on combat alert; tanks and armoured personnel carriers are brought out."
     },
     "date": "1989-12-17",
     "time": "13:23",
-    "place": null,
+    "place": "committee",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
     ],
@@ -297,12 +297,12 @@
   {
     "id": "F-3.4",
     "text": {
-      "ro": "16:15–16:30 — în Piața Libertății se deschide focul asupra demonstranților, din sediul Diviziei 18 Mecanizate; aici cad primele victime (PT, IV).",
-      "en": "Troops fire on demonstrators from the division headquarters in Liberty Square. The first casualties occur here."
+      "ro": "În Piața Libertății se deschide focul asupra demonstranților, din sediul Diviziei 18 Mecanizate. Aici cad primele victime.",
+      "en": "In Liberty Square, troops open fire on the demonstrators from the headquarters of the 18th Mechanised Division. The first victims fall here."
     },
     "date": "1989-12-17",
     "time": "16:15–16:30",
-    "place": null,
+    "place": "liberty",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec.",
       "PT, IV"
@@ -312,8 +312,8 @@
   {
     "id": "F-3.5",
     "text": {
-      "ro": "17:15 — teleconferință în care Nicolae Ceaușescu ordonă folosirea armamentului cu muniție de război (D 24/1991).",
-      "en": "Ceaușescu orders the use of live ammunition."
+      "ro": "Într-o teleconferință, Nicolae Ceaușescu ordonă folosirea armamentului cu muniție de război.",
+      "en": "In a teleconference, Nicolae Ceaușescu orders the use of weapons with live ammunition."
     },
     "date": "1989-12-17",
     "time": "17:15",
@@ -327,12 +327,12 @@
   {
     "id": "F-3.6",
     "text": {
-      "ro": "18:35 — pe Calea Girocului, la intersecția cu strada Lidia, sunt blocate cinci tancuri care mergeau spre centru.",
-      "en": "Six tanks heading downtown are blocked at Lidia Street."
+      "ro": "Pe Calea Girocului, la intersecția cu strada Lidia, sunt blocate cinci tancuri care mergeau spre centru.",
+      "en": "On Calea Girocului, at the junction with Lidia Street, five tanks heading for the city centre are blocked."
     },
     "date": "1989-12-17",
     "time": "18:35",
-    "place": null,
+    "place": "giroc",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
     ],
@@ -341,12 +341,12 @@
   {
     "id": "F-3.7",
     "text": {
-      "ro": "Se deschide focul: 19:10 în fața Catedralei; 19:50 la Podul Decebal; 20:30–21:30 pe Calea Lipovei; 21:20 pe Calea Girocului, unde militarii trag în mulțime (bărbați, femei, copii, bătrâni) și spre blocuri, intrând uneori în scările de bloc.",
-      "en": "Troops open fire at the cathedral, Decebal Bridge, Lipovei and Girocului, including inside apartment buildings."
+      "ro": "Se deschide focul: la 19:10 în fața Catedralei, la 19:50 la Podul Decebal, între 20:30 și 21:30 pe Calea Lipovei, la 21:20 pe Calea Girocului. Acolo militarii trag în mulțime (bărbați, femei, copii, bătrâni) și spre blocuri, intrând uneori în scările de bloc.",
+      "en": "Troops open fire: at 19:10 outside the Cathedral, at 19:50 at Decebal Bridge, between 20:30 and 21:30 on Calea Lipovei and at 21:20 on Calea Girocului. There the soldiers fire into the crowd (men, women, children, the elderly) and at apartment blocks, sometimes entering the stairwells."
     },
     "date": "1989-12-17",
-    "time": "19:10, 19:50, 20:30–21:30, 21:20",
-    "place": null,
+    "time": "19:10–21:30",
+    "place": "giroc",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
     ],
@@ -355,12 +355,12 @@
   {
     "id": "F-3.8",
     "text": {
-      "ro": "21:03 — pe Calea Girocului ard magazine; tramvaie și troleibuze cu geamuri sparte sunt blocate.",
-      "en": "Shops burn and damaged trams and trolleybuses block Girocului."
+      "ro": "Pe Calea Girocului ard magazine. Tramvaie și troleibuze cu geamuri sparte sunt blocate.",
+      "en": "Shops are burning on Calea Girocului. Trams and trolleybuses with smashed windows are stuck there."
     },
     "date": "1989-12-17",
     "time": "21:03",
-    "place": null,
+    "place": "giroc",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 17 dec."
     ],
@@ -369,8 +369,8 @@
   {
     "id": "F-3.9",
     "text": {
-      "ro": "Armata și trupele Ministerului de Interne trag inclusiv asupra ambulanțelor; cei mai mulți răniți ajung la Urgențe la Spitalul Județean.",
-      "en": "Troops also fire on ambulances. Most of the wounded go to the county hospital."
+      "ro": "Armata și trupele Ministerului de Interne trag inclusiv asupra ambulanțelor. Cei mai mulți răniți ajung la Urgențe, la Spitalul Județean.",
+      "en": "The army and Interior Ministry troops fire even on ambulances. Most of the wounded reach the emergency department of the County Hospital."
     },
     "date": "1989-12-17",
     "time": null,
@@ -383,14 +383,15 @@
   {
     "id": "F-3.10",
     "text": {
-      "ro": "Pentru 17–18 decembrie, rechizitoriul din Dosarul Revoluției reține 66 de persoane ucise prin împușcare și 196 de răniți. Sursă: Europa Liberă, „Cum este descrisă 17 decembrie 1989 … în rechizitoriul din Dosarul Revoluției”; ziare.com.",
-      "en": "The indictment records 66 people shot dead and 196 wounded on 17–18 December."
+      "ro": "Pentru 17–18 decembrie, rechizitoriul din Dosarul Revoluției reține 66 de persoane ucise prin împușcare și 196 de răniți.",
+      "en": "For 17–18 December, the indictment in the Revolution Case records 66 people shot dead and 196 wounded."
     },
     "date": "1989-12-17",
     "time": null,
     "place": null,
     "sources": [
-      "Europa Liberă, „Cum este descrisă 17 decembrie 1989 … în rechizitoriul din Dosarul Revoluției”; ziare.com."
+      "Europa Liberă, „Cum este descrisă 17 decembrie 1989 … în rechizitoriul din Dosarul Revoluției”",
+      "ziare.com"
     ],
     "status": "verified"
   },
