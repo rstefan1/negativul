@@ -1,5 +1,131 @@
 [
   {
+    "id": "ch0_newsroom_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch0_newsroom_0_evening.webp",
+    "chapter": "ch0",
+    "node": "newsroom",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. Evening in a cramped 1980s county newspaper office, cold and dim, the editor-in-chief seen from behind at his desk under a green task lamp, typewriters, a rotary telephone, piles of newspapers, no readable writing.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors, no faces, no people facing the camera, no frontal or three-quarter faces.",
+    "alt": {
+      "ro": "Seara în redacție. Bârsan stă cu spatele la tine, aplecat peste birou, sub lampa verde.",
+      "en": "Evening in the newsroom. Bârsan sits with his back to you, bent over his desk under a green lamp."
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch0_newsroom_1_evening",
+    "type": "scene",
+    "path": "assets/images/ch0_newsroom_1_evening.webp",
+    "chapter": "ch0",
+    "node": "newsroom",
+    "view": 1,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. The other side of the same newsroom in the evening: a dark window onto a street with only a few lit windows in the blocks opposite, a coat stand with winter coats, the door to the corridor half open.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors, no faces, no people facing the camera, no frontal or three-quarter faces.",
+    "alt": {
+      "ro": "Cealaltă parte a redacției: fereastra spre stradă, cuierul cu paltoane și ușa spre hol.",
+      "en": "The other side of the newsroom: the window onto the street, a coat stand and the door to the corridor."
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch0_queue_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch0_queue_0_evening.webp",
+    "chapter": "ch0",
+    "node": "queue",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. Evening queue outside a small state food shop on a Timișoara street of old Austro-Hungarian houses, about fifteen people in winter coats and fur hats seen only from behind, a dimly lit shop window with jars of pickles and almost empty shelves, one weak street lamp.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors, no faces, no people facing the camera, no frontal or three-quarter faces.",
+    "alt": {
+      "ro": "Coada de seară la alimentară. Oamenii stau cu spatele, în paltoane. În vitrină sunt doar câteva borcane.",
+      "en": "An evening queue outside the food shop. People in coats stand with their backs to you. Only a few jars sit in the window."
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch0_living_room_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch0_living_room_0_evening.webp",
+    "chapter": "ch0",
+    "node": "living_room",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. A cold 1980s Romanian block-of-flats living room in the evening, an elderly woman in a cardigan and headscarf seen from behind, sitting close to an old valve radio on a sideboard, a woven wall rug, a door to the kitchen on the right.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors, no faces, no people facing the camera, no frontal or three-quarter faces.",
+    "alt": {
+      "ro": "Sufrageria bunicii. Bunica stă cu spatele, aplecată spre radio. În dreapta, ușa spre bucătărie.",
+      "en": "Grandmother’s living room. She sits with her back to you, leaning towards the radio. The kitchen door is on the right."
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch0_living_room_1_evening",
+    "type": "scene",
+    "path": "assets/images/ch0_living_room_1_evening.webp",
+    "chapter": "ch0",
+    "node": "living_room",
+    "view": 1,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. The other side of the same cold living room: an old television set showing only static, a folded newspaper on a small table, a cast-iron radiator under the window, no people.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors, no faces, no people facing the camera, no frontal or three-quarter faces.",
+    "alt": {
+      "ro": "Cealaltă parte a sufrageriei: televizorul cu purici pe ecran, ziarul pe măsuță și caloriferul de sub fereastră.",
+      "en": "The other side of the living room: the television showing static, a newspaper on the side table and the radiator under the window."
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch0_home_kitchen_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch0_home_kitchen_0_evening.webp",
+    "chapter": "ch0",
+    "node": "home_kitchen",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. A small cold apartment kitchen in the evening, a sugar jar on the counter, an Orthodox icon on the wall above the table, a weak bulb, no people.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors, no faces, no people facing the camera, no frontal or three-quarter faces.",
+    "alt": {
+      "ro": "Bucătăria bunicii seara: borcanul de zahăr pe bufet și icoana de pe perete.",
+      "en": "Grandmother’s kitchen in the evening: the sugar jar on the counter and the icon on the wall."
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch0_queue_0_sketch",
+    "type": "sketch",
+    "path": "assets/images/ch0_queue_0_sketch.webp",
+    "chapter": "ch0",
+    "node": "queue",
+    "view": 0,
+    "timeOfDay": "sketch",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. A queue of people in winter coats outside a small food shop at night, a nearly empty shop window, one street lamp.",
+    "negative": "no photograph, no photorealism, no color, no text, no letters, no numbers, no recognizable real people, no faces in detail, no blood, no weapons pointed at the viewer, no watermark, no faces, no people facing the camera, no frontal or three-quarter faces.",
+    "alt": {
+      "ro": "Coada de la alimentară, seara",
+      "en": "The food shop queue in the evening"
+    },
+    "status": "planned"
+  },
+  {
     "id": "maria_square_0_morning",
     "type": "scene",
     "path": "assets/images/maria_square_0_morning.webp",

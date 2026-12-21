@@ -17,7 +17,7 @@ def run(browser, touch=False, fallback=False):
     press=page.keyboard.press
     session=page.context.new_cdp_session(page)
     def state():
-        return page.evaluate("JSON.parse(localStorage['negative.save']).runs.ch1")
+        return page.evaluate("JSON.parse(localStorage['negative.dev']).runs.ch1")
     def select(selector):
         element=page.locator(selector).first
         element.tap() if touch else element.click()
@@ -53,7 +53,8 @@ def run(browser, touch=False, fallback=False):
                 HTMLCanvasElement.prototype.getContext=function(type,...args){
                   return type==='webgl2'?null:context.call(this,type,...args)
                 }""")
-        page.goto(url)
+        # The prologue has no walk: open chapter one directly.
+        page.goto(url+'?dev=1&chapter=1')
         select('button[lang='+lang+']')
         select('.primary')
         if touch: select('button:has-text("'+t['senior']+'")')

@@ -1,0 +1,1163 @@
+{
+  "id": "ch0",
+  "title": {
+    "ro": "„Epoca de aur”",
+    "en": "“The Golden Age”"
+  },
+  "date": {
+    "ro": "Joi, 14 decembrie 1989",
+    "en": "Thursday, 14 December 1989"
+  },
+  "start": "newsroom",
+  "frames": 12,
+  "threshold": 30,
+  "warning": {
+    "ro": "O femeie de la coadă se uită lung la aparatul tău și șoptește ceva vecinei. Oricine poate povesti mai departe ce a văzut.",
+    "en": "A woman in the queue stares at your camera and whispers something to her neighbour. Anyone might pass on what they saw."
+  },
+  "context": [],
+  "intro": {
+    "ro": "Ești reporter la „Steagul Banatului”, un ziar județean fictiv. E joi seara, 14 decembrie 1989. În redacție e frig, iar redactorul-șef te cheamă la biroul lui. Uită-te în jur, ascultă și notează. Aparatul foto e în geantă.",
+    "en": "You report for Steagul Banatului, a fictional county newspaper. It is Thursday evening, 14 December 1989. The newsroom is cold, and the editor-in-chief calls you over to his desk. Look around, listen and take notes. Your camera is in your bag."
+  },
+  "nodes": {
+    "newsroom": {
+      "name": {
+        "ro": "Redacția",
+        "en": "Newsroom"
+      },
+      "noClock": true,
+      "clock": {
+        "ro": "Seara · 14 decembrie",
+        "en": "Evening · 14 December"
+      },
+      "audio": "night",
+      "caption": {
+        "ro": "Mașini de scris, apoi liniște.",
+        "en": "Typewriters, then silence."
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch0_newsroom_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  38,
+                  30
+                ],
+                [
+                  62,
+                  30
+                ],
+                [
+                  62,
+                  75
+                ],
+                [
+                  38,
+                  75
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu Bârsan",
+                "en": "Talk to Bârsan"
+              },
+              "when": {
+                "unless": "editor"
+              },
+              "effects": [],
+              "dialog": "editor"
+            }
+          ]
+        },
+        {
+          "images": {
+            "evening": "ch0_newsroom_1_evening"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  8,
+                  18
+                ],
+                [
+                  34,
+                  18
+                ],
+                [
+                  34,
+                  58
+                ],
+                [
+                  8,
+                  58
+                ]
+              ],
+              "label": {
+                "ro": "Privește pe fereastră",
+                "en": "Look out of the window"
+              },
+              "when": {
+                "unless": "window"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "window",
+                    true
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Strada e aproape întunecată. În blocurile de vizavi ard doar câteva becuri.",
+                "en": "The street is almost dark. Only a few bulbs are on in the blocks opposite."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  62,
+                  20
+                ],
+                [
+                  84,
+                  20
+                ],
+                [
+                  84,
+                  82
+                ],
+                [
+                  62,
+                  82
+                ]
+              ],
+              "label": {
+                "ro": "Ieși din redacție",
+                "en": "Leave the newsroom"
+              },
+              "when": {
+                "flag": "editor"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "queue"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "queue": {
+      "name": {
+        "ro": "Coada de la alimentară",
+        "en": "Food shop queue"
+      },
+      "noClock": true,
+      "clock": {
+        "ro": "Seara · 14 decembrie",
+        "en": "Evening · 14 December"
+      },
+      "audio": "city",
+      "caption": {
+        "ro": "Pași pe loc. Cineva tușește.",
+        "en": "Feet shuffling. Someone coughs."
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch0_queue_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  10,
+                  34
+                ],
+                [
+                  30,
+                  34
+                ],
+                [
+                  30,
+                  80
+                ],
+                [
+                  10,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Întreabă femeia de la capătul cozii",
+                "en": "Ask the woman at the end of the queue"
+              },
+              "when": {
+                "unless": "queuer"
+              },
+              "effects": [],
+              "dialog": "queuer"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  60,
+                  22
+                ],
+                [
+                  86,
+                  22
+                ],
+                [
+                  86,
+                  58
+                ],
+                [
+                  60,
+                  58
+                ]
+              ],
+              "label": {
+                "ro": "Privește vitrina",
+                "en": "Look at the shop window"
+              },
+              "when": {
+                "unless": "shop"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "shop",
+                    true
+                  ]
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "shortage",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "În vitrină sunt doar borcane cu murături și câteva pachete de cafea cu înlocuitori.",
+                "en": "The window holds only jars of pickles and a few packets of coffee substitute."
+              }
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  28,
+                  30
+                ],
+                [
+                  58,
+                  30
+                ],
+                [
+                  58,
+                  80
+                ],
+                [
+                  28,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Oamenii de la coadă",
+                "en": "Photograph · The people queuing"
+              },
+              "when": {
+                "unless": "queue"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "queue",
+                    "people"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": 30
+                }
+              ],
+              "photo": "people"
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  64,
+                  60
+                ],
+                [
+                  88,
+                  60
+                ],
+                [
+                  88,
+                  82
+                ],
+                [
+                  64,
+                  82
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Rafturile goale",
+                "en": "Photograph · The empty shelves"
+              },
+              "when": {
+                "unless": "queue"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "queue",
+                    "shelves"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": 5
+                }
+              ],
+              "photo": "shelves"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  40,
+                  84
+                ],
+                [
+                  60,
+                  84
+                ],
+                [
+                  60,
+                  96
+                ],
+                [
+                  40,
+                  96
+                ]
+              ],
+              "label": {
+                "ro": "Coboară aparatul",
+                "en": "Lower the camera"
+              },
+              "when": {
+                "unless": "queue"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "queue",
+                    "lowered"
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Lași aparatul în geantă. Oamenii de la coadă nu au ales să apară în ziar.",
+                "en": "You leave the camera in your bag. The people in the queue did not choose to be in the paper."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  86,
+                  30
+                ],
+                [
+                  98,
+                  30
+                ],
+                [
+                  98,
+                  80
+                ],
+                [
+                  86,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Mergi acasă",
+                "en": "Go home"
+              },
+              "when": {
+                "flag": "queue"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "living_room"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "living_room": {
+      "name": {
+        "ro": "Sufrageria bunicii",
+        "en": "Grandmother’s living room"
+      },
+      "noClock": true,
+      "clock": {
+        "ro": "Seara · 14 decembrie",
+        "en": "Evening · 14 December"
+      },
+      "audio": "night",
+      "caption": {
+        "ro": "Radioul se aude abia șoptit.",
+        "en": "The radio is barely a whisper."
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch0_living_room_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  36,
+                  30
+                ],
+                [
+                  62,
+                  30
+                ],
+                [
+                  62,
+                  78
+                ],
+                [
+                  36,
+                  78
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bunica",
+                "en": "Talk to Grandma"
+              },
+              "when": {
+                "unless": "grandma"
+              },
+              "effects": [],
+              "dialog": "grandma"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  80,
+                  22
+                ],
+                [
+                  96,
+                  22
+                ],
+                [
+                  96,
+                  80
+                ],
+                [
+                  80,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Mergi în bucătărie",
+                "en": "Go into the kitchen"
+              },
+              "when": {
+                "flag": "grandma"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "home_kitchen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "images": {
+            "evening": "ch0_living_room_1_evening"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  30,
+                  26
+                ],
+                [
+                  58,
+                  26
+                ],
+                [
+                  58,
+                  60
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "label": {
+                "ro": "Privește televizorul",
+                "en": "Look at the television"
+              },
+              "when": {
+                "unless": "tv"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "tv",
+                    true
+                  ]
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "tv",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Programul s-a terminat de mult. Pe ecran au rămas doar purici.",
+                "en": "The broadcast ended long ago. Only static is left on the screen."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  64,
+                  58
+                ],
+                [
+                  88,
+                  58
+                ],
+                [
+                  88,
+                  76
+                ],
+                [
+                  64,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Citește programul TV din ziar",
+                "en": "Read the TV listings in the paper"
+              },
+              "when": {
+                "unless": "listing"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "listing",
+                    true
+                  ]
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "tv",
+                    "listing",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Programul de azi: telejurnal, o emisiune despre realizările patriei, din nou telejurnal. Atât.",
+                "en": "Today’s schedule: the news, a programme on the nation’s achievements, the news again. That is all."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  6,
+                  62
+                ],
+                [
+                  26,
+                  62
+                ],
+                [
+                  26,
+                  82
+                ],
+                [
+                  6,
+                  82
+                ]
+              ],
+              "label": {
+                "ro": "Atinge caloriferul",
+                "en": "Touch the radiator"
+              },
+              "when": {
+                "unless": "radiator"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "radiator",
+                    true
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Caloriferul e rece. Bunica și-a pus a doua haină pe ea.",
+                "en": "The radiator is cold. Grandma is wearing a second cardigan."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "home_kitchen": {
+      "name": {
+        "ro": "Bucătăria bunicii",
+        "en": "Grandmother’s kitchen"
+      },
+      "noClock": true,
+      "clock": {
+        "ro": "Seara · 14 decembrie",
+        "en": "Evening · 14 December"
+      },
+      "audio": "night",
+      "caption": {
+        "ro": "Bunica: „Ce fotografiezi și ce scrii ține ascuns.”",
+        "en": "Grandma: “Keep what you photograph and write out of sight.”"
+      },
+      "views": [
+        {
+          "images": {
+            "evening": "ch0_home_kitchen_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  14,
+                  40
+                ],
+                [
+                  36,
+                  40
+                ],
+                [
+                  36,
+                  70
+                ],
+                [
+                  14,
+                  70
+                ]
+              ],
+              "label": {
+                "ro": "Pune rola în borcanul de zahăr",
+                "en": "Put the film in the sugar jar"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "jar"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            },
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  60,
+                  12
+                ],
+                [
+                  80,
+                  12
+                ],
+                [
+                  80,
+                  42
+                ],
+                [
+                  60,
+                  42
+                ]
+              ],
+              "label": {
+                "ro": "Pune rola în spatele icoanei",
+                "en": "Put the film behind the icon"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "icon"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "times": [
+    {
+      "fact": "F-0.2",
+      "period": "evening",
+      "audio": "night",
+      "clock": {
+        "ro": "Seara",
+        "en": "Evening"
+      },
+      "report": false,
+      "caption": {
+        "ro": "Orașul e întunecat și frig.",
+        "en": "The city is dark and cold."
+      }
+    }
+  ],
+  "claims": {
+    "pastor": {
+      "ro": "Oamenii se strâng în jurul unui pastor din Piața Maria.",
+      "en": "People are gathering around a pastor in Maria Square."
+    },
+    "shortage": {
+      "ro": "Alimentara din cartier are rafturile aproape goale.",
+      "en": "The local food shop’s shelves are almost empty."
+    },
+    "tv": {
+      "ro": "Televiziunea are doar câteva ore de program pe zi.",
+      "en": "Television broadcasts for only a few hours a day."
+    }
+  },
+  "sources": {
+    "editor": {
+      "name": {
+        "ro": "Ce i s-a spus lui Bârsan la telefon",
+        "en": "What Bârsan was told on the phone"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Bârsan vrea să nu aibă probleme cu partidul.",
+        "en": "Bârsan wants no trouble with the Party."
+      }
+    },
+    "neighbour": {
+      "name": {
+        "ro": "Ce a auzit bunica de la vecină",
+        "en": "What Grandma heard from a neighbour"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Vecina vrea să se știe ce se întâmplă.",
+        "en": "The neighbour wants people to know what is happening."
+      }
+    },
+    "queuer": {
+      "name": {
+        "ro": "Femeia de la coadă",
+        "en": "Woman in the queue"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să-și hrănească familia.",
+        "en": "She wants to feed her family."
+      }
+    },
+    "self": {
+      "name": {
+        "ro": "Însemnarea mea",
+        "en": "My notes"
+      },
+      "kind": "direct",
+      "interest": {
+        "ro": "Am nevoie de o știre.",
+        "en": "I need a story."
+      }
+    },
+    "listing": {
+      "name": {
+        "ro": "Programul TV tipărit în ziar",
+        "en": "TV listings printed in the paper"
+      },
+      "kind": "document",
+      "interest": {
+        "ro": "Ziarul publică doar ce aprobă partidul.",
+        "en": "The paper prints only what the Party approves."
+      }
+    }
+  },
+  "photos": {
+    "people": {
+      "title": {
+        "ro": "Oamenii de la coadă",
+        "en": "People queuing"
+      },
+      "claim": "shortage"
+    },
+    "shelves": {
+      "title": {
+        "ro": "Rafturile goale",
+        "en": "Empty shelves"
+      },
+      "claim": "shortage"
+    }
+  },
+  "dialogs": {
+    "editor": {
+      "name": {
+        "ro": "Tovarășul Bârsan, redactorul-șef",
+        "en": "Comrade Bârsan, editor-in-chief"
+      },
+      "line": {
+        "ro": "Stai jos. Am primit un telefon de la Comitet. Un pastor din Piața Maria face agitație și niște oameni se strâng la el. Ziarul nu scrie nimic. Niciun rând.",
+        "en": "Sit down. I’ve had a call from the Committee. A pastor in Maria Square is stirring things up and people are gathering around him. The paper writes nothing. Not a line."
+      },
+      "extra": {
+        "ro": "Și dacă te întreabă cineva, nu știi nimic. Asta e cea mai sigură meserie acum.",
+        "en": "And if anyone asks, you know nothing. That’s the safest job there is these days."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce fel de agitație?",
+            "en": "What kind of trouble?"
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "editor",
+                "asked"
+              ]
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "pastor",
+                "editor",
+                false
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu contează. Ți-am spus ce trebuie să știi. Du-te acasă, că și aici e frig.",
+            "en": "It doesn’t matter. I’ve told you what you need to know. Go home, it’s cold in here too."
+          }
+        },
+        {
+          "label": {
+            "ro": "Am înțeles, tovarășe redactor.",
+            "en": "Understood, Comrade Editor."
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "editor",
+                "quiet"
+              ]
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "pastor",
+                "editor",
+                false
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Bine. Așa îmi place. Ne vedem mâine.",
+            "en": "Good. That’s what I like to hear. See you tomorrow."
+          }
+        }
+      ]
+    },
+    "queuer": {
+      "name": {
+        "ro": "Femeia de la coadă",
+        "en": "Woman in the queue"
+      },
+      "line": {
+        "ro": "Stau aici de la cinci. Zice că s-ar putea să vină ulei. Dacă vine, ajunge doar pentru primii.",
+        "en": "I’ve been here since five. They say there might be cooking oil. If it comes, there’s only enough for the first few."
+      },
+      "extra": {
+        "ro": "Și cu cartela, dacă n-are magazinul, tot n-ai ce lua.",
+        "en": "And a ration card is no use if the shop has nothing."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce s-a mai găsit azi?",
+            "en": "What was there today?"
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "queuer",
+                true
+              ]
+            },
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "shortage",
+                "queuer",
+                false
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nimic. Rafturile sunt goale de dimineață. Doar borcane cu murături.",
+            "en": "Nothing. The shelves have been empty since morning. Only jars of pickles."
+          }
+        },
+        {
+          "label": {
+            "ro": "Sunt de la ziar. Spuneți-mi repede ce se întâmplă.",
+            "en": "I’m from the paper. Tell me quickly what’s going on."
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "queuer",
+                true
+              ]
+            },
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            }
+          ],
+          "reply": {
+            "ro": "De la ziar? Atunci scrie că e totul bine, ca de obicei.",
+            "en": "From the paper? Then write that everything’s fine, as usual."
+          }
+        }
+      ]
+    },
+    "grandma": {
+      "name": {
+        "ro": "Bunica Veta",
+        "en": "Grandmother Veta"
+      },
+      "line": {
+        "ro": "Ai venit? Nu-ți da paltonul jos, caloriferul e rece de azi-dimineață. Ascult radioul încet, să nu audă vecinii.",
+        "en": "You’re home? Keep your coat on, the radiator has been cold since this morning. I keep the radio low so the neighbours can’t hear."
+      },
+      "extra": {
+        "ro": "Pe vremuri vorbeam tare la masă. Acum și pereții au urechi.",
+        "en": "We used to talk loudly at the table. Now even the walls have ears."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ai auzit ceva despre Piața Maria?",
+            "en": "Have you heard anything about Maria Square?"
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "grandma",
+                "asked"
+              ]
+            },
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "pastor",
+                "neighbour",
+                false
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Vecina de la doi are o soră acolo. Zice că pastorul de la biserica reformată nu vrea să plece și că oamenii stau lângă el. Du-te mâine și vezi cu ochii tăi.",
+            "en": "The neighbour on the second floor has a sister there. She says the pastor of the Reformed church won’t leave and people are standing by him. Go tomorrow and see for yourself."
+          }
+        },
+        {
+          "label": {
+            "ro": "Închide radioul, bunico. E periculos.",
+            "en": "Turn the radio off, Grandma. It’s dangerous."
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "grandma",
+                "silenced"
+              ]
+            },
+            {
+              "op": "changeTrust",
+              "value": -1
+            }
+          ],
+          "reply": {
+            "ro": "Îl închid. Dar ce nu auzi nu înseamnă că nu se întâmplă.",
+            "en": "I’ll turn it off. But not hearing something doesn’t mean it isn’t happening."
+          }
+        }
+      ]
+    }
+  },
+  "archive": {
+    "facts": [
+      "F-0.1",
+      "F-0.2"
+    ],
+    "places": [
+      "house"
+    ],
+    "sketch": "ch0_queue_0_sketch",
+    "note": {
+      "ro": "Coada de la alimentară · 14 decembrie, seara",
+      "en": "Food shop queue · 14 December, evening"
+    }
+  },
+  "timeline": [],
+  "paper": {
+    "name": "Steagul Banatului",
+    "headline": {
+      "ro": "Noi și strălucite realizări în Epoca de Aur",
+      "en": "New and glorious achievements in the Golden Age"
+    },
+    "body": {
+      "ro": "Oamenii muncii din județul Timiș raportează îndeplinirea înainte de termen a sarcinilor de plan. Magazinele sunt bine aprovizionate, iar populația întâmpină cu bucurie sărbătorile de iarnă.",
+      "en": "The working people of Timiș County report meeting their plan targets ahead of schedule. The shops are well stocked, and the population looks forward joyfully to the winter holidays."
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "editor"
+        },
+        "text": {
+          "ro": "Despre Piața Maria, ziarul nu scrie niciun rând.",
+          "en": "The paper prints not a single line about Maria Square."
+        }
+      }
+    ]
+  },
+  "summary": {
+    "queue": {
+      "people": {
+        "ro": "Ai fotografiat oamenii de la coadă. Nu ți-au dat voie, iar cineva te-a observat.",
+        "en": "You photographed the people in the queue. They did not agree to it, and someone noticed you."
+      },
+      "shelves": {
+        "ro": "Ai fotografiat rafturile goale, nu oamenii.",
+        "en": "You photographed the empty shelves, not the people."
+      },
+      "lowered": {
+        "ro": "Ai coborât aparatul. Uneori și asta e o alegere de reporter.",
+        "en": "You lowered the camera. Sometimes that is a reporter’s choice too."
+      }
+    },
+    "hide": {
+      "jar": {
+        "ro": "Rola e în borcanul de zahăr.",
+        "en": "The film is in the sugar jar."
+      },
+      "icon": {
+        "ro": "Rola e în spatele icoanei.",
+        "en": "The film is behind the icon."
+      }
+    },
+    "checked": {
+      "true": {
+        "ro": "O femeie de la coadă te-a văzut cu aparatul.",
+        "en": "A woman in the queue saw you with the camera."
+      }
+    }
+  },
+  "lesson": {
+    "ro": "Ziarele numeau acești ani „Epoca de aur”. Oamenii trăiau cu rafturi goale, case reci și câteva ore de televizor, iar presa nu scria nimic despre toate acestea. Ce ai auzit despre pastorul din Piața Maria e deocamdată zvon: două persoane ți-au repetat ce au auzit de la alții. Mâine poți merge să vezi cu ochii tăi.",
+    "en": "The papers called these years the “Golden Age”. People lived with empty shelves, cold homes and a few hours of television, and the press wrote nothing about any of it. What you heard about the pastor in Maria Square is still a rumour: two people repeated what others had told them. Tomorrow you can go and see for yourself."
+  }
+}

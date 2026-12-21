@@ -17,12 +17,11 @@
     "en": "A man in plain clothes asks for your press card. He reads it slowly and hands it back."
   },
   "context": [
-    "F-0.1",
     "F-0.2"
   ],
   "intro": {
-    "ro": "Ești reporter la „Steagul Banatului”, un ziar județean fictiv. Dimineață, în drum spre redacție, cobori din tramvai în Piața Maria. De ce stau oamenii în frig?",
-    "en": "You report for Steagul Banatului, a fictional county newspaper. On your way to work, you get off the tram at Maria Square. Why are people standing out in the cold?"
+    "ro": "Vineri dimineață, în drum spre redacție, cobori din tramvai în Piața Maria. Aseară ai auzit doar zvonuri. De ce stau oamenii în frig?",
+    "en": "On Friday morning, on your way to work, you get off the tram at Maria Square. Last night you only heard rumours. Why are people standing out in the cold?"
   },
   "nodes": {
     "maria_square": {
