@@ -12,4 +12,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Motor de stare, interfață bilingvă de bază și hartă interactivă
 
-În lucru / urmează — ecrane și navigare, validare, teste, livrare
+- [x] Traseu integral, salvare, setări, carnet și import local de imagini
+
+În lucru / urmează — validare, teste Playwright, documentare

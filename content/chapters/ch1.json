@@ -956,7 +956,8 @@
             }
           ]
         }
-      ]
+      ],
+      "report": true
     },
     "newsroom": {
       "name": {
@@ -1035,7 +1036,8 @@
             }
           ]
         }
-      ]
+      ],
+      "noClock": true
     },
     "home_kitchen": {
       "name": {
@@ -1170,7 +1172,8 @@
             }
           ]
         }
-      ]
+      ],
+      "noClock": true
     }
   },
   "times": [
@@ -1181,7 +1184,8 @@
       "caption": {
         "ro": "Orașul se trezește.",
         "en": "The city is waking up."
-      }
+      },
+      "report": true
     },
     {
       "fact": "F-1.2",
@@ -1190,7 +1194,8 @@
       "caption": {
         "ro": "Voci pe trotuar.",
         "en": "Voices on the pavement."
-      }
+      },
+      "report": true
     },
     {
       "fact": "F-1.3",
@@ -1199,7 +1204,8 @@
       "caption": {
         "ro": "Murmurul mulțimii.",
         "en": "The murmur of the crowd."
-      }
+      },
+      "report": true
     },
     {
       "fact": "F-1.3b",
@@ -1208,7 +1214,8 @@
       "caption": {
         "ro": "Voci sub fereastră.",
         "en": "Voices below the window."
-      }
+      },
+      "report": false
     },
     {
       "fact": "F-1.4",
@@ -1217,7 +1224,8 @@
       "caption": {
         "ro": "Mulțimea cântă „Deșteaptă-te, române!”",
         "en": "The crowd sings “Deșteaptă-te, române!” (“Awaken, Romanian!”)."
-      }
+      },
+      "report": true
     },
     {
       "fact": "F-1.5",
@@ -1226,7 +1234,8 @@
       "caption": {
         "ro": "Murmurul se întinde pe stradă.",
         "en": "The murmur spreads down the street."
-      }
+      },
+      "report": true
     },
     {
       "fact": "F-1.6",
@@ -1235,7 +1244,8 @@
       "caption": {
         "ro": "Pașii se pierd în noapte.",
         "en": "Footsteps fade into the night."
-      }
+      },
+      "report": true
     }
   ],
   "claims": {
