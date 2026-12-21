@@ -268,6 +268,14 @@ def run(browser, lang, junior, method='keyboard'):
         label('reset')
         click('.primary')
         assert page.evaluate("Object.keys(JSON.parse(localStorage['negative.save']).runs).length")==0
+        page.goto(url+'?dev=true&chapter=3&explore=photo&article=write')
+        label('Română' if lang=='ro' else 'English')
+        click('.primary')
+        click('.primary')
+        assert third['notice'][lang] in page.inner_text('body')
+        dev=page.evaluate("JSON.parse(localStorage['negative.dev'])")
+        assert dev['active']=='ch3' and dev['runs']['ch3']['flags']['article']=='write'
+        assert page.evaluate("Object.keys(JSON.parse(localStorage['negative.save']).runs).length")==0
         page.goto(url+'?dev=1&places=1')
         page.wait_for_selector('.pin')
         assert page.locator('.pin').count()==sum(p['lat'] is not None for p in json.loads(Path('content/history/places.json').read_text()))

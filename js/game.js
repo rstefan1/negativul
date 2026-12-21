@@ -11,7 +11,8 @@ const [ro,en,ids,history,locations,manifest,meta]=await Promise.all([
 const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))))
 const facts=index(history),places=index(locations),images=index(manifest)
 const query=new URLSearchParams(location.search)
-const dev=query.get('dev')==='1' && query.get('places')==='1'
+const testing=['1','true'].includes(query.get('dev'))
+const dev=testing && query.get('places')==='1'
 const requested=!dev && query.get('explore')!=='photo'
 let walk,unmount
 if(requested){
@@ -20,13 +21,24 @@ if(requested){
     walk=createWalk(()=>{walk=null;render()})
   }catch(error){console.warn(error)}
 }
-const key='negative.save'
+// Testing shortcut: ?dev=true&chapter=3 opens a chapter directly, on a separate save.
+const jump=testing ? ids[query.get('chapter')-1] : null
+const key=jump?'negative.dev':'negative.save'
 const defaults={lang:'ro',mode:'junior',size:17,motion:matchMedia('(prefers-reduced-motion: reduce)').matches,
   points:true,film:'on',volume:50,captions:true}
 let stored,volatile=false
 try { stored=JSON.parse(localStorage.getItem(key)) } catch { volatile=true }
 const data=stored?.version===1 && chapters[stored.active] ? stored :
   {version:1,active:ids[0],runs:{},settings:defaults,person:'Andrei'}
+if(jump){
+  data.active=jump
+  // Earlier days count as finished. Carried choices can be set in the address, e.g. &article=write.
+  for(const id of ids.slice(0,ids.indexOf(jump))){
+    const run=data.runs[id]??={...start(chapters[id]),page:'end'}
+    run.unlocked=true
+    for(const k of chapters[jump].carry??[])if(query.has(k))run.flags[k]=query.get(k)
+  }
+}
 const prefs=data.settings
 let ch=chapters[data.active], s=data.runs[ch.id]
 let screen=dev?'dev':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong
