@@ -24,6 +24,25 @@
           "value": 100
         }
       ]
+    },
+    {
+      "when": {
+        "flag": "followed"
+      },
+      "effects": [
+        {
+          "op": "loseFrames",
+          "value": 4
+        }
+      ],
+      "text": {
+        "ro": "Miercuri dimineață, omul cu căciulă te așteaptă la colțul străzii și îți cere aparatul. Scoate rola, o pune în buzunar și pleacă fără un cuvânt. Ai doar o rolă de rezervă, scurtă.",
+        "en": "On Wednesday morning, the man in the fur hat is waiting at the street corner and asks for your camera. He takes out the roll, pockets it and walks off without a word. You only have a short spare roll."
+      },
+      "summary": {
+        "ro": "Omul cu căciulă ți-a luat rola din aparat.",
+        "en": "The man in the fur hat took the roll from your camera."
+      }
     }
   ],
   "title": {

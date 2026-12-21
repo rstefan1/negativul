@@ -2036,5 +2036,26 @@
   "lesson": {
     "ro": "Pe 17 decembrie, armata a tras în oameni neînarmați, în mai multe locuri din oraș. Reporterul n-a putut fotografia, dar a notat ore și locuri. Uneori, un carnet ținut cu grijă e o dovadă mai bună decât o fotografie.",
     "en": "On 17 December, the army fired on unarmed people in several parts of the city. The reporter could not take photographs, but noted times and places. Sometimes a carefully kept notebook is better evidence than a photograph."
-  }
+  },
+  "enter": [
+    {
+      "when": {
+        "flag": "followed"
+      },
+      "effects": [
+        {
+          "op": "loseFrames",
+          "value": 4
+        }
+      ],
+      "text": {
+        "ro": "Duminică, la colțul blocului, doi bărbați în civil îți cer aparatul. Scot rola, o desfac la lumină și îți dau aparatul înapoi gol. Ai la tine doar o rolă de rezervă, mai scurtă.",
+        "en": "On Sunday, at the corner of your block, two men in plain clothes ask for your camera. They take out the roll, pull it open in the daylight and hand the camera back empty. All you have is a shorter spare roll."
+      },
+      "summary": {
+        "ro": "Ți-au voalat rola din aparat. Ai lucrat cu o rolă de rezervă.",
+        "en": "They ruined the roll in your camera. You worked with a spare one."
+      }
+    }
+  ]
 }

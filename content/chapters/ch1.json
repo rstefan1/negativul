@@ -1997,5 +1997,26 @@
   "lesson": {
     "ro": "Revolta a început cu un gest de solidaritate. Oameni de limbi și confesiuni diferite au stat în frig ca să apere un om, nu ca să susțină un program politic. Cât din gestul lor a ajuns în ziar?",
     "en": "The revolt began with an act of solidarity. People of different languages and faiths stood in the cold to protect one man, not to back a political programme. How much of that made it into the paper?"
-  }
+  },
+  "enter": [
+    {
+      "when": {
+        "flag": "followed"
+      },
+      "effects": [
+        {
+          "op": "loseFrames",
+          "value": 2
+        }
+      ],
+      "text": {
+        "ro": "Aseară, când ai intrat în bloc, administratorul te aștepta în hol. A vrut să vadă aparatul, a deschis capacul și s-a uitat înăuntru. Primele cadre de pe rolă s-au voalat.",
+        "en": "Last night, when you came into the block, the caretaker was waiting in the hall. He wanted to see your camera, opened the back and looked inside. The first frames on the roll are fogged."
+      },
+      "summary": {
+        "ro": "Administratorul blocului ți-a voalat două cadre.",
+        "en": "The block’s caretaker fogged two of your frames."
+      }
+    }
+  ]
 }

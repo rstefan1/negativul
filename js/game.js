@@ -1,4 +1,4 @@
-import {start,allows,available,imageAt,apply,status} from './state.mjs'
+import {start,allows,available,imageAt,apply,status,frames} from './state.mjs'
 import {mountMap} from './map.js'
 import {cards as allCards,photos as allPhotos,review as reviewArticle} from './epilogue.mjs'
 import {typeset} from './type.js'
@@ -154,6 +154,12 @@ function notice(){
     <div class="warning"><p class="lead">${t.warning}</p><p>${local(ch.notice)}</p></div>`+
     foot(stamp(name()),primary(t.next,()=>advance('context'))))
 }
+// A day that follows one ended under the Eye opens with what it cost the reporter.
+function consequence(){
+  return page(head(opening(),menu())+`<h1>${local(ch.title)}</h1>
+    <div class="warning" data-consequence>${typed(local(ch.enter[s.consequence].text),ch.id+':consequence','p','lead')}</div>`+
+    foot(stamp(name()),primary(t.next,()=>advance(ch.notice?'notice':'context'))))
+}
 function context(){
   return page(head(opening(),menu())+`<h1>${local(ch.title)}</h1>
     ${ch.context.map((id,i)=>typed(local(facts[id].text),ch.id+':context:'+id,'p',i?'':'lead')).join('')}
@@ -219,7 +225,7 @@ function sound(){
 function perform(a){
   if(a.dialog){dialog=ch.dialogs[a.dialog];render();return}
   if(a.photo){
-    if(s.photos.length>=ch.frames){message={ro:ro.roll,en:en.roll};render();return}
+    if(s.photos.length>=frames(ch,s)){message={ro:ro.roll,en:en.roll};render();return}
     const p=ch.photos[a.photo]
     s.photos.push({id:a.photo,image:imageAt(ch,s),polygon:a.polygon,time:s.time})
     if(p.claim)apply(ch,s,[{op:'addEvidence',value:[p.claim,'self',false]}])
@@ -281,7 +287,7 @@ function hud(line,place){
   const step=Math.floor(s.eye/25),show=prefs.points
   return `    <header class="hud"><b>${line} · ${place}</b><div class="row">
     <span title="${t.eye}" aria-label="${t.eye} ${s.eye}"><i style="--open:${6+step*3}px"></i> ${s.eye}</span>
-    <span title="${t.frames}" aria-label="${t.frames} ${ch.frames-s.photos.length}">▣ ${ch.frames-s.photos.length}</span>
+    <span title="${t.frames}" aria-label="${t.frames} ${frames(ch,s)-s.photos.length}">▣ ${frames(ch,s)-s.photos.length}</span>
     ${walking()?'':button('◎',()=>{prefs.points=!show;render(true)},'',pressed(show)+' aria-label="'+t.points+'" title="'+t.points+'"')}
     ${book()}${menu()}</div></header>
 `
@@ -406,7 +412,8 @@ function end(){
   // The day's record is typed first; the lesson follows once it is done.
   return page(head(t.subtitle,menu())+`<h1>${ch.id==='ch0'?t.prologueEnd:t.end+' '+ch.id.slice(2)}</h1>
     ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>typed(local(v[s.flags[k]]),ch.id+':end:'+k,'p')).join('')}
-    ${typed(t.photos+' · '+s.photos.length+' / '+ch.frames,ch.id+':end:photos','p')}
+    ${s.consequence!==undefined?typed(local(ch.enter[s.consequence].summary),ch.id+':end:followed','p'):''}
+    ${typed(t.photos+' · '+s.photos.length+' / '+frames(ch,s),ch.id+':end:photos','p')}
     <div data-after><p class="lead">${local(ch.lesson)}</p></div>`+
     foot(book()+button(t.archive,()=>advance('archive')),
       following()?primary(t.nextChapter,()=>enter(following())):primary(t.epilogue,enterEpilogue)))
@@ -514,7 +521,7 @@ function render(keep=false){
   document.querySelector('#rotate').textContent=t.rotate
   const explore=screen==='run' && s.page==='play' && !panel
   app.className=explore?'explore':''
-  const pages={warning,language,setup,resume:menuPage,notice,context,play,quiz,paper,archive,end,epilogue:epiloguePage,dev:()=>page(mapHTML,true)}
+  const pages={warning,language,setup,resume:menuPage,consequence,notice,context,play,quiz,paper,archive,end,epilogue:epiloguePage,dev:()=>page(mapHTML,true)}
   app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
   const road=app.querySelector('.street')
   if(road){

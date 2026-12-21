@@ -28,6 +28,9 @@ export function review(epi,chapters,runs,picked) {
     const n=chosen.filter(c=>c.verdict===verdict).length
     if(n)add('accuracy',n*r.points,Object.fromEntries(Object.entries(r.text).map(([l,s])=>[l,s.replace('{n}',n)])))
   }
+  const followed=Object.keys(chapters).filter(id=>runs[id]?.flags.followed).length
+  if(followed)add(epi.followed.score,followed*epi.followed.points,
+    Object.fromEntries(Object.entries(epi.followed.text).map(([l,t])=>[l,t.replace('{n}',followed)])))
   const faces=photos(epi,runs).filter(p=>picked.photos.includes(p.key)&&exposes(epi,p)).length
   if(faces)add('protection',faces*epi.faces.points,epi.faces.text)
   const trust=runs[Object.keys(chapters).filter(id=>runs[id]).at(-1)]?.trust??0

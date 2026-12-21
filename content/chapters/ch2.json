@@ -2241,5 +2241,21 @@
   "lesson": {
     "ro": "Pe 16 decembrie, protestul pentru un pastor a devenit protest împotriva regimului: oamenii au strigat pentru prima dată „Jos Ceaușescu!”. Un zvon circulă repede, dar nu devine adevărat. O fotografie poate pune în pericol un om real.",
     "en": "On 16 December, a protest for one pastor became a protest against the regime: for the first time, people shouted “Jos Ceaușescu!” (“Down with Ceaușescu!”). A rumour travels fast, but that does not make it true. A photograph can put a real person in danger."
-  }
+  },
+  "enter": [
+    {
+      "when": {
+        "flag": "followed"
+      },
+      "effects": [],
+      "text": {
+        "ro": "Sâmbătă dimineață, Bârsan te cheamă în biroul lui. Lângă fereastră stă un bărbat cu căciulă pe care nu-l cunoști. Te întreabă unde ai fost ieri, cu cine ai vorbit și ce ai fotografiat. Nu ridică vocea. La plecare îți spune: „Ne mai vedem.”",
+        "en": "On Saturday morning, Bârsan calls you into his office. A man in a fur hat you have never seen stands by the window. He asks where you were yesterday, who you talked to and what you photographed. He never raises his voice. As you leave he says: “We’ll meet again.”"
+      },
+      "summary": {
+        "ro": "Bârsan te-a chemat la o discuție cu omul cu căciulă.",
+        "en": "Bârsan called you in for a talk with the man in the fur hat."
+      }
+    }
+  ]
 }

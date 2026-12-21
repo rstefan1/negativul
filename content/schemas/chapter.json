@@ -167,7 +167,8 @@
                                 "changeTrust",
                                 "advanceTime",
                                 "gotoNode",
-                                "endChapter"
+                                "endChapter",
+                                "loseFrames"
                               ]
                             },
                             "value": {}
@@ -449,7 +450,8 @@
                           "changeTrust",
                           "advanceTime",
                           "gotoNode",
-                          "endChapter"
+                          "endChapter",
+                          "loseFrames"
                         ]
                       },
                       "value": {}
@@ -747,7 +749,8 @@
                     "changeTrust",
                     "advanceTime",
                     "gotoNode",
-                    "endChapter"
+                    "endChapter",
+                    "loseFrames"
                   ]
                 },
                 "value": {}
@@ -757,6 +760,40 @@
                 "value"
               ]
             }
+          },
+          "text": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          },
+          "summary": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
           }
         },
         "required": [

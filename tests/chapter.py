@@ -79,6 +79,11 @@ def run(browser, lang, junior, method='keyboard'):
             click('[data-option="1"]')
         click('.dialog .primary')
 
+    def begin():
+        # A day after one ended above the Eye's threshold opens with its consequence.
+        if page.locator('[data-consequence]').count():
+            click('.primary')
+
     def state(id='ch1'):
         return page.evaluate("JSON.parse(localStorage['negative.save']).runs."+id)
 
@@ -132,6 +137,7 @@ def run(browser, lang, junior, method='keyboard'):
         assert state('ch0')['flags']['queue']==('lowered' if junior else 'shelves')
         assert len(state('ch0')['photos'])==(0 if junior else 1)
         label('nextChapter')
+        begin()
         assert chapter['intro'][lang] in page.inner_text('body')
         click('.primary')
         assert page.locator('html').get_attribute('lang')==lang
@@ -245,7 +251,12 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert state()['flags']['article']==('delay' if junior or method!='keyboard' else 'write')
         eye=state()['eye']
+        watched=bool(state()['flags'].get('watched'))
+        assert watched==(eye>=chapter['threshold'])
         label('nextChapter')
+        assert bool(page.locator('[data-consequence]').count())==watched
+        assert state('ch2')['flags'].get('followed',False)==watched
+        begin()
         assert second['title'][lang] in page.inner_text('body')
         assert state('ch2')['eye']==eye and state('ch2')['flags']['article']==state()['flags']['article']
         click('.primary')
@@ -297,6 +308,7 @@ def run(browser, lang, junior, method='keyboard'):
         assert state('ch2')['flags']['faces']==('cut' if face else 'back')
         assert state('ch2')['flags']['stash']=='lab'
         label('nextChapter')
+        begin()
         assert third['notice'][lang] in page.inner_text('body')
         click('.primary')
         click('.primary')
@@ -334,6 +346,7 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert state('ch3')['flags']['help'] and state('ch3')['flags']['hide']=='jar'
         label('nextChapter')
+        begin()
         click('.primary')
         assert state('ch4')['flags']['help']==state('ch3')['flags']['help']
         talk('coada' if ro else 'queue')
@@ -373,6 +386,7 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert state('ch4')['flags']['source']=='anonymous'
         label('nextChapter')
+        begin()
         click('.primary')
         assert state('ch5')['flags']['hide']=='jar'
         spot('grupul' if ro else 'group at')
@@ -405,6 +419,7 @@ def run(browser, lang, junior, method='keyboard'):
         assert page.locator('article').count()==len(fifth['archive']['facts'])
         click('.primary')
         label('nextChapter')
+        begin()
         click('.primary')
         assert state('ch6')['eye']==100 and state('ch6')['alert']
         assert sixth['warning'][lang] in page.inner_text('body')
@@ -442,6 +457,7 @@ def run(browser, lang, junior, method='keyboard'):
         assert page.locator('article').count()==len(sixth['archive']['facts'])
         click('.primary')
         label('nextChapter')
+        begin()
         click('.primary')
         spot('oamenii care coboară' if ro else 'people getting off')
         talk('călătorul' if ro else 'traveller')

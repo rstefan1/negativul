@@ -2071,5 +2071,21 @@
   "lesson": {
     "ro": "Pe 18 decembrie, regimul a încercat să ascundă ce se întâmplase: spitalul păzit, răniții anchetați, pagini rupte din registre. Afirmația despre morgă rămâne neconfirmată. Un reporter nu publică ce nu poate încă dovedi, chiar dacă bănuiește că e adevărat, și își protejează sursele.",
     "en": "On 18 December, the regime tried to hide what had happened: a guarded hospital, the wounded questioned, pages torn from registers. The claim about the morgue remains unconfirmed. A reporter does not publish what cannot yet be proved, even when suspecting it is true, and protects their sources."
-  }
+  },
+  "enter": [
+    {
+      "when": {
+        "flag": "followed"
+      },
+      "effects": [],
+      "text": {
+        "ro": "Luni dimineață, portarul redacției îți spune că te așteaptă cineva. În biroul lui Bârsan stă omul cu căciulă. Te întreabă ce ai văzut duminică seara. Spui că ai stat în casă. Nu știi dacă te-a crezut.",
+        "en": "On Monday morning, the newsroom porter tells you someone is waiting for you. The man in the fur hat is sitting in Bârsan’s office. He asks what you saw on Sunday evening. You say you stayed indoors. You cannot tell whether he believed you."
+      },
+      "summary": {
+        "ro": "Omul cu căciulă te-a interogat în biroul lui Bârsan.",
+        "en": "The man in the fur hat questioned you in Bârsan’s office."
+      }
+    }
+  ]
 }

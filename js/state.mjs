@@ -1,12 +1,23 @@
 // A new day keeps the reporter's eye, trust and the flags the chapter carries over.
-// Its `enter` rules then apply the consequences of earlier choices once.
+// A day that ended above the Eye's threshold marks the next one `followed`.
+// Its `enter` rules then apply the consequences of earlier choices once; a rule with text opens the day.
 export function start(ch,prev) {
   const flags={}
   for(const k of ch.carry??[])if(prev?.flags[k]!==undefined)flags[k]=prev.flags[k]
   const s={chapter:ch.id,page:ch.notice?'notice':'context',node:ch.start,view:0,time:ch.times[0].fact,
     eye:prev?.eye??0,trust:prev?.trust??0,flags,cards:{},photos:[],order:[],alert:false}
-  for(const rule of ch.enter??[])if(allows(s,rule.when))apply(ch,s,rule.effects)
+  if(prev?.flags.watched)flags.followed=true
+  for(const [i,rule] of (ch.enter??[]).entries()){
+    if(!allows(s,rule.when))continue
+    apply(ch,s,rule.effects)
+    if(rule.text)s.consequence=i
+  }
+  if(s.consequence!==undefined)s.page='consequence'
   return s
+}
+// Film left on today's roll after any frames lost to the Securitate.
+export function frames(ch,s) {
+  return ch.frames-(s.lost??0)
 }
 export function allows(s,{flag,equals,unless,time,level}={}) {
   return (!time || time===s.time) && (!unless || !s.flags[unless]) && (!level || level===s.mode) &&
@@ -37,9 +48,13 @@ export function apply(ch,s,effects) {
         break
       case 'changeTrust': s.trust+=v; break
       case 'advanceTime': s.time=v; s.view=0; break
+      case 'loseFrames': s.lost=(s.lost??0)+v; break
       case 'gotoNode': s.node=v; s.view=0; break
       // A day without events to order, such as the prologue, goes straight to the paper.
-      case 'endChapter': s.page=ch.timeline.length?'quiz':'paper'; break
+      case 'endChapter':
+        s.page=ch.timeline.length?'quiz':'paper'
+        if(s.eye>=ch.threshold)s.flags.watched=true
+        break
       default: throw Error(op)
     }
   }

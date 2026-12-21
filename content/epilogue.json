@@ -421,6 +421,14 @@
       }
     }
   ],
+  "followed": {
+    "score": "courage",
+    "points": -1,
+    "text": {
+      "ro": "Zile în care Securitatea ți-a luat din film sau din timp: {n}.",
+      "en": "Days on which the Securitate cost you film or time: {n}."
+    }
+  },
   "scores": {
     "accuracy": {
       "ro": "Exactitate",

@@ -2580,5 +2580,21 @@
   "lesson": {
     "ro": "Pe 21 decembrie, oamenii trimiși la Timișoara să „facă ordine” au fost primiți cu pâine și cu adevărul, iar mulți s-au alăturat manifestanților. Pe 22 decembrie, Ceaușescu a fugit, iar ziarele au putut scrie liber pentru prima dată. Libertatea presei a adus și o răspundere nouă. În aceleași zile au circulat cifre inventate despre morți. Un jurnalist liber scrie ce poate dovedi și protejează oamenii care i-au vorbit.",
     "en": "On 21 December, the men sent to Timișoara to “restore order” were met with bread and with the truth, and many joined the demonstrators. On 22 December, Ceaușescu fled, and newspapers could write freely for the first time. A free press brought a new responsibility. In those same days, invented death tolls were going round. A free journalist writes what can be proved and protects the people who spoke to them."
-  }
+  },
+  "enter": [
+    {
+      "when": {
+        "flag": "followed"
+      },
+      "effects": [],
+      "text": {
+        "ro": "Joi dimineață, la intrarea în gară, un milițian îți cere legitimația și te duce într-o cameră fără geam. Te ține acolo o oră, fără nicio întrebare. Apoi îți dă drumul. Ai pierdut prima oră a zilei.",
+        "en": "On Thursday morning, at the station entrance, a militiaman asks for your press card and takes you into a windowless room. He keeps you there for an hour without asking a single question. Then he lets you go. You have lost the first hour of the day."
+      },
+      "summary": {
+        "ro": "Te-au ținut o oră într-o cameră a gării.",
+        "en": "They kept you for an hour in a room at the station."
+      }
+    }
+  ]
 }

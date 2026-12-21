@@ -66,7 +66,7 @@ function validate(ch){
     assert(times.includes(event.fact)&&(!i||times.indexOf(event.fact)>times.indexOf(ch.timeline[i-1].fact)),event.fact)
   }
   for(const p of Object.values(ch.photos))if(p.claim)assert(ch.claims[p.claim])
-  const flags=new Set(ch.carry),conditions=[...ch.paper.variants]
+  const flags=new Set([...(ch.carry??[]),'followed']),conditions=[...ch.paper.variants]
   function action(item){
     conditions.push(item)
     for(const {op,value:v} of item.effects){
@@ -102,7 +102,10 @@ function validate(ch){
   }
   // Conditions depend only on time and flags. Ignore counters when closing cycles.
   // School level can change mid-chapter, so explore both.
-  const queue=['junior','senior'].map(mode=>({...start(ch),mode})),visited=new Set()
+  // Explore the day both as a fresh start and as one that follows a day ended under the Eye.
+  const followed={flags:{watched:true},eye:0,trust:0}
+  const queue=['junior','senior'].flatMap(mode=>[{...start(ch),mode},{...start(ch,followed),mode}]),visited=new Set()
+  for(const rule of ch.enter??[])if(rule.text)assert(rule.summary,ch.id+' consequence without summary')
   let won=false
   for(const s of queue){
     if(s.page==='quiz'||s.page==='paper'){won=true;continue}
@@ -147,6 +150,7 @@ const run=(flags={},trust=0)=>({flags,trust,cards:{},photos:[]})
 const picked={cards:[],photos:[]}
 for(const [ending,runs] of Object.entries({
   sensational:{ch7:run({rumour:'published'})},
+  silent:{ch2:run({followed:true}),ch3:run({followed:true}),ch5:run({followed:true}),ch6:run({followed:true})},
   burned:{ch2:run({faces:'kept'}),ch7:run({rumour:'refused'})},
   silent:{ch5:run({statement:'signed'})},
   witness:{ch5:run({statement:'refused',found:'safe'}),ch7:run({rumour:'refused',quotes:'consent'},8)}

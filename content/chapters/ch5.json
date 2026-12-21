@@ -2102,5 +2102,26 @@
   "lesson": {
     "ro": "Pe 19 decembrie, muncitorii de la ELBA au refuzat să predea armele, ca să nu fie folosite împotriva oamenilor. Securitatea încerca între timp să sperie martorii: declarații semnate, percheziții, întrebări la vecini. Ce scrii și unde ții notițele poate proteja sau expune oameni.",
     "en": "On 19 December, the ELBA workers refused to hand over the weapons, so they could not be used against people. Meanwhile, the Securitate tried to frighten witnesses with signed statements, house searches and questions to neighbours. What you write down and where you keep your notes can protect people or expose them."
-  }
+  },
+  "enter": [
+    {
+      "when": {
+        "flag": "followed"
+      },
+      "effects": [
+        {
+          "op": "loseFrames",
+          "value": 4
+        }
+      ],
+      "text": {
+        "ro": "Marți dimineață, la ieșirea din bloc, un milițian îți verifică geanta. Îți ia rola nouă „pentru verificare” și nu ți-o mai dă înapoi. În aparat ai doar o rolă începută.",
+        "en": "On Tuesday morning, as you leave your block, a militiaman searches your bag. He takes your new roll “to be checked” and never gives it back. The only film you have is a roll already started."
+      },
+      "summary": {
+        "ro": "Un milițian ți-a luat rola nouă.",
+        "en": "A militiaman took your new roll."
+      }
+    }
+  ]
 }
