@@ -81,6 +81,8 @@ const picture=(img,attrs='',cls='')=>img.status==='planned'?
   `<div class="planned ${cls}" role="img" aria-label="${local(img.alt)}" ${attrs}><p>${local(img.alt)}</p></div>`:
   `<img class="${cls}" src="${pathFor(img)}" alt="${local(img.alt)}" ${attrs}>`
 const name=()=>data.person+' Mureșan'
+// A fact without an attested hour shows its day; one with neither shows no label.
+const day=iso=>new Date(iso+'T12:00').toLocaleDateString(prefs.lang==='en'?'en-GB':'ro',{day:'numeric',month:'long'})
 function openPanel(id){
   if(!panel) focusBefore=document.activeElement?.dataset.action
   back=panel
@@ -377,7 +379,8 @@ function archive(review=false){
   return page(head(t.archive,review?close():menu())+stamp(local(c.date))+'<h1>'+local(c.title)+'</h1>'+
     c.archive.facts.map(id=>{
       const f=facts[id]
-      return `<article>${typed(f.time??id,review?'':c.id+':archive:'+id,'time')}<p>${local(f.text)}</p><small>${f.sources.join(' · ')}</small></article>`
+      const when=f.time??(f.date?day(f.date):'')
+      return `<article>${when?typed(when,review?'':c.id+':archive:'+id,'time'):''}<p>${local(f.text)}</p><small>${f.sources.join(' · ')}</small></article>`
     }).join('')+'<h2>'+t.map+'</h2>'+mapHTML+sketch(c)+
     (review?'':foot(local(c.date),primary(t.next,()=>advance('end')))),true)
 }
