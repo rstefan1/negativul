@@ -2,7 +2,7 @@
 
 ## Română
 
-Probă statică, doar Capitolul 1. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
+Probă statică, Capitolele 1 și 2. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
@@ -19,6 +19,10 @@ Cele două variante împart salvarea. Folosește o fereastră privată pentru o 
 Povestea se poate juca până la final pe traseul fotografic, în română sau engleză și la ambele niveluri. La 8:30 proba 3D adaugă strada cu pavaj umed, stația cu adăpost, tramvaiul, două mașini și grupul din fața bisericii. Caută basmaua vișinie, apoi compară mărturia cu observația proprie în carnet. Ambele trasee folosesc aceleași cartonașe, fotografii și alegeri.
 
 Înainte de finalizare mai trebuie revizuite clădirile și personajele, verificate coordonatele, evaluate controalele și performanța pe dispozitive fizice și stabilit cât din stradă se păstrează în 3D după 8:30. Urmează înlocuirea substitutelor necesare, ambianțele, revizia istorică și pedagogică și testarea integrală după integrarea resurselor finale.
+
+### Stadiul Capitolului 2
+
+Sâmbătă, 16 decembrie, se deschide după fișa de arhivă a Capitolului 1. Ochiul, încrederea, textul cerut de Bârsan și ascunzătoarea trec în ziua următoare. Traseul fotografic merge din Piața Maria, peste Podul Michelangelo, la Comitetul Județean de Partid, apoi pe o stradă laterală până la laboratorul Ilonei. Vorbești cu Dragan, vatmanul, credinciosul baptist, milițianul și Ilona. Alegi dacă tânărul care strigă apare cu fața în fotografie. Zvonurile Z-1 și Z-2 rămân zvonuri. Cele nouă scene și schița au doar descrieri (`planned` în manifest) până la generarea imaginilor. Nu există încă un traseu 3D pentru această zi. Coordonatele Comitetului lipsesc din harta locală, deci punctul nu apare pe hartă.
 
 ### Imagini și sunet
 
@@ -38,7 +42,7 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 ## English · Negative — Timișoara, December 1989
 
-Static Chapter 1 trial. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
+Static trial of Chapters 1 and 2. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
 Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
 
@@ -53,6 +57,10 @@ Both routes share a save. Use a private window to try a fresh morning if your sa
 The photo route is playable through the ending in both languages and at both study levels. The 8:30 prototype adds a 3D street with wet paving, a shelter, a tram, two cars and a group outside the church. Look for the burgundy scarf and compare the witness account with your own observation in the notebook. Both routes use the same cards, photos and choices.
 
 Remaining work includes reviewing the architecture and characters, checking coordinates, testing controls and performance on physical devices and deciding how much street exploration to keep in 3D after 8:30. The remaining placeholders, ambient audio, historical and classroom review and end-to-end testing with final assets are still pending.
+
+### Chapter 2 status
+
+Saturday, 16 December, opens once Chapter 1 reaches its archive file. The Eye, trust, Bârsan’s article and the hiding place carry over. The photo route runs from Maria Square across Michelangelo Bridge to the County Party Committee, then down a side street to Ilona’s darkroom. You talk to Dragan, the tram driver, the Baptist churchgoer, the militiaman and Ilona, and decide whether the shouting youth’s face is in your photo. Rumours Z-1 and Z-2 stay rumours. Its nine scenes and sketch only have descriptions (`planned` in the manifest) until the images are generated. There is no 3D route for this day yet. The Committee has no coordinates in the local map data, so it is not shown on the map.
 
 ### Media
 
