@@ -1,9 +1,12 @@
 // A new day keeps the reporter's eye, trust and the flags the chapter carries over.
+// Its `enter` rules then apply the consequences of earlier choices once.
 export function start(ch,prev) {
   const flags={}
   for(const k of ch.carry??[])if(prev?.flags[k]!==undefined)flags[k]=prev.flags[k]
-  return {chapter:ch.id,page:ch.notice?'notice':'context',node:ch.start,view:0,time:ch.times[0].fact,
+  const s={chapter:ch.id,page:ch.notice?'notice':'context',node:ch.start,view:0,time:ch.times[0].fact,
     eye:prev?.eye??0,trust:prev?.trust??0,flags,cards:{},photos:[],order:[],alert:false}
+  for(const rule of ch.enter??[])if(allows(s,rule.when))apply(ch,s,rule.effects)
+  return s
 }
 export function allows(s,{flag,equals,unless,time,level}={}) {
   return (!time || time===s.time) && (!unless || !s.flags[unless]) && (!level || level===s.mode) &&

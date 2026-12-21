@@ -78,6 +78,7 @@ function validate(ch){
     }
   }
   for(const d of Object.values(ch.dialogs))d.choices.forEach(action)
+  for(const rule of ch.enter??[])action(rule)
   for(const [id,n] of Object.entries(ch.nodes)){
     if(n.audio)statSync('assets/audio/'+n.audio+'.wav')
     assert(n.views.length<=4)

@@ -708,6 +708,46 @@
         "ro",
         "en"
       ]
+    },
+    "enter": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "when": {
+            "type": "object"
+          },
+          "effects": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "enum": [
+                    "setFlag",
+                    "addClaim",
+                    "addEvidence",
+                    "changeEye",
+                    "changeTrust",
+                    "advanceTime",
+                    "gotoNode",
+                    "endChapter"
+                  ]
+                },
+                "value": {}
+              },
+              "required": [
+                "op",
+                "value"
+              ]
+            }
+          }
+        },
+        "required": [
+          "when",
+          "effects"
+        ]
+      }
     }
   },
   "required": [
