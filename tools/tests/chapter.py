@@ -25,6 +25,7 @@ second = json.loads(Path('content/chapters/ch2.json').read_text())
 third = json.loads(Path('content/chapters/ch3.json').read_text())
 fourth = json.loads(Path('content/chapters/ch4.json').read_text())
 fifth = json.loads(Path('content/chapters/ch5.json').read_text())
+sixth = json.loads(Path('content/chapters/ch6.json').read_text())
 
 def run(browser, lang, junior, method='keyboard'):
     errors = []
@@ -338,7 +339,46 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(fifth['archive']['facts'])
         click('.primary')
+        assert t['demo'] not in page.inner_text('body')
+        label('nextChapter')
+        click('.primary')
+        assert state('ch6')['eye']==100 and state('ch6')['alert']
+        assert sixth['warning'][lang] in page.inner_text('body')
+        spot('coloana' if ro else 'Look at the column')
+        talk('nea Petru' if ro else 'Uncle Petru')
+        talk('soldatul' if ro else 'soldier')
+        spot('Mergi cu' if ro else 'March with')
+        spot('blindatele' if ro else 'armoured carriers')
+        talk('femeia' if ro else 'woman')
+        spot('culoarul' if ro else 'passage')
+        talk('organizatorul' if ro else 'organiser')
+        assert page.locator('.spot:has-text("'+('fotografiile' if ro else 'your photographs')+'")').count()==0
+        spot('cronologia' if ro else 'timeline')
+        spot('balcon' if ro else 'balcony')
+        spot('Privește piața' if ro else 'Look down')
+        if not junior:
+            talk('cât de mulți' if ro else 'how many')
+        spot('cuvântările' if ro else 'speeches')
+        spot('fereastră' if ro else 'window')
+        spot('Coboară' if ro else 'Go down')
+        talk('eliberat' if ro else 'released')
+        spot('Ascultă' if ro else 'Listen')
+        spot('acasă' if ro else 'Go home')
+        assert t['darkTag'] in page.inner_text('body')
+        spot('Compară' if ro else 'Compare')
+        label('book')
+        label('cards')
+        assert t['conflict'] in page.inner_text('body')
+        label('close')
+        spot('Închide' if ro else 'Switch off')
+        for event in sixth['timeline']:
+            label(event['label'][lang])
+        label('check')
+        click('.primary')
+        assert page.locator('article').count()==len(sixth['archive']['facts'])
+        click('.primary')
         assert t['demo'] in page.inner_text('body')
+        assert state('ch6')['flags']['handed']=='notes'
         flags=state('ch5')['flags']
         assert flags['statement']=='refused' and flags['found']=='lost' and flags['hat']==('work' if junior else 'silent')
         assert state('ch5')['cards']['weapons']
