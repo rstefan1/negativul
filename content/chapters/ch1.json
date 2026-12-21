@@ -1,0 +1,1894 @@
+{
+  "id": "ch1",
+  "title": {
+    "ro": "Lumânările din Piața Maria",
+    "en": "Candles in Maria Square"
+  },
+  "date": {
+    "ro": "Vineri, 15 decembrie 1989",
+    "en": "Friday, 15 December 1989"
+  },
+  "start": "maria_square",
+  "frames": 12,
+  "threshold": 50,
+  "warning": {
+    "ro": "Un bărbat în civil îți cere legitimația. O citește încet, apoi ți-o dă înapoi.",
+    "en": "A man in plain clothes asks for your press card. He reads it slowly and hands it back."
+  },
+  "context": [
+    "F-0.1",
+    "F-0.2"
+  ],
+  "nodes": {
+    "maria_square": {
+      "name": {
+        "ro": "Piața Maria",
+        "en": "Maria Square"
+      },
+      "views": [
+        {
+          "images": {
+            "morning": "maria_square_0_morning",
+            "evening": "maria_square_0_evening"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Spre strada Cipariu",
+                "en": "To Cipariu Street"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "cipariu_street"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {}
+            }
+          ]
+        },
+        {
+          "images": {
+            "morning": "maria_square_1_morning",
+            "evening": "maria_square_1_evening"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Spre strada Cipariu",
+                "en": "To Cipariu Street"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "cipariu_street"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {}
+            }
+          ]
+        },
+        {
+          "images": {
+            "morning": "maria_square_2_morning",
+            "evening": "maria_square_2_evening"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Spre strada Cipariu",
+                "en": "To Cipariu Street"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "cipariu_street"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {}
+            }
+          ]
+        }
+      ],
+      "audio": "tram",
+      "caption": {
+        "ro": "Se aude tramvaiul.",
+        "en": "A tram rattles past."
+      }
+    },
+    "cipariu_street": {
+      "name": {
+        "ro": "Strada Timotei Cipariu",
+        "en": "Timotei Cipariu Street"
+      },
+      "views": [
+        {
+          "images": {
+            "morning": "cipariu_street_0_morning",
+            "evening": "cipariu_street_0_evening"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Spre casa parohială",
+                "en": "To the parish house"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "parish_house"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {}
+            },
+            {
+              "label": {
+                "ro": "Spre stație",
+                "en": "To the tram stop"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "maria_square"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  11,
+                  28
+                ],
+                [
+                  33,
+                  28
+                ],
+                [
+                  35,
+                  66
+                ],
+                [
+                  9,
+                  66
+                ]
+              ],
+              "when": {}
+            }
+          ]
+        },
+        {
+          "images": {
+            "morning": "cipariu_street_1_morning",
+            "evening": "cipariu_street_1_evening"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Spre casa parohială",
+                "en": "To the parish house"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "parish_house"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {}
+            },
+            {
+              "label": {
+                "ro": "Spre stație",
+                "en": "To the tram stop"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "maria_square"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  11,
+                  28
+                ],
+                [
+                  33,
+                  28
+                ],
+                [
+                  35,
+                  66
+                ],
+                [
+                  9,
+                  66
+                ]
+              ],
+              "when": {}
+            }
+          ]
+        }
+      ]
+    },
+    "parish_house": {
+      "name": {
+        "ro": "Casa parohială",
+        "en": "Parish house"
+      },
+      "views": [
+        {
+          "images": {
+            "morning": "parish_house_0_morning",
+            "afternoon": "parish_house_0_afternoon",
+            "evening": "parish_house_0_evening",
+            "night": "parish_house_0_night"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Fotografiază · Bărbații în civil",
+                "en": "Photograph · Plainclothes men"
+              },
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 55
+                }
+              ],
+              "kind": "photograph",
+              "polygon": [
+                [
+                  68,
+                  30
+                ],
+                [
+                  89,
+                  30
+                ],
+                [
+                  91,
+                  68
+                ],
+                [
+                  66,
+                  68
+                ]
+              ],
+              "when": {
+                "time": "F-1.1"
+              },
+              "photo": "men"
+            },
+            {
+              "label": {
+                "ro": "Fotografiază · Biletul bilingv",
+                "en": "Photograph · Bilingual note"
+              },
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 5
+                }
+              ],
+              "kind": "photograph",
+              "polygon": [
+                [
+                  68,
+                  30
+                ],
+                [
+                  89,
+                  30
+                ],
+                [
+                  91,
+                  68
+                ],
+                [
+                  66,
+                  68
+                ]
+              ],
+              "when": {
+                "time": "F-1.2"
+              },
+              "photo": "note"
+            },
+            {
+              "label": {
+                "ro": "Fotografiază · Lumânările",
+                "en": "Photograph · Candles"
+              },
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 5
+                }
+              ],
+              "kind": "photograph",
+              "polygon": [
+                [
+                  68,
+                  30
+                ],
+                [
+                  89,
+                  30
+                ],
+                [
+                  91,
+                  68
+                ],
+                [
+                  66,
+                  68
+                ]
+              ],
+              "when": {
+                "time": "F-1.3"
+              },
+              "photo": "candles"
+            },
+            {
+              "label": {
+                "ro": "Vorbește cu enoriașa",
+                "en": "Speak to the parishioner"
+              },
+              "effects": [],
+              "kind": "talk",
+              "polygon": [
+                [
+                  11,
+                  28
+                ],
+                [
+                  33,
+                  28
+                ],
+                [
+                  35,
+                  66
+                ],
+                [
+                  9,
+                  66
+                ]
+              ],
+              "when": {
+                "time": "F-1.1",
+                "unless": "woman"
+              },
+              "dialog": "woman"
+            },
+            {
+              "label": {
+                "ro": "Întreabă trecătorul",
+                "en": "Ask the passerby"
+              },
+              "effects": [],
+              "kind": "talk",
+              "polygon": [
+                [
+                  11,
+                  28
+                ],
+                [
+                  33,
+                  28
+                ],
+                [
+                  35,
+                  66
+                ],
+                [
+                  9,
+                  66
+                ]
+              ],
+              "when": {
+                "time": "F-1.2",
+                "unless": "man"
+              },
+              "dialog": "man"
+            },
+            {
+              "label": {
+                "ro": "Ascultă studenta",
+                "en": "Listen to the student"
+              },
+              "effects": [],
+              "kind": "talk",
+              "polygon": [
+                [
+                  11,
+                  28
+                ],
+                [
+                  33,
+                  28
+                ],
+                [
+                  35,
+                  66
+                ],
+                [
+                  9,
+                  66
+                ]
+              ],
+              "when": {
+                "time": "F-1.3b",
+                "unless": "student"
+              },
+              "dialog": "student"
+            },
+            {
+              "label": {
+                "ro": "Rămâi până după-amiază",
+                "en": "Stay until afternoon"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-1.2"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "peace",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "kind": "look",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "time": "F-1.1",
+                "flag": "woman"
+              }
+            },
+            {
+              "label": {
+                "ro": "Așteaptă seara",
+                "en": "Wait until evening"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-1.3"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "light",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "kind": "look",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "time": "F-1.2",
+                "flag": "man"
+              }
+            },
+            {
+              "label": {
+                "ro": "Apropie-te de fereastră",
+                "en": "Move towards the window"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-1.3b"
+                }
+              ],
+              "kind": "look",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "time": "F-1.3"
+              }
+            },
+            {
+              "label": {
+                "ro": "Ascultă mulțimea",
+                "en": "Listen to the crowd"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-1.4"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "thanks",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "kind": "look",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "time": "F-1.3b",
+                "flag": "student"
+              }
+            },
+            {
+              "label": {
+                "ro": "Privește de-a lungul străzii",
+                "en": "Look down the street"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-1.5"
+                }
+              ],
+              "kind": "look",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "time": "F-1.4"
+              }
+            },
+            {
+              "label": {
+                "ro": "Află vestea primarului",
+                "en": "Hear the mayor’s news"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-1.6"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "eviction",
+                    "promise",
+                    true
+                  ]
+                }
+              ],
+              "kind": "look",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "time": "F-1.5"
+              }
+            },
+            {
+              "label": {
+                "ro": "Mergi la redacție",
+                "en": "Go to the newsroom"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "newsroom"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "time": "F-1.6"
+              }
+            }
+          ]
+        },
+        {
+          "images": {
+            "morning": "parish_house_1_morning",
+            "afternoon": "parish_house_1_afternoon",
+            "evening": "parish_house_1_evening",
+            "night": "parish_house_1_night"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Înapoi pe stradă",
+                "en": "Back to the street"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "cipariu_street"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  11,
+                  28
+                ],
+                [
+                  33,
+                  28
+                ],
+                [
+                  35,
+                  66
+                ],
+                [
+                  9,
+                  66
+                ]
+              ],
+              "when": {
+                "time": "F-1.1",
+                "unless": "woman"
+              }
+            },
+            {
+              "label": {
+                "ro": "Fotografiază · Umăr la umăr",
+                "en": "Photograph · Shoulder to shoulder"
+              },
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 5
+                }
+              ],
+              "kind": "photograph",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {
+                "time": "F-1.3"
+              },
+              "photo": "crowd"
+            },
+            {
+              "label": {
+                "ro": "Urmărește privirile",
+                "en": "Follow their gaze"
+              },
+              "effects": [
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "watch",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "kind": "look",
+              "polygon": [
+                [
+                  68,
+                  30
+                ],
+                [
+                  89,
+                  30
+                ],
+                [
+                  91,
+                  68
+                ],
+                [
+                  66,
+                  68
+                ]
+              ],
+              "when": {
+                "time": "F-1.1"
+              },
+              "message": {
+                "ro": "Bărbați în civil își fac însemnări. Pe cine urmăresc?",
+                "en": "Men in plain clothes take notes. Who are they watching?"
+              }
+            },
+            {
+              "label": {
+                "ro": "Ridică biletul",
+                "en": "Pick up the note"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "note",
+                    true
+                  ]
+                }
+              ],
+              "kind": "pickup",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {
+                "time": "F-1.2",
+                "unless": "note"
+              },
+              "message": {
+                "ro": "Pe hârtie se disting două limbi, româna și maghiara. Nu știu cine a scris-o.",
+                "en": "The note is in Romanian and Hungarian. I don’t know who wrote it."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "newsroom": {
+      "name": {
+        "ro": "Redacția",
+        "en": "Newsroom"
+      },
+      "views": [
+        {
+          "images": {
+            "night": "newsroom_0_night"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Vorbește cu Bârsan",
+                "en": "Speak to Bârsan"
+              },
+              "effects": [],
+              "kind": "talk",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {
+                "unless": "article"
+              },
+              "dialog": "editor"
+            },
+            {
+              "label": {
+                "ro": "Mergi acasă",
+                "en": "Go home"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "home_kitchen"
+                }
+              ],
+              "kind": "navigate",
+              "polygon": [
+                [
+                  33,
+                  68
+                ],
+                [
+                  67,
+                  68
+                ],
+                [
+                  69,
+                  84
+                ],
+                [
+                  31,
+                  84
+                ]
+              ],
+              "when": {
+                "flag": "article"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "home_kitchen": {
+      "name": {
+        "ro": "Bucătăria bunicii",
+        "en": "Grandmother’s kitchen"
+      },
+      "views": [
+        {
+          "images": {
+            "night": "home_kitchen_0_night"
+          },
+          "spots": [
+            {
+              "label": {
+                "ro": "Vorbește cu bunica",
+                "en": "Talk to Grandma"
+              },
+              "effects": [],
+              "kind": "talk",
+              "polygon": [
+                [
+                  38,
+                  28
+                ],
+                [
+                  62,
+                  28
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  36,
+                  66
+                ]
+              ],
+              "when": {
+                "unless": "asked"
+              },
+              "dialog": "grandmother"
+            },
+            {
+              "label": {
+                "ro": "Borcanul de zahăr",
+                "en": "Sugar jar"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "jar"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -20
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ],
+              "kind": "hide",
+              "polygon": [
+                [
+                  11,
+                  28
+                ],
+                [
+                  33,
+                  28
+                ],
+                [
+                  35,
+                  66
+                ],
+                [
+                  9,
+                  66
+                ]
+              ],
+              "when": {
+                "flag": "asked"
+              }
+            },
+            {
+              "label": {
+                "ro": "În spatele icoanei",
+                "en": "Behind the icon"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "icon"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -20
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ],
+              "kind": "hide",
+              "polygon": [
+                [
+                  68,
+                  30
+                ],
+                [
+                  89,
+                  30
+                ],
+                [
+                  91,
+                  68
+                ],
+                [
+                  66,
+                  68
+                ]
+              ],
+              "when": {
+                "flag": "asked"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "times": [
+    {
+      "fact": "F-1.1",
+      "period": "morning",
+      "audio": "city",
+      "caption": {
+        "ro": "Orașul se trezește.",
+        "en": "The city is waking up."
+      }
+    },
+    {
+      "fact": "F-1.2",
+      "period": "afternoon",
+      "audio": "crowd",
+      "caption": {
+        "ro": "Voci pe trotuar.",
+        "en": "Voices on the pavement."
+      }
+    },
+    {
+      "fact": "F-1.3",
+      "period": "evening",
+      "audio": "crowd",
+      "caption": {
+        "ro": "Murmurul mulțimii.",
+        "en": "The murmur of the crowd."
+      }
+    },
+    {
+      "fact": "F-1.3b",
+      "period": "evening",
+      "audio": "crowd",
+      "caption": {
+        "ro": "Voci sub fereastră.",
+        "en": "Voices below the window."
+      }
+    },
+    {
+      "fact": "F-1.4",
+      "period": "evening",
+      "audio": "singing",
+      "caption": {
+        "ro": "Mulțimea cântă „Deșteaptă-te, române!”",
+        "en": "The crowd sings “Deșteaptă-te, române!” (“Awaken, Romanian!”)."
+      }
+    },
+    {
+      "fact": "F-1.5",
+      "period": "evening",
+      "audio": "crowd",
+      "caption": {
+        "ro": "Murmurul se întinde pe stradă.",
+        "en": "The murmur spreads down the street."
+      }
+    },
+    {
+      "fact": "F-1.6",
+      "period": "night",
+      "audio": "night",
+      "caption": {
+        "ro": "Pașii se pierd în noapte.",
+        "en": "Footsteps fade into the night."
+      }
+    }
+  ],
+  "claims": {
+    "vigil": {
+      "ro": "Enoriașii sunt aici ca să împiedice evacuarea.",
+      "en": "Parishioners are here to prevent the eviction."
+    },
+    "watch": {
+      "ro": "Bărbați în civil iau notițe.",
+      "en": "Men in plain clothes are taking notes."
+    },
+    "peace": {
+      "ro": "Adunarea este pașnică.",
+      "en": "The gathering is peaceful."
+    },
+    "light": {
+      "ro": "Oamenii au aprins lumânări.",
+      "en": "People have lit candles."
+    },
+    "eviction": {
+      "ro": "Pastorul va fi evacuat mâine.",
+      "en": "The pastor will be evicted tomorrow."
+    },
+    "thanks": {
+      "ro": "Pastorul a mulțumit în două limbi.",
+      "en": "The pastor gave thanks in two languages."
+    }
+  },
+  "sources": {
+    "woman": {
+      "name": {
+        "ro": "Enoriașa",
+        "en": "Parishioner"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să rămână pastorul.",
+        "en": "She wants the pastor to stay."
+      }
+    },
+    "man": {
+      "name": {
+        "ro": "Trecătorul",
+        "en": "Passerby"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să înțeleagă de ce s-a oprit lumea.",
+        "en": "He wants to know why people stopped."
+      }
+    },
+    "student": {
+      "name": {
+        "ro": "Studenta",
+        "en": "Student"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să se audă ce spun oamenii.",
+        "en": "She wants people’s voices heard."
+      }
+    },
+    "self": {
+      "name": {
+        "ro": "Însemnarea mea",
+        "en": "My notes"
+      },
+      "kind": "direct",
+      "interest": {
+        "ro": "Am nevoie de o știre.",
+        "en": "I need a story."
+      }
+    },
+    "promise": {
+      "name": {
+        "ro": "Vestea despre promisiunea primarului",
+        "en": "Word of the mayor’s promise"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Promisiunea poate liniști mulțimea.",
+        "en": "The promise may calm the crowd."
+      }
+    }
+  },
+  "photos": {
+    "men": {
+      "title": {
+        "ro": "Bărbații în civil",
+        "en": "Plainclothes men"
+      },
+      "claim": "watch"
+    },
+    "note": {
+      "title": {
+        "ro": "Biletul bilingv",
+        "en": "Bilingual note"
+      },
+      "claim": null
+    },
+    "candles": {
+      "title": {
+        "ro": "Lumânările",
+        "en": "Candles"
+      },
+      "claim": "light"
+    },
+    "crowd": {
+      "title": {
+        "ro": "Umăr la umăr",
+        "en": "Shoulder to shoulder"
+      },
+      "claim": "light"
+    }
+  },
+  "dialogs": {
+    "woman": {
+      "name": {
+        "ro": "Enoriașă reformată",
+        "en": "Reformed parishioner"
+      },
+      "line": {
+        "ro": "Jó reggelt. Bună dimineața. Stați și dumneavoastră cu noi?",
+        "en": "Jó reggelt. Good morning. Will you stand with us?"
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Pot să întreb de ce vegheați aici?",
+            "en": "May I ask why you’re keeping watch?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "vigil"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "vigil",
+                "woman",
+                false
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "woman",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ca să nu-l scoată din casă pe pastor. Scrieți asta, dar fără numele meu.",
+            "en": "To stop them from evicting our pastor. Write that down, but leave my name out."
+          }
+        },
+        {
+          "label": {
+            "ro": "Repede, pentru cine ați venit?",
+            "en": "Quickly, who are you here for?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addClaim",
+              "value": "vigil"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "vigil",
+                "woman",
+                false
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": 15
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "woman",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Pentru pastor. Să nu-l dea afară. Atât vă spun.",
+            "en": "For the pastor. To stop the eviction. That’s all I’ll say."
+          }
+        }
+      ],
+      "extra": {
+        "ro": "Vă pot răspunde și în maghiară. Numai să țineți carnetul mai jos.",
+        "en": "I can answer in Hungarian too. Just keep that notebook out of sight."
+      }
+    },
+    "man": {
+      "name": {
+        "ro": "Trecător",
+        "en": "Passerby"
+      },
+      "line": {
+        "ro": "Am pierdut tramvaiul uitându-mă la oamenii ăștia.",
+        "en": "I missed my tram watching these people."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce ați auzit chiar dumneavoastră?",
+            "en": "What did you hear for yourself?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "vigil",
+                "man",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "peace"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "peace",
+                "man",
+                false
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "man",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "I-am întrebat pe cei de la ușă. Îl păzesc pe pastor, să nu fie evacuat. E liniște.",
+            "en": "I asked the people at the door. They’re guarding the pastor against eviction. It’s quiet."
+          }
+        },
+        {
+          "label": {
+            "ro": "Fac scandal? Spuneți-mi odată.",
+            "en": "Are they causing trouble? Come on."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "vigil",
+                "man",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "peace"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "peace",
+                "man",
+                false
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": 15
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "man",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ce scandal? I-am auzit spunând că vor să împiedice evacuarea. Uitați-vă și singur.",
+            "en": "Trouble? I heard them say they want to stop the eviction. Look for yourself."
+          }
+        }
+      ]
+    },
+    "student": {
+      "name": {
+        "ro": "Studentă",
+        "en": "Student"
+      },
+      "line": {
+        "ro": "N-am văzut bine fereastra. Dar am auzit ce-a spus.",
+        "en": "I couldn’t see the window very well. But I heard what he said."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce ați auzit de la geam?",
+            "en": "What did you hear from the window?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "eviction"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "eviction",
+                "student",
+                false
+              ]
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "light",
+                "student",
+                false
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "student",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Pastorul a spus că mâine îl evacuează. I-am promis că îl sprijinim. Vedeți lumânările?",
+            "en": "The pastor said he’d be evicted tomorrow. We promised to stand by him. See the candles?"
+          }
+        },
+        {
+          "label": {
+            "ro": "Deci e sigur? Am de predat un text.",
+            "en": "So it’s certain? I have a deadline."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addClaim",
+              "value": "eviction"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "eviction",
+                "student",
+                false
+              ]
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "light",
+                "student",
+                false
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": 15
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "student",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Am auzit că mâine îl evacuează. Atât știu. Oamenii au aprins lumânări.",
+            "en": "I heard he’d be evicted tomorrow. That’s all I know. People have lit candles."
+          }
+        }
+      ]
+    },
+    "editor": {
+      "name": {
+        "ro": "Tovarășul Bârsan · redactor-șef",
+        "en": "Comrade Bârsan · editor"
+      },
+      "line": {
+        "ro": "Închidem ediția. Scrie despre „elemente turbulente manipulate din exterior”. Și eu am de dat socoteală.",
+        "en": "We’re going to press. Write about “troublemakers manipulated from abroad”. I have people to answer to as well."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Amân. Trebuie să mai verific.",
+            "en": "I’ll delay it. I need to check my sources."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "article",
+                "delay"
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": 10
+            }
+          ],
+          "reply": {
+            "ro": "Las spațiu pentru altceva. Mâine o să mă întrebe de ce.",
+            "en": "I’ll run something else. Tomorrow they’ll ask me why."
+          }
+        },
+        {
+          "label": {
+            "ro": "Scriu cum mi-ați cerut.",
+            "en": "I’ll write it the way you asked."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "article",
+                "write"
+              ]
+            },
+            {
+              "op": "changeEye",
+              "value": -30
+            }
+          ],
+          "reply": {
+            "ro": "Bine. Pune foaia aici. Nici mie nu-mi vine ușor.",
+            "en": "All right. Leave the copy here. This isn’t easy for me either."
+          }
+        }
+      ],
+      "extra": {
+        "ro": "Dacă las pagina goală, se vede ce lipsește. Dacă o umplu, cine mai întreabă?",
+        "en": "A blank page tells you something’s missing. Fill it and who will ask?"
+      }
+    },
+    "grandmother": {
+      "name": {
+        "ro": "Bunica Veta",
+        "en": "Grandmother Veta"
+      },
+      "line": {
+        "ro": "Mai încet cu ușa. Am dat radioul la minimum. Ai filmul la tine?",
+        "en": "Easy with the door. I’ve turned the radio right down. Have you got the film?"
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Da. Mă ajuți să-l pun la adăpost?",
+            "en": "Yes. Will you help me keep it safe?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Alege un loc pe care îl știi și pe întuneric.",
+            "en": "Pick a spot you could find in the dark."
+          }
+        },
+        {
+          "label": {
+            "ro": "Lasă, bunico. Mă descurc.",
+            "en": "Leave it, Grandma. I’ll manage."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Bine. Eu rămân aici, lângă radio.",
+            "en": "All right. I’ll stay here by the radio."
+          }
+        }
+      ]
+    }
+  },
+  "archive": {
+    "facts": [
+      "F-0.2",
+      "F-1.1",
+      "F-1.2",
+      "F-1.3",
+      "F-1.3b",
+      "F-1.4",
+      "F-1.5",
+      "F-1.6"
+    ],
+    "places": [
+      "square",
+      "house"
+    ],
+    "sketch": "parish_house_0_sketch",
+    "annotation": "F-1.3"
+  },
+  "timeline": [
+    {
+      "fact": "F-1.1",
+      "label": {
+        "ro": "Veghea de dimineață",
+        "en": "The morning vigil"
+      }
+    },
+    {
+      "fact": "F-1.2",
+      "label": {
+        "ro": "Circa 100 de oameni",
+        "en": "About 100 people"
+      }
+    },
+    {
+      "fact": "F-1.3",
+      "label": {
+        "ro": "Se aprind lumânări",
+        "en": "Candles are lit"
+      }
+    },
+    {
+      "fact": "F-1.4",
+      "label": {
+        "ro": "Mulțimea cântă",
+        "en": "The crowd sings"
+      }
+    },
+    {
+      "fact": "F-1.6",
+      "label": {
+        "ro": "Promisiunea primarului",
+        "en": "The mayor’s promise"
+      }
+    }
+  ],
+  "paper": {
+    "name": "Steagul Banatului",
+    "headline": {
+      "ro": "Cu toate forțele pentru îndeplinirea planului",
+      "en": "Every effort devoted to meeting the plan"
+    },
+    "body": {
+      "ro": "Colectivele de oameni ai muncii întâmpină cu deplină încredere noile sarcini de producție. În spiritul înaltei răspunderi, se acționează neabătut pentru sporirea eficienței.",
+      "en": "Working people welcome the new production targets with complete confidence. With a keen sense of duty, they spare no effort to improve efficiency."
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "article",
+          "equals": "write"
+        },
+        "text": {
+          "ro": "Oamenii muncii condamnă ferm acțiunile unor elemente turbulente manipulate din exterior.",
+          "en": "Workers firmly condemn the actions of troublemakers manipulated from abroad."
+        }
+      }
+    ]
+  },
+  "summary": {
+    "article": {
+      "write": {
+        "ro": "Ai scris textul cerut.",
+        "en": "You wrote the requested piece."
+      },
+      "delay": {
+        "ro": "Ai amânat textul.",
+        "en": "You delayed the piece."
+      }
+    },
+    "hide": {
+      "jar": {
+        "ro": "Rola e în borcanul de zahăr.",
+        "en": "The film is in the sugar jar."
+      },
+      "icon": {
+        "ro": "Rola e în spatele icoanei.",
+        "en": "The film is behind the icon."
+      }
+    }
+  },
+  "lesson": {
+    "ro": "La început, oamenii au stat în frig ca să apere un om. Ce a rămas din gestul lor în ziar?",
+    "en": "At first, people stood in the cold to protect one person. How much of that made it into the paper?"
+  }
+}

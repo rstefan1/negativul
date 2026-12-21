@@ -5,3 +5,4 @@
 - Nominatim a returnat relația 15723937 și clădirea 442996980. Sunt foarte apropiate, deci pornim cu planul mărit. Verificarea rămâne la profesor.
 - Fără cheie, livrăm doar substitute. Nu introducem televizor, laborator sau epilog în această zi.
 - Inventarul explicit dă 20 de scene (6 + 4 + 8 + 1 + 1) și o schiță. Păstrăm toate vederile în locul estimării de 14–18. Înlocuirea imaginilor presupune și controlul manual al poligoanelor. Ambianțe silențioase, obturator sintetic original.
+- Avansul este voluntar, prin acțiuni. După sosire, ancheta continuă la casa parohială. Seara are mai multe repere cu aceleași vederi. Fotografiile sunt opționale. O fotografie și o însemnare proprie constituie o singură sursă. Biletul este recuzită fictivă fără citat.

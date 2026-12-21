@@ -8,4 +8,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Manifest, 21 substitute WebP, unelte de generare și audio
 
-În lucru / urmează — capitol, motor, hartă, validare, teste, livrare
+- [x] Capitol declarativ, 5 dialoguri, 6 afirmații și 4 subiecte
+
+În lucru / urmează — motor, interfață, hartă, validare, teste, livrare
