@@ -2,7 +2,7 @@
 
 ## Română
 
-Probă statică: prologul și Capitolele 1–7. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
+Probă statică: prologul, Capitolele 1–7 și epilogul. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
@@ -48,6 +48,10 @@ Miercuri, 20 decembrie. Mergi în coloana muncitorilor alături de nea Petru, ia
 
 Joi și vineri, 21–22 decembrie. La gară vorbești cu un om adus cu trenul din Oltenia, căruia i s-a spus că la Timișoara sunt huligani. În Piața Operei, oamenii le împart pâine celor veniți, iar unii lasă bâtele lângă zid. Seara ești la poarta tipografiei. După o noapte redată doar prin text, pe 22 iei manifestul „A căzut tirania!” în patru limbi și afli de la radio că Ceaușescu a fugit. Vestea devine confirmată abia când o verifici la telexul redacției. Bârsan îți spune: „Scrie.” La masa de scris alegi titlul, citatele și fotografiile. Dragan aduce zvonul despre „mii de morți” (Z-3), pe care îl poți refuza, marca drept neconfirmat sau publica. Focurile din seara de 22 sunt doar auzite, fără a spune cine trage. Alegerile trec în epilogul care urmează. Nouă scene și schița sunt `planned`.
 
+### Epilogul
+
+„Ce rămâne” se deschide de la finalul Capitolului 7 sau din meniul Capitole. Alegi 4–6 informații din carnetul tuturor zilelor, fiecare cu starea ei (confirmat, neconfirmat, zvon), și 1–3 fotografii dintre cele aduse la masa de scris. Recenzia redacției libere dă trei note din 10: exactitate, protecția oamenilor, curaj și perseverență. Fiecare notă își arată motivele: zvonurile publicate, fețele și numele expuse, declarația, percheziția, încrederea. Urmează unul dintre cele patru finaluri: Martorul, Senzaționalistul, Cel care a ars puntea, Tăcutul. Apoi lecția despre cifrele umflate (mai scurtă la Gimnaziu), harta cu toate locurile, un minut de liniște opțional cu o lumânare desenată din cod și cinci întrebări. Epilogul nu are imagini noi. Regulile și textele sunt în `content/epilogue.json`, iar calculul notelor e în `js/epilogue.mjs`.
+
 ### Testarea unui capitol
 
 `?dev=true&chapter=3` deschide direct capitolul 3 (`chapter=0` deschide prologul), cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Pentru o reluare de la zero folosește Meniu → Resetează progresul. Această acțiune golește doar salvarea de test.
@@ -72,7 +76,7 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 ## English · Negative — Timișoara, December 1989
 
-Static trial of the prologue and Chapters 1–7. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
+Static trial of the prologue, Chapters 1–7 and the epilogue. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
 Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
 
@@ -115,6 +119,10 @@ Wednesday, 20 December. You march in the workers’ column with Uncle Petru, and
 ### Chapter 7 status
 
 Thursday and Friday, 21–22 December. At the station you talk to a man brought by train from Oltenia, who was told Timișoara was full of hooligans. In Opera Square, people hand out bread to the newcomers, and some of them leave their clubs by the wall. In the evening you stand at the printing works gate. After a night told only in text, on the 22nd you pick up the manifesto “A căzut tirania!” in four languages and hear on the radio that Ceaușescu has fled. The news only becomes confirmed once you check it against the newsroom telex. Bârsan tells you: “Write.” At your desk you choose the headline, the quotations and the photographs. Dragan brings the rumour of “thousands dead” (Z-3), which you can refuse, mark as unconfirmed or publish. The shooting on the evening of the 22nd is only heard, without saying who is firing. Your choices carry over into the epilogue, which comes next. Nine scenes and the sketch are `planned`.
+
+### Epilogue
+
+“What remains” opens from the end of Chapter 7 or from the Chapters menu. You pick 4–6 facts from your notebook across every day, each shown with its status (confirmed, unconfirmed, rumour), and 1–3 of the photographs that reached your desk. The free newsroom’s review gives three marks out of 10: accuracy, protecting people, and courage and persistence. Each mark lists its reasons: rumours printed, faces and names exposed, the statement, the search, people’s trust. One of four endings follows: The witness, The sensationalist, The one who burned the bridge, The silent one. Then come the lesson on inflated death tolls (shorter at middle-school level), the map of every place, an optional minute of silence with a candle drawn in code, and five questions. The epilogue has no new images. Rules and texts live in `content/epilogue.json`; the marks are worked out in `js/epilogue.mjs`.
 
 ### Testing a chapter
 
