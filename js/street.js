@@ -180,7 +180,7 @@ export function buildStreet(scene,barriers,redraw){
       branch(base,vector(Math.sin(a),.73,Math.cos(a)).normalize(),1.42,3)
     }
   }
-  const animate=populate({scene,barriers,add,shadow,random,matte})
+  const animate=populate({scene,barriers,add,shadow,random,matte,surface})
   for(const mat of [...fronts,plaster])mat.userData.reflect=true
   finish()
   return {animate,reflect}

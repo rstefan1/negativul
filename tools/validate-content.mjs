@@ -45,7 +45,7 @@ for(const img of Object.values(images)){
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
-for(const file of ['index.html','js/game.js','js/walk.js','js/street.js','js/people.js','js/map.js','js/state.mjs','style.css']){
+for(const file of ['index.html','js/game.js','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','style.css']){
   assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
 }
 function validate(ch){
