@@ -210,8 +210,19 @@ function spot(a){
   return button('<span>'+local(a.label)+'</span>',()=>perform(a),'spot',
     `style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;clip-path:polygon(${path})"`)
 }
+function hybrid(){
+  return walk && ch.walk && ch.walk.time===s?.time
+}
 function walking(){
-  return walk && ch.walk?.time===s.time
+  return hybrid() && !s.walk?.board && !overlayVisible()
+}
+function inspectStreet(){
+  if(!s.walk.board){
+    if(app.querySelector('.inspect')?.hidden)return
+    apply(ch,s,[{op:'gotoNode',value:ch.walk.route[2]}])
+  }
+  s.walk.board=!s.walk.board
+  render()
 }
 function hud(line,place){
   const step=Math.floor(s.eye/25),show=prefs.points
@@ -228,12 +239,13 @@ function street(){
   return `<div class="scene street">
     ${hud(clock(s.time),'<span data-place></span>')}
     <small class="tag">${t.walkTag}</small>
+    ${button('E · '+t.inspectStreet,inspectStreet,'inspect','hidden')}
     <div class="pad">${pad}</div><div class="bar">${t.walkHint}</div></div>`
 }
 function play(){
   if(walking())return street()
   const img=images[imageAt(ch,s)],n=node(),m=moment(),layer=overlay()
-  const spots=available(ch,s)
+  const spots=available(ch,s).filter(a=>!hybrid() || a.kind!=='navigate')
   const neighbors=[...n.views.map((_,v)=>imageAt(ch,s,s.node,v))]
   for(const a of spots){
     for(const fx of a.effects){
@@ -252,9 +264,10 @@ function play(){
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     ${hud(line,local(n.name))}
     <small class="tag">${requested&&!walk?t.noGL+' · ':''}${mark(img)}</small>
+    ${!layer && hybrid()?button('E · '+t.resumeWalk,inspectStreet,'inspect'):''}
     ${!layer?spots.map(spot).join(''):''}
     ${!layer&&n.views.length>1?[-1,1].map(d=>button(d<0?'‹':'›',()=>turn(d),'turn '+(d<0?'prev':'next'),'aria-label="'+(d<0?t.left:t.right)+'"')).join(''):''}
-    ${layer||`<div class="bar"><span id="hint">${hint<4?t['hint'+hint]:junior()?t.guide:''}</span>
+    ${layer||`<div class="bar"><span id="hint">${hybrid()?t.boardHint:hint<4?t['hint'+hint]:junior()?t.guide:''}</span>
     <span>${n.views.length>1?s.view+1+' / '+n.views.length:''}</span></div>`}
     </div>`
 }
@@ -274,7 +287,7 @@ function sketch(c){
   const img=images[c.archive.sketch],fact=facts[c.archive.annotation]
   return `<figure class="sketch"><img src="${pathFor(img)}" alt="${local(img.alt)}">
     <i>${local(places[fact.place].name1989)} · ${fact.time}</i>
-    <figcaption>${requested&&!walk?t.noGL+' · ':''}${mark(img)}</figcaption></figure>`
+    <figcaption>${mark(img)}</figcaption></figure>`
 }
 function prints(){
   return s.photos.map(({id,image,polygon,time},i)=>{
@@ -282,7 +295,7 @@ function prints(){
     const [x,y]=[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
     return `<figure class="print"><div><img src="${pathFor(img)}" alt="${local(img.alt)}"
       style="transform-origin:${x}% ${y}%"></div><figcaption>${t.frame} ${i+1} · ${clock(time)} · ${local(ch.photos[id].title)}
-      <br><small>${requested&&!walk?t.noGL+' · ':''}${mark(img)}</small></figcaption></figure>`
+      <br><small>${mark(img)}</small></figcaption></figure>`
   }).join('')||t.empty
 }
 const mapHTML='<div id="map"></div>'
@@ -349,7 +362,10 @@ function render(keep=false){
   const pages={warning,language,setup,resume:menuPage,context,play,quiz,paper,archive,end,dev:()=>page(mapHTML,true)}
   app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
   const road=app.querySelector('.street')
-  if(road)unmount=walk(road,s,ch.walk.route.map(id=>local(ch.nodes[id].name)),save,prefs.motion)
+  if(road){
+    const labels=ch.walk.route.map(id=>local(ch.nodes[id].name))
+    unmount=walk(road,s,labels,save,prefs.motion,ch.walk.route.indexOf(s.node))
+  }
   const map=app.querySelector('#map')
   if(map){
     const c=panel==='archive'?archiveChapter:ch
@@ -360,10 +376,10 @@ function render(keep=false){
     const caption=n.caption??(!n.noClock?moment().caption:null)
     if(caption)app.querySelector('.bar').insertAdjacentHTML('beforeend','<small>'+local(caption)+'</small>')
   }
-  if(explore && !road && hint<4 && !timer){
+  if(explore && !hybrid() && hint<4 && !timer){
     timer=setInterval(()=>{
       const el=app.querySelector('#hint')
-      if(el && ++hint<=4) el.textContent=t['hint'+hint]??(junior()?t.guide:'')
+      if(el && !hybrid() && ++hint<=4) el.textContent=t['hint'+hint]??(junior()?t.guide:'')
       if(hint>=4){clearInterval(timer);timer=null}
     },9000)
   }
@@ -392,12 +408,19 @@ document.addEventListener('keydown',e=>{
       if(dialog){dialog=reply=null;render()}
       else app.querySelector('.dialog button').click()
     }
+    else if(screen==='run'&&s.page==='play'&&hybrid()&&s.walk?.board)inspectStreet()
     else if(screen==='run'||screen==='setup')openPanel('menu')
     return
   }
   if(!app.classList.contains('explore'))return
   if(/^[1-4]$/.test(e.key))app.querySelector('[data-option="'+e.key+'"]')?.click()
-  if(overlayVisible()||walking())return
+  if(overlayVisible())return
+  if(hybrid() && e.key.toLowerCase()==='e' && !e.repeat){
+    e.preventDefault()
+    inspectStreet()
+    return
+  }
+  if(walking())return
   const d={ArrowLeft:-1,a:-1,ArrowRight:1,d:1}[e.key]
   if(d){e.preventDefault();turn(d)}
 })

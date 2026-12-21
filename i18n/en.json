@@ -92,5 +92,8 @@
   "strafeLeft": "Step left",
   "strafeRight": "Step right",
   "backward": "Backward",
-  "noGL": "3D unavailable · photo route"
+  "noGL": "3D unavailable · photo route",
+  "inspectStreet": "Observe the group at the parish house",
+  "resumeWalk": "Back to the pavement",
+  "boardHint": "A/D · Change views to find more clues."
 }

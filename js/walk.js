@@ -29,21 +29,24 @@ export function createWalk(lost){
       return Math.abs(u)<b.w/2+.32 && Math.abs(v)<b.d/2+.32
     })
   }
-  return function mount(root,state,labels,save,still){
-    const p=state.walk??={x:0,z:24,yaw:0,pitch:-.07}
+  return function mount(root,state,labels,save,still,start){
+    const p=state.walk??={x:0,z:[24,1,-14][start]??24,yaw:start===2?-.62:0,pitch:-.07}
     p.elapsed??=0
     root.prepend(canvas)
     const abort=new AbortController()
     const on=(el,type,fn)=>el.addEventListener(type,fn,{signal:abort.signal})
     const keys=new Set()
     let frame,last=performance.now(),drag,slow=0,quality=1
+    const location=root.querySelector('[data-place]')
+    const action=root.querySelector('.inspect')
     function draw(){
       animate(p.elapsed,p)
       camera.position.set(p.x,1.64,p.z)
       camera.rotation.set(p.pitch,p.yaw,0,'YXZ')
       renderer.render(scene,camera)
-      const place=p.z>7?0:p.z>-12?1:2
-      root.querySelector('[data-place]').textContent=labels[place]
+      const place=p.z>19?0:p.z>-11.5?1:2
+      if(location.textContent!==labels[place])location.textContent=labels[place]
+      action.hidden=Math.hypot(p.x-1.05,p.z-clamp(p.z,-23.4,-15.6))>4
     }
     redraw=draw
     function resize(){
@@ -95,14 +98,19 @@ export function createWalk(lost){
     on(document,'keydown',e=>{
       const k=e.key.toLowerCase()
       if(e.altKey||e.ctrlKey||e.metaKey||!['w','a','s','d','arrowleft','arrowright','arrowup','arrowdown'].includes(k))return
-      e.preventDefault()
+      if(e.cancelable)e.preventDefault()
       hold(k)
     })
-    on(document,'keyup',e=>release(e.key.toLowerCase()))
+    on(document,'keyup',e=>{if(keys.has(e.key.toLowerCase()))release(e.key.toLowerCase())})
     for(const el of root.querySelectorAll('[data-step]')){
       on(el,'pointerdown',e=>{el.setPointerCapture(e.pointerId);hold(el.dataset.step)})
       on(el,'lostpointercapture',()=>release(el.dataset.step))
     }
+    on(action,'touchend',e=>{
+      if(e.cancelable)e.preventDefault()
+      const touch=e.changedTouches[0]
+      if(document.elementFromPoint(touch.clientX,touch.clientY)===action)action.click()
+    })
     on(canvas,'pointerdown',e=>{
       canvas.setPointerCapture(e.pointerId)
       drag=e

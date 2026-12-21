@@ -96,3 +96,5 @@ figcaption{padding:.35rem 0 0}
 .pad button:first-child{grid-column:2}
 .pad button:nth-child(2){grid-column:1}
 @media (pointer:fine){.pad{display:none}}
+.inspect{touch-action:manipulation;position:absolute;z-index:3;bottom:10%;left:50%;transform:translateX(-50%);background:#101b1bf5;color:var(--gold);max-width:49%;border:1px solid var(--gold)}
+.inspect:hover,.inspect:focus-visible{background:var(--gold);color:var(--ink)}

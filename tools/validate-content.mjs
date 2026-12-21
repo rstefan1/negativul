@@ -45,11 +45,16 @@ for(const img of Object.values(images)){
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
-for(const file of ['index.html','js/game.js','js/map.js','js/state.mjs','style.css']){
+for(const file of ['index.html','js/game.js','js/walk.js','js/street.js','js/people.js','js/map.js','js/state.mjs','style.css']){
   assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
 }
 function validate(ch){
   const times=ch.times.map(t=>t.fact)
+  if(ch.walk){
+    assert(times.includes(ch.walk.time))
+    assert.equal(ch.walk.route.length,3)
+    for(const id of ch.walk.route)assert(ch.nodes[id],id)
+  }
   const a=ch.archive
   for(const id of [...ch.context,...a.facts,...times,a.annotation])assert(facts[id],id)
   for(const id of a.places)assert(places[id],id)

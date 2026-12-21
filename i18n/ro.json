@@ -92,5 +92,8 @@
   "strafeLeft": "Pas la stânga",
   "strafeRight": "Pas la dreapta",
   "backward": "Înapoi",
-  "noGL": "3D indisponibil · traseu fotografic"
+  "noGL": "3D indisponibil · traseu fotografic",
+  "inspectStreet": "Observă grupul de la casa parohială",
+  "resumeWalk": "Înapoi pe trotuar",
+  "boardHint": "A/D · Schimbă vederea pentru alte indicii."
 }
