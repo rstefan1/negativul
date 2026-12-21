@@ -260,8 +260,10 @@ function play(){
   const spots=available(ch,s).filter(a=>!hybrid() || a.kind!=='navigate')
   const neighbors=[...n.views.map((_,v)=>imageAt(ch,s,s.node,v))]
   for(const a of spots){
+    // An action may move the clock and the place at once: preload the place at its new hour.
+    const time=a.effects.find(fx=>fx.op==='advanceTime')?.value??s.time
     for(const fx of a.effects){
-      if(fx.op==='gotoNode')neighbors.push(imageAt(ch,s,fx.value,0))
+      if(fx.op==='gotoNode')neighbors.push(imageAt(ch,{...s,time},fx.value,0))
     }
   }
   for(const id of new Set(neighbors))if(id!==img.id&&images[id].status!=='planned')new Image().src=pathFor(images[id])
