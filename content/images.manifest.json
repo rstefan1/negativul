@@ -94,36 +94,36 @@
   {
     "id": "parish_house_0_morning",
     "type": "scene",
-    "path": "assets/images/parish_house_0_morning.webp",
+    "path": "assets/images/parish_house_0_morning_palace.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 0,
     "timeOfDay": "morning",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Parish house · 20–25 parishioners and plainclothes men. Old narrow street. Reformed church and adjoining parish house. Elderly woman left, men writing in notebooks right. Front view. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Correct the architecture of the generated draft, keeping foreground people, framing, notebook and light exactly. 8:30. Preserve the 22 anonymous adults facing the building and burgundy headscarf at left and plainclothes men writing at right. Replace the ENTIRE facade with this: 1902 Reformed Palace at 1 Timotei Cipariu, Timișoara. Continuous three-storey urban corner block, no detached chapel. Weathered ivory horizontally grooved stucco raised ground floor on a high grey-brown basement with small barred windows. Tall narrow round-headed brown wood windows. Broad recessed dark brown double gate with a large dark glazed transom under a SHALLOW SEGMENTAL arch flush with the facade, no pointed portal, no decorative porch. Above the ground floor two storeys of muted red clinker with ivory pilasters and thin ivory horizontal bands. Directly above the gate a row of tall slender SINGLE pointed Gothic windows of diamond-patterned dark glass spanning two floors. The apartments next to them have rectangular windows, with small paired pointed windows only on the very top floor. No plaques, bells, banners, crosses or signs. The facade of the palace fills the whole background edge to edge, adjacent bare tree trunk at left. Crop roofline out completely, remove the towers from this close view. Emphasise the single tall slim lancet windows and flat arched entry. No vehicles or candles. Single full-bleed wide landscape 16:9 photograph. Candid, lived-in, restrained and optically detailed. Anonymous fictional people seen from behind only, no visible faces, no archival photograph imitation, no readable writing, overlays, baked grain or vignette.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
-      "ro": "Dimineață · Casa parohială · 20–25 de enoriași și bărbați în civil",
-      "en": "Morning · Parish house · 20–25 parishioners and plainclothes men"
+      "ro": "Dimineață, la casa parohială. Enoriașa cu basma vișinie stă în stânga. În dreapta, un bărbat în civil scrie în carnet.",
+      "en": "Morning at the parish house. The parishioner in a burgundy headscarf stands on the left. On the right a man in plain clothes writes in a notebook."
     },
     "status": "generated"
   },
   {
     "id": "parish_house_1_morning",
     "type": "scene",
-    "path": "assets/images/parish_house_1_morning.webp",
+    "path": "assets/images/parish_house_1_morning_palace.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 1,
     "timeOfDay": "morning",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Church pavement · 20–25 parishioners and plainclothes men. Old narrow street. Reformed church and adjoining parish house. Elderly woman left, men writing in notebooks right. Side view along sidewalk. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Make an alternate camera angle along the sidewalk to the left of the door. Image 1 is the master for the building, people, lighting and materials. Image 2 supplies ONLY camera angle, composition and pose of the people. Completely replace the ochre chapel of image 2 with the red brick and pale stone urban apartment palace and same door of image 1 receding along the right, no chapel. 1902 Reformed Palace at 1 Timotei Cipariu, Timișoara. Continuous three-storey urban corner block, no detached chapel. Weathered ivory horizontally grooved stucco raised ground floor on a high grey-brown basement with small barred windows. Tall narrow round-headed brown wood windows. Broad recessed dark brown double gate with a large dark glazed transom under a SHALLOW SEGMENTAL arch flush with the facade, no pointed portal, no decorative porch. Above the ground floor two storeys of muted red clinker with ivory pilasters and thin ivory horizontal bands. Directly above the gate a row of tall slender SINGLE pointed Gothic windows of diamond-patterned dark glass spanning two floors. The apartments next to them have rectangular windows, with small paired pointed windows only on the very top floor. No plaques, bells, banners, crosses or signs. Overcast 8:30. About 22 waiting parishioners. Burgundy headscarf of an older woman on left, two anonymous plainclothes men, one with pen writing in open pocket notebook prominent at right. No vehicles or candles. Single full-bleed wide landscape 16:9 photograph. Candid, lived-in, restrained and optically detailed. Anonymous fictional people seen from behind only, no visible faces, no archival photograph imitation, no readable writing, overlays, baked grain or vignette.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
-      "ro": "Dimineață · Trotuarul bisericii · 20–25 de enoriași și bărbați în civil",
-      "en": "Morning · Church pavement · 20–25 parishioners and plainclothes men"
+      "ro": "De-a lungul trotuarului se văd oamenii de la poartă. Doi bărbați în civil stau deoparte, în dreapta.",
+      "en": "Looking down the pavement at the group by the gate. Two men in plain clothes stand apart on the right."
     },
     "status": "generated"
   },
@@ -371,13 +371,13 @@
     "timeOfDay": "sketch",
     "width": 2560,
     "height": 1440,
-    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. Reformed parish house at dusk with candles along the pavement.",
+    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. Reformed parish house at dusk with candles along the pavement. Use the supplied generated image as an architectural reference only, preserving the wide gate with a shallow arch, tall lancet windows and red brickwork, suggesting the steep tiled roof above. Wide 16:9 horizontal drawing filling a single lightly ruled page, no notebook edges or actual pencil. Swift expressive variations of graphite pressure, lively unfinished linework fading into blank margins, strong dark hatching on the anonymous standing figures and light paper left around small candle flames by the curb. Leave bottom 15 percent almost blank for a caption added later. No caption.",
     "negative": "no photograph, no photorealism, no color, no text, no letters, no numbers, no recognizable real people, no faces in detail, no blood, no weapons pointed at the viewer, no watermark.",
     "alt": {
-      "ro": "Casa parohială, lumânări pe trotuar",
-      "en": "Parish house, candles on the pavement"
+      "ro": "Schiță în creion cu ferestrele înalte ale bisericii, siluetele de la poartă și lumânările de pe trotuar.",
+      "en": "Pencil sketch of tall church windows, figures at the gate and candles along the pavement."
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "ch2_maria_square_0_dusk",
