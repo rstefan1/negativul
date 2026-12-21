@@ -134,3 +134,8 @@ fieldset legend{font-weight:bold}
 .edition h3{text-align:left}
 .picks button[aria-pressed=true] b{color:#f2b8a6}
 .dialog .trust{display:block;margin-top:-.4rem;font-style:italic;opacity:.8}
+.term{min-height:0;min-width:0;padding:0;border:0;background:none;color:inherit;font:inherit;line-height:inherit;text-decoration:underline dotted;text-underline-offset:.2em;cursor:help}
+.term:hover,.term:focus-visible{background:none;color:inherit;text-decoration-style:solid}
+.gloss{position:fixed;z-index:15;left:50%;bottom:1rem;transform:translateX(-50%);width:min(92vw,560px);padding:1rem 1.2rem;background:var(--paper);color:var(--ink);border:1px solid var(--ink);box-shadow:0 10px 35px #0008}
+.gloss h3{margin:0 0 .4rem}
+.words article{border-top:1px solid;padding-block:.6rem}

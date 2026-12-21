@@ -1,0 +1,404 @@
+[
+  {
+    "id": "ration",
+    "term": {
+      "ro": "cartelă",
+      "en": "ration card"
+    },
+    "forms": {
+      "ro": [
+        "cartela",
+        "cartelă",
+        "cartele"
+      ],
+      "en": [
+        "ration cards",
+        "ration card"
+      ]
+    },
+    "text": {
+      "ro": "Hârtie cu care primeai doar o cantitate stabilită dintr-un aliment de bază. Alimentele erau raționalizate din 1980.",
+      "en": "A slip that entitled you to a fixed amount of a basic food. Food had been rationed since 1980."
+    },
+    "facts": [
+      "F-0.3"
+    ]
+  },
+  {
+    "id": "censorship",
+    "term": {
+      "ro": "cenzură",
+      "en": "censorship"
+    },
+    "forms": {
+      "ro": [
+        "cenzurii",
+        "cenzura",
+        "cenzură"
+      ],
+      "en": [
+        "censorship",
+        "censors",
+        "censor"
+      ]
+    },
+    "text": {
+      "ro": "Controlul a tot ce se tipărea și se difuza. Nimic nu apărea fără aprobare.",
+      "en": "Control over everything printed or broadcast. Nothing appeared without approval."
+    },
+    "facts": []
+  },
+  {
+    "id": "committee",
+    "term": {
+      "ro": "Comitetul Județean de Partid",
+      "en": "County Party Committee"
+    },
+    "forms": {
+      "ro": [
+        "Comitetului Județean de Partid",
+        "Comitetul Județean de Partid",
+        "Comitetului Județean",
+        "Comitetul Județean"
+      ],
+      "en": [
+        "County Party Committee",
+        "County Committee"
+      ]
+    },
+    "text": {
+      "ro": "Conducerea partidului într-un județ și clădirea în care lucra. De aici se dădeau ordinele pentru tot județul.",
+      "en": "The Party leadership of a county, and the building it worked in. Orders for the whole county came from here."
+    },
+    "facts": []
+  },
+  {
+    "id": "hooligans",
+    "term": {
+      "ro": "elemente huliganice",
+      "en": "hooligan elements"
+    },
+    "forms": {
+      "ro": [
+        "elemente huliganice",
+        "huligani"
+      ],
+      "en": [
+        "hooligan elements",
+        "hooligans"
+      ]
+    },
+    "text": {
+      "ro": "Cuvinte folosite de regim pentru protestatari, ca să-i prezinte drept infractori. Ce vede reporterul arată altceva.",
+      "en": "Words the regime used for protesters, to make them look like criminals. What the reporter sees shows otherwise."
+    },
+    "facts": [
+      "Z-4"
+    ]
+  },
+  {
+    "id": "parishioner",
+    "term": {
+      "ro": "enoriaș",
+      "en": "parishioner"
+    },
+    "forms": {
+      "ro": [
+        "enoriașii",
+        "enoriașa",
+        "enoriașă",
+        "enoriași"
+      ],
+      "en": [
+        "parishioners",
+        "parishioner"
+      ]
+    },
+    "text": {
+      "ro": "Credincios care aparține unei parohii, adică comunității unei biserici.",
+      "en": "A member of a parish, the community of a church."
+    },
+    "facts": []
+  },
+  {
+    "id": "eviction",
+    "term": {
+      "ro": "evacuare",
+      "en": "eviction"
+    },
+    "forms": {
+      "ro": [
+        "evacuarea",
+        "evacuare",
+        "evacuat",
+        "evacueze"
+      ],
+      "en": [
+        "eviction",
+        "evicted",
+        "evict"
+      ]
+    },
+    "text": {
+      "ro": "Scoaterea cuiva din locuința lui, din ordinul autorităților.",
+      "en": "Forcing someone out of their home on the authorities’ orders."
+    },
+    "facts": []
+  },
+  {
+    "id": "strike",
+    "term": {
+      "ro": "grevă",
+      "en": "strike"
+    },
+    "forms": {
+      "ro": [
+        "greva generală",
+        "grevă generală",
+        "greva",
+        "grevă"
+      ],
+      "en": [
+        "general strike",
+        "strike"
+      ]
+    },
+    "text": {
+      "ro": "Oprirea lucrului ca formă de protest. Când se opresc toate fabricile unui oraș, greva e generală.",
+      "en": "Stopping work as a protest. When every factory in a city stops, it is a general strike."
+    },
+    "facts": []
+  },
+  {
+    "id": "guards",
+    "term": {
+      "ro": "Gărzile Patriotice",
+      "en": "Patriotic Guards"
+    },
+    "forms": {
+      "ro": [
+        "Gărzilor Patriotice",
+        "Gărzile Patriotice",
+        "Gărzi Patriotice"
+      ],
+      "en": [
+        "Patriotic Guards"
+      ]
+    },
+    "text": {
+      "ro": "Grupuri de muncitori din fabrici, organizate și înarmate de partid, care trebuiau să apere regimul.",
+      "en": "Groups of factory workers, organised and armed by the Party, who were supposed to defend the regime."
+    },
+    "facts": []
+  },
+  {
+    "id": "informer",
+    "term": {
+      "ro": "informator",
+      "en": "informer"
+    },
+    "forms": {
+      "ro": [
+        "informatorii",
+        "informatori",
+        "informator"
+      ],
+      "en": [
+        "informers",
+        "informer"
+      ]
+    },
+    "text": {
+      "ro": "Om care îi spunea în secret Securității ce vorbesc și ce fac cei din jur: vecini, colegi, rude.",
+      "en": "Someone who secretly told the Securitate what the people around them said and did: neighbours, colleagues, relatives."
+    },
+    "facts": [
+      "F-0.5"
+    ]
+  },
+  {
+    "id": "manifesto",
+    "term": {
+      "ro": "manifest",
+      "en": "manifesto"
+    },
+    "forms": {
+      "ro": [
+        "manifestul",
+        "manifest"
+      ],
+      "en": [
+        "manifesto"
+      ]
+    },
+    "text": {
+      "ro": "Text tipărit și împărțit oamenilor, care anunță o idee sau cheamă la acțiune.",
+      "en": "A printed text handed out to people, announcing an idea or calling for action."
+    },
+    "facts": []
+  },
+  {
+    "id": "militia",
+    "term": {
+      "ro": "miliție",
+      "en": "militia"
+    },
+    "forms": {
+      "ro": [
+        "milițienii",
+        "milițianul",
+        "milițieni",
+        "milițian",
+        "miliției",
+        "miliția",
+        "miliție"
+      ],
+      "en": [
+        "militiamen",
+        "militiaman",
+        "militia"
+      ]
+    },
+    "text": {
+      "ro": "Poliția din România comunistă. Milițienii păzeau ordinea publică, dar ascultau de partid.",
+      "en": "The police force of communist Romania. Militiamen kept public order, but they answered to the Party."
+    },
+    "facts": []
+  },
+  {
+    "id": "secretary",
+    "term": {
+      "ro": "prim-secretar",
+      "en": "first secretary"
+    },
+    "forms": {
+      "ro": [
+        "prim-secretarul",
+        "prim-secretar"
+      ],
+      "en": [
+        "first secretary"
+      ]
+    },
+    "text": {
+      "ro": "Conducătorul partidului într-un județ. Era cel mai puternic om din județ.",
+      "en": "The head of the Party in a county, and the most powerful person in it."
+    },
+    "facts": []
+  },
+  {
+    "id": "reformed",
+    "term": {
+      "ro": "reformat",
+      "en": "Reformed"
+    },
+    "forms": {
+      "ro": [
+        "reformată",
+        "reformați",
+        "reformate",
+        "reformat"
+      ],
+      "en": [
+        "Reformed"
+      ]
+    },
+    "text": {
+      "ro": "Biserica reformată este o biserică protestantă. La Timișoara, credincioșii ei erau mai ales maghiari.",
+      "en": "The Reformed Church is a Protestant church. In Timișoara its members were mostly Hungarian."
+    },
+    "facts": []
+  },
+  {
+    "id": "securitate",
+    "term": {
+      "ro": "Securitate",
+      "en": "Securitate"
+    },
+    "forms": {
+      "ro": [
+        "Securitatea",
+        "Securității",
+        "Securitate"
+      ],
+      "en": [
+        "Securitate"
+      ]
+    },
+    "text": {
+      "ro": "Poliția politică a regimului comunist. Urmărea oamenii care criticau regimul și folosea sute de mii de informatori.",
+      "en": "The communist regime’s political police. It watched people who criticised the regime and used hundreds of thousands of informers."
+    },
+    "facts": [
+      "F-0.5"
+    ]
+  },
+  {
+    "id": "emergency",
+    "term": {
+      "ro": "stare de necesitate",
+      "en": "state of emergency"
+    },
+    "forms": {
+      "ro": [
+        "starea de necesitate",
+        "stare de necesitate"
+      ],
+      "en": [
+        "state of emergency"
+      ]
+    },
+    "text": {
+      "ro": "Regim de urgență: autoritățile pot interzice adunările și circulația în grupuri. Ceaușescu l-a decretat pentru județul Timiș pe 20 decembrie 1989.",
+      "en": "An emergency regime under which the authorities can ban gatherings and people moving in groups. Ceaușescu decreed one for Timiș County on 20 December 1989."
+    },
+    "facts": [
+      "F-6.11"
+    ]
+  },
+  {
+    "id": "telex",
+    "term": {
+      "ro": "telex",
+      "en": "telex"
+    },
+    "forms": {
+      "ro": [
+        "telexul",
+        "telex"
+      ],
+      "en": [
+        "telex"
+      ]
+    },
+    "text": {
+      "ro": "Aparat care primea și trimitea mesaje scrise prin linia telefonică. Redacțiile primeau astfel știrile agențiilor de presă.",
+      "en": "A machine that sent and received typed messages over a telephone line. Newsrooms received news agency reports this way."
+    },
+    "facts": []
+  },
+  {
+    "id": "carrier",
+    "term": {
+      "ro": "transportor blindat",
+      "en": "armoured carrier"
+    },
+    "forms": {
+      "ro": [
+        "transportoarele blindate",
+        "transportoare blindate",
+        "transportor blindat"
+      ],
+      "en": [
+        "armoured personnel carriers",
+        "armoured carriers",
+        "armoured carrier"
+      ]
+    },
+    "text": {
+      "ro": "Vehicul militar blindat, pe roți, care transportă soldați.",
+      "en": "An armoured military vehicle on wheels that carries soldiers."
+    },
+    "facts": []
+  }
+]

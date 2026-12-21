@@ -1,14 +1,16 @@
 import {start,allows,available,imageAt,apply,status,frames,trust,choicesFor} from './state.mjs'
 import {mountMap} from './map.js'
 import {cards as allCards,photos as allPhotos,review as reviewArticle} from './epilogue.mjs'
+import {matcher} from './glossary.mjs'
 import {typeset} from './type.js'
 
 const app=document.querySelector('#app')
 const json=async path=>(await fetch(path+'.json')).json()
 const index=rows=>Object.fromEntries(rows.map(row=>[row.id,row]))
-const [ro,en,ids,history,locations,manifest,meta,epilogue,background]=await Promise.all([
+const [ro,en,ids,history,locations,manifest,meta,epilogue,background,words]=await Promise.all([
   'i18n/ro','i18n/en','content/chapters/index','content/history/facts',
-  'content/history/places','content/images.manifest','assets/map/map-meta','content/epilogue','content/background'
+  'content/history/places','content/images.manifest','assets/map/map-meta','content/epilogue','content/background',
+  'content/history/glossary'
 ].map(json))
 const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))))
 const facts=index(history),places=index(locations),images=index(manifest)
@@ -44,7 +46,7 @@ if(jump){
 const prefs=data.settings
 // The epilogue is not a day of its own: it reads every run and keeps the last day loaded.
 let ch=chapters[data.active]??chapters[ids.at(-1)], s=data.runs[ch.id]
-let screen=dev?'dev':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence
+let screen=dev?'dev':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence,term
 let t,handlers=[],hint=0,timer,focusBefore,lastFlash=0,lastTransition=0
 const ambient=new Audio(),shutter=new Audio('assets/audio/shutter.wav')
 ambient.loop=true
@@ -83,6 +85,26 @@ const picture=(img,attrs='',cls='')=>img.status==='planned'?
   `<div class="planned ${cls}" role="img" aria-label="${local(img.alt)}" ${attrs}><p>${local(img.alt)}</p></div>`:
   `<img class="${cls}" src="${pathFor(img)}" alt="${local(img.alt)}" ${attrs}>`
 const name=()=>data.person+' Mureșan'
+// Period words are underlined once per text; selecting one explains it without closing what is open.
+const glossary=index(words),matchers={ro:matcher(words,'ro'),en:matcher(words,'en')}
+function gloss(text){
+  const {re,id}=matchers[prefs.lang],used=new Set()
+  return text.replace(re,word=>{
+    const k=id(word)
+    if(used.has(k))return word
+    used.add(k)
+    return button(word,()=>{term=k;render(true)},'term','aria-haspopup="dialog"')
+  })
+}
+const sourcesOf=g=>[...g.facts.flatMap(id=>facts[id].sources),...(g.sources??[])]
+function explain(g){
+  const src=sourcesOf(g)
+  return `<h3>${local(g.term)}</h3><p>${local(g.text)}</p>${src.length?'<small>'+t.sources+' · '+src.join(' · ')+'</small>':''}`
+}
+function glossBox(){
+  return `<aside class="gloss" role="dialog" aria-label="${local(glossary[term].term)}">${explain(glossary[term])}
+    ${button(t.close+' ×',()=>{term=null;render(true)})}</aside>`
+}
 // A fact without an attested hour shows its day; one with neither shows no label.
 const day=iso=>new Date(iso+'T12:00').toLocaleDateString(prefs.lang==='en'?'en-GB':'ro',{day:'numeric',month:'long'})
 function openPanel(id){
@@ -153,7 +175,7 @@ function setup(){
 function backgroundText(){
   const level=junior()?'junior':'senior'
   return `<p class="lead">${local(background.intro)}</p>`+background.items.map(item=>
-    `<h2>${local(item.heading)}</h2><p>${local(item[level])}</p>`).join('')+
+    `<h2>${local(item.heading)}</h2><p>${gloss(local(item[level]))}</p>`).join('')+
     `<p class="lead">${local(background.closing)}</p><h2>${t.sources}</h2>`+
     [...new Set(background.items.flatMap(item=>facts[item.fact].sources))].map(src=>'<small>'+src+'</small>').join('<br>')
 }
@@ -264,13 +286,13 @@ function overlay(){
     // Trust changes what people say: a wary opening when it is low, a confidence when it is high.
     const band=trust(s),wary=band==='low'&&dialog.wary,confide=band==='high'&&dialog.trusted
     return `<section class="dialog"><strong>${local(dialog.name)}</strong>
-    <p>${local(reply??(wary?dialog.wary.line:dialog.line))} ${!reply&&!junior()&&dialog.extra&&!wary?local(dialog.extra):''}
-    ${!reply&&confide?local(dialog.trusted):''}</p>
+    <p>${gloss(local(reply??(wary?dialog.wary.line:dialog.line))+' '+(!reply&&!junior()&&dialog.extra&&!wary?local(dialog.extra):'')+
+      ' '+(!reply&&confide?local(dialog.trusted):''))}</p>
     ${!reply&&(wary||confide)?`<small class="trust">${t[wary?'lowTrust':'highTrust']}</small>`:''}
     <div class="row">${reply?primary(t.next,()=>{dialog=reply=null;render()}):
       choices.map((a,i)=>button((i+1)+'. '+local(a.label),()=>choose(a),'','data-option="'+(i+1)+'"')).join('')}</div></section>`
   }
-  if(s.alert||message||report)return `<section class="dialog" role="status">${s.alert?local(ch.warning):report?local(facts[report].text):local(message)}
+  if(s.alert||message||report)return `<section class="dialog" role="status">${gloss(s.alert?local(ch.warning):report?local(facts[report].text):local(message))}
     ${primary(t.next,()=>{if(s.alert)s.alert=false;else message=report=null;render()})}</section>`
   return ''
 }
@@ -354,7 +376,7 @@ function play(){
 function cards(short=false){
   return Object.entries(s.cards).map(([id,entries])=>{
     const verdict=status(ch,entries)
-    return `<article><b class="red">${t[verdict]}</b><h3>${local(ch.claims[id])}</h3>`+
+    return `<article><b class="red">${t[verdict]}</b><h3>${gloss(local(ch.claims[id]))}</h3>`+
       (short&&verdict!=='conflict'?'':entries.map(e=>{
         const src=ch.sources[e.source]
         return `<p>${clock(e.time)} · ${local(src.name)} · ${t[src.kind]} · ${t[e.against?'against':'support']}</p>
@@ -381,11 +403,13 @@ function prints(){
 }
 const mapHTML='<div id="map"></div>'
 function notebook(){
-  const tabs=['cards','timeline','photos','map']
+  const tabs=['cards','timeline','photos','map','words']
   const content={
     cards:()=>'<h2>'+t.board+'</h2><p>'+t.rule+'</p>'+cards(),
     timeline:()=>ch.times.slice(0,ch.times.indexOf(moment())+1).map(m=>
-      '<p><time>'+clock(m.fact)+'</time> · '+local(facts[m.fact].text)+'</p>').join('')+sketch(ch),
+      '<p><time>'+clock(m.fact)+'</time> · '+gloss(local(facts[m.fact].text))+'</p>').join('')+sketch(ch),
+    words:()=>'<div class="words">'+[...words].sort((a,b)=>local(a.term).localeCompare(local(b.term),prefs.lang))
+      .map(g=>'<article>'+explain(g)+'</article>').join('')+'</div>',
     photos:()=>'<div class="columns">'+prints()+'</div>',
     map:()=>mapHTML
   }
@@ -420,7 +444,7 @@ function archive(review=false){
     c.archive.facts.map(id=>{
       const f=facts[id]
       const when=f.time??(f.date?day(f.date):'')
-      return `<article>${when?typed(when,review?'':c.id+':archive:'+id,'time'):''}<p>${local(f.text)}</p><small>${f.sources.join(' · ')}</small></article>`
+      return `<article>${when?typed(when,review?'':c.id+':archive:'+id,'time'):''}<p>${gloss(local(f.text))}</p><small>${f.sources.join(' · ')}</small></article>`
     }).join('')+'<h2>'+t.map+'</h2>'+mapHTML+sketch(c)+
     (review?'':foot(local(c.date),primary(t.next,()=>advance('end')))),true)
 }
@@ -492,7 +516,7 @@ function epilogueLesson(){
   return page(epilogueHead()+`<h1>${local(l.title)}</h1><p class="lead">${local(l[level])}</p>`+
     l.facts[level].map(id=>{
       const f=facts[id],when=f.time??(f.date?day(f.date):'')
-      return `<article>${when?'<time>'+when+'</time>':''}<p>${local(f.text)}</p><small>${f.sources.join(' · ')}</small></article>`
+      return `<article>${when?'<time>'+when+'</time>':''}<p>${gloss(local(f.text))}</p><small>${f.sources.join(' · ')}</small></article>`
     }).join('')+
     `<h2>${local(l.rumour[printed?'published':'avoided'])}</h2><div class="press edition"><h2>${ch.paper.name}</h2><hr>
     <h3>${local(l.rumour.headline)}</h3></div><p>${local(l.rumour.note)}</p>`+
@@ -538,7 +562,7 @@ function render(keep=false){
   const explore=screen==='run' && s.page==='play' && !panel
   app.className=explore?'explore':''
   const pages={warning,language,setup,background:backgroundPage,resume:menuPage,consequence,notice,context,play,quiz,paper,archive,end,epilogue:epiloguePage,dev:()=>page(mapHTML,true)}
-  app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
+  app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(term?glossBox():'')+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
   const road=app.querySelector('.street')
   if(road){
     const labels=ch.walk.route.map(id=>local(ch.nodes[id].name))
@@ -566,7 +590,7 @@ function render(keep=false){
     },9000)
   }
   const target=keep&&focused!==undefined?app.querySelector('[data-action="'+focused+'"]'):null
-  ;(target??app.querySelector('.dialog button')??app).focus({preventScroll:true})
+  ;(app.querySelector('.gloss button')??target??app.querySelector('.dialog [data-option],.dialog .primary')??app).focus({preventScroll:true})
   window.scrollTo(0,keep?scroll:0)
   typeset(app,{still:prefs.motion,volume:prefs.volume})
   sound();save()
@@ -586,10 +610,11 @@ app.oninput=e=>{
 document.addEventListener('keydown',e=>{
   if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey)return
   if(e.key==='Escape'){
-    if(panel)dismiss()
+    if(term){term=null;render(true)}
+    else if(panel)dismiss()
     else if(screen==='run'&&s.page==='play'&&overlayVisible()){
       if(dialog){dialog=reply=null;render()}
-      else app.querySelector('.dialog button').click()
+      else app.querySelector('.dialog .primary').click()
     }
     else if(screen==='run'&&s.page==='play'&&hybrid()&&s.walk?.board)inspectStreet()
     else if(silence)quiet(false)

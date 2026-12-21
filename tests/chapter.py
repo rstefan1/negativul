@@ -22,6 +22,7 @@ threading.Thread(target=server.serve_forever, daemon=True).start()
 url = f'http://127.0.0.1:{server.server_port}/negativul/'
 prologue = json.loads(Path('content/chapters/ch0.json').read_text())
 background = json.loads(Path('content/background.json').read_text())
+glossary = json.loads(Path('content/history/glossary.json').read_text())
 chapter = json.loads(Path('content/chapters/ch1.json').read_text())
 second = json.loads(Path('content/chapters/ch2.json').read_text())
 third = json.loads(Path('content/chapters/ch3.json').read_text())
@@ -133,12 +134,23 @@ def run(browser, lang, junior, method='keyboard'):
         label('book')
         cards=page.inner_text('body')
         assert t['confirmed'] in cards and t['rumour'] in cards
+        label('words')
+        assert page.locator('.words article').count()==len(glossary)
         label('close')
         spot('icoanei' if ro else 'behind the icon')
         assert prologue['paper']['headline'][lang] in page.inner_text('body')
         click('.primary')
         assert page.locator('article').count()==len(prologue['archive']['facts'])
         assert prologue['archive']['note'][lang] in page.inner_text('body')
+        # A period word in the archive opens its explanation over the page.
+        eviction=next(g for g in glossary if g['id']=='eviction')
+        click('.term:text-is("'+('evacueze' if ro else 'evict')+'")')
+        assert eviction['text'][lang] in page.inner_text('.gloss')
+        if method=='keyboard':
+            press('Escape')
+        else:
+            click('.gloss button')
+        assert not page.locator('.gloss').count()
         click('.primary')
         assert t['prologueEnd'] in page.inner_text('body')
         assert state('ch0')['flags']['hide']=='icon'

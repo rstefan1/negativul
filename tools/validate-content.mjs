@@ -2,6 +2,7 @@ import {readFileSync,statSync} from 'node:fs'
 import assert from 'node:assert/strict'
 import {start,available,allows,apply,imageAt,trust,choicesFor} from '../js/state.mjs'
 import {review} from '../js/epilogue.mjs'
+import {matcher} from '../js/glossary.mjs'
 
 const read=file=>readFileSync(file,'utf8')
 function schema(v,r,path){
@@ -10,7 +11,8 @@ function schema(v,r,path){
   if(r.enum)assert(r.enum.includes(v),path+' invalid '+v)
   if(type==='object'){
     for(const k of r.required??[])assert(Object.hasOwn(v,k),path+' missing '+k)
-    if('ro' in v||'en' in v)assert(v.ro?.trim() && v.en?.trim(),path+' translation')
+    // A translated pair is two texts, or two lists such as a glossary word's forms.
+    if('ro' in v||'en' in v)assert(Array.isArray(v.ro)&&Array.isArray(v.en)||v.ro?.trim?.()&&v.en?.trim?.(),path+' translation')
     for(const [k,item] of Object.entries(v))schema(item,r.properties?.[k]??r.additionalProperties??{},path+'.'+k)
   }
   if(type==='array'){
@@ -47,7 +49,7 @@ for(const img of Object.values(images)){
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
-for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','style.css']){
+for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/glossary.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','style.css']){
   assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
 }
 function validate(ch){
@@ -158,5 +160,26 @@ for(const [ending,runs] of Object.entries({
 }))assert.equal(review(epi,chapters,runs,picked).ending.id,ending)
 const context=load('content/background')
 for(const item of context.items)assert(facts[item.fact]&&item.junior&&item.senior,item.fact)
+// The glossary: each word explains itself, cites what it states and appears somewhere in the game.
+const glossary=unique(load('content/history/glossary'))
+for(const g of Object.values(glossary)){
+  for(const id of g.facts)assert(facts[id],id)
+  for(const lang of ['ro','en'])assert(g.forms[lang].length&&g.term[lang]&&g.text[lang],g.id)
+}
+const corpus={ro:[],en:[]}
+function collect(v){
+  if(Array.isArray(v))v.forEach(collect)
+  else if(v&&typeof v==='object'){
+    if(typeof v.ro==='string'&&typeof v.en==='string'){corpus.ro.push(v.ro);corpus.en.push(v.en)}
+    Object.values(v).forEach(collect)
+  }
+}
+collect([Object.values(facts),Object.values(chapters),epi,context])
+for(const lang of ['ro','en']){
+  const {re,id}=matcher(Object.values(glossary),lang),found=new Set()
+  for(const text of corpus[lang])for(const m of text.matchAll(re))found.add(id(m[0]))
+  for(const g of Object.keys(glossary))assert(found.has(g),'glossary word never shown: '+g+' ('+lang+')')
+}
+console.log('glossary',Object.keys(glossary).length,'words')
 console.log('epilogue',epi.endings.length,'endings,',epi.quiz.length,'questions')
 console.log(Object.keys(facts).length,'facts,',Object.keys(images).length,'images. OK')
