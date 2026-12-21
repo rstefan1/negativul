@@ -58,9 +58,9 @@ const close=()=>button(t.close+' ×',dismiss)
 const pathFor=img=>img.status==='placeholder' && prefs.lang==='en'?img.path.replace('.webp','.en.webp'):img.path
 const mark=img=>img.status==='generated'?t[img.type]:t[img.status]
 // A planned scene has no file yet: show its description on a blank card instead.
-const picture=(img,attrs='')=>img.status==='planned'?
-  `<div class="planned" role="img" aria-label="${local(img.alt)}" ${attrs}><p>${local(img.alt)}</p></div>`:
-  `<img src="${pathFor(img)}" alt="${local(img.alt)}" ${attrs}>`
+const picture=(img,attrs='',cls='')=>img.status==='planned'?
+  `<div class="planned ${cls}" role="img" aria-label="${local(img.alt)}" ${attrs}><p>${local(img.alt)}</p></div>`:
+  `<img class="${cls}" src="${pathFor(img)}" alt="${local(img.alt)}" ${attrs}>`
 const name=()=>data.person+' Mureșan'
 function openPanel(id){
   if(!panel) focusBefore=document.activeElement?.dataset.action
@@ -274,7 +274,7 @@ function play(){
   if(leak)lastTransition=Date.now()
   const line=n.noClock?t.night:clock(s.time)
   return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
-    ${picture(img,'class="view"')}<div class="shade"></div><div class="grain"></div>
+    ${picture(img,'','view')}<div class="shade"></div><div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     ${hud(line,local(n.name))}
     <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${mark(img)}</small>
