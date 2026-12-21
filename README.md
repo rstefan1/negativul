@@ -16,6 +16,8 @@ Cele două variante împart salvarea. Folosește o fereastră privată pentru o 
 
 ### Prologul
 
+Înaintea prologului, ecranul „Timișoara, 1989” arată în cam un minut cum se trăia atunci: mâncarea raționalizată și cozile, frigul și curentul întrerupt, televizorul de două ore, informatorii Securității. Textul e mai scurt la Gimnaziu. Fiecare afirmație are sursă (F-0.1, F-0.3–F-0.5). Ecranul se poate sări și se redeschide din Meniu → Despre. Textele sunt în `content/background.json`.
+
 Joi seara, 14 decembrie, înainte de Capitolul 1. În redacție, Bârsan îți spune că ziarul nu va scrie nimic despre pastorul din Piața Maria. La coada de la alimentară alegi dacă fotografiezi oamenii, rafturile goale sau nimic. Acasă, bunica îți spune ce a auzit de la o vecină, iar televizorul și programul din ziar arată cum se confirmă o afirmație. Ascunzi rola, citești ziarul oficial și deschizi prima fișă de arhivă. Ordonarea evenimentelor lipsește, fiindcă seara nu are momente datate. Cele șase scene și schița sunt `planned`.
 
 ### Stadiul Capitolului 1
@@ -87,6 +89,8 @@ At 8:30, hold W until you reach the group on the right. Move with WASD and look 
 Both routes share a save. Use a private window to try a fresh morning if your save is further along. The facades, stop, tram, cars and people are artistic reconstructions. Positions based on the present-day map © OpenStreetMap contributors (ODbL) need review. Render resolution decreases on slower devices. Three.js r180 and its MIT license are in `vendor/three`.
 
 ### Prologue
+
+Before the prologue, the “Timișoara, 1989” screen shows in about a minute what life was like then: rationed food and queues, cold homes and power cuts, two hours of television, the Securitate’s informers. The text is shorter at middle-school level. Every statement has a source (F-0.1, F-0.3–F-0.5). The screen can be skipped and reopened from Menu → About. Its texts live in `content/background.json`.
 
 Thursday evening, 14 December, before Chapter 1. In the newsroom Bârsan tells you the paper will print nothing about the pastor in Maria Square. In the food queue you choose whether to photograph the people, the empty shelves or nothing. At home Grandma repeats what a neighbour told her, while the television and the printed TV listings show how a claim gets confirmed. You hide the film, read the official paper and open your first archive file. There is no event ordering, since the evening has no dated moments. Its six scenes and the sketch are `planned`.
 

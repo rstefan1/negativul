@@ -6,9 +6,9 @@ import {typeset} from './type.js'
 const app=document.querySelector('#app')
 const json=async path=>(await fetch(path+'.json')).json()
 const index=rows=>Object.fromEntries(rows.map(row=>[row.id,row]))
-const [ro,en,ids,history,locations,manifest,meta,epilogue]=await Promise.all([
+const [ro,en,ids,history,locations,manifest,meta,epilogue,background]=await Promise.all([
   'i18n/ro','i18n/en','content/chapters/index','content/history/facts',
-  'content/history/places','content/images.manifest','assets/map/map-meta','content/epilogue'
+  'content/history/places','content/images.manifest','assets/map/map-meta','content/epilogue','content/background'
 ].map(json))
 const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))))
 const facts=index(history),places=index(locations),images=index(manifest)
@@ -147,7 +147,19 @@ function setup(){
   return page(head(t.subtitle,menu())+`<h1>${t.title}</h1>
     <fieldset><legend>${t.mode}</legend>${choice('mode',['junior','senior'])}</fieldset>
     <fieldset><legend>${t.character} · Mureșan</legend>${choice('person',['Andrei','Ana'])}</fieldset>`+
-    foot(heading(),primary(t.next,()=>enter())))
+    foot(heading(),primary(t.next,()=>{if(jump)enter();else{screen='background';render()}})))
+}
+// “Timișoara, 1989”: everyday life before the prologue, at the chosen school level. It can be skipped and reopened from About.
+function backgroundText(){
+  const level=junior()?'junior':'senior'
+  return `<p class="lead">${local(background.intro)}</p>`+background.items.map(item=>
+    `<h2>${local(item.heading)}</h2><p>${local(item[level])}</p>`).join('')+
+    `<p class="lead">${local(background.closing)}</p><h2>${t.sources}</h2>`+
+    [...new Set(background.items.flatMap(item=>facts[item.fact].sources))].map(src=>'<small>'+src+'</small>').join('<br>')
+}
+function backgroundPage(){
+  return page(head(t.subtitle,menu())+`<h1>${local(background.title)}</h1>`+backgroundText()+
+    foot(button(t.skip,()=>enter()),primary(t.next,()=>enter())))
 }
 function notice(){
   return page(head(opening(),menu())+`<h1>${local(ch.title)}</h1>
@@ -181,7 +193,7 @@ function settings(){
   ${document.fullscreenEnabled?button(t.full,()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})):''}`
 }
 function about(){
-  return `<p>${t.fiction}</p><p>${t.scene} · ${t.sketch}</p><p>${t.credits}</p>
+  return `${button(local(background.title),()=>openPanel('background'))}<p>${t.fiction}</p><p>${t.scene} · ${t.sketch}</p><p>${t.credits}</p>
   <small>${t.credit}</small><h2>${t.sources}</h2>`+
   [...new Set([...ch.context,...ch.archive.facts].flatMap(id=>facts[id].sources))].map(src=>'<p>'+src+'</p>').join('')
 }
@@ -197,7 +209,7 @@ function panelPage(){
   if(panel==='book')return notebook()
   if(panel==='archive')return archive(true)
   const contents={
-    settings,about,
+    settings,about,background:backgroundText,
     reset:()=>`<p class="lead">${t.sure}</p>${button(t.cancel,dismiss)} ${button(t.reset,()=>{
       data.runs={};data.epilogue=undefined;data.active=ids[0];ch=chapters[data.active];s=null
       screen='setup';panel=back='';hint=0;tab='cards';wrong=false;render()
@@ -525,7 +537,7 @@ function render(keep=false){
   document.querySelector('#rotate').textContent=t.rotate
   const explore=screen==='run' && s.page==='play' && !panel
   app.className=explore?'explore':''
-  const pages={warning,language,setup,resume:menuPage,consequence,notice,context,play,quiz,paper,archive,end,epilogue:epiloguePage,dev:()=>page(mapHTML,true)}
+  const pages={warning,language,setup,background:backgroundPage,resume:menuPage,consequence,notice,context,play,quiz,paper,archive,end,epilogue:epiloguePage,dev:()=>page(mapHTML,true)}
   app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
   const road=app.querySelector('.street')
   if(road){
@@ -581,7 +593,7 @@ document.addEventListener('keydown',e=>{
     }
     else if(screen==='run'&&s.page==='play'&&hybrid()&&s.walk?.board)inspectStreet()
     else if(silence)quiet(false)
-    else if(screen==='run'||screen==='setup'||screen==='epilogue')openPanel('menu')
+    else if(screen==='run'||screen==='setup'||screen==='background'||screen==='epilogue')openPanel('menu')
     return
   }
   if(!app.classList.contains('explore'))return

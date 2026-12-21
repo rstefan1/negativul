@@ -21,6 +21,7 @@ server = ThreadingHTTPServer(('127.0.0.1', 0), Site)
 threading.Thread(target=server.serve_forever, daemon=True).start()
 url = f'http://127.0.0.1:{server.server_port}/negativul/'
 prologue = json.loads(Path('content/chapters/ch0.json').read_text())
+background = json.loads(Path('content/background.json').read_text())
 chapter = json.loads(Path('content/chapters/ch1.json').read_text())
 second = json.loads(Path('content/chapters/ch2.json').read_text())
 third = json.loads(Path('content/chapters/ch3.json').read_text())
@@ -105,6 +106,11 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         label('junior' if junior else 'senior')
         label('Ana')
+        click('.primary')
+        level='junior' if junior else 'senior'
+        assert all(item[level][lang] in page.inner_text('body') for item in background['items'])
+        other='senior' if junior else 'junior'
+        assert background['items'][0][other][lang] not in page.inner_text('body')
         click('.primary')
         assert prologue['intro'][lang] in page.inner_text('body')
         assert (t['prologue']+' · '+prologue['date'][lang]).upper() in page.inner_text('header').upper()

@@ -1,0 +1,76 @@
+{
+  "title": {
+    "ro": "Timișoara, 1989",
+    "en": "Timișoara, 1989"
+  },
+  "intro": {
+    "ro": "Înainte să începi, cum se trăia în iarna lui 1989. Fără asta nu se înțelege de ce era nevoie de curaj ca să stai în fața unei case cu o lumânare aprinsă.",
+    "en": "Before you begin, here is what life was like in the winter of 1989. Without it, you cannot understand why it took courage to stand outside a house holding a lit candle."
+  },
+  "items": [
+    {
+      "fact": "F-0.3",
+      "heading": {
+        "ro": "Mâncarea",
+        "en": "Food"
+      },
+      "junior": {
+        "ro": "Alimentele de bază se dădeau în cantități limitate. Ca să cumperi mâncare, stăteai ore întregi la coadă, de multe ori degeaba.",
+        "en": "Basic foods were handed out in limited amounts. To buy food you queued for hours, often for nothing."
+      },
+      "senior": {
+        "ro": "Alimentele de bază erau raționalizate încă din 1980: fiecare primea doar o cantitate stabilită. Cozile făceau parte din fiecare zi, iar rafturile goale erau obișnuite.",
+        "en": "Basic foods had been rationed since 1980: each person got only a fixed amount. Queues were part of every day, and empty shelves were normal."
+      }
+    },
+    {
+      "fact": "F-0.4",
+      "heading": {
+        "ro": "Frigul și întunericul",
+        "en": "Cold and darkness"
+      },
+      "junior": {
+        "ro": "Iarna, în multe case era frig. Gazele și curentul se opreau des, ca statul să facă economie.",
+        "en": "In winter, many homes were cold. Gas and electricity were often cut off so the state could save energy."
+      },
+      "senior": {
+        "ro": "Iarna, locuințele erau neîncălzite, iar gazele și curentul electric erau adesea întrerupte, ca să se facă economie. Oamenii învățau, gătau și se încălzeau cum puteau.",
+        "en": "In winter homes went unheated, and gas and electricity were often cut off to save energy. People studied, cooked and kept warm however they could."
+      }
+    },
+    {
+      "fact": "F-0.1",
+      "heading": {
+        "ro": "Televizorul",
+        "en": "Television"
+      },
+      "junior": {
+        "ro": "Televiziunea avea doar vreo două ore de program pe zi, mai ales despre familia Ceaușescu.",
+        "en": "Television broadcast for only about two hours a day, mostly about the Ceaușescu family."
+      },
+      "senior": {
+        "ro": "Din 1985, Televiziunea Română își redusese programul la aproximativ două ore pe zi, din cauza crizei de energie. Programul era dominat de propaganda despre familia Ceaușescu.",
+        "en": "From 1985, Romanian television had cut its schedule to about two hours a day because of the energy crisis. Propaganda about the Ceaușescu family dominated the broadcasts."
+      }
+    },
+    {
+      "fact": "F-0.5",
+      "heading": {
+        "ro": "Frica",
+        "en": "Fear"
+      },
+      "junior": {
+        "ro": "Securitatea, poliția politică a regimului, avea sute de mii de informatori. Oricine putea povesti mai departe ce ai spus, așa că oamenii se fereau să vorbească deschis.",
+        "en": "The Securitate, the regime’s political police, had hundreds of thousands of informers. Anyone might pass on what you said, so people were careful not to speak openly."
+      },
+      "senior": {
+        "ro": "Securitatea, poliția politică a regimului, a recrutat din 1948 până în 1989 cel puțin 650.000 de informatori, peste 200.000 numai în anii ’80. Un vecin, un coleg sau o rudă putea raporta ce ai spus. De aceea oamenii vorbeau în șoaptă, iar o adunare pe stradă era un risc.",
+        "en": "The Securitate, the regime’s political police, recruited at least 650,000 informers between 1948 and 1989, more than 200,000 of them in the 1980s alone. A neighbour, a colleague or a relative could report what you said. So people spoke in whispers, and gathering in the street was a risk."
+      }
+    }
+  ],
+  "closing": {
+    "ro": "În decembrie 1989, la Timișoara, oamenii au ieșit totuși în stradă.",
+    "en": "In December 1989, in Timișoara, people went out into the streets all the same."
+  }
+}

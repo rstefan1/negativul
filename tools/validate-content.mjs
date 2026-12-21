@@ -156,5 +156,7 @@ for(const [ending,runs] of Object.entries({
   silent:{ch5:run({statement:'signed'})},
   witness:{ch5:run({statement:'refused',found:'safe'}),ch7:run({rumour:'refused',quotes:'consent'},8)}
 }))assert.equal(review(epi,chapters,runs,picked).ending.id,ending)
+const context=load('content/background')
+for(const item of context.items)assert(facts[item.fact]&&item.junior&&item.senior,item.fact)
 console.log('epilogue',epi.endings.length,'endings,',epi.quiz.length,'questions')
 console.log(Object.keys(facts).length,'facts,',Object.keys(images).length,'images. OK')

@@ -28,6 +28,48 @@
     "status": "verified"
   },
   {
+    "id": "F-0.3",
+    "text": {
+      "ro": "Încă din 1980, alimentele de bază erau raționalizate, iar oamenii stăteau la cozi ca să-și cumpere mâncarea.",
+      "en": "From 1980 basic foods were rationed, and people had to queue to buy their food."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Ștefan Lică, „Cum a condamnat Ceaușescu la foamete întreaga țară”, Adevărul, 20 noiembrie 2018 (cu istoricul Andrei Bezeșan)"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-0.4",
+    "text": {
+      "ro": "Iarna, locuințele erau neîncălzite, iar gazele și curentul electric erau adesea întrerupte, ca să se facă economie.",
+      "en": "In winter homes went unheated, and gas and electricity were often cut off to save energy."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Ștefan Lică, „Cum a condamnat Ceaușescu la foamete întreaga țară”, Adevărul, 20 noiembrie 2018 (cu istoricul Andrei Bezeșan)"
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "F-0.5",
+    "text": {
+      "ro": "Din 1948 până în decembrie 1989, Securitatea a recrutat cel puțin 650.000 de informatori. Peste 200.000 au fost recrutați numai între 1980 și 1989.",
+      "en": "From 1948 to December 1989, the Securitate recruited at least 650,000 informers. More than 200,000 were recruited between 1980 and 1989 alone."
+    },
+    "date": null,
+    "time": null,
+    "place": null,
+    "sources": [
+      "Andreea Ofițeru, „CNSAS: În ultimii zece ani de comunism, Securitatea a recrutat o treime din informatorii perioadei 1948 - 1990”, Europa Liberă România, 2 septembrie 2024"
+    ],
+    "status": "verified"
+  },
+  {
     "id": "F-1.1",
     "text": {
       "ro": "În fața locuinței pastorului din strada Timotei Cipariu nr. 1 sunt 20–25 de persoane, care spun că îl păzesc ca să nu fie evacuat; locuința era supravegheată de Securitate.",

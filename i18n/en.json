@@ -122,5 +122,7 @@
   "score": "Correct answers",
   "again": "Play again",
   "lowTrust": "This person does not trust you.",
-  "highTrust": "This person trusts you."
+  "highTrust": "This person trusts you.",
+  "background": "Timișoara, 1989",
+  "skip": "Skip"
 }
