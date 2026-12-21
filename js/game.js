@@ -110,6 +110,8 @@ function glossBox(){
 }
 // A fact without an attested hour shows its day; one with neither shows no label.
 const day=iso=>new Date(iso+'T12:00').toLocaleDateString(prefs.lang==='en'?'en-GB':'ro',{day:'numeric',month:'long'})
+// On the map facts from several days sit together, so each shows its day before its hour.
+const dated=f=>[f.date&&day(f.date),f.time].filter(Boolean).join(', ')
 function openPanel(id){
   if(!panel) focusBefore=document.activeElement?.dataset.action
   back=panel
@@ -594,7 +596,7 @@ function render(keep=false){
   const map=app.querySelector('#map')
   if(map){
     const c=panel==='archive'?archiveChapter:ch,all=dev||(screen==='epilogue'&&!panel)
-    mountMap(map,{places:all?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev,
+    mountMap(map,{places:all?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev,when:dated,
       shown:all?null:new Set(c.archive.facts),notes:screen==='epilogue'&&!panel?placeNotes:null})
   }
 

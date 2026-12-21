@@ -540,6 +540,9 @@ def run(browser, lang, junior, method='keyboard'):
         click('.legend button:has-text("'+house['name1989'][lang]+'")')
         compare=page.inner_text('.compare').upper()
         assert all(x.upper() in compare for x in [t['notedThen'],t['archiveShows'],t['chapter']+' 1']), compare
+        # Facts from several days show their day before the hour; one with neither starts with its text.
+        assert ('15 decembrie, 8:30' if lang=='ro' else '15 December, 8:30').upper() in compare, compare
+        assert not page.locator('.compare p').filter(has_text='Mineu').first.inner_text().startswith('·')
         label('silence')
         assert page.locator('.silence .candle').count()==1
         if method=='keyboard':
