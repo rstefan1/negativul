@@ -235,7 +235,7 @@ function spot(a){
   const x=Math.min(...xs),y=Math.min(...ys),w=Math.max(...xs)-x,h=Math.max(...ys)-y
   const path=a.polygon.map(([u,v])=>(u-x)*100/w+'% '+(v-y)*100/h+'%').join(',')
   return button('<span>'+local(a.label)+'</span>',()=>perform(a),'spot',
-    `style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;clip-path:polygon(${path})"`)
+    `data-kind="${a.kind}" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;--shape:polygon(${path})"`)
 }
 function hybrid(){
   return walk && !prefs.photoOnly && ch.walk && ch.walk.time===s?.time

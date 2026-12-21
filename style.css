@@ -74,10 +74,14 @@ img.view{object-fit:contain}
 .tag{right:1.6vw;top:calc(54px + 1.4rem);padding:3px 8px;pointer-events:none}
 .turn{top:46%;font:2rem Georgia;padding:.2em}
 .prev{left:1vw}.next{right:1vw}
-.spot{position:absolute;color:white;border:0;opacity:0;background:transparent;padding:0}
-.spot span{display:inline-block;padding:.55rem;background:#101b1bf5;border:1px solid var(--gold);max-width:95%}
+.spot{position:absolute;color:white;border:0;opacity:0;background:transparent;padding:0;pointer-events:none}
+/* Clip the hit area without cutting off the text at sloping edges. */
+.spot::before{content:'';position:absolute;inset:0;clip-path:var(--shape);pointer-events:auto}
+.spot span{display:inline-block;position:relative;pointer-events:auto;padding:.45rem;background:#101b1bf5;border:1px solid var(--gold);max-width:95%}
+img.view~.targets .spot:is([data-kind=photograph],[data-kind=pickup]){display:flex;align-items:flex-start;justify-content:center}
 .show .spot,.spot:hover,.spot:focus{opacity:1}
-.spot:hover,.spot:focus{background:#ffdf8d26}
+.spot:hover,.spot:focus{background:transparent}
+.spot:hover::before,.spot:focus::before{background:#ffdf8d26}
 .spot:focus span,.spot:hover span{background:var(--gold);color:var(--ink)}
 .dialog{width:min(920px,96%);bottom:3%;left:50%;transform:translateX(-50%);border-top:3px solid var(--gold);padding:1.3rem;max-height:70%;overflow:auto}
 .dialog strong{color:var(--gold)}
