@@ -12,7 +12,13 @@ Explorarea 3D din Capitolul 1 poate folosi WebGL. Proba folosește Three.js loca
 
 Adaugă `?dev=1&explore=3d` la adresa jocului. La 8:30 mergi drept înainte cu W până la grupul din dreapta. Folosește WASD pentru mers, săgețile sau tragerea cu mouse-ul pentru privire. Pe tabletă ține apăsată o săgeată de pe ecran și trage pe stradă pentru a privi. Apasă E sau atinge butonul de observare lângă enoriașa cu basma vișinie. Pe planșă folosește A/D sau glisează. E te aduce înapoi pe trotuar. După conversație poți continua ziua în prima vedere, pe traseul fotografic.
 
-Cele două variante împart salvarea. Folosește o fereastră privată pentru o probă nouă dacă ai trecut de dimineață. Geometria, materialele generate și siluetele sunt provizorii. Pozițiile se bazează pe harta actuală © OpenStreetMap contributors (ODbL) și necesită verificare. Rezoluția scade la randare lentă. Biblioteca Three.js r180 și licența MIT sunt în `vendor/three`.
+Cele două variante împart salvarea. Folosește o fereastră privată pentru o probă nouă dacă ai trecut de dimineață. Fațadele, stația, tramvaiul, automobilele și personajele sunt reconstituiri artistice. Pozițiile se bazează pe harta actuală © OpenStreetMap contributors (ODbL) și necesită verificare. Rezoluția scade la randare lentă. Biblioteca Three.js r180 și licența MIT sunt în `vendor/three`.
+
+### Stadiul Capitolului 1
+
+Povestea se poate juca până la final pe traseul fotografic, în română sau engleză și la ambele niveluri. La 8:30 proba 3D adaugă strada cu pavaj umed, stația cu adăpost, tramvaiul, două mașini și grupul din fața bisericii. Caută basmaua vișinie, apoi compară mărturia cu observația proprie în carnet. Ambele trasee folosesc aceleași cartonașe, fotografii și alegeri.
+
+Înainte de finalizare mai trebuie revizuite clădirile și personajele, verificate coordonatele, evaluate controalele și performanța pe dispozitive fizice și stabilit cât din stradă se păstrează în 3D după 8:30. Urmează înlocuirea substitutelor necesare, ambianțele, revizia istorică și pedagogică și testarea integrală după integrarea resurselor finale.
 
 ### Imagini și sunet
 
@@ -40,7 +46,13 @@ Chapter 1 allows WebGL for 3D exploration. The prototype uses a local copy of Th
 
 Append `?dev=1&explore=3d` to the game URL. At 8:30, hold W until you reach the group on the right. Move with WASD and look with arrow keys or mouse drag. On a tablet hold an on-screen arrow and drag on the street to look around. Press E or tap the observation button near the parishioner in a burgundy scarf. Switch views with A/D or swipe. Press E to return to the pavement. After the conversation, use the first view to continue into the afternoon on the photo route.
 
-Both routes share a save. Use a private window to try a fresh morning if your save is further along. Geometry, generated materials and figures are provisional. Positions based on the present-day map © OpenStreetMap contributors (ODbL) need review. Render resolution decreases on slower devices. Three.js r180 and its MIT license are in `vendor/three`.
+Both routes share a save. Use a private window to try a fresh morning if your save is further along. The facades, stop, tram, cars and people are artistic reconstructions. Positions based on the present-day map © OpenStreetMap contributors (ODbL) need review. Render resolution decreases on slower devices. Three.js r180 and its MIT license are in `vendor/three`.
+
+### Chapter 1 status
+
+The photo route is playable through the ending in both languages and at both study levels. The 8:30 prototype adds a 3D street with wet paving, a shelter, a tram, two cars and a group outside the church. Look for the burgundy scarf and compare the witness account with your own observation in the notebook. Both routes use the same cards, photos and choices.
+
+Remaining work includes reviewing the architecture and characters, checking coordinates, testing controls and performance on physical devices and deciding how much street exploration to keep in 3D after 8:30. The remaining placeholders, ambient audio, historical and classroom review and end-to-end testing with final assets are still pending.
 
 ### Media
 
