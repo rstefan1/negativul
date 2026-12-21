@@ -1698,7 +1698,13 @@
             "level": "senior"
           }
         }
-      ]
+      ],
+      "wary": {
+        "line": {
+          "ro": "N-am nimic de spus. Am venit, atât.",
+          "en": "I’ve nothing to say. I came, that’s all."
+        }
+      }
     },
     "baker": {
       "name": {
@@ -1874,7 +1880,11 @@
             }
           ]
         }
-      ]
+      ],
+      "trusted": {
+        "ro": "Pentru tine păstrez o coală din prima ediție. Să ai dovada.",
+        "en": "I’ll keep you a sheet from the first edition. So you have the proof."
+      }
     },
     "reader": {
       "name": {

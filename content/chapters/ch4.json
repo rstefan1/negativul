@@ -1637,7 +1637,13 @@
             "en": "Proof? They won’t even tell me if he’s alive. Go away if you’re not going to help."
           }
         }
-      ]
+      ],
+      "wary": {
+        "line": {
+          "ro": "Și dumneata ești de la ei? Spun doar ce știe toată lumea.",
+          "en": "Are you one of them too? I’ll only say what everyone knows."
+        }
+      }
     },
     "youth": {
       "name": {
@@ -1865,7 +1871,11 @@
             "en": "Names? Do you want me to lose my job, or worse? I’ll tell you this much: the wounded are being questioned, and tonight a lorry is coming to the morgue."
           }
         }
-      ]
+      ],
+      "trusted": {
+        "ro": "Ai grijă de tine. Ieri au întrebat și de ziariști.",
+        "en": "Take care of yourself. Yesterday they were asking about journalists too."
+      }
     },
     "grandmother": {
       "name": {

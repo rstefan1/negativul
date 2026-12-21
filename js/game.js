@@ -1,4 +1,4 @@
-import {start,allows,available,imageAt,apply,status,frames} from './state.mjs'
+import {start,allows,available,imageAt,apply,status,frames,trust,choicesFor} from './state.mjs'
 import {mountMap} from './map.js'
 import {cards as allCards,photos as allPhotos,review as reviewArticle} from './epilogue.mjs'
 import {typeset} from './type.js'
@@ -248,9 +248,13 @@ function choose(option){
 }
 function overlay(){
   if(dialog){
-    const choices=dialog.choices.filter(c=>allows(s,c.when))
+    const choices=choicesFor(dialog,s).filter(c=>allows(s,c.when))
+    // Trust changes what people say: a wary opening when it is low, a confidence when it is high.
+    const band=trust(s),wary=band==='low'&&dialog.wary,confide=band==='high'&&dialog.trusted
     return `<section class="dialog"><strong>${local(dialog.name)}</strong>
-    <p>${local(reply??dialog.line)} ${!reply&&!junior()&&dialog.extra?local(dialog.extra):''}</p>
+    <p>${local(reply??(wary?dialog.wary.line:dialog.line))} ${!reply&&!junior()&&dialog.extra&&!wary?local(dialog.extra):''}
+    ${!reply&&confide?local(dialog.trusted):''}</p>
+    ${!reply&&(wary||confide)?`<small class="trust">${t[wary?'lowTrust':'highTrust']}</small>`:''}
     <div class="row">${reply?primary(t.next,()=>{dialog=reply=null;render()}):
       choices.map((a,i)=>button((i+1)+'. '+local(a.label),()=>choose(a),'','data-option="'+(i+1)+'"')).join('')}</div></section>`
   }

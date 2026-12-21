@@ -120,5 +120,7 @@
   "learned": "What you learned",
   "wrong": "Not quite.",
   "score": "Correct answers",
-  "again": "Play again"
+  "again": "Play again",
+  "lowTrust": "This person does not trust you.",
+  "highTrust": "This person trusts you."
 }

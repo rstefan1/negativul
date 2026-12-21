@@ -1462,7 +1462,13 @@
             "en": "Let them hear! These lads don’t even know why they’ve been sent out."
           }
         }
-      ]
+      ],
+      "wary": {
+        "line": {
+          "ro": "Nu vorbesc cu oricine. Uitați-vă și singur.",
+          "en": "I don’t talk to just anyone. Look for yourself."
+        }
+      }
     },
     "student": {
       "name": {

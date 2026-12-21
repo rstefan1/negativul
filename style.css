@@ -133,3 +133,4 @@ fieldset legend{font-weight:bold}
 @keyframes flame{to{transform:scale(.94,1.06) rotate(1.5deg);opacity:.9}}
 .edition h3{text-align:left}
 .picks button[aria-pressed=true] b{color:#f2b8a6}
+.dialog .trust{display:block;margin-top:-.4rem;font-style:italic;opacity:.8}

@@ -1792,7 +1792,13 @@
             "en": "I braked so I wouldn’t run anyone over! They were shouting “Jos Ceaușescu!”. That’s all I’m saying."
           }
         }
-      ]
+      ],
+      "wary": {
+        "line": {
+          "ro": "Lăsați-mă în pace. Am destule probleme.",
+          "en": "Leave me alone. I’ve got enough trouble."
+        }
+      }
     },
     "baptist": {
       "name": {
@@ -1878,7 +1884,11 @@
             "en": "Nobody sent us. We came of our own accord after the service. And it isn’t only the Reformed here any more."
           }
         }
-      ]
+      ],
+      "trusted": {
+        "ro": "Vă spun, pentru că știu că nu ne dați de gol: lângă mine stau oameni pe care nu i-am văzut niciodată la vreo biserică.",
+        "en": "I’ll tell you, because I know you won’t give us away: next to me are people I have never seen in any church."
+      }
     },
     "militia": {
       "name": {

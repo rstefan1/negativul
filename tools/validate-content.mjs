@@ -1,6 +1,6 @@
 import {readFileSync,statSync} from 'node:fs'
 import assert from 'node:assert/strict'
-import {start,available,allows,apply,imageAt} from '../js/state.mjs'
+import {start,available,allows,apply,imageAt,trust,choicesFor} from '../js/state.mjs'
 import {review} from '../js/epilogue.mjs'
 
 const read=file=>readFileSync(file,'utf8')
@@ -78,7 +78,7 @@ function validate(ch){
       if(op.startsWith('change'))assert(Number.isFinite(v))
     }
   }
-  for(const d of Object.values(ch.dialogs))d.choices.forEach(action)
+  for(const d of Object.values(ch.dialogs))[...d.choices,...(d.wary?.choices??[])].forEach(action)
   for(const rule of ch.enter??[])action(rule)
   for(const [id,n] of Object.entries(ch.nodes)){
     if(n.audio)statSync('assets/audio/'+n.audio+'.wav')
@@ -103,13 +103,14 @@ function validate(ch){
   // Conditions depend only on time and flags. Ignore counters when closing cycles.
   // School level can change mid-chapter, so explore both.
   // Explore the day both as a fresh start and as one that follows a day ended under the Eye.
-  const followed={flags:{watched:true},eye:0,trust:0}
-  const queue=['junior','senior'].flatMap(mode=>[{...start(ch),mode},{...start(ch,followed),mode}]),visited=new Set()
+  // Explore the day as a fresh start, as one that follows a day ended under the Eye, and at low and high trust.
+  const days=[undefined,{flags:{watched:true},eye:0,trust:0},{flags:{},eye:0,trust:-3},{flags:{},eye:0,trust:8}]
+  const queue=['junior','senior'].flatMap(mode=>days.map(prev=>({...start(ch,prev),mode}))),visited=new Set()
   for(const rule of ch.enter??[])if(rule.text)assert(rule.summary,ch.id+' consequence without summary')
   let won=false
   for(const s of queue){
     if(s.page==='quiz'||s.page==='paper'){won=true;continue}
-    const key=JSON.stringify([s.mode,s.node,s.time,s.flags])
+    const key=JSON.stringify([s.mode,s.node,s.time,s.flags,trust(s)])
     if(visited.has(key))continue
     visited.add(key)
     for(const mode of ['junior','senior'])if(mode!==s.mode)queue.push({...structuredClone(s),mode})
@@ -117,7 +118,7 @@ function validate(ch){
       s.view=i
       if(!ch.nodes[s.node].dark)assert(images[imageAt(ch,s)],s.node+' '+s.time)
       for(const spot of available(ch,s)){
-        const options=spot.dialog?ch.dialogs[spot.dialog].choices:[spot]
+        const options=spot.dialog?choicesFor(ch.dialogs[spot.dialog],s):[spot]
         for(const opt of options.filter(o=>allows(s,o.when))){
           const next=structuredClone(s)
           apply(ch,next,opt.effects)

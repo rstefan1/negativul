@@ -1366,7 +1366,11 @@
             "en": "By name? No. Write that a worker at ELBA said we’re not working today."
           }
         }
-      ]
+      ],
+      "trusted": {
+        "ro": "Ție îți spun: maistrul a încuiat magazia și a pus cheia în buzunar. Nu scrie asta până nu se termină totul.",
+        "en": "I’ll tell you this: the foreman locked the storeroom and put the key in his pocket. Don’t write it until all this is over."
+      }
     },
     "courier": {
       "name": {
@@ -1444,7 +1448,34 @@
             "en": "I didn’t count them. Enough."
           }
         }
-      ]
+      ],
+      "wary": {
+        "line": {
+          "ro": "N-am timp de ziariști. Ziarul vostru a scris numai minciuni.",
+          "en": "I’ve no time for journalists. Your paper has printed nothing but lies."
+        },
+        "choices": [
+          {
+            "label": {
+              "ro": "Înțeleg. Vă las.",
+              "en": "I understand. I’ll leave you be."
+            },
+            "effects": [
+              {
+                "op": "setFlag",
+                "value": [
+                  "courier",
+                  true
+                ]
+              }
+            ],
+            "reply": {
+              "ro": "Pleacă fără să se mai uite la tine.",
+              "en": "He walks off without looking at you again."
+            }
+          }
+        ]
+      }
     },
     "arms": {
       "name": {
@@ -1608,7 +1639,34 @@
             "en": "You won’t get that from me."
           }
         }
-      ]
+      ],
+      "wary": {
+        "line": {
+          "ro": "Nu vorbesc cu cine scrie la „Steagul”. Mi-a ajuns ce ați scris până acum.",
+          "en": "I don’t talk to anyone from the Steagul. I’ve had enough of what you’ve written so far."
+        },
+        "choices": [
+          {
+            "label": {
+              "ro": "Bine. Vă las în pace.",
+              "en": "All right. I’ll leave you in peace."
+            },
+            "effects": [
+              {
+                "op": "setFlag",
+                "value": [
+                  "worker",
+                  true
+                ]
+              }
+            ],
+            "reply": {
+              "ro": "Se întoarce la strung.",
+              "en": "She turns back to her lathe."
+            }
+          }
+        ]
+      }
     },
     "after": {
       "name": {

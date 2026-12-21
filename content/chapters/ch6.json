@@ -1927,7 +1927,11 @@
             "en": "Tomorrow, maybe. Today I still don’t know what today is."
           }
         }
-      ]
+      ],
+      "trusted": {
+        "ro": "Ție pot să-ți spun: unul dintre cei care ne păzeau ne-a dat apă pe ascuns. Nu toți erau la fel.",
+        "en": "I can tell you this: one of the men guarding us slipped us water. They weren’t all the same."
+      }
     }
   },
   "archive": {

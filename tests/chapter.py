@@ -74,7 +74,9 @@ def run(browser, lang, junior, method='keyboard'):
     def talk(part=''):
         spot(part)
         if method=='keyboard':
-            press('1' if junior else '2')
+            # A wary witness may offer a single way out.
+            single=page.locator('[data-option]').count()==1
+            press('1' if junior or single else '2')
         else:
             click('[data-option="1"]')
         click('.dialog .primary')

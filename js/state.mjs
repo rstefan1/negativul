@@ -19,8 +19,17 @@ export function start(ch,prev) {
 export function frames(ch,s) {
   return ch.frames-(s.lost??0)
 }
-export function allows(s,{flag,equals,unless,time,level}={}) {
+// People's trust in the reporter: high from 6, low below 0.
+export function trust(s) {
+  return s.trust>=6 ? 'high' : s.trust<0 ? 'low' : 'mid'
+}
+// A wary witness may answer with fewer choices, or only a polite way out.
+export function choicesFor(dialog,s) {
+  return trust(s)==='low' && dialog.wary?.choices ? dialog.wary.choices : dialog.choices
+}
+export function allows(s,{flag,equals,unless,time,level,trust:band}={}) {
   return (!time || time===s.time) && (!unless || !s.flags[unless]) && (!level || level===s.mode) &&
+    (!band || band===trust(s)) &&
     (!flag || (equals===undefined ? !!s.flags[flag] : s.flags[flag]===equals))
 }
 export function available(ch,s) {

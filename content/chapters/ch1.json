@@ -1511,6 +1511,10 @@
       "extra": {
         "ro": "Vă pot răspunde și în maghiară. Numai să țineți carnetul mai jos.",
         "en": "I can answer in Hungarian too. Just keep that notebook out of sight."
+      },
+      "trusted": {
+        "ro": "Dacă vreți să înțelegeți, veniți și diseară. O să fim mai mulți.",
+        "en": "If you want to understand, come back this evening. There will be more of us."
       }
     },
     "man": {
@@ -1621,6 +1625,12 @@
       "extra": {
         "ro": "Nu-i cunosc, dar nu par să facă vreun rău.",
         "en": "I don’t know them, but they don’t seem to be doing any harm."
+      },
+      "wary": {
+        "line": {
+          "ro": "Ce vreți de la mine? Am pierdut tramvaiul, atât.",
+          "en": "What do you want from me? I missed my tram, that’s all."
+        }
       }
     },
     "student": {

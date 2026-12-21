@@ -120,5 +120,7 @@
   "learned": "Ce ai învățat",
   "wrong": "Nu chiar.",
   "score": "Răspunsuri corecte",
-  "again": "Joacă din nou"
+  "again": "Joacă din nou",
+  "lowTrust": "Omul nu are încredere în tine.",
+  "highTrust": "Omul are încredere în tine."
 }
