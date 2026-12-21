@@ -22,7 +22,7 @@ Povestea se poate juca până la final pe traseul fotografic, în română sau e
 
 ### Stadiul Capitolului 2
 
-Sâmbătă, 16 decembrie, se deschide după fișa de arhivă a Capitolului 1. Ochiul, încrederea, textul cerut de Bârsan și ascunzătoarea trec în ziua următoare. Traseul fotografic merge din Piața Maria, peste Podul Michelangelo, la Comitetul Județean de Partid, apoi pe o stradă laterală până la laboratorul Ilonei. Vorbești cu Dragan, vatmanul, credinciosul baptist, milițianul și Ilona. Alegi dacă tânărul care strigă apare cu fața în fotografie. Zvonurile Z-1 și Z-2 rămân zvonuri. Cele nouă scene și schița au doar descrieri (`planned` în manifest) până la generarea imaginilor. Nu există încă un traseu 3D pentru această zi. Coordonatele Comitetului lipsesc din harta locală, deci punctul nu apare pe hartă.
+Sâmbătă, 16 decembrie, se deschide după fișa de arhivă a Capitolului 1. Ochiul, încrederea, textul cerut de Bârsan și ascunzătoarea trec în ziua următoare. Traseul fotografic merge din Piața Maria, peste Podul Michelangelo, la Comitetul Județean de Partid, apoi pe o stradă laterală până la laboratorul Ilonei. Vorbești cu Dragan, vatmanul, credinciosul baptist, milițianul și Ilona. Alegi dacă tânărul care strigă apare cu fața în fotografie. Zvonurile Z-1 și Z-2 rămân zvonuri. Cele nouă scene și schița din jurnal au imagini generate. Nu există încă un traseu 3D pentru această zi. Coordonatele Comitetului lipsesc din harta locală, deci punctul nu apare pe hartă.
 
 ### Stadiul Capitolului 3
 
@@ -86,7 +86,7 @@ Remaining work includes reviewing the architecture and characters, checking coor
 
 ### Chapter 2 status
 
-Saturday, 16 December, opens once Chapter 1 reaches its archive file. The Eye, trust, Bârsan’s article and the hiding place carry over. The photo route runs from Maria Square across Michelangelo Bridge to the County Party Committee, then down a side street to Ilona’s darkroom. You talk to Dragan, the tram driver, the Baptist churchgoer, the militiaman and Ilona, and decide whether the shouting youth’s face is in your photo. Rumours Z-1 and Z-2 stay rumours. Its nine scenes and sketch only have descriptions (`planned` in the manifest) until the images are generated. There is no 3D route for this day yet. The Committee has no coordinates in the local map data, so it is not shown on the map.
+Saturday, 16 December, opens once Chapter 1 reaches its archive file. The Eye, trust, Bârsan’s article and the hiding place carry over. The photo route runs from Maria Square across Michelangelo Bridge to the County Party Committee, then down a side street to Ilona’s darkroom. You talk to Dragan, the tram driver, the Baptist churchgoer, the militiaman and Ilona, and decide whether the shouting youth’s face is in your photo. Rumours Z-1 and Z-2 stay rumours. Its nine scenes and the notebook sketch have generated images. There is no 3D route for this day yet. The Committee has no coordinates in the local map data, so it is not shown on the map.
 
 ### Chapter 3 status
 
