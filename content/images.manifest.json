@@ -785,13 +785,13 @@
     "timeOfDay": "dawn",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. Cold grey dawn on an empty avenue between apartment blocks, trams and a trolleybus with broken windows left on the line, burnt shop windows, no people, no bodies.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, real Central European Austro-Hungarian and socialist-era buildings of Timișoara as they look in real photographs, period-accurate vehicles and street furniture matching real photographs of the actual models: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats seen only from behind, very rarely in partial side profile, no faces visible, orange sodium street lighting at night, documentary realism. Cold grey dawn on an empty avenue between apartment blocks, trams and a trolleybus with broken windows left on the line, burnt shop windows, no people, no bodies. Preserve the position of the DAC 117 E and Timiș 2 from the preceding evening. The trolleybus has three axles, an accordion joint, ivory and blue paint with a fine red stripe and two poles reaching paired wires. The tram has a single-arm pantograph, cream and yellow body, rectangular headlights and a separate trailer. No tank remains.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors, no faces, no people facing the camera, no frontal or three-quarter faces.",
     "alt": {
       "ro": "Zori · Stradă goală, tramvaie cu geamuri sparte",
       "en": "Dawn · Empty street, trams with smashed windows"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch3_home_kitchen_0_dawn",
