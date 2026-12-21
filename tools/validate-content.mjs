@@ -64,7 +64,7 @@ function validate(ch){
     assert(times.includes(event.fact)&&(!i||times.indexOf(event.fact)>times.indexOf(ch.timeline[i-1].fact)),event.fact)
   }
   for(const p of Object.values(ch.photos))if(p.claim)assert(ch.claims[p.claim])
-  const flags=new Set(),conditions=[...ch.paper.variants]
+  const flags=new Set(ch.carry),conditions=[...ch.paper.variants]
   function action(item){
     conditions.push(item)
     for(const {op,value:v} of item.effects){

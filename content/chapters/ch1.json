@@ -20,6 +20,10 @@
     "F-0.1",
     "F-0.2"
   ],
+  "intro": {
+    "ro": "Ești reporter la „Steagul Banatului”, un ziar județean fictiv. Dimineață, în drum spre redacție, cobori din tramvai în Piața Maria. De ce stau oamenii în frig?",
+    "en": "You report for Steagul Banatului, a fictional county newspaper. On your way to work, you get off the tram at Maria Square. Why are people standing out in the cold?"
+  },
   "nodes": {
     "maria_square": {
       "name": {

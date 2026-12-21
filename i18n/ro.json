@@ -10,7 +10,6 @@
   "senior": "Liceu",
   "character": "Reporter",
   "start": "Începe investigația",
-  "intro": "Ești reporter la „Steagul Banatului”, un ziar județean fictiv. De ce stau oamenii în frig?",
   "chapter": "Capitolul",
   "chapters": "Capitole",
   "scene": "Reconstituire — imagine generată",
@@ -101,5 +100,6 @@
   "streetHint": "Caută grupul de pe trotuar, lângă intrarea bisericii.",
   "vigilHint": "De ce veghează oamenii? Întreabă enoriașa cu basma vișinie.",
   "observeHint": "Schimbă vederea pe planșă. Ce fac bărbații în civil?",
-  "sourcesHint": "În carnet, compară ce ai văzut cu ce ți-a spus enoriașa."
+  "sourcesHint": "În carnet, compară ce ai văzut cu ce ți-a spus enoriașa.",
+  "nextChapter": "Capitolul următor"
 }

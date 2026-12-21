@@ -73,11 +73,14 @@ function dismiss(){
 function enter(id=ch.id){
   ch=chapters[id]
   data.active=id
-  s=data.runs[id]??=start(ch)
+  s=data.runs[id]??=start(ch,data.runs[ids[ids.indexOf(id)-1]])
   screen='run';panel=back='';dialog=reply=message=report=null
   render()
 }
 function advance(id){s.page=id;render()}
+const following=()=>ids[ids.indexOf(ch.id)+1]
+// A chapter opens once the previous day has reached its archive file.
+const open=id=>!ids.indexOf(id)||data.runs[ids[ids.indexOf(id)-1]]?.unlocked
 function choice(prop,values){
   return '<div class="row">'+values.map(v=>button(t[v]??v,()=>{
     if(prop==='person')data.person=v
@@ -106,8 +109,8 @@ function setup(){
 }
 function context(){
   return page(head(title(),menu())+`<h1>${local(ch.title)}</h1>
-    <p class="lead">${local(facts[ch.context[0]].text)}</p>
-    <p>${local(facts[ch.context[1]].text)}</p><p>${t.intro}</p>`+
+    ${ch.context.map((id,i)=>`<p class="${i?'':'lead'}">${local(facts[id].text)}</p>`).join('')}
+    <p>${local(ch.intro)}</p>`+
     foot(stamp(name()),primary(t.start,()=>advance('play'))))
 }
 function setting(id,type='checkbox',limits=''){
@@ -146,7 +149,8 @@ function panelPage(){
       data.runs={};data.active=ids[0];ch=chapters[data.active];s=null
       screen='setup';panel=back='';hint=0;tab='cards';wrong=false;render()
     },'primary')}`,
-    chapters:()=>ids.map(id=>button(local(chapters[id].title),()=>{if(s)enter(id);else dismiss()})).join(''),
+    chapters:()=>ids.filter(open).map(id=>button(t.chapter+' '+(ids.indexOf(id)+1)+' · '+local(chapters[id].title),
+      ()=>{if(s)enter(id);else dismiss()})).join(''),
     archives:()=>ids.filter(id=>data.runs[id]?.unlocked).map(id=>button(local(chapters[id].date),()=>{
       archiveChapter=chapters[id];panel='archive';back='archives';render()
     })).join('')||t.empty
@@ -348,9 +352,9 @@ function archive(review=false){
 }
 function end(){
   return page(head(t.subtitle,menu())+`<h1>${t.end} ${number()}</h1><p class="lead">${local(ch.lesson)}</p>
-    ${Object.entries(ch.summary).map(([k,variants])=>'<p>'+local(variants[s.flags[k]])+'</p>').join('')}
-    <p>${t.photos} · ${s.photos.length} / ${ch.frames}</p><p class="red">${t.demo}</p>`+
-    foot(book(),button(t.archive,()=>advance('archive'))))
+    ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>'<p>'+local(v[s.flags[k]])+'</p>').join('')}
+    <p>${t.photos} · ${s.photos.length} / ${ch.frames}</p>${following()?'':'<p class="red">'+t.demo+'</p>'}`+
+    foot(book()+button(t.archive,()=>advance('archive')),following()?primary(t.nextChapter,()=>enter(following())):''))
 }
 function render(keep=false){
   const focused=document.activeElement?.dataset.action,scroll=window.scrollY

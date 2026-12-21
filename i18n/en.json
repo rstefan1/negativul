@@ -10,7 +10,6 @@
   "senior": "High school",
   "character": "Reporter",
   "start": "Start investigating",
-  "intro": "You report for Steagul Banatului, a fictional county newspaper. Why are people standing out in the cold?",
   "chapter": "Chapter",
   "chapters": "Chapters",
   "scene": "Reconstruction — generated image",
@@ -101,5 +100,6 @@
   "streetHint": "Look for the group on the pavement by the church entrance.",
   "vigilHint": "Why are they keeping watch? Ask the woman in the burgundy scarf.",
   "observeHint": "Switch views in the scene. What are the men in plain clothes doing?",
-  "sourcesHint": "Compare your own observations with the woman’s account in your notebook."
+  "sourcesHint": "Compare your own observations with the woman’s account in your notebook.",
+  "nextChapter": "Next chapter"
 }

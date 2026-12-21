@@ -1,6 +1,9 @@
-export function start(ch) {
+// A new day keeps the reporter's eye, trust and the flags the chapter carries over.
+export function start(ch,prev) {
+  const flags={}
+  for(const k of ch.carry??[])if(prev?.flags[k]!==undefined)flags[k]=prev.flags[k]
   return {chapter:ch.id,page:'context',node:ch.start,view:0,time:ch.times[0].fact,
-    eye:0,trust:0,flags:{},cards:{},photos:[],order:[],alert:false}
+    eye:prev?.eye??0,trust:prev?.trust??0,flags,cards:{},photos:[],order:[],alert:false}
 }
 export function allows(s,{flag,equals,unless,time}={}) {
   return (!time || time===s.time) && (!unless || !s.flags[unless]) &&

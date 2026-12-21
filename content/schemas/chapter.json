@@ -668,6 +668,30 @@
         "ro",
         "en"
       ]
+    },
+    "intro": {
+      "type": "object",
+      "properties": {
+        "ro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ro",
+        "en"
+      ]
+    },
+    "carry": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
     }
   },
   "required": [
@@ -679,6 +703,7 @@
     "threshold",
     "warning",
     "context",
+    "intro",
     "nodes",
     "times",
     "claims",
