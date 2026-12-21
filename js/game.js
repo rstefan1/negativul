@@ -395,8 +395,8 @@ function sketch(c){
   // A sketch of a place that is not on the map carries its own margin note.
   const note=c.archive.note?local(c.archive.note):local(places[fact.place].name1989)+(fact.time?' · '+fact.time:'')
   return `<figure class="sketch">${picture(img)}
-    <i>${note}</i>
-    <figcaption>${mark(img)}</figcaption></figure>`
+    <i>${note}</i>${img.status==='generated'?'':`
+    <figcaption>${mark(img)}</figcaption>`}</figure>`
 }
 function prints(){
   return s.photos.map(({id,image,polygon,time},i)=>{

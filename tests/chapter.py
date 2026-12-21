@@ -253,7 +253,7 @@ def run(browser, lang, junior, method='keyboard'):
         inspect('prints')
         label('timeline')
         assert page.locator('.sketch').count()==1
-        assert t['sketch'] in page.locator('.sketch').inner_text()
+        assert t['sketch'] not in page.locator('.sketch').inner_text()
         inspect('sketch')
         label('map')
         inspect('map')
