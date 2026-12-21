@@ -955,8 +955,8 @@
                 "unless": "note"
               },
               "message": {
-                "ro": "Pe hârtie se disting două limbi, româna și maghiara. Nu știu cine a scris-o.",
-                "en": "The note is in Romanian and Hungarian. I don’t know who wrote it."
+                "ro": "Biletul e scris în română și în maghiară. Nu se vede cine l-a scris.",
+                "en": "The note is written in Romanian and Hungarian. There is no sign of who wrote it."
               }
             }
           ]
@@ -1255,8 +1255,8 @@
   ],
   "claims": {
     "vigil": {
-      "ro": "Enoriașii sunt aici ca să împiedice evacuarea.",
-      "en": "Parishioners are here to prevent the eviction."
+      "ro": "Oamenii din fața casei vor să împiedice evacuarea.",
+      "en": "The people outside the house want to prevent the eviction."
     },
     "watch": {
       "ro": "Bărbați în civil iau notițe.",
