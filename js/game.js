@@ -219,7 +219,9 @@ function settings(){
   ${document.fullscreenEnabled?button(t.full,()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})):''}`
 }
 function about(){
-  return `${button(local(background.title),()=>openPanel('background'))}<p>${t.fiction}</p><p>${t.scene} · ${t.sketch}</p><p>${t.credits}</p>
+  return `<p class="lead">${t.aboutLead}</p>
+  ${['Story','History','Images'].map(k=>`<h2>${t['about'+k+'Title']}</h2><p>${t['about'+k]}</p>`).join('')}
+  ${button(local(background.title),()=>openPanel('background'))}<p>${t.credits}</p>
   <small>${t.credit}</small>`
 }
 function menuPage(){
