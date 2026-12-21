@@ -3,3 +3,4 @@ __pycache__/
 tools/osm/raw/
 docs/
 tmp/
+/bin/

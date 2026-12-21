@@ -117,11 +117,13 @@ The supplied SVG is styled with sepia, contrast and paper blending in CSS. The p
 ## Teste / Tests
 
 ```sh
-node tools/validate-content.mjs
-python3 -m pip install playwright
-python3 -m playwright install chromium
-python3 tools/tests/chapter.py
-python3 tools/tests/walk.py
+make tools          # o singură dată / once: Node, Playwright, Chromium → bin/
+make test           # toate testele / every test
+make test-content   # conținutul, în câteva secunde / content, in seconds
+make test-chapters  # tests/chapter.py: Capitolele 1–6, 6 combinații, ~20 min / chapters 1–6, six combinations
+make test-walk      # tests/walk.py: mersul 3D din Capitolul 1 / the 3D walk of chapter 1
 ```
 
-Playwright pornește singur serverul la `/negativul/`. Playwright starts its own server at that subpath. Set `CHROMIUM` to use an existing browser executable.
+`make tools` instalează versiunile fixate în `tools/requirements.txt` într-un mediu local, în `bin/`, care e ignorat de git. Nimic nu se instalează în sistem. `make clean-tools` șterge `bin/`. E nevoie doar de `python3` cu `venv` și de `make`. Testele pornesc singure serverul la `/negativul/`.
+
+`make tools` installs the versions pinned in `tools/requirements.txt` into a local environment under `bin/`, which git ignores. Nothing is installed system-wide. `make clean-tools` removes `bin/`. Only `python3` with `venv` and `make` are required. The tests start their own server at `/negativul/`.
