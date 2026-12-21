@@ -1576,7 +1576,11 @@
             "en": "Trouble? I heard them say they want to stop the eviction. Look for yourself."
           }
         }
-      ]
+      ],
+      "extra": {
+        "ro": "Nu-i cunosc, dar nu par să facă vreun rău.",
+        "en": "I don’t know them, but they don’t seem to be doing any harm."
+      }
     },
     "student": {
       "name": {
@@ -1639,8 +1643,8 @@
             }
           ],
           "reply": {
-            "ro": "Pastorul a spus că mâine îl evacuează. I-am promis că îl sprijinim. Vedeți lumânările?",
-            "en": "The pastor said he’d be evicted tomorrow. We promised to stand by him. See the candles?"
+            "ro": "Pastorul a spus că mâine îl evacuează. Noi i-am promis că rămânem lângă el. Vedeți lumânările?",
+            "en": "The pastor said he’d be evicted tomorrow. We promised we’d stand by him. See the candles?"
           }
         },
         {
@@ -1694,11 +1698,15 @@
             }
           ],
           "reply": {
-            "ro": "Am auzit că mâine îl evacuează. Atât știu. Oamenii au aprins lumânări.",
-            "en": "I heard he’d be evicted tomorrow. That’s all I know. People have lit candles."
+            "ro": "Așa a spus el, că mâine îl evacuează. Noi stăm aici ca să nu se întâmple. Atât știu.",
+            "en": "That’s what he said: they’ll evict him tomorrow. We’re here so it doesn’t happen. That’s all I know."
           }
         }
-      ]
+      ],
+      "extra": {
+        "ro": "Eu nu sunt reformată. Am venit pentru că mi-a spus o colegă de cămin.",
+        "en": "I’m not Reformed myself. A girl from my hall of residence told me to come."
+      }
     },
     "editor": {
       "name": {
@@ -1904,6 +1912,16 @@
           "ro": "Oamenii muncii condamnă ferm acțiunile unor elemente turbulente manipulate din exterior.",
           "en": "Workers firmly condemn the actions of troublemakers manipulated from abroad."
         }
+      },
+      {
+        "when": {
+          "flag": "article",
+          "equals": "delay"
+        },
+        "text": {
+          "ro": "Despre Piața Maria, ziarul nu scrie niciun rând.",
+          "en": "The paper prints not a single line about Maria Square."
+        }
       }
     ]
   },
@@ -1927,10 +1945,16 @@
         "ro": "Rola e în spatele icoanei.",
         "en": "The film is behind the icon."
       }
+    },
+    "checked": {
+      "true": {
+        "ro": "Un bărbat în civil ți-a verificat legitimația. Te va ține minte.",
+        "en": "A man in plain clothes checked your press card. He will remember you."
+      }
     }
   },
   "lesson": {
-    "ro": "La început, oamenii au stat în frig ca să apere un om. Ce a rămas din gestul lor în ziar?",
-    "en": "At first, people stood in the cold to protect one person. How much of that made it into the paper?"
+    "ro": "Revolta a început cu un gest de solidaritate. Oameni de limbi și confesiuni diferite au stat în frig ca să apere un om, nu ca să susțină un program politic. Cât din gestul lor a ajuns în ziar?",
+    "en": "The revolt began with an act of solidarity. People of different languages and faiths stood in the cold to protect one man, not to back a political programme. How much of that made it into the paper?"
   }
 }
