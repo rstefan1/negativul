@@ -1,0 +1,110 @@
+import * as T from '../vendor/three/three.module.min.js'
+import {buildStreet} from './street.js'
+
+// Local metres from the square. -Z follows the east wall towards the parish.
+const clamp=T.MathUtils.clamp
+export function createWalk(lost){
+  const canvas=document.createElement('canvas')
+  const context=canvas.getContext('webgl2',{alpha:false,antialias:false})
+  if(!context)return
+  const renderer=new T.WebGLRenderer({canvas,context})
+  const camera=new T.PerspectiveCamera(62,1,.06,110)
+  const scene=new T.Scene()
+  scene.background=new T.Color(0xc8ced6)
+  scene.fog=new T.FogExp2(0xc4cad3,.024)
+  const sun=new T.DirectionalLight(0xffefd9,1.3)
+  sun.position.set(-5,9,3)
+  scene.add(new T.HemisphereLight(0xe4eeff,0xa59a95,2.1),sun)
+  const barriers=[]
+  let redraw=()=>{}
+  buildStreet(scene,barriers,()=>redraw())
+  canvas.addEventListener('webglcontextlost',lost)
+
+  function clear(x,z){
+    if(x < -8 || x > 4.45 || z < -25 || z > 28)return false
+    return !barriers.some(b=>{
+      const dx=x-b.x,dz=z-b.z
+      const u=dx*Math.cos(b.angle)-dz*Math.sin(b.angle)
+      const v=dz*Math.cos(b.angle)+dx*Math.sin(b.angle)
+      return Math.abs(u)<b.w/2+.32 && Math.abs(v)<b.d/2+.32
+    })
+  }
+  return function mount(root,state,labels,save){
+    const p=state.walk??={x:0,z:24,yaw:0,pitch:-.07}
+    root.prepend(canvas)
+    const abort=new AbortController()
+    const on=(el,type,fn)=>el.addEventListener(type,fn,{signal:abort.signal})
+    const keys=new Set()
+    let frame,last=performance.now(),drag
+    function draw(){
+      camera.position.set(p.x,1.64,p.z)
+      camera.rotation.set(p.pitch,p.yaw,0,'YXZ')
+      renderer.render(scene,camera)
+      const place=p.z>7?0:p.z>-12?1:2
+      root.querySelector('[data-place]').textContent=labels[place]
+    }
+    redraw=draw
+    function resize(){
+      const w=root.clientWidth,h=root.clientHeight
+      camera.aspect=w/h
+      camera.updateProjectionMatrix()
+      const scale=Math.min(1,Math.sqrt((navigator.maxTouchPoints?520000:1100000)/(w*h)))
+      renderer.setSize(w*scale,h*scale,false)
+      draw()
+    }
+    function tick(now){
+      frame=null
+      const dt=clamp((now-last)/1000,0,.1)
+      last=now
+      const axis=(a,b)=>Number(keys.has(a))-Number(keys.has(b))
+      p.yaw+=axis('arrowleft','arrowright')*1.85*dt
+      p.pitch=clamp(p.pitch+axis('arrowup','arrowdown')*dt,-1,1)
+      const f=axis('w','s'),r=axis('d','a')
+      const step=dt*3.25/Math.max(1,Math.hypot(f,r))
+      const x=p.x+(r*Math.cos(p.yaw)-f*Math.sin(p.yaw))*step
+      const z=p.z-(f*Math.cos(p.yaw)+r*Math.sin(p.yaw))*step
+      if(clear(x,p.z))p.x=x
+      if(clear(p.x,z))p.z=z
+      draw()
+      if(keys.size)frame=requestAnimationFrame(tick)
+    }
+    function hold(k){
+      keys.add(k)
+      if(!frame){last=performance.now();frame=requestAnimationFrame(tick)}
+    }
+    function release(k){keys.delete(k);if(!keys.size)stop()}
+    function stop(){
+      keys.clear();drag=null
+      cancelAnimationFrame(frame);frame=null
+      save()
+    }
+    on(window,'blur',stop)
+    on(window,'pagehide',stop)
+    on(window,'resize',resize)
+    on(document,'keydown',e=>{
+      const k=e.key.toLowerCase()
+      if(e.altKey||e.ctrlKey||e.metaKey||!['w','a','s','d','arrowleft','arrowright','arrowup','arrowdown'].includes(k))return
+      e.preventDefault()
+      hold(k)
+    })
+    on(document,'keyup',e=>release(e.key.toLowerCase()))
+    for(const el of root.querySelectorAll('[data-step]')){
+      on(el,'pointerdown',e=>{el.setPointerCapture(e.pointerId);hold(el.dataset.step)})
+      on(el,'lostpointercapture',()=>release(el.dataset.step))
+    }
+    on(canvas,'pointerdown',e=>{
+      canvas.setPointerCapture(e.pointerId)
+      drag=e
+    })
+    on(canvas,'pointermove',e=>{
+      if(drag?.pointerId!==e.pointerId)return
+      p.yaw-=(e.clientX-drag.clientX)*.005
+      p.pitch=clamp(p.pitch-(e.clientY-drag.clientY)*.004,-1,1)
+      drag=e
+      draw()
+    })
+    on(canvas,'lostpointercapture',()=>{drag=null;save()})
+    resize()
+    return ()=>{abort.abort();stop();redraw=()=>{}}
+  }
+}

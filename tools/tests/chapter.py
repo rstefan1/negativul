@@ -184,12 +184,13 @@ def run(browser, lang, junior, method='keyboard'):
     finally:
         page.close()
 
-with sync_playwright() as pw:
-    browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
-    for lang in ['ro','en']:
-        for junior in [True,False]:
-            run(browser,lang,junior)
-    run(browser,'ro',True,'touch')
-    run(browser,'en',True,'mouse')
-    browser.close()
-server.shutdown()
+if __name__ == '__main__':
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
+        for lang in ['ro','en']:
+            for junior in [True,False]:
+                run(browser,lang,junior)
+        run(browser,'ro',True,'touch')
+        run(browser,'en',True,'mouse')
+        browser.close()
+    server.shutdown()

@@ -85,5 +85,12 @@
   "end": "End of Chapter",
   "demo": "Trial version — the story will continue in the next chapters",
   "saved": "Progress saved",
-  "volatile": "Local saving is unavailable."
+  "volatile": "Local saving is unavailable.",
+  "walkTag": "3D reconstruction · prototype",
+  "walkHint": "WASD · Use arrows or drag to look. Walk to the parish house.",
+  "forward": "Forward",
+  "strafeLeft": "Step left",
+  "strafeRight": "Step right",
+  "backward": "Backward",
+  "noGL": "3D unavailable · photo route"
 }

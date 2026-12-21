@@ -85,5 +85,12 @@
   "end": "Sfârșitul capitolului",
   "demo": "Versiune de probă — capitolele următoare vor continua povestea",
   "saved": "Progres salvat",
-  "volatile": "Salvarea locală nu este disponibilă."
+  "volatile": "Salvarea locală nu este disponibilă.",
+  "walkTag": "Reconstituire 3D · prototip",
+  "walkHint": "WASD · Privește cu săgețile sau trage pe ecran. Mergi spre casa parohială.",
+  "forward": "Înainte",
+  "strafeLeft": "Pas la stânga",
+  "strafeRight": "Pas la dreapta",
+  "backward": "Înapoi",
+  "noGL": "3D indisponibil · traseu fotografic"
 }

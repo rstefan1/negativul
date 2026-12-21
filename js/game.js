@@ -12,6 +12,14 @@ const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))
 const facts=index(history),places=index(locations),images=index(manifest)
 const query=new URLSearchParams(location.search)
 const dev=query.get('dev')==='1' && query.get('places')==='1'
+const requested=query.get('dev')==='1' && query.get('explore')==='3d'
+let walk,unmount
+if(requested){
+  try{
+    const {createWalk}=await import('./walk.js')
+    walk=createWalk(()=>{walk=null;render()})
+  }catch(error){console.warn(error)}
+}
 const key='negative.save'
 const defaults={lang:'ro',mode:'junior',size:17,motion:matchMedia('(prefers-reduced-motion: reduce)').matches,
   points:true,film:'on',volume:50,captions:true}
@@ -202,7 +210,28 @@ function spot(a){
   return button('<span>'+local(a.label)+'</span>',()=>perform(a),'spot',
     `style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;clip-path:polygon(${path})"`)
 }
+function walking(){
+  return walk && ch.walk?.time===s.time
+}
+function hud(line,place){
+  const step=Math.floor(s.eye/25),show=prefs.points
+  return `    <header class="hud"><b>${line} · ${place}</b><div class="row">
+    <span title="${t.eye}" aria-label="${t.eye} ${s.eye}"><i style="--open:${6+step*3}px"></i> ${s.eye}</span>
+    <span title="${t.frames}" aria-label="${t.frames} ${ch.frames-s.photos.length}">▣ ${ch.frames-s.photos.length}</span>
+    ${walking()?'':button('◎',()=>{prefs.points=!show;render(true)},'',pressed(show)+' aria-label="'+t.points+'" title="'+t.points+'"')}
+    ${book()}${menu()}</div></header>
+`
+}
+function street(){
+  const pad=['w','a','s','d'].map((k,i)=>
+    `<button data-step="${k}" aria-label="${[t.forward,t.left,t.backward,t.right][i]}">${'↑←↓→'[i]}</button>`).join('')
+  return `<div class="scene street">
+    ${hud(clock(s.time),'<span data-place></span>')}
+    <small class="tag">${t.walkTag}</small>
+    <div class="pad">${pad}</div><div class="bar">${t.walkHint}</div></div>`
+}
 function play(){
+  if(walking())return street()
   const img=images[imageAt(ch,s)],n=node(),m=moment(),layer=overlay()
   const spots=available(ch,s)
   const neighbors=[...n.views.map((_,v)=>imageAt(ch,s,s.node,v))]
@@ -221,12 +250,8 @@ function play(){
   return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
     <img class="view" src="${pathFor(img)}" alt="${local(img.alt)}"><div class="shade"></div><div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
-    <header class="hud"><b>${line} · ${local(n.name)}</b><div class="row">
-    <span title="${t.eye}" aria-label="${t.eye} ${s.eye}"><i style="--open:${6+step*3}px"></i> ${s.eye}</span>
-    <span title="${t.frames}" aria-label="${t.frames} ${ch.frames-s.photos.length}">▣ ${ch.frames-s.photos.length}</span>
-    ${button('◎',()=>{prefs.points=!show;render(true)},'',pressed(show)+' aria-label="'+t.points+'" title="'+t.points+'"')}
-    ${book()}${menu()}</div></header>
-    <small class="tag">${mark(img)}</small>
+    ${hud(line,local(n.name))}
+    <small class="tag">${requested&&!walk?t.noGL+' · ':''}${mark(img)}</small>
     ${!layer?spots.map(spot).join(''):''}
     ${!layer&&n.views.length>1?[-1,1].map(d=>button(d<0?'‹':'›',()=>turn(d),'turn '+(d<0?'prev':'next'),'aria-label="'+(d<0?t.left:t.right)+'"')).join(''):''}
     ${layer||`<div class="bar"><span id="hint">${hint<4?t['hint'+hint]:junior()?t.guide:''}</span>
@@ -249,7 +274,7 @@ function sketch(c){
   const img=images[c.archive.sketch],fact=facts[c.archive.annotation]
   return `<figure class="sketch"><img src="${pathFor(img)}" alt="${local(img.alt)}">
     <i>${local(places[fact.place].name1989)} · ${fact.time}</i>
-    <figcaption>${mark(img)}</figcaption></figure>`
+    <figcaption>${requested&&!walk?t.noGL+' · ':''}${mark(img)}</figcaption></figure>`
 }
 function prints(){
   return s.photos.map(({id,image,polygon,time},i)=>{
@@ -257,7 +282,7 @@ function prints(){
     const [x,y]=[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
     return `<figure class="print"><div><img src="${pathFor(img)}" alt="${local(img.alt)}"
       style="transform-origin:${x}% ${y}%"></div><figcaption>${t.frame} ${i+1} · ${clock(time)} · ${local(ch.photos[id].title)}
-      <br><small>${mark(img)}</small></figcaption></figure>`
+      <br><small>${requested&&!walk?t.noGL+' · ':''}${mark(img)}</small></figcaption></figure>`
   }).join('')||t.empty
 }
 const mapHTML='<div id="map"></div>'
@@ -312,6 +337,7 @@ function end(){
 }
 function render(keep=false){
   const focused=document.activeElement?.dataset.action,scroll=window.scrollY
+  unmount?.();unmount=null
   handlers=[]
   t={ro,en}[prefs.lang]
   document.documentElement.lang=prefs.lang
@@ -322,17 +348,19 @@ function render(keep=false){
   app.className=explore?'explore':''
   const pages={warning,language,setup,resume:menuPage,context,play,quiz,paper,archive,end,dev:()=>page(mapHTML,true)}
   app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
+  const road=app.querySelector('.street')
+  if(road)unmount=walk(road,s,ch.walk.route.map(id=>local(ch.nodes[id].name)),save)
   const map=app.querySelector('#map')
   if(map){
     const c=panel==='archive'?archiveChapter:ch
     mountMap(map,{places:dev?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev})
   }
-  if(explore && prefs.captions && !overlayVisible()){
+  if(explore && !road && prefs.captions && !overlayVisible()){
     const n=node()
     const caption=n.caption??(!n.noClock?moment().caption:null)
     if(caption)app.querySelector('.bar').insertAdjacentHTML('beforeend','<small>'+local(caption)+'</small>')
   }
-  if(explore && hint<4 && !timer){
+  if(explore && !road && hint<4 && !timer){
     timer=setInterval(()=>{
       const el=app.querySelector('#hint')
       if(el && ++hint<=4) el.textContent=t['hint'+hint]??(junior()?t.guide:'')
@@ -369,13 +397,13 @@ document.addEventListener('keydown',e=>{
   }
   if(!app.classList.contains('explore'))return
   if(/^[1-4]$/.test(e.key))app.querySelector('[data-option="'+e.key+'"]')?.click()
-  if(overlayVisible())return
+  if(overlayVisible()||walking())return
   const d={ArrowLeft:-1,a:-1,ArrowRight:1,d:1}[e.key]
   if(d){e.preventDefault();turn(d)}
 })
 let swipe
 app.onpointerdown=e=>{
-  if(e.pointerType==='touch' && e.target.closest('.scene')&&!overlayVisible())swipe=e.clientX
+  if(e.pointerType==='touch' && e.target.closest('.scene:not(.street)')&&!overlayVisible())swipe=e.clientX
 }
 app.onpointercancel=()=>swipe=null
 app.onpointerup=e=>{

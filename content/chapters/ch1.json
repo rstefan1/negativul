@@ -1,5 +1,6 @@
 {
   "id": "ch1",
+  "walk": { "time": "F-1.1", "route": ["maria_square", "cipariu_street", "parish_house"] },
   "title": {
     "ro": "Lumânările din Piața Maria",
     "en": "Candles in Maria Square"
