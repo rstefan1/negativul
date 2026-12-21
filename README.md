@@ -18,7 +18,7 @@ Cele două variante împart salvarea. Folosește o fereastră privată pentru o 
 
 Povestea se poate juca până la final pe traseul fotografic, în română sau engleză și la ambele niveluri. La 8:30 proba 3D adaugă strada cu pavaj umed, stația cu adăpost, tramvaiul, două mașini și grupul din fața bisericii. Caută basmaua vișinie, apoi compară mărturia cu observația proprie în carnet. Ambele trasee folosesc aceleași cartonașe, fotografii și alegeri.
 
-Înainte de finalizare mai trebuie revizuite clădirile și personajele, verificate coordonatele, evaluate controalele și performanța pe dispozitive fizice și stabilit cât din stradă se păstrează în 3D după 8:30. Urmează înlocuirea substitutelor necesare, ambianțele, revizia istorică și pedagogică și testarea integrală după integrarea resurselor finale.
+Înainte de finalizare mai trebuie revizuite clădirile și personajele, verificate coordonatele, evaluate controalele și performanța pe dispozitive fizice și stabilit cât din stradă se păstrează în 3D după 8:30. Urmează ambianțele, revizia istorică și pedagogică și testarea integrală după integrarea resurselor finale.
 
 ### Stadiul Capitolului 2
 
@@ -50,11 +50,13 @@ Joi și vineri, 21–22 decembrie. La gară vorbești cu un om adus cu trenul di
 
 ### Imagini și sunet
 
-Cele cinci vederi de dimineață din Piața Maria și de la casa parohială sunt reconstituiri generate. Celelalte 15 scene și schița au substitute temporare separate pe limbi. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
+Capitolul 1 are 20 de scene generate și o schiță în creion. La 18:00, din a doua vedere a casei parohiale, alege „Înapoi pe stradă” ca să revezi strada Cipariu și Piața Maria seara. Întoarce-te la casă pentru a continua. Schița apare în Cronologie și în fișa de arhivă.
+
+Fișierele WebP sunt comune ambelor limbi. Prompturile, textele alternative și căile active se găsesc în `content/images.manifest.json`. Clădirile și vehiculele sunt interpretări artistice. Fațada palatului de pe planșe diferă de modelul 3D de probă. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
 
 - `node tools/placeholders.mjs` reface doar substitutele.
 - `node tools/generate-images.mjs --dry-run --only parish_house_0_evening` arată promptul complet fără apel API. Pentru schiță folosește `parish_house_0_sketch`.
-- Fără cheie API, poți genera după prompt în ChatGPT în limitele planului. Salvează rezultatul local și rulează `node tools/import-image.mjs parish_house_0_evening /cale/cadru.png`. Folosește doar imagini originale generate conform manifestului. Repetă pentru fiecare id. Importul convertește în WebP și actualizează manifestul.
+- Pentru o imagine cu starea `planned` sau `placeholder`, poți genera după prompt în ChatGPT în limitele planului. Salvează rezultatul local și rulează `node tools/import-image.mjs ch2_maria_square_0_evening /cale/cadru.png`. Folosește doar imagini originale generate conform manifestului. Repetă pentru fiecare id. Importul convertește în WebP și actualizează manifestul.
 - Opțional, pentru generare API facturată separat, setează `OPENAI_API_KEY` în mediul terminalului, niciodată în fișierele jocului. Testează cu `node tools/generate-images.mjs --only parish_house_0_evening`. Pentru toate imaginile rămase, inclusiv schița, rulează `node tools/generate-images.mjs`. Un id explicit poate suprascrie un rezultat existent.
 - Verifică fiecare decupaj 16:9, anonimatul, concordanța între vederi și poziția poligoanelor din `content/chapters/ch1.json`. Nu modifica id-urile din salvări.
 
@@ -80,7 +82,7 @@ Both routes share a save. Use a private window to try a fresh morning if your sa
 
 The photo route is playable through the ending in both languages and at both study levels. The 8:30 prototype adds a 3D street with wet paving, a shelter, a tram, two cars and a group outside the church. Look for the burgundy scarf and compare the witness account with your own observation in the notebook. Both routes use the same cards, photos and choices.
 
-Remaining work includes reviewing the architecture and characters, checking coordinates, testing controls and performance on physical devices and deciding how much street exploration to keep in 3D after 8:30. The remaining placeholders, ambient audio, historical and classroom review and end-to-end testing with final assets are still pending.
+Remaining work includes reviewing the architecture and characters, checking coordinates, testing controls and performance on physical devices and deciding how much street exploration to keep in 3D after 8:30. Ambient audio, historical and classroom review and testing with final audio are still pending.
 
 ### Chapter 2 status
 
@@ -112,10 +114,12 @@ Thursday and Friday, 21–22 December. At the station you talk to a man brought 
 
 ### Media
 
-The five morning views of Maria Square and the parish house are generated reconstructions. The other 15 scenes and the sketch use localized placeholders. Ambient tracks are silent. See `assets/audio/CREDITS.md`. Media tools require Node.js 22+ and ImageMagick with WebP (`convert` or set `MAGICK=magick`).
+Chapter 1 has 20 generated scenes and one pencil sketch. At 18:00, select “Back to the street” from the second parish house view to revisit Cipariu Street and Maria Square in the evening. Return to the house to continue. The sketch appears in the timeline and the archive file.
+
+Both languages use the same WebP files. See `content/images.manifest.json` for prompts, alternative text and active paths. Buildings and vehicles are artistic reconstructions. The palace façade in the images differs from the 3D prototype. Ambient tracks are silent. See `assets/audio/CREDITS.md`. Media tools require Node.js 22+ and ImageMagick with WebP (`convert` or set `MAGICK=magick`).
 
 - `node tools/placeholders.mjs` refreshes placeholders only.
-- Print a prompt without spending API credits with `node tools/generate-images.mjs --dry-run --only parish_house_0_evening`. Use `parish_house_0_sketch` for the sketch. Generate original images from the manifest prompts in ChatGPT within plan limits, then run `node tools/import-image.mjs parish_house_0_evening /path/frame.png` for each corresponding id.
+- Print a prompt without spending API credits with `node tools/generate-images.mjs --dry-run --only parish_house_0_evening`. Use `parish_house_0_sketch` for the sketch. For a `planned` or `placeholder` entry, generate the image from its manifest prompt in ChatGPT within plan limits, then run `node tools/import-image.mjs ch2_maria_square_0_evening /path/frame.png` for each corresponding id.
 - For separately billed API generation, set `OPENAI_API_KEY` in your terminal environment only. Use `node tools/generate-images.mjs --only parish_house_0_evening` for one image (overwrites that id) or `node tools/generate-images.mjs` for all remaining scenes and the sketch. Check the WebP crops, anonymity, continuity and hotspot alignment before release.
 
 ### Map and deployment
