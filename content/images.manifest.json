@@ -9,13 +9,13 @@
     "timeOfDay": "morning",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Maria Square, tram stop. A Timiș 2 tram on the left. Street entrance centre. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Maria Square, tram stop. A Timiș 2 tram on the left. Street entrance centre. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette. Wide landscape. Faded cream and mustard yellow boxy tram beside the viewer on left, tram wires, damp cobbled street and tracks, old weathered pale ochre corner buildings. Authentic human-scale street photography. The viewer is standing on the pavement, looking straight down the small side street across the tracks.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
       "ro": "Dimineață · Piața Maria, stația de tramvai",
       "en": "Morning · Maria Square, tram stop"
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "maria_square_1_morning",
@@ -27,13 +27,14 @@
     "timeOfDay": "morning",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. A Timiș 2 tram rounding the bend.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. A Timiș 2 tram rounding the bend.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette. Use the supplied generated image as continuity reference. Turn the viewer's gaze about 100 degrees RIGHT from that viewpoint, same cold morning, same weather and square. A NEW VIEW: at far left the weathered ochre wall and parked beige Dacia and little red Oltcit seen in the reference. Look along the curving tram tracks stretching to the right, which fill the foreground. In the middle distance a second cream and mustard yellow Timiș 2 tram is rounding the bend towards us, overhead catenary, wet cobbles, bare trees, weathered old buildings receding on the right, a few distant anonymous commuters. Do not repeat the left foreground tram or shelter of the reference. Single wide landscape photo.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
       "ro": "Dimineață · Tramvai Timiș 2 în curbă",
       "en": "Morning · A Timiș 2 tram rounding the bend"
     },
-    "status": "placeholder"
+    "status": "generated",
+    "reference": "maria_square_0_morning"
   },
   {
     "id": "maria_square_2_morning",
@@ -45,13 +46,14 @@
     "timeOfDay": "morning",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Maria Square facing old townhouses.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Maria Square facing old townhouses.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette. Use the supplied generated image as continuity reference. Turn the viewer's gaze about 110 degrees LEFT from the reference, looking back along the tram stop in the opposite direction, same morning, weather and plaza. NEW VIEW. The receding side and last folded doors of the same cream and mustard yellow tram close on the RIGHT edge only. The main subject is now a row of worn pastel old townhouses with dark wooden doors, flaking ornate plaster, tall windows, facing the viewer across the damp cobbled street. An elderly couple walking away with shopping bags. Leafless trees and overhead tram wires. No central side street or shelter. Single wide landscape photo.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
       "ro": "Dimineață · Piața Maria, spre case",
       "en": "Morning · Maria Square facing old townhouses"
     },
-    "status": "placeholder"
+    "status": "generated",
+    "reference": "maria_square_0_morning"
   },
   {
     "id": "cipariu_street_0_morning",

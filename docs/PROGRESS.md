@@ -20,4 +20,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Alegerea limbii înaintea avertismentului, 21 perechi de substitute localizate. Șase trasee retestate.
 
-În lucru / urmează — documentare și verificarea deplasării
+- [x] Piața Maria dimineața — 3 reconstituiri WebP cu generatorul integrat, A/D verificat la 127.0.0.1:8032 în ambele limbi. Validator trecut.
+
+În lucru / urmează — evaluarea navigării, apoi 17 scene și schița încă temporare, ambianțe, revizie și documentare.
