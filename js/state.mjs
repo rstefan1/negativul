@@ -1,0 +1,44 @@
+export function start(ch) {
+  return {chapter:ch.id,page:'context',node:ch.start,view:0,time:ch.times[0].fact,
+    eye:0,trust:0,flags:{},cards:{},photos:[],order:[],alert:false}
+}
+export function allows(s,{flag,equals,unless,time}={}) {
+  return (!time || time===s.time) && (!unless || !s.flags[unless]) &&
+    (!flag || (equals===undefined ? !!s.flags[flag] : s.flags[flag]===equals))
+}
+export function available(ch,s) {
+  return ch.nodes[s.node].views[s.view].spots.filter(a=>allows(s,a.when))
+}
+export function imageAt(ch,s,node=s.node,view=s.view) {
+  const period=ch.times.find(t=>t.fact===s.time).period
+  return ch.nodes[node].views[view].images[period]
+}
+export function apply(ch,s,effects) {
+  for(const {op,value:v} of effects) {
+    switch(op) {
+      case 'setFlag': s.flags[v[0]]=v[1]; break
+      case 'addClaim': s.cards[v]??=[]; break
+      case 'addEvidence': {
+        const [claim,source,against]=v
+        const entries=s.cards[claim]??=[]
+        if(!entries.some(x=>x.source===source)) entries.push({source,against,time:s.time})
+        break
+      }
+      case 'changeEye':
+        s.eye=Math.max(0,Math.min(100,s.eye+v))
+        if(s.eye>=ch.threshold && !s.flags.checked) s.alert=s.flags.checked=true
+        break
+      case 'changeTrust': s.trust+=v; break
+      case 'advanceTime': s.time=v; s.view=0; break
+      case 'gotoNode': s.node=v; s.view=0; break
+      case 'endChapter': s.page='quiz'; break
+      default: throw Error(op)
+    }
+  }
+}
+export function status(ch,entries) {
+  const kinds=entries.map(e=>ch.sources[e.source].kind)
+  if(entries.some(e=>e.against)) return 'conflict'
+  if(kinds.includes('document') || new Set(entries.map(e=>e.source)).size>=2) return 'confirmed'
+  return kinds.every(k=>k==='hearsay') ? 'rumour' : 'unconfirmed'
+}

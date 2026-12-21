@@ -10,4 +10,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Capitol declarativ, 5 dialoguri, 6 afirmații și 4 subiecte
 
-În lucru / urmează — motor, interfață, hartă, validare, teste, livrare
+- [x] Motor de stare, interfață bilingvă de bază și hartă interactivă
+
+În lucru / urmează — ecrane și navigare, validare, teste, livrare
