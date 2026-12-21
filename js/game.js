@@ -349,7 +349,7 @@ function render(keep=false){
   const pages={warning,language,setup,resume:menuPage,context,play,quiz,paper,archive,end,dev:()=>page(mapHTML,true)}
   app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
   const road=app.querySelector('.street')
-  if(road)unmount=walk(road,s,ch.walk.route.map(id=>local(ch.nodes[id].name)),save)
+  if(road)unmount=walk(road,s,ch.walk.route.map(id=>local(ch.nodes[id].name)),save,prefs.motion)
   const map=app.querySelector('#map')
   if(map){
     const c=panel==='archive'?archiveChapter:ch

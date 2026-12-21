@@ -17,7 +17,7 @@ export function createWalk(lost){
   scene.add(new T.HemisphereLight(0xe4eeff,0xa59a95,2.1),sun)
   const barriers=[]
   let redraw=()=>{}
-  buildStreet(scene,barriers,()=>redraw())
+  const animate=buildStreet(scene,barriers,()=>redraw())
   canvas.addEventListener('webglcontextlost',lost)
 
   function clear(x,z){
@@ -29,14 +29,16 @@ export function createWalk(lost){
       return Math.abs(u)<b.w/2+.32 && Math.abs(v)<b.d/2+.32
     })
   }
-  return function mount(root,state,labels,save){
+  return function mount(root,state,labels,save,still){
     const p=state.walk??={x:0,z:24,yaw:0,pitch:-.07}
+    p.elapsed??=0
     root.prepend(canvas)
     const abort=new AbortController()
     const on=(el,type,fn)=>el.addEventListener(type,fn,{signal:abort.signal})
     const keys=new Set()
     let frame,last=performance.now(),drag,slow=0,quality=1
     function draw(){
+      animate(p.elapsed,p)
       camera.position.set(p.x,1.64,p.z)
       camera.rotation.set(p.pitch,p.yaw,0,'YXZ')
       renderer.render(scene,camera)
@@ -61,6 +63,7 @@ export function createWalk(lost){
         resize()
       }
       last=now
+      if(!still)p.elapsed+=dt
       const axis=(a,b)=>Number(keys.has(a))-Number(keys.has(b))
       p.yaw+=axis('arrowleft','arrowright')*1.85*dt
       p.pitch=clamp(p.pitch+axis('arrowup','arrowdown')*dt,-1,1)

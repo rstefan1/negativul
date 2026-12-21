@@ -1,4 +1,5 @@
 import * as T from '../vendor/three/three.module.min.js'
+import {populate} from './people.js'
 
 // Bake repeated details into one draw call per geometry and surface.
 function batch(scene){
@@ -201,5 +202,7 @@ export function buildStreet(scene,barriers,redraw){
     shadow(x,.012,z,2.6,2.3)
     branch(vector(x,0,z),vector(.03,1,.02),3.1,5)
   }
+  const animate=populate({scene,barriers,add,shadow,random,matte})
   finish()
+  return animate
 }

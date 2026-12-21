@@ -27,8 +27,14 @@ def run(browser, touch=False):
         page.wait_for_selector('.street canvas')
         page.wait_for_timeout(600)
         shot('station')
-        move('w',14)
+        move('w',11.7)
+        page.keyboard.down('ArrowRight')
+        page.wait_for_timeout(350)
+        page.keyboard.up('ArrowRight')
         shot('house')
+        page.keyboard.down('ArrowLeft')
+        page.wait_for_timeout(350)
+        page.keyboard.up('ArrowLeft')
         assert state()['walk']['z'] < -12
         move('d',2)
         assert state()['walk']['x'] < 4.5
