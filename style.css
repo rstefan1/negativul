@@ -83,6 +83,8 @@ time,.red{color:var(--red);font-weight:bold}
 .sketch img,.print img{width:100%;display:block}
 .sketch i{position:absolute;left:5%;top:7%;background:#fff8dfef;padding:0 .4em;font:1.65rem Hand;transform:rotate(-4deg)}
 .print div{overflow:hidden}
+.planned{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#e9e1cf;color:#3b3127;text-align:center;padding:8%}
+.view.planned{aspect-ratio:auto;background:#3d4446;color:#efe6d2;font-size:1.3rem}
 .print img{filter:grayscale(1) contrast(1.13);transform:scale(1.85)}
 figcaption{padding:.35rem 0 0}
 .press{background:#dcd6c1;padding:1rem;font-family:Georgia,serif;text-align:justify}

@@ -56,7 +56,11 @@ const menu=()=>button(t.menu,()=>openPanel('menu'))
 const book=()=>button('▤ '+t.book,()=>openPanel('book'))
 const close=()=>button(t.close+' ×',dismiss)
 const pathFor=img=>img.status==='placeholder' && prefs.lang==='en'?img.path.replace('.webp','.en.webp'):img.path
-const mark=img=>img.status==='placeholder'?t.placeholder:t[img.type]
+const mark=img=>img.status==='generated'?t[img.type]:t[img.status]
+// A planned scene has no file yet: show its description on a blank card instead.
+const picture=(img,attrs='')=>img.status==='planned'?
+  `<div class="planned" role="img" aria-label="${local(img.alt)}" ${attrs}><p>${local(img.alt)}</p></div>`:
+  `<img src="${pathFor(img)}" alt="${local(img.alt)}" ${attrs}>`
 const name=()=>data.person+' Mureșan'
 function openPanel(id){
   if(!panel) focusBefore=document.activeElement?.dataset.action
@@ -260,7 +264,7 @@ function play(){
       if(fx.op==='gotoNode')neighbors.push(imageAt(ch,s,fx.value,0))
     }
   }
-  for(const id of new Set(neighbors))if(id!==img.id)new Image().src=pathFor(images[id])
+  for(const id of new Set(neighbors))if(id!==img.id&&images[id].status!=='planned')new Image().src=pathFor(images[id])
   const show=prefs.points
   const step=Math.floor(s.eye/25)
   const active=prefs.film!=='off'
@@ -268,7 +272,7 @@ function play(){
   if(leak)lastTransition=Date.now()
   const line=n.noClock?t.night:clock(s.time)
   return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
-    <img class="view" src="${pathFor(img)}" alt="${local(img.alt)}"><div class="shade"></div><div class="grain"></div>
+    ${picture(img,'class="view"')}<div class="shade"></div><div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     ${hud(line,local(n.name))}
     <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${mark(img)}</small>
@@ -293,7 +297,7 @@ function cards(short=false){
 }
 function sketch(c){
   const img=images[c.archive.sketch],fact=facts[c.archive.annotation]
-  return `<figure class="sketch"><img src="${pathFor(img)}" alt="${local(img.alt)}">
+  return `<figure class="sketch">${picture(img)}
     <i>${local(places[fact.place].name1989)} · ${fact.time}</i>
     <figcaption>${mark(img)}</figcaption></figure>`
 }
@@ -301,8 +305,7 @@ function prints(){
   return s.photos.map(({id,image,polygon,time},i)=>{
     const img=images[image]
     const [x,y]=[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
-    return `<figure class="print"><div><img src="${pathFor(img)}" alt="${local(img.alt)}"
-      style="transform-origin:${x}% ${y}%"></div><figcaption>${t.frame} ${i+1} · ${clock(time)} · ${local(ch.photos[id].title)}
+    return `<figure class="print"><div>${picture(img,`style="transform-origin:${x}% ${y}%"`)}</div><figcaption>${t.frame} ${i+1} · ${clock(time)} · ${local(ch.photos[id].title)}
       <br><small>${mark(img)}</small></figcaption></figure>`
   }).join('')||t.empty
 }

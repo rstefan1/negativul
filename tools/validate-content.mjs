@@ -39,7 +39,8 @@ for(const p of Object.values(places))for(const id of p.factIds)assert(facts[id],
 for(const f of Object.values(facts))if(f.place)assert(places[f.place],f.id)
 for(const img of Object.values(images)){
   if(img.status==='placeholder')assert(statSync(img.path.replace('.webp','.en.webp')).size<=350000,img.id)
-  assert(/^assets\/images\/[\w-]+\.webp$/.test(img.path) && statSync(img.path).size<=350000,img.id)
+  assert(/^assets\/images\/[\w-]+\.webp$/.test(img.path),img.id)
+  if(img.status!=='planned')assert(statSync(img.path).size<=350000,img.id)
   assert(ids.includes(img.chapter) && img.width===2560 && img.height===1440,img.id)
 }
 const ro=load('i18n/ro'),en=load('i18n/en')

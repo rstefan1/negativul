@@ -1,7 +1,7 @@
 import {images,convert} from './media.mjs'
 import {parseArgs} from 'node:util'
 const {values}=parseArgs({options:{only:{type:'string'},'dry-run':{type:'boolean'}}})
-const selection=images.filter(i=>values.only ? i.id===values.only : i.status==='placeholder')
+const selection=images.filter(i=>values.only ? i.id===values.only : ['placeholder','planned'].includes(i.status))
 if(values.only && !selection.length) throw Error('Unknown image')
 for (const item of selection) {
   const prompt=item.prompt+' Negative: '+item.negative
