@@ -141,8 +141,8 @@
       "en": "Ceaușescu has fled Bucharest by helicopter."
     },
     "army": {
-      "ro": "În piață, un comandant militar a spus că „Armata este a poporului”.",
-      "en": "In the square, a military commander said that “the Army belongs to the people”."
+      "ro": "Un ofițer a spus mulțimii că Armata este a poporului.",
+      "en": "An officer told the crowd that the Army belongs to the people."
     },
     "shooting": {
       "ro": "Seara se trage din nou în oraș.",
@@ -1070,8 +1070,8 @@
                 ]
               ],
               "label": {
-                "ro": "Ascultă vocea din balcon",
-                "en": "Listen to the voice from the balcony"
+                "ro": "Ascultă ofițerul care vorbește mulțimii",
+                "en": "Listen to the officer addressing the crowd"
               },
               "when": {
                 "time": "F-7.6"
@@ -1095,8 +1095,8 @@
                 }
               ],
               "message": {
-                "ro": "Din balcon, un comandant militar spune că „Armata este a poporului”. Piața aplaudă minute în șir. Nu-i vezi fața, doar uniforma.",
-                "en": "From the balcony, a military commander says that “the Army belongs to the people” (translated from Romanian). The square applauds for minutes on end. You cannot see his face, only the uniform."
+                "ro": "Prin difuzoarele pieței, un ofițer spune că Armata este a poporului și că militarii sunt fiii poporului. Piața aplaudă minute în șir. De unde stai, nu-l vezi.",
+                "en": "Through the loudspeakers in the square, an officer says that the Army belongs to the people and that soldiers are the sons of the people. The square applauds for minutes on end. From where you stand, you cannot see him."
               }
             },
             {
@@ -2441,8 +2441,8 @@
     {
       "fact": "F-7.7",
       "label": {
-        "ro": "„Armata este a poporului”",
-        "en": "“The Army belongs to the people”"
+        "ro": "Armata se declară de partea poporului",
+        "en": "The army declares itself on the people’s side"
       }
     }
   ],

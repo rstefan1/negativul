@@ -395,7 +395,7 @@ def run(browser, lang, junior, method='keyboard'):
         talk('bătrânul' if ro else 'old man')
         spot('radioul' if ro else 'radio')
         assert state('ch7')['eye']<=60
-        spot('balcon' if ro else 'balcony')
+        spot('ofițerul' if ro else 'officer')
         spot('redacție' if ro else 'newsroom')
         talk('Bârsan')
         spot('telexul' if ro else 'telex')
