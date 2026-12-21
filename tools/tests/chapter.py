@@ -22,6 +22,7 @@ threading.Thread(target=server.serve_forever, daemon=True).start()
 url = f'http://127.0.0.1:{server.server_port}/negativul/'
 chapter = json.loads(Path('content/chapters/ch1.json').read_text())
 second = json.loads(Path('content/chapters/ch2.json').read_text())
+third = json.loads(Path('content/chapters/ch3.json').read_text())
 
 def run(browser, lang, junior, method='keyboard'):
     errors = []
@@ -222,9 +223,47 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(second['archive']['facts'])
         click('.primary')
-        assert t['demo'] in page.inner_text('body')
+        assert t['demo'] not in page.inner_text('body')
         assert state('ch2')['flags']['faces']==('cut' if face else 'back')
         assert state('ch2')['flags']['stash']=='lab'
+        label('nextChapter')
+        assert third['notice'][lang] in page.inner_text('body')
+        click('.primary')
+        click('.primary')
+        assert state('ch3')['flags']['faces']==state('ch2')['flags']['faces']
+        talk('bătrânul' if ro else 'old man')
+        spot('Observă' if ro else 'Watch')
+        click('.next')
+        spot('Ascultă' if ro else 'Listen')
+        click('.prev')
+        spot('Mergi spre' if ro else 'Head for')
+        talk('studentul' if ro else 'student')
+        spot('Privește' if ro else 'Look towards')
+        spot('Rămâi' if ro else 'Stay by')
+        talk('femeia' if ro else 'woman')
+        spot('Pleacă' if ro else 'Head home')
+        if not junior:
+            talk('bărbatul' if ro else 'man by')
+            spot('Notează' if ro else 'Note what')
+            spot('Intră' if ro else 'Go into')
+        while page.locator('.dialog .primary').count():
+            click('.dialog .primary')
+        assert t['darkTag'] in page.inner_text('body') and not page.locator('img.view').count()
+        spot('Notează' if ro else 'Note the')
+        talk('Răspunde' if ro else 'Answer')
+        spot('Așteaptă' if ro else 'Wait until')
+        spot('Privește' if ro else 'Look at')
+        spot('Mergi acasă' if ro else 'Go home')
+        talk('bunica' if ro else 'Grandma')
+        spot('Borcan' if ro else 'Sugar')
+        for event in third['timeline']:
+            label(event['label'][lang])
+        label('check')
+        click('.primary')
+        assert page.locator('article').count()==len(third['archive']['facts'])
+        click('.primary')
+        assert t['demo'] in page.inner_text('body')
+        assert state('ch3')['flags']['help'] and state('ch3')['flags']['hide']=='jar'
         label('menu')
         label('reset')
         click('.primary')
