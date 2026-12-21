@@ -1,4 +1,6 @@
-export function mountMap(root,{places,meta,facts,local,t,dev}) {
+export function mountMap(root,{places,meta,facts,local,t,dev,shown}) {
+  // Places still waiting for coordinates stay off the plan until they are checked.
+  places=places.filter(p=>p.lat!=null&&p.lon!=null)
   const {west,north}=meta.bbox
   const {kx,scale}=meta.projection
   const points=places.map(p=>({x:(p.lon-west)*kx*scale,y:(north-p.lat)*scale}))
@@ -31,7 +33,7 @@ export function mountMap(root,{places,meta,facts,local,t,dev}) {
   function select(i,center){
     if(center){x=points[i].x;y=points[i].y;draw()}
     labels.forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
-    root.lastElementChild.innerHTML=places[i].factIds.map(id=>{
+    root.lastElementChild.innerHTML=places[i].factIds.filter(id=>!shown||shown.has(id)).map(id=>{
       const fact=facts[id]
       return `<p><b>${fact.time??''}</b> · ${local(fact.text)}</p>`
     }).join('')

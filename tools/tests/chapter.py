@@ -175,7 +175,7 @@ def run(browser, lang, junior, method='keyboard'):
         assert page.evaluate("Object.keys(JSON.parse(localStorage['negative.save']).runs).length")==0
         page.goto(url+'?dev=1&places=1')
         page.wait_for_selector('.pin')
-        assert page.locator('.pin').count()==2
+        assert page.locator('.pin').count()==sum(p['lat'] is not None for p in json.loads(Path('content/history/places.json').read_text()))
         assert not errors,errors
         print(lang,junior,method,'OK')
     except Exception:

@@ -382,7 +382,8 @@ function render(keep=false){
   const map=app.querySelector('#map')
   if(map){
     const c=panel==='archive'?archiveChapter:ch
-    mountMap(map,{places:dev?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev})
+    mountMap(map,{places:dev?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev,
+      shown:dev?null:new Set(c.archive.facts)})
   }
   if(explore && !road && prefs.captions && !overlayVisible()){
     const n=node()
