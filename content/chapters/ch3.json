@@ -609,8 +609,8 @@
                 }
               ],
               "message": {
-                "ro": "La intersecția cu strada Lidia stau cinci tancuri oprite. În jurul lor, oameni. Mai încolo, tramvaie oprite. Notezi ora: 18:35.",
-                "en": "Five tanks stand at the junction with Lidia Street. People surround them. Further on, trams have stopped. You note the time: 18:35."
+                "ro": "De aici vezi patru tancuri oprite la intersecția cu strada Lidia. În jurul lor, oameni. Mai încolo, tramvaie oprite. Notezi ora: 18:35.",
+                "en": "From here you can see four tanks stopped at the junction with Lidia Street. People surround them. Further on, trams have stopped. You note the time: 18:35."
               }
             },
             {
@@ -1696,8 +1696,8 @@
             }
           ],
           "reply": {
-            "ro": "Spre centru. Le-am oprit aici, la strada Lidia. Sunt cinci.",
-            "en": "Into the centre. We stopped them here, at Lidia Street. There are five."
+            "ro": "Spre centru. Le-am oprit aici, la strada Lidia. De aici se văd patru.",
+            "en": "Into the centre. We stopped them here, at Lidia Street. You can see four from here."
           }
         },
         {
