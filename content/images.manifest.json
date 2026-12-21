@@ -107,7 +107,7 @@
       "ro": "Dimineață · Casa parohială · 20–25 de enoriași și bărbați în civil",
       "en": "Morning · Parish house · 20–25 parishioners and plainclothes men"
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "parish_house_1_morning",
@@ -125,7 +125,7 @@
       "ro": "Dimineață · Trotuarul bisericii · 20–25 de enoriași și bărbați în civil",
       "en": "Morning · Church pavement · 20–25 parishioners and plainclothes men"
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "parish_house_0_afternoon",

@@ -10,7 +10,7 @@ Explorarea 3D din Capitolul 1 poate folosi WebGL. Proba folosește Three.js loca
 
 ### Imagini și sunet
 
-Cele trei vederi de dimineață din Piața Maria sunt reconstituiri generate. Celelalte 17 scene și schița au substitute temporare separate pe limbi. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
+Cele cinci vederi de dimineață din Piața Maria și de la casa parohială sunt reconstituiri generate. Celelalte 15 scene și schița au substitute temporare separate pe limbi. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
 
 - `node tools/placeholders.mjs` reface doar substitutele.
 - `node tools/generate-images.mjs --dry-run --only parish_house_0_evening` arată promptul complet fără apel API. Pentru schiță folosește `parish_house_0_sketch`.
@@ -32,7 +32,7 @@ Chapter 1 allows WebGL for 3D exploration. The prototype uses a local copy of Th
 
 ### Media
 
-The three morning views of Maria Square are generated reconstructions. The other 17 scenes and the sketch use localized placeholders. Ambient tracks are silent. See `assets/audio/CREDITS.md`. Media tools require Node.js 22+ and ImageMagick with WebP (`convert` or set `MAGICK=magick`).
+The five morning views of Maria Square and the parish house are generated reconstructions. The other 15 scenes and the sketch use localized placeholders. Ambient tracks are silent. See `assets/audio/CREDITS.md`. Media tools require Node.js 22+ and ImageMagick with WebP (`convert` or set `MAGICK=magick`).
 
 - `node tools/placeholders.mjs` refreshes placeholders only.
 - Print a prompt without spending API credits with `node tools/generate-images.mjs --dry-run --only parish_house_0_evening`. Use `parish_house_0_sketch` for the sketch. Generate original images from the manifest prompts in ChatGPT within plan limits, then run `node tools/import-image.mjs parish_house_0_evening /path/frame.png` for each corresponding id.
