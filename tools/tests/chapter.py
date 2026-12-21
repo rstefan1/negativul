@@ -21,6 +21,7 @@ server = ThreadingHTTPServer(('127.0.0.1', 0), Site)
 threading.Thread(target=server.serve_forever, daemon=True).start()
 url = f'http://127.0.0.1:{server.server_port}/negativul/'
 chapter = json.loads(Path('content/chapters/ch1.json').read_text())
+second = json.loads(Path('content/chapters/ch2.json').read_text())
 
 def run(browser, lang, junior, method='keyboard'):
     errors = []
@@ -57,6 +58,8 @@ def run(browser, lang, junior, method='keyboard'):
         click('button:has-text('+json.dumps(t.get(key,key),ensure_ascii=False)+')')
 
     def spot(part=''):
+        while page.locator('.dialog .primary').count():
+            click('.dialog .primary')
         click('.spot'+(':has-text("'+part+'")' if part else ':not(:has-text("'+photo+'"))'))
         while page.locator('.dialog .primary').count():
             click('.dialog .primary')
@@ -69,8 +72,8 @@ def run(browser, lang, junior, method='keyboard'):
             click('[data-option="1"]')
         click('.dialog .primary')
 
-    def state():
-        return page.evaluate("JSON.parse(localStorage['negative.save']).runs.ch1")
+    def state(id='ch1'):
+        return page.evaluate("JSON.parse(localStorage['negative.save']).runs."+id)
 
     try:
         page.goto(url+'?explore=photo')
@@ -167,8 +170,61 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==8
         click('.primary')
-        assert t['demo'] in page.inner_text('body')
+        assert t['demo'] not in page.inner_text('body')
         assert state()['flags']['article']==('delay' if junior or method!='keyboard' else 'write')
+        eye=state()['eye']
+        label('nextChapter')
+        assert second['title'][lang] in page.inner_text('body')
+        assert state('ch2')['eye']==eye and state('ch2')['flags']['article']==state()['flags']['article']
+        click('.primary')
+        ro=lang=='ro'
+        face=method=='keyboard' and not junior
+        talk('Dragan')
+        click('.next')
+        spot('fereastra' if ro else 'window')
+        click('.prev')
+        spot('Așteaptă' if ro else 'Wait by')
+        talk('vatman' if ro else 'driver')
+        spot('Ascultă' if ro else 'Listen')
+        spot(('cu fața' if ro else 'face in') if face else ('din spate' if ro else 'from behind'))
+        spot('Rămâi' if ro else 'Stay in')
+        click('.next')
+        talk('baptist' if ro else 'Baptist')
+        click('.prev')
+        spot('Așteaptă' if ro else 'Wait')
+        spot('Urmează' if ro else 'Follow')
+        spot('Mergi cu' if ro else 'Go with')
+        talk('milițian' if ro else 'militiaman')
+        click('.next')
+        spot('Examinează' if ro else 'Examine')
+        click('.prev')
+        spot('Rămâi pe' if ro else 'Stay on')
+        spot('Retrage' if ro else 'Slip away')
+        spot('Așteaptă să' if ro else 'Wait for')
+        spot('radio')
+        spot('Încearcă' if ro else 'Try')
+        label('book')
+        label('cards')
+        body=page.inner_text('body')
+        assert t['rumour'] in body and t['confirmed'] in body
+        assert (t['conflict'] in body)==(junior or method!='keyboard')
+        label('close')
+        spot('Mergi la Ilona' if ro else 'Go to Ilona')
+        spot('Vorbește cu Ilona' if ro else 'Talk to Ilona')
+        click('[data-option="1"]')
+        click('.dialog .primary')
+        if face:
+            spot('Taie' if ro else 'Cut out')
+        spot('Lasă filmul' if ro else 'Leave the film')
+        for event in second['timeline']:
+            label(event['label'][lang])
+        label('check')
+        click('.primary')
+        assert page.locator('article').count()==len(second['archive']['facts'])
+        click('.primary')
+        assert t['demo'] in page.inner_text('body')
+        assert state('ch2')['flags']['faces']==('cut' if face else 'back')
+        assert state('ch2')['flags']['stash']=='lab'
         label('menu')
         label('reset')
         click('.primary')
