@@ -24,4 +24,6 @@ Decizii în DECISIONS.md. Cele trei vederi ale stației sunt generate. Ambianțe
 
 - [x] README bilingv cu instrucțiuni de rulare, comenzi, generare, hartă, publicare și teste.
 
-În lucru / urmează — consemnarea direcției hibride pentru modelarea 3D.
+- [x] Direcția hibridă și cele trei repere vizuale aprobate în DECISIONS.md.
+
+În lucru / urmează — ghid pentru sesiunea de modelare 3D.
