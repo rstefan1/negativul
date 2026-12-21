@@ -24,6 +24,7 @@ chapter = json.loads(Path('content/chapters/ch1.json').read_text())
 second = json.loads(Path('content/chapters/ch2.json').read_text())
 third = json.loads(Path('content/chapters/ch3.json').read_text())
 fourth = json.loads(Path('content/chapters/ch4.json').read_text())
+fifth = json.loads(Path('content/chapters/ch5.json').read_text())
 
 def run(browser, lang, junior, method='keyboard'):
     errors = []
@@ -303,8 +304,44 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(fourth['archive']['facts'])
         click('.primary')
-        assert t['demo'] in page.inner_text('body')
+        assert t['demo'] not in page.inner_text('body')
         assert state('ch4')['flags']['source']=='anonymous'
+        label('nextChapter')
+        click('.primary')
+        assert state('ch5')['flags']['hide']=='jar'
+        spot('grupul' if ro else 'group at')
+        talk('nea Petru' if ro else 'Uncle Petru')
+        talk('Electrotimiș')
+        spot('Intră' if ro else 'Go into')
+        spot('utilajele' if ro else 'idle machines')
+        click('.next')
+        spot('fereastră' if ro else 'window')
+        click('.prev')
+        talk('din nou' if ro else 'again')
+        talk('strung' if ro else 'lathe')
+        spot('Rămâi' if ro else 'Stay by')
+        talk('Ascultă' if ro else 'Listen')
+        spot('redacție' if ro else 'newsroom')
+        talk('Bârsan')
+        talk('căciulă' if ro else 'fur hat')
+        if not junior:
+            spot('Citește' if ro else 'Read the')
+        spot('Refuză' if ro else 'Refuse')
+        spot('acasă' if ro else 'Go home')
+        spot('camera' if ro else 'room')
+        spot('borcanul' if ro else 'sugar jar')
+        talk('bunica' if ro else 'Grandma')
+        spot('Strânge' if ro else 'Gather')
+        for event in fifth['timeline']:
+            label(event['label'][lang])
+        label('check')
+        click('.primary')
+        assert page.locator('article').count()==len(fifth['archive']['facts'])
+        click('.primary')
+        assert t['demo'] in page.inner_text('body')
+        flags=state('ch5')['flags']
+        assert flags['statement']=='refused' and flags['found']=='lost' and flags['hat']==('work' if junior else 'silent')
+        assert state('ch5')['cards']['weapons']
         label('menu')
         label('reset')
         click('.primary')
