@@ -547,12 +547,12 @@ def run(browser, lang, junior, method='keyboard'):
         assert t['score']+' · 5 / 5' in page.inner_text('body')
         click('.primary')
         assert epilogue['final'][lang] in page.inner_text('body')
-        # After the final screen, what came to light later: every section shows its sources.
+        # After the final screen, what came to light later. The game lists no sources.
         click('.primary')
         level='junior' if junior else 'senior'
         body=page.inner_text('body')
         assert all(x[level][lang] in body for x in epilogue['development']['sections'])
-        assert page.locator('.developed small').count()==len(epilogue['development']['sections'])
+        assert page.locator('.developed small').count()==0
         click('button:text-is("'+t['back']+'")')
         assert epilogue['final'][lang] in page.inner_text('body')
         flags=state('ch7')['flags']

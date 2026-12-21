@@ -96,10 +96,9 @@ function gloss(text){
     return button(word,()=>{term=k;render(true)},'term','aria-haspopup="dialog"')
   })
 }
-const sourcesOf=g=>[...g.facts.flatMap(id=>facts[id].sources),...(g.sources??[])]
+// Sources stay in the content files for teachers; the game itself does not list them.
 function explain(g){
-  const src=sourcesOf(g)
-  return `<h3>${local(g.term)}</h3><p>${local(g.text)}</p>${src.length?'<small>'+t.sources+' · '+src.join(' · ')+'</small>':''}`
+  return `<h3>${local(g.term)}</h3><p>${local(g.text)}</p>`
 }
 function glossBox(){
   return `<aside class="gloss" role="dialog" aria-label="${local(glossary[term].term)}">${explain(glossary[term])}
@@ -176,8 +175,7 @@ function backgroundText(){
   const level=junior()?'junior':'senior'
   return `<p class="lead">${local(background.intro)}</p>`+background.items.map(item=>
     `<h2>${local(item.heading)}</h2><p>${gloss(local(item[level]))}</p>`).join('')+
-    `<p class="lead">${local(background.closing)}</p><h2>${t.sources}</h2>`+
-    [...new Set(background.items.flatMap(item=>facts[item.fact].sources))].map(src=>'<small>'+src+'</small>').join('<br>')
+    `<p class="lead">${local(background.closing)}</p>`
 }
 function backgroundPage(){
   return page(head(t.subtitle,menu())+`<h1>${local(background.title)}</h1>`+backgroundText()+
@@ -216,8 +214,7 @@ function settings(){
 }
 function about(){
   return `${button(local(background.title),()=>openPanel('background'))}<p>${t.fiction}</p><p>${t.scene} · ${t.sketch}</p><p>${t.credits}</p>
-  <small>${t.credit}</small><h2>${t.sources}</h2>`+
-  [...new Set([...ch.context,...ch.archive.facts].flatMap(id=>facts[id].sources))].map(src=>'<p>'+src+'</p>').join('')
+  <small>${t.credit}</small>`
 }
 function menuPage(){
   const resume=screen==='resume',last=finale()?epilogue:ch
@@ -444,7 +441,7 @@ function archive(review=false){
     c.archive.facts.map(id=>{
       const f=facts[id]
       const when=f.time??(f.date?day(f.date):'')
-      return `<article>${when?typed(when,review?'':c.id+':archive:'+id,'time'):''}<p>${gloss(local(f.text))}</p><small>${f.sources.join(' · ')}</small></article>`
+      return `<article>${when?typed(when,review?'':c.id+':archive:'+id,'time'):''}<p>${gloss(local(f.text))}</p></article>`
     }).join('')+'<h2>'+t.map+'</h2>'+mapHTML+sketch(c)+
     (review?'':foot(local(c.date),primary(t.next,()=>advance('end')))),true)
 }
@@ -516,7 +513,7 @@ function epilogueLesson(){
   return page(epilogueHead()+`<h1>${local(l.title)}</h1><p class="lead">${local(l[level])}</p>`+
     l.facts[level].map(id=>{
       const f=facts[id],when=f.time??(f.date?day(f.date):'')
-      return `<article>${when?'<time>'+when+'</time>':''}<p>${gloss(local(f.text))}</p><small>${f.sources.join(' · ')}</small></article>`
+      return `<article>${when?'<time>'+when+'</time>':''}<p>${gloss(local(f.text))}</p></article>`
     }).join('')+
     `<h2>${local(l.rumour[printed?'published':'avoided'])}</h2><div class="press edition"><h2>${ch.paper.name}</h2><hr>
     <h3>${local(l.rumour.headline)}</h3></div><p>${local(l.rumour.note)}</p>`+
@@ -546,12 +543,11 @@ function epilogueFinal(){
     <nav>${button(t.archives,()=>openPanel('archives'))}${button(t.again,()=>openPanel('reset'))}</nav>`+
     foot(stamp(name()),primary(local(epilogue.development.title),()=>go('development'))))
 }
-// “Developing”: what came to light after 22 December, each paragraph with the records it rests on.
+// “Developing”: what came to light after 22 December.
 function epilogueDevelopment(){
   const d=epilogue.development,level=junior()?'junior':'senior'
   return page(epilogueHead()+`<h1>${local(d.title)}</h1><p class="lead">${local(d.lead)}</p>`+
-    d.sections.map(x=>`<section class="developed"><h2>${local(x.heading)}</h2><p>${gloss(local(x[level]))}</p>
-      <small>${t.sources} · ${[...new Set(x.facts.flatMap(id=>facts[id].sources))].join(' · ')}</small></section>`).join('')+
+    d.sections.map(x=>`<section class="developed"><h2>${local(x.heading)}</h2><p>${gloss(local(x[level]))}</p></section>`).join('')+
     `<p class="lead">${local(d.closing)}</p>`+
     foot(button(t.back,()=>go('final')),button(t.archives,()=>openPanel('archives'))))
 }
