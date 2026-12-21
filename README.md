@@ -2,7 +2,7 @@
 
 ## Română
 
-Probă statică, Capitolele 1 și 2. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
+Probă statică, Capitolele 1–3. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
@@ -24,6 +24,14 @@ Povestea se poate juca până la final pe traseul fotografic, în română sau e
 
 Sâmbătă, 16 decembrie, se deschide după fișa de arhivă a Capitolului 1. Ochiul, încrederea, textul cerut de Bârsan și ascunzătoarea trec în ziua următoare. Traseul fotografic merge din Piața Maria, peste Podul Michelangelo, la Comitetul Județean de Partid, apoi pe o stradă laterală până la laboratorul Ilonei. Vorbești cu Dragan, vatmanul, credinciosul baptist, milițianul și Ilona. Alegi dacă tânărul care strigă apare cu fața în fotografie. Zvonurile Z-1 și Z-2 rămân zvonuri. Cele nouă scene și schița au doar descrieri (`planned` în manifest) până la generarea imaginilor. Nu există încă un traseu 3D pentru această zi. Coordonatele Comitetului lipsesc din harta locală, deci punctul nu apare pe hartă.
 
+### Stadiul Capitolului 3
+
+Duminică, 17 decembrie, începe cu un avertisment. Traseul merge de pe bulevardul cu defilarea militarilor la Hotelul Continental, unde vestea focurilor din Piața Libertății vine de la o martoră. La Liceu treci pe Calea Girocului, pe lângă tancurile oprite. La Gimnaziu seara trece direct la ecranul negru. În ambele moduri, în scara blocului alegi cum ajuți un rănit, fără răni afișate. Dimineața vezi strada goală, apoi ascunzi filmul acasă. Fotografiile sunt opționale, iar însemnările de ore și locuri devin sursele zilei. Șapte scene și schița sunt `planned`.
+
+### Testarea unui capitol
+
+`?dev=true&chapter=3` deschide direct capitolul 3, cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Pentru o reluare de la zero folosește Meniu → Resetează progresul. Această acțiune golește doar salvarea de test.
+
 ### Imagini și sunet
 
 Cele cinci vederi de dimineață din Piața Maria și de la casa parohială sunt reconstituiri generate. Celelalte 15 scene și schița au substitute temporare separate pe limbi. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
@@ -42,7 +50,7 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 ## English · Negative — Timișoara, December 1989
 
-Static trial of Chapters 1 and 2. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
+Static trial of Chapters 1–3. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
 Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
 
@@ -61,6 +69,14 @@ Remaining work includes reviewing the architecture and characters, checking coor
 ### Chapter 2 status
 
 Saturday, 16 December, opens once Chapter 1 reaches its archive file. The Eye, trust, Bârsan’s article and the hiding place carry over. The photo route runs from Maria Square across Michelangelo Bridge to the County Party Committee, then down a side street to Ilona’s darkroom. You talk to Dragan, the tram driver, the Baptist churchgoer, the militiaman and Ilona, and decide whether the shouting youth’s face is in your photo. Rumours Z-1 and Z-2 stay rumours. Its nine scenes and sketch only have descriptions (`planned` in the manifest) until the images are generated. There is no 3D route for this day yet. The Committee has no coordinates in the local map data, so it is not shown on the map.
+
+### Chapter 3 status
+
+Sunday, 17 December, opens with a content warning. The route runs from the boulevard where soldiers parade to the Hotel Continental, where a witness brings news of the shooting in Liberty Square. At High school level you continue along Calea Girocului past the stopped tanks. At Middle school level the evening cuts straight to a black screen. At both levels you choose how to help a wounded man in a stairwell, with no injuries shown. In the morning you see the empty street, then hide the film at home. Photos are optional, and your notes of times and places become the day’s sources. Seven scenes and the sketch are `planned`.
+
+### Testing a chapter
+
+`?dev=true&chapter=3` opens Chapter 3 directly on a save kept apart from the normal one. Earlier days count as finished. Carried-over choices can be set in the address, e.g. `&article=write&faces=face`. Add `&explore=photo` for the photo route. Menu → Reset progress starts over and only clears the test save.
 
 ### Media
 
