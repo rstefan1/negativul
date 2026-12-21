@@ -36,7 +36,7 @@ Sâmbătă, 16 decembrie, se deschide după fișa de arhivă a Capitolului 1. Oc
 
 ### Stadiul Capitolului 3
 
-Duminică, 17 decembrie, începe cu un avertisment. Traseul merge de pe bulevardul cu defilarea militarilor la Hotelul Continental, unde vestea focurilor din Piața Libertății vine de la o martoră. La Liceu treci pe Calea Girocului, pe lângă tancurile oprite. La Gimnaziu seara trece direct la ecranul negru. În ambele moduri, în scara blocului alegi cum ajuți un rănit, fără răni afișate. Dimineața vezi strada goală, apoi ascunzi filmul acasă. Fotografiile sunt opționale, iar însemnările de ore și locuri devin sursele zilei. Șapte scene și schița sunt `planned`.
+Duminică, 17 decembrie, începe cu un avertisment. Traseul merge de pe bulevardul cu defilarea militarilor la Hotelul Continental, unde vestea focurilor din Piața Libertății vine de la o martoră. La Liceu treci pe Calea Girocului, pe lângă tancurile oprite. La Gimnaziu seara trece direct la ecranul negru. În ambele moduri, în scara blocului alegi cum ajuți un rănit, fără răni afișate. Dimineața vezi strada goală, apoi ascunzi filmul acasă. Fotografiile sunt opționale, iar însemnările de ore și locuri devin sursele zilei. Cele șapte scene și schița sunt generate.
 
 ### Stadiul Capitolului 4
 
@@ -69,6 +69,8 @@ După ultimul ecran al epilogului, pagina „Developarea” arată ce a ieșit l
 Capitolul 1 are 20 de scene generate și o schiță în creion. La 18:00, din a doua vedere a casei parohiale, alege „Înapoi pe stradă” ca să revezi strada Cipariu și Piața Maria seara. Întoarce-te la casă pentru a continua. Schița apare în Cronologie și în fișa de arhivă.
 
 Fișierele WebP sunt comune ambelor limbi. Prompturile, textele alternative și căile active se găsesc în `content/images.manifest.json`. Clădirile și vehiculele sunt interpretări artistice. Imaginile noi urmăresc cât mai fidel clădirile, vehiculele și decorul reale, după fotografii reale, nu după descrieri. Oamenii apar din spate, rar și parțial din lateral, fără fețe. Regulile complete sunt în `AGENTS.md` (local, ignorat de git). Fațada palatului de pe planșe diferă de modelul 3D de probă. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
+
+Generează imaginile pe rând. Înainte de următorul cadru, compară imaginea cu fotografiile locului și ale modelelor folosite în Timișoara în 1989, corectează eventualele neconcordanțe și salvează rezultatul. Verifică orientarea clădirilor, obiectelor și vehiculelor. Urmărește șinele pe sub tramvaiul Timiș 2 până dincolo de ambele capete. La troleibuzul DAC 117 E din Capitolul 3, urmărește cele două captatoare până la perechea de fire.
 
 - `node tools/placeholders.mjs` reface doar substitutele.
 - `node tools/generate-images.mjs --dry-run --only parish_house_0_evening` arată promptul complet fără apel API. Pentru schiță folosește `parish_house_0_sketch`.
@@ -116,7 +118,7 @@ Saturday, 16 December, opens once Chapter 1 reaches its archive file. The Eye, t
 
 ### Chapter 3 status
 
-Sunday, 17 December, opens with a content warning. The route runs from the boulevard where soldiers parade to the Hotel Continental, where a witness brings news of the shooting in Liberty Square. At High school level you continue along Calea Girocului past the stopped tanks. At Middle school level the evening cuts straight to a black screen. At both levels you choose how to help a wounded man in a stairwell, with no injuries shown. In the morning you see the empty street, then hide the film at home. Photos are optional, and your notes of times and places become the day’s sources. Seven scenes and the sketch are `planned`.
+Sunday, 17 December, opens with a content warning. The route runs from the boulevard where soldiers parade to the Hotel Continental, where a witness brings news of the shooting in Liberty Square. At High school level you continue along Calea Girocului past the stopped tanks. At Middle school level the evening cuts straight to a black screen. At both levels you choose how to help a wounded man in a stairwell, with no injuries shown. In the morning you see the empty street, then hide the film at home. Photos are optional, and your notes of times and places become the day’s sources. All seven scenes and the sketch have been generated.
 
 ### Chapter 4 status
 
@@ -149,6 +151,8 @@ After the epilogue's last screen, the “Developing” page shows what came to l
 Chapter 1 has 20 generated scenes and one pencil sketch. At 18:00, select “Back to the street” from the second parish house view to revisit Cipariu Street and Maria Square in the evening. Return to the house to continue. The sketch appears in the timeline and the archive file.
 
 Both languages use the same WebP files. See `content/images.manifest.json` for prompts, alternative text and active paths. Buildings and vehicles are artistic reconstructions. New images follow the real buildings, vehicles and street furniture as closely as possible, based on real photographs rather than descriptions. People are seen from behind, rarely and partly from the side, never with faces. The full rules are kept locally in `AGENTS.md` (git-ignored). The palace façade in the images differs from the 3D prototype. Ambient tracks are silent. See `assets/audio/CREDITS.md`. Media tools require Node.js 22+ and ImageMagick with WebP (`convert` or set `MAGICK=magick`).
+
+Generate one image at a time. Before moving on, compare it with photographs of the site and of vehicles used in Timișoara in 1989, correct discrepancies and save the result. Check the orientation of buildings, objects and vehicles. Follow the tracks under the Timiș 2 tram and beyond both ends. In Chapter 3, trace both poles of the DAC 117 E trolleybus to their overhead wires.
 
 - `node tools/placeholders.mjs` refreshes placeholders only.
 - Print a prompt without spending API credits with `node tools/generate-images.mjs --dry-run --only parish_house_0_evening`. Use `parish_house_0_sketch` for the sketch. For a `planned` or `placeholder` entry, generate the image from its manifest prompt in ChatGPT within plan limits, then run `node tools/import-image.mjs ch2_maria_square_0_evening /path/frame.png` for each corresponding id.
