@@ -29,6 +29,7 @@
   },
   "nodes": {
     "elba_gate": {
+      "place": "elba",
       "name": {
         "ro": "Poarta fabricii ELBA",
         "en": "ELBA factory gate"
@@ -191,6 +192,7 @@
       ]
     },
     "elba_hall": {
+      "place": "elba",
       "name": {
         "ro": "Hala ELBA",
         "en": "ELBA workshop"

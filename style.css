@@ -43,6 +43,8 @@ time,.red{color:var(--red);font-weight:bold}
 .plan img{max-width:none;filter:sepia(.3) contrast(1.12) saturate(.85);mix-blend-mode:multiply;pointer-events:none}
 .pin{background:var(--red);border:2px solid #fff9db;box-shadow:0 3px 4px #0006;color:white;border-radius:100%;width:44px;height:44px;padding:0}
 .legend{margin-top:.65rem}
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.4rem}
+.compare h4{margin:.8rem 0 .2rem}.compare ul{margin:0;padding-left:1.1rem}
 #rotate{display:none}
 @media(max-width:600px) and (orientation:portrait){#rotate{display:grid;position:fixed;inset:0;place-items:center;z-index:10;padding:10vw;background:var(--desk);color:white}}
 .explore{display:block;padding:0;color:white}

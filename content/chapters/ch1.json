@@ -24,6 +24,7 @@
   },
   "nodes": {
     "maria_square": {
+      "place": "square",
       "name": {
         "ro": "Piața Maria",
         "en": "Maria Square"
@@ -157,6 +158,7 @@
       }
     },
     "cipariu_street": {
+      "place": "house",
       "name": {
         "ro": "Strada Timotei Cipariu",
         "en": "Timotei Cipariu Street"
@@ -309,6 +311,7 @@
       ]
     },
     "parish_house": {
+      "place": "house",
       "name": {
         "ro": "Casa parohială",
         "en": "Parish house"

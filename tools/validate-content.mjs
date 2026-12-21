@@ -1,7 +1,7 @@
 import {readFileSync,statSync} from 'node:fs'
 import assert from 'node:assert/strict'
 import {start,available,allows,apply,imageAt,trust,choicesFor} from '../js/state.mjs'
-import {review} from '../js/epilogue.mjs'
+import {review,notes} from '../js/epilogue.mjs'
 import {matcher} from '../js/glossary.mjs'
 
 const read=file=>readFileSync(file,'utf8')
@@ -62,6 +62,7 @@ function validate(ch){
   const a=ch.archive
   for(const id of [...ch.context,...a.facts,...times,...(a.annotation?[a.annotation]:[])])assert(facts[id],id)
   for(const id of a.places)assert(places[id],id)
+  for(const [id,n] of Object.entries(ch.nodes))if(n.place)assert(places[n.place],id)
   assert(images[a.sketch]?.type==='sketch'&&(a.note||places[facts[a.annotation]?.place]),a.sketch)
   for(const m of ch.times){statSync('assets/audio/'+m.audio+'.wav');assert(facts[m.fact].time||m.clock,m.fact)}
   for(const [i,event] of ch.timeline.entries()){
@@ -159,6 +160,14 @@ for(const [ending,runs] of Object.entries({
   silent:{ch5:run({statement:'signed'})},
   witness:{ch5:run({statement:'refused',found:'safe'}),ch7:run({rumour:'refused',quotes:'consent'},8)}
 }))assert.equal(review(epi,chapters,runs,picked).ending.id,ending)
+// Returning to a place: evidence and photographs land where they were gathered, also in saves without nodes.
+const nodeAt=place=>Object.keys(chapters.ch1.nodes).find(k=>chapters.ch1.nodes[k].place===place)
+const visited={ch1:{cards:{vigil:[{source:'woman',time:'F-1.1'}],watch:[{source:'self',node:nodeAt('square')}]},
+  photos:[{id:'men',image:chapters.ch1.nodes.parish_house.views[0].images.morning}]}}
+assert.deepEqual(notes(chapters,visited,'house'),[{chapter:'ch1',claims:[{claim:'vigil',verdict:'unconfirmed',sources:['woman']}],
+  photos:visited.ch1.photos}])
+assert.deepEqual(notes(chapters,visited,'square')[0].claims.map(c=>c.claim),['watch'])
+assert.deepEqual(notes(chapters,visited,'opera'),[])
 const context=load('content/background')
 for(const item of context.items)assert(facts[item.fact]&&item.junior&&item.senior,item.fact)
 // The glossary: each word explains itself, cites what it states and appears somewhere in the game.

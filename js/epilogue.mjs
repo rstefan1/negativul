@@ -16,6 +16,37 @@ export function photos(epi,runs) {
   return days.flatMap(id=>(runs[id]?.photos??[]).map((p,i)=>({...p,key:id+'/'+i,chapter:id})))
     .filter(p=>!epi.removed.some(r=>r.chapter===p.chapter&&r.photo===p.id&&met(runs,r)))
 }
+// Where a piece of evidence can be gathered, by claim and source: the nodes of the spots that give it,
+// directly or through the dialog they open. Saves made before evidence kept its node fall back on this.
+function origins(ch) {
+  const found={}
+  const scan=(value,node)=>{
+    if(!value||typeof value!=='object')return
+    if(value.op==='addEvidence')(found[value.value[0]+'/'+value.value[1]]??=new Set()).add(node)
+    for(const v of Object.values(value))scan(v,node)
+  }
+  for(const [id,n] of Object.entries(ch.nodes))for(const v of n.views)for(const a of v.spots){
+    scan(a.effects,id)
+    if(a.dialog)scan(ch.dialogs[a.dialog],id)
+  }
+  return found
+}
+// What the reporter noted at one place of the map, day by day: the claims with the sources heard there,
+// each with its verdict for the whole day, and the photographs taken there.
+export function notes(chapters,runs,place) {
+  return Object.entries(chapters).flatMap(([id,ch])=>{
+    const run=runs[id]
+    if(!run)return []
+    const at=node=>ch.nodes[node]?.place===place
+    let where
+    const here=(claim,e)=>e.node?at(e.node):[...((where??=origins(ch))[claim+'/'+e.source]??[])].some(at)
+    const claims=Object.entries(run.cards).map(([claim,entries])=>({claim,verdict:status(ch,entries),
+      sources:entries.filter(e=>here(claim,e)).map(e=>e.source)})).filter(c=>c.sources.length)
+    const shots=run.photos.filter(p=>at(p.node??Object.keys(ch.nodes).find(k=>
+      ch.nodes[k].views.some(v=>Object.values(v.images).includes(p.image)))))
+    return claims.length||shots.length?[{chapter:id,claims,photos:shots}]:[]
+  })
+}
 const exposes=(epi,p)=>epi.faces.photos.some(f=>f.chapter===p.chapter&&f.photo===p.id)
 const clamp=n=>Math.max(0,Math.min(10,n))
 // Scores out of ten, the reasons behind them and the ending they lead to.

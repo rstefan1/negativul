@@ -1,4 +1,5 @@
-export function mountMap(root,{places,meta,facts,local,t,dev,shown}) {
+// With `notes`, a selected place shows what the reporter noted there before what the archive records.
+export function mountMap(root,{places,meta,facts,local,t,dev,shown,notes}) {
   // Places still waiting for coordinates stay off the plan until they are checked.
   places=places.filter(p=>p.lat!=null&&p.lon!=null)
   const {west,north}=meta.bbox
@@ -37,10 +38,12 @@ export function mountMap(root,{places,meta,facts,local,t,dev,shown}) {
   function select(i,center){
     if(center){x=points[i].x;y=points[i].y;draw()}
     labels.forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
-    root.lastElementChild.innerHTML=places[i].factIds.filter(id=>!shown||shown.has(id)).map(id=>{
+    const archive=places[i].factIds.filter(id=>!shown||shown.has(id)).map(id=>{
       const fact=facts[id]
       return `<p><b>${fact.time??''}</b> · ${local(fact.text)}</p>`
     }).join('')
+    root.lastElementChild.innerHTML=notes?`<div class="compare"><section><h3>${t.notedThen}</h3>
+      ${notes(places[i].id)||'<p>'+t.notedNothing+'</p>'}</section><section><h3>${t.archiveShows}</h3>${archive}</section></div>`:archive
   }
   pins.forEach((b,i)=>{
     b.onclick=()=>select(i,false)

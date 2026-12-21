@@ -524,6 +524,7 @@
       ]
     },
     "giroc": {
+      "place": "giroc",
       "name": {
         "ro": "Calea Girocului",
         "en": "Calea Girocului"
@@ -838,6 +839,7 @@
       ]
     },
     "empty_street": {
+      "place": "giroc",
       "name": {
         "ro": "Calea Girocului, a doua zi",
         "en": "Calea Girocului, the next morning"

@@ -27,6 +27,7 @@
   },
   "nodes": {
     "maria_square": {
+      "place": "square",
       "name": {
         "ro": "Piața Maria",
         "en": "Maria Square"
@@ -493,6 +494,7 @@
       ]
     },
     "bridge": {
+      "place": "bridge",
       "name": {
         "ro": "Podul Michelangelo",
         "en": "Michelangelo Bridge"
@@ -580,6 +582,7 @@
       ]
     },
     "committee": {
+      "place": "committee",
       "name": {
         "ro": "Comitetul Județean de Partid",
         "en": "County Party Committee"

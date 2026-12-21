@@ -54,7 +54,8 @@ export function apply(ch,s,effects) {
       case 'addEvidence': {
         const [claim,source,against]=v
         const entries=s.cards[claim]??=[]
-        if(!entries.some(x=>x.source===source)) entries.push({source,against,time:s.time})
+        // The node lets the epilogue show, place by place, what was noted there.
+        if(!entries.some(x=>x.source===source)) entries.push({source,against,time:s.time,node:s.node})
         break
       }
       case 'changeEye':

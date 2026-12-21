@@ -1,6 +1,6 @@
 import {start,allows,available,imageAt,apply,status,frames,trust,choicesFor} from './state.mjs'
 import {mountMap} from './map.js'
-import {cards as allCards,photos as allPhotos,review as reviewArticle} from './epilogue.mjs'
+import {cards as allCards,photos as allPhotos,review as reviewArticle,notes as notesAt} from './epilogue.mjs'
 import {matcher} from './glossary.mjs'
 import {typeset} from './type.js'
 
@@ -264,7 +264,7 @@ function perform(a){
   if(a.photo){
     if(s.photos.length>=frames(ch,s)){message={ro:ro.roll,en:en.roll};render();return}
     const p=ch.photos[a.photo]
-    s.photos.push({id:a.photo,image:imageAt(ch,s),polygon:a.polygon,time:s.time})
+    s.photos.push({id:a.photo,image:imageAt(ch,s),polygon:a.polygon,time:s.time,node:s.node})
     if(p.claim)apply(ch,s,[{op:'addEvidence',value:[p.claim,'self',false]}])
     shutter.currentTime=0;shutter.play().catch(()=>{})
     message=Object.fromEntries(['ro','en'].map(l=>[l,({ro,en})[l].frame+' '+s.photos.length+' · '+p.title[l]]))
@@ -525,6 +525,15 @@ function epilogueLesson(){
     <h3>${local(l.rumour.headline)}</h3></div><p>${local(l.rumour.note)}</p>`+
     foot(menu(),primary(t.next,()=>go('present'))),true)
 }
+// Returning to a place: the claims noted there, with their verdict and the sources heard there, and the photographs.
+function placeNotes(place){
+  return notesAt(chapters,data.runs,place).map(({chapter,claims,photos})=>{
+    const c=chapters[chapter]
+    return `<h4>${heading(c)} · ${local(c.date)}</h4><ul>`+claims.map(x=>`<li><b class="red">${t[x.verdict]}</b> ${claimText({chapter,claim:x.claim})}
+      <small>· ${x.sources.map(k=>local(c.sources[k].name)).join(', ')}</small></li>`).join('')+
+      (photos.length?`<li>${t.photos} · ${photos.map(p=>local(c.photos[p.id].title)).join(', ')}</li>`:'')+'</ul>'
+  }).join('')
+}
 function epiloguePresent(){
   const p=epilogue.present
   return page(epilogueHead()+`<h1>${local(p.title)}</h1><p class="lead">${local(p.text)}</p>${mapHTML}
@@ -586,7 +595,7 @@ function render(keep=false){
   if(map){
     const c=panel==='archive'?archiveChapter:ch,all=dev||(screen==='epilogue'&&!panel)
     mountMap(map,{places:all?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev,
-      shown:all?null:new Set(c.archive.facts)})
+      shown:all?null:new Set(c.archive.facts),notes:screen==='epilogue'&&!panel?placeNotes:null})
   }
 
   if(explore && !road && prefs.captions && !overlayVisible()){

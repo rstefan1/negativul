@@ -471,6 +471,7 @@
       ]
     },
     "square_food": {
+      "place": "opera",
       "name": {
         "ro": "Piața Operei",
         "en": "Opera Square"
@@ -898,6 +899,7 @@
       ]
     },
     "square_manifesto": {
+      "place": "opera",
       "name": {
         "ro": "Piața Operei",
         "en": "Opera Square"

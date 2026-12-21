@@ -535,6 +535,11 @@ def run(browser, lang, junior, method='keyboard'):
         assert epilogue['lesson'][('junior' if junior else 'senior')][lang] in page.inner_text('body')
         click('.primary')
         page.wait_for_selector('.pin')
+        # Returning to the parish house compares the notes of Chapter 1 with the archive.
+        house=next(p for p in json.loads(Path('content/history/places.json').read_text()) if p['id']=='house')
+        click('.legend button:has-text("'+house['name1989'][lang]+'")')
+        compare=page.inner_text('.compare').upper()
+        assert all(x.upper() in compare for x in [t['notedThen'],t['archiveShows'],t['chapter']+' 1']), compare
         label('silence')
         assert page.locator('.silence .candle').count()==1
         if method=='keyboard':

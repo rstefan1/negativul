@@ -96,6 +96,10 @@
               "en"
             ]
           },
+          "place": {
+            "type": "string",
+            "minLength": 1
+          },
           "views": {
             "type": "array",
             "items": {

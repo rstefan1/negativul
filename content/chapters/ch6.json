@@ -259,6 +259,7 @@
       ]
     },
     "opera_edge": {
+      "place": "opera",
       "name": {
         "ro": "Marginea Pieței Operei",
         "en": "Edge of Opera Square"
@@ -470,6 +471,7 @@
       ]
     },
     "foyer": {
+      "place": "opera",
       "name": {
         "ro": "Foaierul Operei",
         "en": "Opera foyer"
@@ -692,6 +694,7 @@
       ]
     },
     "balcony": {
+      "place": "opera",
       "name": {
         "ro": "Lângă balconul Operei",
         "en": "By the Opera balcony"
@@ -928,6 +931,7 @@
       ]
     },
     "square_evening": {
+      "place": "opera",
       "name": {
         "ro": "Piața Operei",
         "en": "Opera Square"
