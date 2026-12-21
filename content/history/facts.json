@@ -398,8 +398,8 @@
   {
     "id": "F-4.1",
     "text": {
-      "ro": "9:30 — Nicolae Ceaușescu pleacă în Iran; conducerea țării rămâne la Elena Ceaușescu și Manea Mănescu (Oșca, 2011). Vizita era programată pentru 18–20 decembrie.",
-      "en": "Ceaușescu leaves for Iran. Elena Ceaușescu and Manea Mănescu take charge."
+      "ro": "Nicolae Ceaușescu pleacă în Iran, într-o vizită programată pentru 18–20 decembrie. Conducerea țării rămâne la Elena Ceaușescu și Manea Mănescu.",
+      "en": "Nicolae Ceaușescu leaves for Iran on a visit scheduled for 18–20 December. Elena Ceaușescu and Manea Mănescu are left in charge of the country."
     },
     "date": "1989-12-18",
     "time": "9:30",
@@ -413,8 +413,8 @@
   {
     "id": "F-4.2",
     "text": {
-      "ro": "Opt dispozitive militare sunt amplasate în punctele-cheie ale orașului ca să împiedice adunarea oamenilor.",
-      "en": "Eight military positions are set up to prevent gatherings."
+      "ro": "Opt dispozitive militare sunt amplasate în punctele-cheie ale orașului, ca să împiedice adunarea oamenilor.",
+      "en": "Eight military cordons are set up at key points in the city to stop people from gathering."
     },
     "date": "1989-12-18",
     "time": null,
@@ -427,12 +427,12 @@
   {
     "id": "F-4.3",
     "text": {
-      "ro": "Spitalul Județean e înconjurat de militari și de persoane în civil care blochează accesul; 11:00 — ofițeri de Securitate interoghează în spital persoane rănite.",
-      "en": "Troops surround the county hospital. Officers question wounded patients."
+      "ro": "Spitalul Județean e înconjurat de militari și de persoane în civil care blochează accesul. Ofițeri de Securitate interoghează în spital persoane rănite.",
+      "en": "The County Hospital is surrounded by soldiers and plain-clothes men who block the entrance. Securitate officers question wounded people inside the hospital."
     },
     "date": "1989-12-18",
     "time": "11:00",
-    "place": null,
+    "place": "hospital",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec."
     ],
@@ -441,8 +441,8 @@
   {
     "id": "F-4.4",
     "text": {
-      "ro": "12:47 — la granița cu Iugoslavia se interzice intrarea unor cetățeni străini, printre care ziariști care voiau să ajungă la Timișoara.",
-      "en": "Some foreigners, including journalists, are denied entry."
+      "ro": "La granița cu Iugoslavia se interzice intrarea unor cetățeni străini, printre care ziariști care voiau să ajungă la Timișoara.",
+      "en": "At the Yugoslav border, some foreign citizens are refused entry, among them journalists trying to reach Timișoara."
     },
     "date": "1989-12-18",
     "time": "12:47",
@@ -455,12 +455,12 @@
   {
     "id": "F-4.5",
     "text": {
-      "ro": "16:30 — oameni adunați în fața Catedralei aprind lumânări și scandează; se deschide focul asupra lor.",
-      "en": "People light candles and chant at the cathedral. Shots are fired at them."
+      "ro": "Oameni adunați în fața Catedralei aprind lumânări și scandează. Se deschide focul asupra lor.",
+      "en": "People gathered outside the Cathedral light candles and chant. Troops open fire on them."
     },
     "date": "1989-12-18",
     "time": "16:30",
-    "place": null,
+    "place": "cathedral",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec."
     ],
@@ -469,8 +469,8 @@
   {
     "id": "F-4.6",
     "text": {
-      "ro": "Seara — televiziuni din străinătate relatează despre Timișoara (Duțu, 2006).",
-      "en": "Foreign television stations report on Timișoara."
+      "ro": "Seara, televiziuni din străinătate relatează despre Timișoara.",
+      "en": "In the evening, foreign television stations report on Timișoara."
     },
     "date": "1989-12-18",
     "time": null,
@@ -484,30 +484,32 @@
   {
     "id": "F-4.7",
     "text": {
-      "ro": "Operațiunea „Trandafirul”: de la 23:00 (18 dec.) până la 5:00 (19 dec.), 43 de trupuri sunt încărcate de la morga Spitalului Județean într-o autofrigorifică și duse la București (Sentința nr. 6, 1991); sunt incinerate la crematoriul „Cenușa”, iar cenușa e aruncată într-un canal la Popești-Leordeni. Surse suplimentare: HotNews, „Operațiunea Trandafirul, dispariția morților Timișoarei”; TVR Info, comemorarea celor 43 de martiri la Popești-Leordeni.",
-      "en": "During Operation Rose, 43 bodies are taken to Bucharest for cremation. The ashes are discarded near Popești-Leordeni."
+      "ro": "Operațiunea „Trandafirul”: de la ora 23:00 până la 5:00 dimineața, 43 de trupuri sunt încărcate de la morga Spitalului Județean într-o autofrigorifică și duse la București. Sunt incinerate la crematoriul „Cenușa”, iar cenușa e aruncată într-un canal la Popești-Leordeni.",
+      "en": "Operation “Rose”: from 23:00 until 5:00 the next morning, 43 bodies are loaded from the County Hospital morgue into a refrigerated lorry and driven to Bucharest. They are cremated at the “Cenușa” crematorium and the ashes are thrown into a canal at Popești-Leordeni."
     },
     "date": "1989-12-18",
-    "time": "23:00, 5:00",
-    "place": null,
+    "time": "23:00–5:00",
+    "place": "hospital",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec.",
-      "HotNews, „Operațiunea Trandafirul, dispariția morților Timișoarei”; TVR Info, comemorarea celor 43 de martiri la Popești-Leordeni.",
-      "Sentința nr. 6, 1991"
+      "Sentința nr. 6, 1991",
+      "HotNews, „Operațiunea Trandafirul, dispariția morților Timișoarei”",
+      "TVR Info, comemorarea celor 43 de martiri la Popești-Leordeni"
     ],
     "status": "verified"
   },
   {
     "id": "F-4.8",
     "text": {
-      "ro": "Detaliu la F-4.5: printre cei de la Catedrală se află un grup de circa 30 de tineri, adunați deși circulația în grup era interzisă, cu un steag tricolor din care fusese decupată stema comunistă; cântă „Deșteaptă-te, române!”. Surse: Newsweek România, „Acum 30 de ani, tinerii mureau pe treptele Catedralei din Timișoara” (2019); Observator, „«Nu plecăm acasă, morții nu ne lasă!» 18 decembrie '89, Timișoara”. Câți oameni li s-au alăturat diferă între surse; jocul nu dă o cifră.",
-      "en": "About 30 young people carry a flag with the emblem cut out and sing the national song. Accounts differ on how many join them."
+      "ro": "La Catedrală se află un grup de circa 30 de tineri, adunați deși circulația în grup era interzisă. Au un steag tricolor din care fusese decupată stema comunistă și cântă „Deșteaptă-te, române!”. Sursele dau cifre diferite pentru cei care li s-au alăturat.",
+      "en": "At the Cathedral there is a group of about 30 young people, gathered although walking in groups was forbidden. They carry a tricolour flag with the communist emblem cut out and sing “Deșteaptă-te, române!”. Sources differ on how many people joined them."
     },
     "date": "1989-12-18",
-    "time": null,
-    "place": null,
+    "time": "16:30",
+    "place": "cathedral",
     "sources": [
-      "Newsweek România, „Acum 30 de ani, tinerii mureau pe treptele Catedralei din Timișoara” (2019); Observator, „«Nu plecăm acasă, morții nu ne lasă!» 18 decembrie '89, Timișoara”. Câți oameni li s-au alăturat diferă între surse; jocul nu dă o cifră."
+      "Newsweek România, „Acum 30 de ani, tinerii mureau pe treptele Catedralei din Timișoara” (2019)",
+      "Observator, „«Nu plecăm acasă, morții nu ne lasă!» 18 decembrie '89, Timișoara”"
     ],
     "status": "verified"
   },
