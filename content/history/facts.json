@@ -2,14 +2,14 @@
   {
     "id": "F-0.1",
     "text": {
-      "ro": "Din 1985, Televiziunea Română și-a redus programul la aproximativ două ore pe zi, în contextul crizei de energie; programul era dominat de propaganda despre familia Ceaușescu.",
-      "en": "In 1985, during the energy crisis, Romanian television cut its schedule to about two hours a day. Propaganda about the Ceaușescu family dominated the broadcasts."
+      "ro": "Din 1985, Televiziunea Română și-a redus programul la aproximativ două ore pe zi. Programul era dominat de omagii aduse soților Ceaușescu.",
+      "en": "From 1985, Romanian television cut its schedule to about two hours a day. Tributes to the Ceaușescu couple dominated the broadcasts."
     },
     "date": null,
     "time": null,
     "place": null,
     "sources": [
-      "Știrile ProTV, „100 de ani în 100 de zile — 1985”; Evenimentul Zilei, „Fotbal la TV în anii '80”."
+      "Știrile ProTV, „100 de ani în 100 de zile. 1985 – Televiziunea Română își reduce programul la două ore pe zi” (2018)"
     ],
     "status": "verified"
   },
@@ -339,8 +339,8 @@
   {
     "id": "F-3.4",
     "text": {
-      "ro": "În Piața Libertății se deschide focul asupra demonstranților, din sediul Diviziei 18 Mecanizate. Aici cad primele victime.",
-      "en": "In Liberty Square, troops open fire on the demonstrators from the headquarters of the 18th Mechanised Division. The first victims fall here."
+      "ro": "În Piața Libertății se deschide focul asupra demonstranților, din sediul Diviziei 18 Mecanizate. Aici cad primele victime ale focului.",
+      "en": "In Liberty Square, troops open fire on the demonstrators from the headquarters of the 18th Mechanised Division. The first victims of gunfire fall here."
     },
     "date": "1989-12-17",
     "time": "16:15–16:30",
@@ -425,15 +425,14 @@
   {
     "id": "F-3.10",
     "text": {
-      "ro": "Pentru 17–18 decembrie, rechizitoriul din Dosarul Revoluției reține 66 de persoane ucise prin împușcare și 196 de răniți.",
-      "en": "For 17–18 December, the indictment in the Revolution Case records 66 people shot dead and 196 wounded."
+      "ro": "Pentru după-amiaza zilei de 17 decembrie și noaptea de 17 spre 18 decembrie, rechizitoriul din Dosarul Revoluției reține 66 de persoane ucise prin împușcare și 196 de răniți.",
+      "en": "For the afternoon of 17 December and the night of 17 to 18 December, the indictment in the Revolution Case records 66 people shot dead and 196 wounded."
     },
     "date": "1989-12-17",
     "time": null,
     "place": null,
     "sources": [
-      "Europa Liberă, „Cum este descrisă 17 decembrie 1989 … în rechizitoriul din Dosarul Revoluției”",
-      "ziare.com"
+      "Europa Liberă, „Cum este descrisă 17 decembrie 1989, ziua în care s-a tras la Timișoara, în rechizitoriul din Dosarul Revoluției” (2019)"
     ],
     "status": "verified"
   },
@@ -534,24 +533,24 @@
     "place": "hospital",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 18 dec.",
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 19 dec.",
       "Sentința nr. 6, 1991",
-      "HotNews, „Operațiunea Trandafirul, dispariția morților Timișoarei”",
-      "TVR Info, comemorarea celor 43 de martiri la Popești-Leordeni"
+      "HotNews, „Operațiunea Trandafirul, dispariția morților Timișoarei” (2004)"
     ],
     "status": "verified"
   },
   {
     "id": "F-4.8",
     "text": {
-      "ro": "La Catedrală se află un grup de circa 30 de tineri, adunați deși circulația în grup era interzisă. Au un steag tricolor din care fusese decupată stema comunistă și cântă „Deșteaptă-te, române!”. Sursele dau cifre diferite pentru cei care li s-au alăturat.",
-      "en": "At the Cathedral there is a group of about 30 young people, gathered although walking in groups was forbidden. They carry a tricolour flag with the communist emblem cut out and sing “Deșteaptă-te, române!”. Sources differ on how many people joined them."
+      "ro": "La Catedrală se adună un grup de circa 30 de tineri, deși circulația în grup era interzisă. Au un steag tricolor din care fusese decupată stema comunistă și cântă „Deșteaptă-te, române!”. Li se alătură apoi mai mulți oameni.",
+      "en": "A group of about 30 young people gathers at the Cathedral, although walking in groups was forbidden. They carry a tricolour flag with the communist emblem cut out and sing “Deșteaptă-te, române!”. More people then join them."
     },
     "date": "1989-12-18",
     "time": "16:30",
     "place": "cathedral",
     "sources": [
       "Newsweek România, „Acum 30 de ani, tinerii mureau pe treptele Catedralei din Timișoara” (2019)",
-      "Observator, „«Nu plecăm acasă, morții nu ne lasă!» 18 decembrie '89, Timișoara”"
+      "TVR Info, „18 decembrie 1989: o nouă zi însângerată la Timișoara”"
     ],
     "status": "verified"
   },
@@ -600,8 +599,8 @@
   {
     "id": "F-5.4",
     "text": {
-      "ro": "Generalul Ștefan Gușă primește ordin să meargă la ELBA, ca să-l scoată de acolo pe prim-secretarul Radu Bălan, venit să vorbească muncitorilor.",
-      "en": "General Ștefan Gușă is ordered to go to ELBA to bring out the county’s First Secretary, Radu Bălan, who had come to speak to the workers."
+      "ro": "Generalul Ștefan Gușă primește ordin să meargă la ELBA, ca să-l scoată de acolo pe prim-secretarul Radu Bălan, trimis la fabrică de Ion Coman.",
+      "en": "General Ștefan Gușă is ordered to go to ELBA to bring out the county’s First Secretary, Radu Bălan, whom Ion Coman had sent to the factory."
     },
     "date": "1989-12-19",
     "time": "14:00",
@@ -761,16 +760,16 @@
   {
     "id": "F-6.10",
     "text": {
-      "ro": "Seara, Nicolae Ceaușescu, întors din Iran, vorbește la televizor. Spune că „câteva grupuri de elemente huliganice au organizat o serie de manifestări și incidente, trecând la atacarea unor instituții de stat” și acuză „cercuri reacționare imperialiste, iredentiste, șoviniste și cu serviciile de spionaj din diferite țări străine”.",
-      "en": "In the evening, Nicolae Ceaușescu, back from Iran, speaks on television. He says that “a few groups of hooligan elements organised a series of demonstrations and incidents, going as far as attacking state institutions”, and blames “reactionary, imperialist, irredentist, chauvinist circles and the espionage services of various foreign countries” (translated from Romanian)."
+      "ro": "Seara, Nicolae Ceaușescu, întors din Iran, vorbește la televizor. Spune că „elemente huliganice au organizat o serie de manifestări și incidente, trecând la atacarea unor instituții de stat” și le pune „în strânsă legătură cu cercurile reacționare, imperialiste, iredentiste, șoviniste și cu serviciile de spionaj din diferite țări străine”.",
+      "en": "In the evening, Nicolae Ceaușescu, back from Iran, speaks on television. He says that “hooligan elements organised a series of demonstrations and incidents, going as far as attacking state institutions”, and links them “closely with reactionary, imperialist, irredentist, chauvinist circles and with the espionage services of various foreign countries” (translated from Romanian)."
     },
     "date": "1989-12-20",
     "time": null,
     "place": null,
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
-      "Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”",
-      "flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”"
+      "Europa Liberă, „Buletin de știri 20 decembrie 1989”",
+      "Evenimentul Zilei, „Discursul lui Nicolae Ceaușescu din 20 decembrie 1989” (2019)"
     ],
     "status": "verified"
   },
@@ -821,14 +820,14 @@
   {
     "id": "F-7.3",
     "text": {
-      "ro": "În noaptea de 20 spre 21 decembrie, grupul din balconul Operei redactează proclamația „A căzut tirania!”.",
-      "en": "During the night of 20 to 21 December, the group on the Opera balcony drafts the proclamation “A căzut tirania!” (“Tyranny has fallen!”)."
+      "ro": "În noaptea de 20 spre 21 decembrie, între 1:00 și 3:00, în holul Operei se redactează proclamația Frontului Democratic Român.",
+      "en": "During the night of 20 to 21 December, between 1:00 and 3:00, the proclamation of the Romanian Democratic Front is drafted in the Opera foyer."
     },
     "date": "1989-12-21",
     "time": null,
     "place": null,
     "sources": [
-      "HotNews, „20 decembrie 1989. «Huliganii» îl sfidează pe Ceaușescu…”"
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec."
     ],
     "status": "verified"
   },
@@ -923,14 +922,14 @@
   {
     "id": "F-7.10",
     "text": {
-      "ro": "Ziarul județean „Drapelul Roșu” devine „Renașterea bănățeană”. În aceeași perioadă apare și „Luptătorul bănățean”. Data exactă a schimbării nu este confirmată.",
-      "en": "The county newspaper “Drapelul Roșu” becomes “Renașterea bănățeană”. “Luptătorul bănățean” also appears around the same time. The exact date of the change is not confirmed."
+      "ro": "Ziarul județean „Drapelul Roșu” devine „Renașterea bănățeană”. Un alt ziar al orașului, „Luptătorul bănățean”, îi face concurență. Data exactă a schimbării nu este confirmată.",
+      "en": "The county newspaper “Drapelul Roșu” becomes “Renașterea bănățeană”. Another city paper, “Luptătorul bănățean”, competes with it. The exact date of the change is not confirmed."
     },
     "date": null,
     "time": null,
     "place": null,
     "sources": [
-      "Jurnalul Național, „Război civil în presa timișoreană”"
+      "Jurnalul Național, „Război civil în presa timișoreană” (2010)"
     ],
     "status": "verified"
   },
@@ -951,16 +950,15 @@
   {
     "id": "F-8.2",
     "text": {
-      "ro": "Ziariștii străini, care așteptaseră două zile la frontieră, sunt duși la Cimitirul Săracilor. Imaginile de acolo sunt difuzate „fără discernământ”, iar Memorialul Revoluției o numește „cea mai mare eroare mediatică legată de Revoluția română din 1989”. Potrivit unui procuror de atunci, medicii legiști au stabilit că trupurile erau ale unor oameni morți înainte de revoltă. Un studiu academic notează că situația acestor morți nu a fost lămurită complet.",
-      "en": "Foreign journalists, who had waited at the border for two days, are taken to the Paupers’ Cemetery. The pictures are broadcast “indiscriminately”, and the Revolution Memorial calls this “the greatest media error connected with the Romanian Revolution of 1989” (translated from Romanian). According to a prosecutor at the time, forensic doctors found that the bodies belonged to people who had died before the uprising. An academic study notes that the circumstances of these deaths have never been fully cleared up."
+      "ro": "Ziariștii străini, care așteptaseră două zile la frontieră, sunt duși la Cimitirul Săracilor. Imaginile de acolo sunt difuzate „fără discernământ”, iar Memorialul Revoluției o numește „cea mai mare eroare mediatică legată de Revoluția română din 1989”. Un studiu despre presa din acele zile numește trupurile dezgropate acolo „falsele victime”.",
+      "en": "Foreign journalists, who had waited at the border for two days, are taken to the Paupers’ Cemetery. The pictures are broadcast “indiscriminately”, and the Revolution Memorial calls this “the greatest media error connected with the Romanian Revolution of 1989” (translated from Romanian). A study of the press in those days calls the bodies dug up there “false victims”."
     },
     "date": "1989-12-22",
     "time": null,
     "place": null,
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec.",
-      "Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”",
-      "Sfera Politicii, „Sindromul Timișoara 1989: adevăr și imaginar”"
+      "Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014)"
     ],
     "status": "verified"
   },
@@ -996,16 +994,16 @@
   {
     "id": "F-8.5",
     "text": {
-      "ro": "Bilanțul diferă după sursă și după perioada numărată. Sentința procesului de la Timișoara numără 72 de morți și 253 de răniți între 16 decembrie și 22 decembrie, ora 13:00. Enciclopedia Revoluției din Timișoara, a Memorialului Revoluției, numără 93 de morți și 291 de răniți, inclusiv după 22 decembrie. Reprezentanți ai Memorialului dau 73 de morți și 296 de răniți pentru 16–22 decembrie, plus 20 de morți și 77 de răniți după aceea.",
-      "en": "The toll differs depending on the source and the period counted. The judgment in the Timișoara trial counts 72 dead and 253 wounded between 16 December and 13:00 on 22 December. The Encyclopedia of the Timișoara Revolution, published by the Revolution Memorial, counts 93 dead and 291 wounded, including after 22 December. Memorial representatives give 73 dead and 296 wounded for 16–22 December, plus 20 dead and 77 wounded afterwards."
+      "ro": "Bilanțul diferă după sursă și după perioada numărată. Procesul de la Timișoara reține 72 de morți și 253 de răniți prin împușcare, pentru 17–20 decembrie. Raportul procurorilor militari numără 71 de morți și 253 de răniți între 17 și 22 decembrie.",
+      "en": "The toll differs depending on the source and the period counted. The Timișoara trial records 72 dead and 253 wounded by gunfire for 17–20 December. The military prosecutors’ report counts 71 dead and 253 wounded between 17 and 22 December."
     },
     "date": null,
-    "time": "13:00",
+    "time": null,
     "place": null,
     "sources": [
-      "Adevărul, „Piramida structurilor de represiune…”",
-      "debanat.ro, „Remember 17 decembrie 1989”",
-      "ziare.com"
+      "Jurnalul Național, „Revoluția: Timișoara, motivele condamnării generalilor” (2009)",
+      "Adevărul, „CEDO a decis: Guvernul României este obligat să…” (2013)",
+      "Cotidianul, „«Trandafirii» arși pe rugul Revoluției” (2016)"
     ],
     "status": "verified"
   },
@@ -1047,8 +1045,7 @@
     "time": null,
     "place": null,
     "sources": [
-      "Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”",
-      "Sfera Politicii, „Sindromul Timișoara 1989: adevăr și imaginar”",
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec.",
       "Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014)"
     ],
     "status": "verified"
@@ -1064,8 +1061,7 @@
     "place": null,
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
-      "Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”",
-      "flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”"
+      "Europa Liberă, „Buletin de știri 20 decembrie 1989”"
     ],
     "status": "verified"
   }

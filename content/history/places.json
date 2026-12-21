@@ -70,8 +70,8 @@
       "F-2.6",
       "F-3.3"
     ],
-    "lat": null,
-    "lon": null,
+    "lat": 45.7560744,
+    "lon": 21.2376091,
     "coordsSource": "OpenStreetMap",
     "status": "needs_verification"
   },
@@ -129,7 +129,10 @@
       "ro": "Calea Lipovei",
       "en": "Calea Lipovei"
     },
-    "nameToday": null,
+    "nameToday": {
+      "ro": "Calea Sever Bocu",
+      "en": "Calea Sever Bocu"
+    },
     "factIds": [
       "F-3.7"
     ],
@@ -144,7 +147,10 @@
       "ro": "Calea Girocului, la strada Lidia",
       "en": "Calea Girocului at Lidia Street"
     },
-    "nameToday": null,
+    "nameToday": {
+      "ro": "Calea Girocului, la strada Mareșal Constantin Prezan",
+      "en": "Calea Girocului at Mareșal Constantin Prezan Street"
+    },
     "factIds": [
       "F-3.6",
       "F-3.7",

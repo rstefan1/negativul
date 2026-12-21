@@ -67,10 +67,13 @@
       ]
     },
     "text": {
-      "ro": "Conducerea partidului într-un județ și clădirea în care lucra. De aici se dădeau ordinele pentru tot județul.",
-      "en": "The Party leadership of a county, and the building it worked in. Orders for the whole county came from here."
+      "ro": "Conducerea partidului într-un județ și clădirea în care lucra. De aici se dădeau ordinele pentru tot județul. La Timișoara, clădirea este azi Palatul Administrativ.",
+      "en": "The Party leadership of a county, and the building it worked in. Orders for the whole county came from here. In Timișoara the building is now the Administrative Palace."
     },
-    "facts": []
+    "facts": [],
+    "sources": [
+      "Wikipedia, „Administrative Palace, Timișoara”"
+    ]
   },
   {
     "id": "hooligans",
