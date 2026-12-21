@@ -46,7 +46,8 @@ if(jump){
 const prefs=data.settings
 // The epilogue is not a day of its own: it reads every run and keeps the last day loaded.
 let ch=chapters[data.active]??chapters[ids.at(-1)], s=data.runs[ch.id]
-let screen=dev?'dev':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence,term
+// A returning player with a saved day goes straight to the resume screen, with the language already chosen.
+let screen=dev?'dev':!jump&&(s||data.active==='epilogue')?'resume':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence,term
 let t,handlers=[],hint=0,timer,focusBefore,lastFlash=0,lastTransition=0
 const ambient=new Audio(),shutter=new Audio('assets/audio/shutter.wav')
 ambient.loop=true

@@ -200,9 +200,10 @@ def run(browser, lang, junior, method='keyboard'):
         assert state()['flags']['checked']
         talk()
         before=state()
+        # Reopening the game keeps the save and goes straight to the resume screen.
         page.reload()
-        label('Română' if lang=='ro' else 'English')
-        click('.primary')
+        assert page.locator('button[lang]').count()==0 and t['warning'] not in page.inner_text('body')
+        assert page.locator('html').get_attribute('lang')==lang
         click('.primary')
         assert state()==before
         label('menu')
