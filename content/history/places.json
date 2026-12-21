@@ -9,7 +9,10 @@
     "factIds": [
       "F-1.2",
       "F-1.3",
-      "F-1.5"
+      "F-1.5",
+      "F-2.3",
+      "F-2.4",
+      "F-2.7"
     ],
     "lat": 45.7483085,
     "lon": 21.2187369,
@@ -27,10 +30,60 @@
       "F-1.1",
       "F-1.3b",
       "F-1.4",
-      "F-1.6"
+      "F-1.6",
+      "F-2.1"
     ],
     "lat": 45.7480458,
     "lon": 21.2185798,
+    "coordsSource": "OpenStreetMap",
+    "status": "needs_verification"
+  },
+  {
+    "id": "bridge",
+    "name1989": {
+      "ro": "Podul Michelangelo",
+      "en": "Michelangelo Bridge"
+    },
+    "nameToday": null,
+    "factIds": [
+      "F-2.4"
+    ],
+    "lat": 45.7502521,
+    "lon": 21.2347461,
+    "coordsSource": "OpenStreetMap",
+    "status": "needs_verification"
+  },
+  {
+    "id": "committee",
+    "name1989": {
+      "ro": "Comitetul Județean de Partid",
+      "en": "County Party Committee"
+    },
+    "nameToday": {
+      "ro": "Palatul Administrativ",
+      "en": "Administrative Palace"
+    },
+    "factIds": [
+      "F-2.5",
+      "F-2.6"
+    ],
+    "lat": null,
+    "lon": null,
+    "coordsSource": "OpenStreetMap",
+    "status": "needs_verification"
+  },
+  {
+    "id": "cathedral",
+    "name1989": {
+      "ro": "Catedrala Mitropolitană",
+      "en": "Orthodox Metropolitan Cathedral"
+    },
+    "nameToday": null,
+    "factIds": [
+      "F-2.8"
+    ],
+    "lat": 45.7506678,
+    "lon": 21.2242374,
     "coordsSource": "OpenStreetMap",
     "status": "needs_verification"
   }

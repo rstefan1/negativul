@@ -135,23 +135,23 @@
   {
     "id": "F-2.1",
     "text": {
-      "ro": "În jurul bisericii se adună tot mai mulți oameni „de diferite religii”; pastorul iese de mai multe ori la fereastră și le cere să plece, mulțumindu-le pentru solidaritate (între 17:15 și 18:00, de patru ori; Suciu, 1990).",
-      "en": "People of different faiths gather. The pastor repeatedly thanks them and asks them to leave."
+      "ro": "În jurul bisericii se adună tot mai mulți oameni „de diferite religii”. Între 17:15 și 18:00, pastorul iese de patru ori la fereastră, le mulțumește pentru solidaritate și le cere să plece.",
+      "en": "More and more people “of different faiths” gather around the church. Between 17:15 and 18:00 the pastor comes to the window four times, thanks them for their solidarity and asks them to leave."
     },
     "date": "1989-12-16",
-    "time": "17:15, 18:00",
-    "place": null,
+    "time": "17:15–18:00",
+    "place": "house",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
-      "între 17:15 și 18:00, de patru ori; Suciu, 1990"
+      "Suciu, 1990"
     ],
     "status": "verified"
   },
   {
     "id": "F-2.2",
     "text": {
-      "ro": "18:00 — un medic se înțelege cu pastorul bisericii baptiste ca, după slujbă, credincioșii baptiști să vină la biserica reformată (Suciu, 2008).",
-      "en": "A doctor arranges for Baptists to join the gathering after their service."
+      "ro": "Un medic se înțelege cu pastorul bisericii baptiste ca, după slujbă, credincioșii baptiști să vină la biserica reformată.",
+      "en": "A doctor arranges with the pastor of the Baptist church for the Baptist congregation to come to the Reformed church after their service."
     },
     "date": "1989-12-16",
     "time": "18:00",
@@ -165,12 +165,12 @@
   {
     "id": "F-2.3",
     "text": {
-      "ro": "17:30–18:00 — sunt blocate primele tramvaie în stația din Piața Maria; în jurul orei 17:55, de pe tamponul unui tramvai, se strigă pentru prima dată în decembrie 1989 „Jos Ceaușescu!”; se scandează „Libertate!” și se cântă „Hora Unirii” și „Deșteaptă-te, române!” (Suciu și Bogdan, 2011; Milin, 1997). Sursele dau ore ușor diferite (17:55–18:30).",
-      "en": "Trams are blocked at Maria Square. People call for freedom and the fall of Ceaușescu and sing together. Accounts differ on the timing."
+      "ro": "Sunt blocate primele tramvaie în stația din Piața Maria. În jurul orei 17:55, de pe tamponul unui tramvai, se strigă pentru prima dată în decembrie 1989 „Jos Ceaușescu!”. Se scandează „Libertate!” și se cântă „Hora Unirii” și „Deșteaptă-te, române!”. Sursele dau ore ușor diferite (17:55–18:30).",
+      "en": "The first trams are blocked at the Maria Square stop. At about 17:55, from the buffer of a tram, someone shouts “Jos Ceaușescu!” (“Down with Ceaușescu!”), the first time in December 1989. People chant “Libertate!” (“Freedom!”) and sing “Hora Unirii” and “Deșteaptă-te, române!”. Sources give slightly different times (17:55–18:30)."
     },
     "date": "1989-12-16",
-    "time": "17:30–18:00, 17:55, 17:55–18:30",
-    "place": null,
+    "time": "17:30–18:00",
+    "place": "square",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
       "Suciu și Bogdan, 2011; Milin, 1997"
@@ -180,12 +180,12 @@
   {
     "id": "F-2.4",
     "text": {
-      "ro": "19:00 — circa 2.000 de demonstranți în Piața Maria; o coloană pornește spre Comitetul Județean de Partid, peste Podul Michelangelo (PT, III; Milin, 1997).",
-      "en": "About 2,000 people gather. A column heads across Michelangelo Bridge to the county party headquarters."
+      "ro": "Circa 2.000 de demonstranți se află în Piața Maria. O coloană pornește spre Comitetul Județean de Partid, peste Podul Michelangelo.",
+      "en": "About 2,000 demonstrators are in Maria Square. A column sets off across Michelangelo Bridge towards the County Party Committee."
     },
     "date": "1989-12-16",
     "time": "19:00",
-    "place": null,
+    "place": "square",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
       "PT, III; Milin, 1997"
@@ -195,12 +195,12 @@
   {
     "id": "F-2.5",
     "text": {
-      "ro": "20:26–20:30 — coloana ajunge la Comitetul Județean de Partid; se sparg geamuri de la parter și vitrina Librăriei „Facla”; pompierii primesc ordin să intervină cu jeturi de apă (PT, III–IV).",
-      "en": "Windows are broken as the column arrives. Firefighters are ordered to use water jets."
+      "ro": "Coloana ajunge la Comitetul Județean de Partid. Se sparg geamuri de la parter și vitrina Librăriei „Facla”. Pompierii primesc ordin să intervină cu jeturi de apă.",
+      "en": "The column reaches the County Party Committee. Ground-floor windows and the window of the Facla bookshop are broken. Firefighters are ordered to use water jets."
     },
     "date": "1989-12-16",
     "time": "20:26–20:30",
-    "place": null,
+    "place": "committee",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
       "PT, III–IV"
@@ -210,12 +210,12 @@
   {
     "id": "F-2.6",
     "text": {
-      "ro": "21:30–21:45 — trupe de intervenție ale Ministerului de Interne, cu căști, scuturi și bastoane, și mașini de pompieri cu tunuri de apă împrăștie mulțimea (Medeleț și Ziman, 1990; Milin, 1990).",
-      "en": "Interior Ministry troops and fire engines disperse the crowd."
+      "ro": "Trupe de intervenție ale Ministerului de Interne, cu căști, scuturi și bastoane, și mașini de pompieri cu tunuri de apă împrăștie mulțimea.",
+      "en": "Interior Ministry riot troops with helmets, shields and batons, and fire engines with water cannon, disperse the crowd."
     },
     "date": "1989-12-16",
     "time": "21:30–21:45",
-    "place": null,
+    "place": "committee",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
       "Medeleț și Ziman, 1990; Milin, 1990"
@@ -225,12 +225,12 @@
   {
     "id": "F-2.7",
     "text": {
-      "ro": "22:30 — Piața Maria e blocată din toate părțile; nimeni nu trece fără să fie legitimat. 23:15 — raport: 16 persoane reținute, alte 34 urmau să fie aduse, 75 de demonstranți identificați de ofițeri de Securitate (Nota IJTMI). Bilanțul zilei: „sunt reținute sute de persoane”.",
-      "en": "The square is sealed off. A report lists 16 detainees, 34 more expected and 75 demonstrators identified. Hundreds are detained that day."
+      "ro": "Piața Maria e blocată din toate părțile; nimeni nu trece fără să fie legitimat. La 23:15, un raport consemnează 16 persoane reținute, alte 34 care urmau să fie aduse și 75 de demonstranți identificați de ofițeri de Securitate. Bilanțul zilei: „sunt reținute sute de persoane”.",
+      "en": "Maria Square is sealed off on all sides; no one gets through without showing their papers. At 23:15 a report records 16 people detained, 34 more about to be brought in and 75 demonstrators identified by Securitate officers. The day’s tally: “hundreds of people are detained”."
     },
     "date": "1989-12-16",
-    "time": "22:30, 23:15",
-    "place": null,
+    "time": "22:30",
+    "place": "square",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
       "Nota IJTMI"
@@ -240,12 +240,12 @@
   {
     "id": "F-2.8",
     "text": {
-      "ro": "În jurul orei 23:30, circa 10–12.000 de demonstranți ajung în fața Catedralei (Medeleț și Ziman, 1990).",
-      "en": "About 10,000–12,000 demonstrators reach the cathedral."
+      "ro": "Circa 10.000–12.000 de demonstranți ajung în fața Catedralei.",
+      "en": "About 10,000–12,000 demonstrators reach the Cathedral."
     },
     "date": "1989-12-16",
     "time": "23:30",
-    "place": null,
+    "place": "cathedral",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec.",
       "Medeleț și Ziman, 1990"
@@ -967,28 +967,28 @@
   {
     "id": "Z-1",
     "text": {
-      "ro": "„Pastorul va fi arestat și lichidat” — zvon care circula pe 16 decembrie, ora 9:00 [M] 16 dec. (Pastorul a fost evacuat, nu ucis.)",
-      "en": "A rumour claimed the pastor would be arrested and killed. He was evicted."
+      "ro": "Zvon: „Pastorul va fi arestat și lichidat.” Circula în dimineața zilei de 16 decembrie. Pastorul a fost evacuat, nu ucis.",
+      "en": "Rumour: “The pastor will be arrested and killed.” It circulated on the morning of 16 December. The pastor was evicted, not killed."
     },
     "date": "1989-12-16",
     "time": "9:00",
     "place": null,
     "sources": [
-      "[M] 16 dec."
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec."
     ],
     "status": "verified"
   },
   {
     "id": "Z-2",
     "text": {
-      "ro": "„Un militar a fost omorât de demonstranți” — informație raportată pe 16 decembrie, ora 22:20, și consemnată de cronologie ca falsă [M] 16 dec.",
-      "en": "A false report claimed demonstrators had killed a soldier."
+      "ro": "Informație raportată: „Un militar a fost omorât de demonstranți.” Cronologia o consemnează ca falsă.",
+      "en": "Reported claim: “A soldier has been killed by demonstrators.” The chronology records it as false."
     },
     "date": "1989-12-16",
     "time": "22:20",
     "place": null,
     "sources": [
-      "[M] 16 dec."
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 16 dec."
     ],
     "status": "verified"
   },
