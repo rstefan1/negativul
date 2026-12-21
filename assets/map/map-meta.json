@@ -1,0 +1,39 @@
+{
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "bbox": {
+    "south": 45.722,
+    "west": 21.192,
+    "north": 45.788,
+    "east": 21.268
+  },
+  "svg": {
+    "width": 2400.0,
+    "height": 2987.1
+  },
+  "projection": {
+    "type": "equirectangular, scaled",
+    "lat0": 45.754999999999995,
+    "kx": 0.6977279480480144,
+    "scale": 45259.68532114429,
+    "x": "(lon - west) * kx * scale",
+    "y": "(north - lat) * scale"
+  },
+  "layers": {
+    "water": 32,
+    "park": 138,
+    "square": 72,
+    "waterway": 7,
+    "road-minor": 1697,
+    "road-medium": 476,
+    "road-major": 1351,
+    "tram": 217,
+    "rail": 200,
+    "landmark": 116
+  },
+  "key_landmarks": {
+    "reformed-church-maria": "way/442996980",
+    "opera-building": "way/194401985",
+    "orthodox-cathedral": "way/194450516",
+    "north-station": "way/97934786"
+  }
+}
