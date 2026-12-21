@@ -64,7 +64,7 @@ const primary=(label,fn)=>button(label+' →',fn,'primary')
 const pressed=value=>'aria-pressed="'+value+'"'
 const stamp=label=>`<span class="stamp">${label}</span>`
 // Text struck on a typewriter the first time it is shown; without a key it only carries the uneven ink.
-const typed=(text,key='',tag='span')=>`<${tag} class="typed" data-typed="${key}">${text}</${tag}>`
+const typed=(text,key='',tag='span',cls='')=>`<${tag} class="typed ${cls}" data-typed="${key}">${text}</${tag}>`
 const head=(label,extra='')=>`<header><span class="eyebrow">${label}</span>${extra}</header>`
 const foot=(left,right)=>`<footer>${left}${right}</footer>`
 const page=(html,wide=false)=>`<section class="sheet ${wide?'':'narrow'}">${html}</section>`
@@ -139,8 +139,8 @@ function notice(){
 }
 function context(){
   return page(head(opening(),menu())+`<h1>${local(ch.title)}</h1>
-    ${ch.context.map((id,i)=>`<p class="${i?'':'lead'}">${local(facts[id].text)}</p>`).join('')}
-    <p class="${ch.context.length?'':'lead'}">${local(ch.intro)}</p>`+
+    ${ch.context.map((id,i)=>typed(local(facts[id].text),ch.id+':context:'+id,'p',i?'':'lead')).join('')}
+    <p class="${ch.context.length?'':'lead'}" data-after>${local(ch.intro)}</p>`+
     foot(stamp(name()),primary(t.start,()=>advance('play'))))
 }
 function setting(id,type='checkbox',limits=''){

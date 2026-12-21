@@ -28,6 +28,7 @@ h2{font-size:1.85rem;margin:.75em 0 .45em}
 h3{font-size:1.38rem;margin:.55em 0}
 .hero{font-size:clamp(2.6rem,9vw,6.6rem);letter-spacing:-.07em;margin:.2em 0 .05em}
 .lead{font:1.32rem/1.35 Georgia,serif}
+.lead.typed{font:1.14rem/1.5 Type,monospace}
 .warning{border-left:4px solid var(--red);padding-left:1rem;margin:2.5rem 0}
 .warning p{margin:.5em 0}
 fieldset{margin:1rem 0;border:1px solid #887f69}
@@ -117,3 +118,5 @@ figcaption{padding:.35rem 0 0}
 .typed .k.wait{visibility:hidden}
 .typed .k.hit{animation:strike .11s ease-out}
 @keyframes strike{from{text-shadow:0 0 1px currentColor,.3px 0 0 currentColor}}
+[data-after]{transition:opacity .6s}
+[data-after].later{opacity:0}

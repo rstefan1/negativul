@@ -109,12 +109,14 @@ function stop(finish=true){
   if(!run)return
   clearTimeout(run.timer)
   if(finish)for(const k of run.keys)k.classList.remove('wait')
+  for(const el of run.after)el.classList.remove('later')
   removeEventListener('keydown',run.skip,true)
   removeEventListener('pointerdown',run.skip,true)
   run=null
 }
 
 // Mark text with data-typed="key": it is struck once per session; a later render shows it whole.
+// Text marked data-after waits until the typing ends, so the eye stays on the document.
 export function typeset(root,{still=false,volume=0}={}){
   stop()
   const queue=[]
@@ -138,8 +140,9 @@ export function typeset(root,{still=false,volume=0}={}){
       steps.push({k})
     })
   })
-  const keys=queue.flat()
-  run={keys,timer:0,skip:()=>stop()}
+  const keys=queue.flat(),after=[...root.querySelectorAll('[data-after]')]
+  for(const el of after)el.classList.add('later')
+  run={keys,after,timer:0,skip:()=>stop()}
   addEventListener('keydown',run.skip,true)
   addEventListener('pointerdown',run.skip,true)
   let i=0
