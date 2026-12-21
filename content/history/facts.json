@@ -895,8 +895,8 @@
   {
     "id": "F-8.1",
     "text": {
-      "ro": "22 dec., în jurul orei 11:00 — rude ale celor dispăruți merg la Cimitirul Săracilor, unde încep dezgroparea celor înmormântați acolo. [M] 22 dec.",
-      "en": "Relatives searching for missing people begin exhumations at the Paupers’ Cemetery."
+      "ro": "Rude ale oamenilor dispăruți merg la Cimitirul Săracilor și încep să dezgroape morminte, căutându-și apropiații.",
+      "en": "Relatives of missing people go to the Paupers’ Cemetery and begin digging up graves, searching for their loved ones."
     },
     "date": "1989-12-22",
     "time": "11:00",
@@ -909,15 +909,15 @@
   {
     "id": "F-8.2",
     "text": {
-      "ro": "Ziariștii străini, care așteptaseră două zile la frontieră, sunt duși la Cimitirul Săracilor; imaginile sunt distribuite „fără discernământ”, „cea mai mare eroare mediatică legată de Revoluția română din 1989”. [M] 22 dec. Potrivit unui procuror de atunci, medicii legiști au stabilit că trupurile erau ale unor oameni morți înainte de revoltă; un studiu academic notează că situația acestor morți nu a fost lămurită complet (Sfera Politicii, „Sindromul Timișoara 1989: adevăr și imaginar”). Sursă: Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”.",
-      "en": "Foreign journalists distribute images from the cemetery without checking them. Accounts of the burials differ."
+      "ro": "Ziariștii străini, care așteptaseră două zile la frontieră, sunt duși la Cimitirul Săracilor. Imaginile de acolo sunt difuzate „fără discernământ”, iar Memorialul Revoluției o numește „cea mai mare eroare mediatică legată de Revoluția română din 1989”. Potrivit unui procuror de atunci, medicii legiști au stabilit că trupurile erau ale unor oameni morți înainte de revoltă. Un studiu academic notează că situația acestor morți nu a fost lămurită complet.",
+      "en": "Foreign journalists, who had waited at the border for two days, are taken to the Paupers’ Cemetery. The pictures are broadcast “indiscriminately”, and the Revolution Memorial calls this “the greatest media error connected with the Romanian Revolution of 1989” (translated from Romanian). According to a prosecutor at the time, forensic doctors found that the bodies belonged to people who had died before the uprising. An academic study notes that the circumstances of these deaths have never been fully cleared up."
     },
     "date": "1989-12-22",
     "time": null,
     "place": null,
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec.",
-      "Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”.",
+      "Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”",
       "Sfera Politicii, „Sindromul Timișoara 1989: adevăr și imaginar”"
     ],
     "status": "verified"
@@ -925,28 +925,26 @@
   {
     "id": "F-8.3",
     "text": {
-      "ro": "Cifre umflate în presa străină: 2.500 de morți (Bild, 21 decembrie 1989); 4.700 de morți (Magyar Hírlap, 23 decembrie 1989); cifra de „4.632” de morți a circulat intens. Sursă: Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014).",
-      "en": "Foreign newspapers report inflated death tolls including 2,500 and 4,700. A figure of 4,632 spreads widely."
+      "ro": "Presa străină publică cifre umflate: 2.500 de morți în Bild, pe 21 decembrie, și 4.700 în Magyar Hírlap, pe 23 decembrie. Cifra de „4.632” de morți circulă intens.",
+      "en": "The foreign press prints inflated figures: 2,500 dead in Bild on 21 December and 4,700 in Magyar Hírlap on 23 December. A figure of “4,632” dead spreads widely."
     },
     "date": null,
     "time": null,
     "place": null,
     "sources": [
-      "Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014).",
-      "Bild, 21 decembrie 1989",
-      "Magyar Hírlap, 23 decembrie 1989"
+      "Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014)"
     ],
     "status": "verified"
   },
   {
     "id": "F-8.4",
     "text": {
-      "ro": "21 dec., 7:00 — se ordonă predarea către familii a morților rămași la morga Spitalului Județean; se pregătesc întâi 21 de sicrie, apoi încă 4, pentru că rămăseseră 25 de morți (Bălan, 1990). [M] 21 dec.",
-      "en": "Orders are given to release bodies to families. There are 25 left in the morgue."
+      "ro": "Se ordonă predarea către familii a morților rămași la morga Spitalului Județean. Se pregătesc întâi 21 de sicrie, apoi încă 4, pentru că rămăseseră 25 de morți.",
+      "en": "Orders are given to hand over to their families the dead still at the County Hospital morgue. First 21 coffins are prepared, then 4 more, because 25 bodies remain."
     },
     "date": "1989-12-21",
     "time": "7:00",
-    "place": null,
+    "place": "hospital",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
       "Bălan, 1990"
@@ -956,8 +954,8 @@
   {
     "id": "F-8.5",
     "text": {
-      "ro": "Bilanțul real diferă după sursă și după perioada numărată — și asta e o lecție în sine: - sentința procesului de la Timișoara: 72 de morți și 253 de răniți (325 de victime) în perioada 16 decembrie – 22 decembrie, ora 13:00 (Adevărul, „Piramida structurilor de represiune…”); - Enciclopedia Revoluției din Timișoara (Memorialul Revoluției): 93 de morți și 291 de răniți, inclusiv după 22 decembrie (debanat.ro, „Remember 17 decembrie 1989”); - reprezentanți ai Memorialului: 73 de morți și 296 de răniți în 16–22 decembrie, plus 20 de morți și 77 de răniți după 22 decembrie (ziare.com). În joc: „zeci de morți și sute de răniți”, iar Fișa de arhivă prezintă toate cele trei cifre, cu explicația diferențelor.",
-      "en": "The trial judgment counts 72 dead and 253 wounded through early afternoon on 22 December. The encyclopedia includes later casualties and gives 93 and 291. Memorial representatives report 73 and 296 through 22 December and another 20 and 77 later."
+      "ro": "Bilanțul diferă după sursă și după perioada numărată. Sentința procesului de la Timișoara numără 72 de morți și 253 de răniți între 16 decembrie și 22 decembrie, ora 13:00. Enciclopedia Revoluției din Timișoara, a Memorialului Revoluției, numără 93 de morți și 291 de răniți, inclusiv după 22 decembrie. Reprezentanți ai Memorialului dau 73 de morți și 296 de răniți pentru 16–22 decembrie, plus 20 de morți și 77 de răniți după aceea.",
+      "en": "The toll differs depending on the source and the period counted. The judgment in the Timișoara trial counts 72 dead and 253 wounded between 16 December and 13:00 on 22 December. The Encyclopedia of the Timișoara Revolution, published by the Revolution Memorial, counts 93 dead and 291 wounded, including after 22 December. Memorial representatives give 73 dead and 296 wounded for 16–22 December, plus 20 dead and 77 wounded afterwards."
     },
     "date": null,
     "time": "13:00",
@@ -1000,28 +998,32 @@
   {
     "id": "Z-3",
     "text": {
-      "ro": "„Mii de morți la Timișoara” / „4.632 de morți” / „gropi comune” — F-8.2, F-8.3.",
-      "en": "Stories circulated about thousands of deaths and mass graves."
+      "ro": "„Mii de morți la Timișoara”, „4.632 de morți”, „gropi comune”: zvonuri care au circulat în țară și în presa străină.",
+      "en": "“Thousands dead in Timișoara”, “4,632 dead”, “mass graves”: rumours that spread in Romania and in the foreign press."
     },
     "date": null,
     "time": null,
     "place": null,
     "sources": [
-      "F-8.2, F-8.3"
+      "Evenimentul Istoric, „Psihoza gropilor comune de la Timișoara și reacțiile corespondenților marilor agenții de presă”",
+      "Sfera Politicii, „Sindromul Timișoara 1989: adevăr și imaginar”",
+      "Lucian-Vasile Szabo, „Mass-media și misterul celor «4.632» de morți de la Timișoara din decembrie 1989”, Sfera Politicii nr. 182 (2014)"
     ],
     "status": "verified"
   },
   {
     "id": "Z-4",
     "text": {
-      "ro": "„Demonstranții sunt agenți străini și huligani” — versiunea oficială (F-6.10), contrazisă de tot ce vede jucătorul.",
-      "en": "The official account portrayed demonstrators as foreign agents and hooligans."
+      "ro": "„Demonstranții sunt agenți străini și huligani”: versiunea oficială a regimului, contrazisă de tot ce vede reporterul.",
+      "en": "“The demonstrators are foreign agents and hooligans”: the regime’s official version, contradicted by everything the reporter sees."
     },
     "date": null,
     "time": null,
     "place": null,
     "sources": [
-      "F-6.10"
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
+      "Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”",
+      "flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”"
     ],
     "status": "verified"
   }
