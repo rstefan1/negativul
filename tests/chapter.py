@@ -26,6 +26,7 @@ third = json.loads(Path('content/chapters/ch3.json').read_text())
 fourth = json.loads(Path('content/chapters/ch4.json').read_text())
 fifth = json.loads(Path('content/chapters/ch5.json').read_text())
 sixth = json.loads(Path('content/chapters/ch6.json').read_text())
+seventh = json.loads(Path('content/chapters/ch7.json').read_text())
 
 def run(browser, lang, junior, method='keyboard'):
     errors = []
@@ -377,7 +378,49 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(sixth['archive']['facts'])
         click('.primary')
+        assert t['demo'] not in page.inner_text('body')
+        label('nextChapter')
+        click('.primary')
+        spot('oamenii care coboară' if ro else 'people getting off')
+        talk('călătorul' if ro else 'traveller')
+        spot('Mergi cu ei' if ro else 'Walk with them')
+        spot('împart' if ro else 'handing out')
+        talk('coșul' if ro else 'basket')
+        spot('tipografie' if ro else 'printing works')
+        talk('tipograful' if ro else 'the printer')
+        spot('acasă' if ro else 'Go home')
+        assert t['darkTag'] in page.inner_text('body')
+        spot('Ieși' if ro else 'Go out')
+        spot('Ia un' if ro else 'Take a')
+        talk('bătrânul' if ro else 'old man')
+        spot('radioul' if ro else 'radio')
+        assert state('ch7')['eye']<=60
+        spot('balcon' if ro else 'balcony')
+        spot('redacție' if ro else 'newsroom')
+        talk('Bârsan')
+        spot('telexul' if ro else 'telex')
+        spot('masa de scris' if ro else 'writing desk')
+        spot('Ascultă' if ro else 'Listen')
+        talk('titlul' if ro else 'headline')
+        talk('Dragan')
+        talk('citatele' if ro else 'quotations')
+        talk('fotografiile' if ro else 'photographs')
+        label('book')
+        label('cards')
+        assert t['rumour'] in page.inner_text('body') and t['confirmed'] in page.inner_text('body')
+        label('close')
+        spot('Predă' if ro else 'Hand in')
+        for event in seventh['timeline']:
+            label(event['label'][lang])
+        label('check')
+        assert seventh['paper']['variants'][5 if junior else 4]['text'][lang] in page.inner_text('body')
+        click('.primary')
+        assert page.locator('article').count()==len(seventh['archive']['facts'])
+        click('.primary')
         assert t['demo'] in page.inner_text('body')
+        flags=state('ch7')['flags']
+        assert flags['rumour']==('refused' if junior else 'flagged') and flags['handed']=='notes'
+        assert state('ch7')['cards']['fled'] and state('ch7')['cards']['thousands']
         assert state('ch6')['flags']['handed']=='notes'
         flags=state('ch5')['flags']
         assert flags['statement']=='refused' and flags['found']=='lost' and flags['hat']==('work' if junior else 'silent')

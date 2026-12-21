@@ -749,8 +749,8 @@
   {
     "id": "F-7.1",
     "text": {
-      "ro": "21 dec., 5:30–8:30 — sosesc trenuri cu detașamente ale Gărzilor Patriotice din județele Olt, Vâlcea și Dolj: „circa 16.000 de oameni înarmați cu bâte” (Duțu, 2010). Alte surse dau peste 20.000 și adaugă județul Mehedinți (Adevărul, „21 decembrie 1989. Planul «Tunetul» și «Fulgerul»”).",
-      "en": "Trains bring Patriotic Guards carrying clubs. Sources differ on numbers and counties of origin."
+      "ro": "Între 5:30 și 8:30 sosesc trenuri cu detașamente ale Gărzilor Patriotice din județele Olt, Vâlcea și Dolj: „circa 16.000 de oameni înarmați cu bâte”. Alte surse dau peste 20.000 de oameni și adaugă județul Mehedinți.",
+      "en": "Between 5:30 and 8:30, trains arrive carrying Patriotic Guard detachments from Olt, Vâlcea and Dolj counties: “about 16,000 men armed with clubs” (translated from Romanian). Other sources give more than 20,000 and add Mehedinți County."
     },
     "date": "1989-12-21",
     "time": "5:30–8:30",
@@ -765,8 +765,8 @@
   {
     "id": "F-7.2",
     "text": {
-      "ro": "Manifestanții îi întâmpină la gări; mulți sunt aduși în Piața Operei „să afle adevărul” și primesc de mâncare; gărzile de la Gara de Sud se alătură manifestanților (11:42); la cererea comandantului represiunii, oamenii din trenuri nu sunt debarcați și pleacă acasă.",
-      "en": "Demonstrators bring guards to the square and feed them. Some join the protesters and others go home."
+      "ro": "Manifestanții îi întâmpină la gări. Mulți dintre cei sosiți sunt aduși în Piața Operei „să afle adevărul” și primesc de mâncare. La 11:42, gărzile de la Gara de Sud se alătură manifestanților. La cererea comandantului represiunii, oamenii rămași în trenuri nu mai sunt debarcați și se întorc acasă.",
+      "en": "Demonstrators meet them at the stations. Many of the new arrivals are taken to Opera Square “to learn the truth” (translated from Romanian) and are given food. At 11:42 the guards at the South Station join the demonstrators. At the request of the commander of the repression, the men still on the trains are not let off and go back home."
     },
     "date": "1989-12-21",
     "time": "11:42",
@@ -779,22 +779,22 @@
   {
     "id": "F-7.3",
     "text": {
-      "ro": "Proclamația „A căzut tirania!” e redactată în noaptea de 20 spre 21 decembrie de grupul din balconul Operei. Sursă: HotNews, „20 decembrie 1989. «Huliganii» îl sfidează pe Ceaușescu…”.",
-      "en": "The balcony group drafts a proclamation announcing the fall of tyranny overnight."
+      "ro": "În noaptea de 20 spre 21 decembrie, grupul din balconul Operei redactează proclamația „A căzut tirania!”.",
+      "en": "During the night of 20 to 21 December, the group on the Opera balcony drafts the proclamation “A căzut tirania!” (“Tyranny has fallen!”)."
     },
     "date": "1989-12-21",
     "time": null,
     "place": null,
     "sources": [
-      "HotNews, „20 decembrie 1989. «Huliganii» îl sfidează pe Ceaușescu…”."
+      "HotNews, „20 decembrie 1989. «Huliganii» îl sfidează pe Ceaușescu…”"
     ],
     "status": "verified"
   },
   {
     "id": "F-7.4",
     "text": {
-      "ro": "21 dec., 19:30 — circa 2.500 de oameni încearcă să intre în tipografia orașului ca să tipărească ziarul Frontului (Coman, 1990).",
-      "en": "About 2,500 people try to enter the printing works to print the Front’s newspaper."
+      "ro": "La 19:30, circa 2.500 de oameni încearcă să intre în tipografia orașului ca să tipărească ziarul Frontului.",
+      "en": "At 19:30, about 2,500 people try to get into the city printing works to print the Front’s newspaper."
     },
     "date": "1989-12-21",
     "time": "19:30",
@@ -808,14 +808,14 @@
   {
     "id": "F-7.5",
     "text": {
-      "ro": "22 dec., 10:30 — se răspândește manifestul FDR „A căzut tirania!”, publicat în patru limbi: română, maghiară, germană și sârbă (Medeleț și Ziman, 1990).",
-      "en": "The Front’s manifesto circulates in Romanian, Hungarian, German and Serbian."
+      "ro": "La 10:30 se răspândește manifestul Frontului „A căzut tirania!”, tipărit în patru limbi: română, maghiară, germană și sârbă.",
+      "en": "At 10:30 the Front’s manifesto “A căzut tirania!” (“Tyranny has fallen!”) spreads through the city, printed in four languages: Romanian, Hungarian, German and Serbian."
     },
-    "date": "1989-12-21",
+    "date": "1989-12-22",
     "time": "10:30",
     "place": null,
     "sources": [
-      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec.",
       "Medeleț și Ziman, 1990"
     ],
     "status": "verified"
@@ -823,14 +823,14 @@
   {
     "id": "F-7.6",
     "text": {
-      "ro": "22 dec., 12:06 — Nicolae și Elena Ceaușescu părăsesc cu elicopterul sediul Comitetului Central din București (Duțu, 2010).",
-      "en": "Nicolae and Elena Ceaușescu leave party headquarters by helicopter."
+      "ro": "La 12:06, Nicolae și Elena Ceaușescu părăsesc cu elicopterul sediul Comitetului Central din București.",
+      "en": "At 12:06, Nicolae and Elena Ceaușescu leave the Central Committee building in Bucharest by helicopter."
     },
-    "date": "1989-12-21",
+    "date": "1989-12-22",
     "time": "12:06",
     "place": null,
     "sources": [
-      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec.",
       "Duțu, 2010"
     ],
     "status": "verified"
@@ -838,14 +838,14 @@
   {
     "id": "F-7.7",
     "text": {
-      "ro": "22 dec., 12:50 — un comandant militar declară în fața a peste 100.000 de manifestanți că „Armata este a poporului” (Duțu, 2010).",
-      "en": "A military commander tells more than 100,000 demonstrators that the army belongs to the people."
+      "ro": "La 12:50, un comandant militar declară în fața a peste 100.000 de manifestanți că „Armata este a poporului”.",
+      "en": "At 12:50, a military commander declares before more than 100,000 demonstrators that “the Army belongs to the people” (translated from Romanian)."
     },
-    "date": "1989-12-21",
+    "date": "1989-12-22",
     "time": "12:50",
-    "place": null,
+    "place": "opera",
     "sources": [
-      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec.",
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec.",
       "Duțu, 2010"
     ],
     "status": "verified"
@@ -853,42 +853,42 @@
   {
     "id": "F-7.8",
     "text": {
-      "ro": "22 dec., după-amiaza — revoluționarii intră în sediile Inspectoratului de Interne și al Securității; o parte din documente fuseseră distruse.",
-      "en": "Revolutionaries enter police and Securitate offices. Some documents have been destroyed."
+      "ro": "După-amiază, revoluționarii intră în sediile Inspectoratului de Interne și al Securității. O parte din documente fuseseră deja distruse.",
+      "en": "In the afternoon, revolutionaries enter the headquarters of the Interior Inspectorate and of the Securitate. Some of the documents had already been destroyed."
     },
-    "date": "1989-12-21",
+    "date": "1989-12-22",
     "time": null,
     "place": null,
     "sources": [
-      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec."
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec."
     ],
     "status": "verified"
   },
   {
     "id": "F-7.9",
     "text": {
-      "ro": "22 dec., seara — persoane necunoscute deschid focul în oraș, armata răspunde; încep „vânătoarea de teroriști” și confuzia; teroriștii nu vor fi găsiți, dar mulți timișoreni sunt uciși sau răniți.",
-      "en": "Shooting resumes amid confusion over alleged terrorists. None are found. Many residents are killed or wounded."
+      "ro": "Seara, persoane necunoscute deschid focul în oraș, iar armata răspunde. Începe „vânătoarea de teroriști”, în mare confuzie. Teroriștii nu vor fi găsiți, dar mulți timișoreni sunt uciși sau răniți.",
+      "en": "In the evening, unknown people open fire in the city and the army returns fire. The “hunt for terrorists” begins, amid great confusion. No terrorists will ever be found, but many people in Timișoara are killed or wounded."
     },
-    "date": "1989-12-21",
+    "date": "1989-12-22",
     "time": null,
     "place": null,
     "sources": [
-      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 21 dec."
+      "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 22 dec."
     ],
     "status": "verified"
   },
   {
     "id": "F-7.10",
     "text": {
-      "ro": "Ziarul județean „Drapelul Roșu” a devenit „Renașterea bănățeană”; în aceeași perioadă a apărut „Luptătorul bănățean”. Sursă: Jurnalul Național, „Război civil în presa timișoreană”. Data exactă nu a fost confirmată — în joc schimbarea de nume a ziarului fictiv nu primește dată.",
-      "en": "Drapelul Roșu becomes Renașterea bănățeană. Luptătorul bănățean also appears. The date remains uncertain."
+      "ro": "Ziarul județean „Drapelul Roșu” devine „Renașterea bănățeană”. În aceeași perioadă apare și „Luptătorul bănățean”. Data exactă a schimbării nu este confirmată.",
+      "en": "The county newspaper “Drapelul Roșu” becomes “Renașterea bănățeană”. “Luptătorul bănățean” also appears around the same time. The exact date of the change is not confirmed."
     },
     "date": null,
     "time": null,
     "place": null,
     "sources": [
-      "Jurnalul Național, „Război civil în presa timișoreană”."
+      "Jurnalul Național, „Război civil în presa timișoreană”"
     ],
     "status": "verified"
   },

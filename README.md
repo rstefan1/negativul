@@ -2,7 +2,7 @@
 
 ## Română
 
-Probă statică, Capitolele 1–6. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
+Probă statică, Capitolele 1–7. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
@@ -40,6 +40,10 @@ Marți, 19 decembrie. La poarta ELBA vorbești cu nea Petru și cu un muncitor v
 
 Miercuri, 20 decembrie. Mergi în coloana muncitorilor alături de nea Petru, iar un soldat în termen îți spune că nu mai trage nimeni. În fața Operei vezi oamenii urcați pe blindate. În foaier alegi ce le dai organizatorilor: fotografiile (doar dacă filmul a scăpat de percheziție), cronologia din carnet sau nimic. De lângă balcon vezi piața plină, fără portrete ale vorbitorilor. La Liceu, două estimări diferite ale mulțimii duc la o afirmație contestată. Seara, discursul lui Ceaușescu apare doar ca text, cu citate exacte, și îl compari cu notițele tale. Dacă ai refuzat ieri declarația, ziua începe cu Ochiul la maximum. Șase scene și schița sunt `planned`.
 
+### Stadiul Capitolului 7
+
+Joi și vineri, 21–22 decembrie. La gară vorbești cu un om adus cu trenul din Oltenia, căruia i s-a spus că la Timișoara sunt huligani. În Piața Operei, oamenii le împart pâine celor veniți, iar unii lasă bâtele lângă zid. Seara ești la poarta tipografiei. După o noapte redată doar prin text, pe 22 iei manifestul „A căzut tirania!” în patru limbi și afli de la radio că Ceaușescu a fugit. Vestea devine confirmată abia când o verifici la telexul redacției. Bârsan îți spune: „Scrie.” La masa de scris alegi titlul, citatele și fotografiile. Dragan aduce zvonul despre „mii de morți” (Z-3), pe care îl poți refuza, marca drept neconfirmat sau publica. Focurile din seara de 22 sunt doar auzite, fără a spune cine trage. Alegerile trec în epilogul care urmează. Nouă scene și schița sunt `planned`.
+
 ### Testarea unui capitol
 
 `?dev=true&chapter=3` deschide direct capitolul 3, cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Pentru o reluare de la zero folosește Meniu → Resetează progresul. Această acțiune golește doar salvarea de test.
@@ -62,7 +66,7 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 ## English · Negative — Timișoara, December 1989
 
-Static trial of Chapters 1–6. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
+Static trial of Chapters 1–7. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
 Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
 
@@ -98,6 +102,10 @@ Tuesday, 19 December. At the ELBA gate you talk to Uncle Petru and to a worker f
 
 Wednesday, 20 December. You march in the workers’ column with Uncle Petru, and a young conscript tells you nobody is shooting any more. In front of the Opera, people have climbed onto the armoured carriers. In the foyer you decide what to give the organisers: your photographs (only if the film survived the search), the timeline from your notebook, or nothing. From beside the balcony you see the full square, with no portraits of the speakers. At High school level, two different crowd estimates produce a disputed claim. In the evening, Ceaușescu’s speech appears only as text with exact quotations, and you compare it with your notes. If you refused to sign the statement the day before, the day starts with the Eye at its maximum. Six scenes and the sketch are `planned`.
 
+### Chapter 7 status
+
+Thursday and Friday, 21–22 December. At the station you talk to a man brought by train from Oltenia, who was told Timișoara was full of hooligans. In Opera Square, people hand out bread to the newcomers, and some of them leave their clubs by the wall. In the evening you stand at the printing works gate. After a night told only in text, on the 22nd you pick up the manifesto “A căzut tirania!” in four languages and hear on the radio that Ceaușescu has fled. The news only becomes confirmed once you check it against the newsroom telex. Bârsan tells you: “Write.” At your desk you choose the headline, the quotations and the photographs. Dragan brings the rumour of “thousands dead” (Z-3), which you can refuse, mark as unconfirmed or publish. The shooting on the evening of the 22nd is only heard, without saying who is firing. Your choices carry over into the epilogue, which comes next. Nine scenes and the sketch are `planned`.
+
 ### Testing a chapter
 
 `?dev=true&chapter=3` opens Chapter 3 directly on a save kept apart from the normal one. Earlier days count as finished. Carried-over choices can be set in the address, e.g. `&article=write&faces=face`. Add `&explore=photo` for the photo route. Menu → Reset progress starts over and only clears the test save.
@@ -120,7 +128,7 @@ The supplied SVG is styled with sepia, contrast and paper blending in CSS. The p
 make tools          # o singură dată / once: Node, Playwright, Chromium → bin/
 make test           # toate testele / every test
 make test-content   # conținutul, în câteva secunde / content, in seconds
-make test-chapters  # tests/chapter.py: Capitolele 1–6, 6 combinații, ~20 min / chapters 1–6, six combinations
+make test-chapters  # tests/chapter.py: Capitolele 1–7, 6 combinații, ~20 min / chapters 1–7, six combinations
 make test-walk      # tests/walk.py: mersul 3D din Capitolul 1 / the 3D walk of chapter 1
 ```
 
