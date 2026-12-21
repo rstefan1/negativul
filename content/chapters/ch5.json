@@ -1,0 +1,2106 @@
+{
+  "id": "ch5",
+  "carry": [
+    "article",
+    "hide",
+    "stash",
+    "faces",
+    "help",
+    "source"
+  ],
+  "title": {
+    "ro": "Fabricile se opresc",
+    "en": "The factories stop"
+  },
+  "date": {
+    "ro": "Marți, 19 decembrie 1989",
+    "en": "Tuesday, 19 December 1989"
+  },
+  "start": "elba_gate",
+  "frames": 12,
+  "threshold": 95,
+  "warning": {
+    "ro": "Pe scară, vecinul de la etajul doi îți spune încet: „Au întrebat de tine.”",
+    "en": "On the stairs, the neighbour from the second floor says quietly: “They were asking about you.”"
+  },
+  "context": [],
+  "intro": {
+    "ro": "Marți dimineață. Nea Petru, vecinul de la parter, lucrează la ELBA. Aseară ți-a spus doar atât: „Mâine vino la poartă.”",
+    "en": "Tuesday morning. Uncle Petru, your downstairs neighbour, works at ELBA. Last night all he told you was: “Come to the gate tomorrow.”"
+  },
+  "nodes": {
+    "elba_gate": {
+      "name": {
+        "ro": "Poarta fabricii ELBA",
+        "en": "ELBA factory gate"
+      },
+      "views": [
+        {
+          "images": {
+            "morning": "ch5_elba_gate_0_morning"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  36,
+                  30
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  64,
+                  58
+                ],
+                [
+                  36,
+                  58
+                ]
+              ],
+              "label": {
+                "ro": "Privește grupul de la poartă",
+                "en": "Watch the group at the gate"
+              },
+              "when": {
+                "time": "F-5.1"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "strike"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "strike",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Sute de muncitori stau în fața porții, în salopete. Nimeni nu intră în schimb.",
+                "en": "Hundreds of workers in overalls stand outside the gate. Nobody goes in for the shift."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  8,
+                  44
+                ],
+                [
+                  26,
+                  44
+                ],
+                [
+                  26,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu nea Petru",
+                "en": "Talk to Uncle Petru"
+              },
+              "when": {
+                "time": "F-5.1",
+                "unless": "petru"
+              },
+              "effects": [],
+              "dialog": "petru"
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  70,
+                  44
+                ],
+                [
+                  88,
+                  44
+                ],
+                [
+                  88,
+                  80
+                ],
+                [
+                  70,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu muncitorul venit de la Electrotimiș",
+                "en": "Talk to the worker from Electrotimiș"
+              },
+              "when": {
+                "time": "F-5.1",
+                "unless": "courier"
+              },
+              "effects": [],
+              "dialog": "courier"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  66
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  64,
+                  88
+                ],
+                [
+                  40,
+                  88
+                ]
+              ],
+              "label": {
+                "ro": "Intră cu muncitorii în hală",
+                "en": "Go into the workshop with the workers"
+              },
+              "when": {
+                "time": "F-5.1",
+                "flag": "petru"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-5.2"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "elba_hall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "elba_hall": {
+      "name": {
+        "ro": "Hala ELBA",
+        "en": "ELBA workshop"
+      },
+      "views": [
+        {
+          "images": {
+            "morning": "ch5_elba_hall_0_morning"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  30,
+                  40
+                ],
+                [
+                  60,
+                  40
+                ],
+                [
+                  60,
+                  66
+                ],
+                [
+                  30,
+                  66
+                ]
+              ],
+              "label": {
+                "ro": "Privește utilajele oprite",
+                "en": "Look at the idle machines"
+              },
+              "when": {
+                "time": "F-5.2"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "strike"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "strike",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Strungurile sunt oprite. Pe bancuri au rămas piese neterminate.",
+                "en": "The lathes are still. Unfinished parts lie on the benches."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  8,
+                  40
+                ],
+                [
+                  26,
+                  40
+                ],
+                [
+                  26,
+                  78
+                ],
+                [
+                  8,
+                  78
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește din nou cu nea Petru",
+                "en": "Talk to Uncle Petru again"
+              },
+              "when": {
+                "time": "F-5.2",
+                "flag": "truck",
+                "unless": "arms"
+              },
+              "effects": [],
+              "dialog": "arms"
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  66,
+                  40
+                ],
+                [
+                  84,
+                  40
+                ],
+                [
+                  84,
+                  78
+                ],
+                [
+                  66,
+                  78
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu muncitoarea de la strung",
+                "en": "Talk to the woman at the lathe"
+              },
+              "when": {
+                "time": "F-5.2",
+                "flag": "truck",
+                "unless": "worker"
+              },
+              "effects": [],
+              "dialog": "worker"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  72
+                ],
+                [
+                  64,
+                  72
+                ],
+                [
+                  64,
+                  90
+                ],
+                [
+                  40,
+                  90
+                ]
+              ],
+              "label": {
+                "ro": "Rămâi lângă perete",
+                "en": "Stay by the wall"
+              },
+              "when": {
+                "time": "F-5.2",
+                "flag": "arms"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-5.3"
+                },
+                {
+                  "op": "addClaim",
+                  "value": "shots"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "shots",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "De afară se aud focuri. Cineva strigă să nu iasă nimeni. Apoi, liniște.",
+                "en": "Shots ring out outside. Someone shouts that nobody should go out. Then silence."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  66,
+                  40
+                ],
+                [
+                  84,
+                  40
+                ],
+                [
+                  84,
+                  78
+                ],
+                [
+                  66,
+                  78
+                ]
+              ],
+              "label": {
+                "ro": "Ascultă ce spune muncitoarea",
+                "en": "Listen to the woman worker"
+              },
+              "when": {
+                "time": "F-5.3",
+                "unless": "wounded"
+              },
+              "effects": [],
+              "dialog": "after"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  72
+                ],
+                [
+                  64,
+                  72
+                ],
+                [
+                  64,
+                  90
+                ],
+                [
+                  40,
+                  90
+                ]
+              ],
+              "label": {
+                "ro": "Pleacă la redacție",
+                "en": "Leave for the newsroom"
+              },
+              "when": {
+                "time": "F-5.3",
+                "flag": "wounded"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-5.4"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "newsroom"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "images": {
+            "morning": "ch5_elba_hall_1_morning"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  40,
+                  20
+                ],
+                [
+                  70,
+                  20
+                ],
+                [
+                  70,
+                  50
+                ],
+                [
+                  40,
+                  50
+                ]
+              ],
+              "label": {
+                "ro": "Privește pe fereastră spre curte",
+                "en": "Look through the window into the yard"
+              },
+              "when": {
+                "time": "F-5.2",
+                "unless": "truck"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "truck",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "truck"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "truck",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "În curte a oprit un camion militar. Soldații stau lângă el. Nu intră.",
+                "en": "An army lorry has stopped in the yard. The soldiers stand beside it. They do not come in."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "newsroom": {
+      "name": {
+        "ro": "Redacția",
+        "en": "Newsroom"
+      },
+      "views": [
+        {
+          "images": {
+            "afternoon": "ch5_newsroom_0_afternoon"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  10,
+                  36
+                ],
+                [
+                  28,
+                  36
+                ],
+                [
+                  28,
+                  76
+                ],
+                [
+                  10,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu Bârsan",
+                "en": "Speak to Bârsan"
+              },
+              "when": {
+                "unless": "editor"
+              },
+              "effects": [],
+              "dialog": "editor"
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  56,
+                  30
+                ],
+                [
+                  76,
+                  30
+                ],
+                [
+                  76,
+                  74
+                ],
+                [
+                  56,
+                  74
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu omul cu căciulă",
+                "en": "Speak to the man in the fur hat"
+              },
+              "when": {
+                "flag": "editor",
+                "unless": "hat"
+              },
+              "effects": [],
+              "dialog": "hat"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  36,
+                  66
+                ],
+                [
+                  58,
+                  66
+                ],
+                [
+                  58,
+                  82
+                ],
+                [
+                  36,
+                  82
+                ]
+              ],
+              "label": {
+                "ro": "Citește declarația",
+                "en": "Read the statement"
+              },
+              "when": {
+                "flag": "hat",
+                "level": "senior",
+                "unless": "read"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "read",
+                    true
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "„Subsemnatul declar că în zilele de 16–19 decembrie nu am observat nimic deosebit și nu am luat legătura cu persoane străine.” Dedesubt, un loc gol pentru semnătură.",
+                "en": "“I, the undersigned, declare that on 16–19 December I observed nothing out of the ordinary and had no contact with foreigners.” Below it, a blank line for a signature."
+              }
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  8,
+                  76
+                ],
+                [
+                  34,
+                  76
+                ],
+                [
+                  34,
+                  92
+                ],
+                [
+                  8,
+                  92
+                ]
+              ],
+              "label": {
+                "ro": "Semnează declarația",
+                "en": "Sign the statement"
+              },
+              "when": {
+                "flag": "hat",
+                "unless": "statement"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "statement",
+                    "signed"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -30
+                },
+                {
+                  "op": "changeTrust",
+                  "value": -2
+                }
+              ],
+              "message": {
+                "ro": "Semnezi. Omul împăturește foaia și o pune în buzunar. „Vedeți? Nu a fost greu.”",
+                "en": "You sign. The man folds the sheet and puts it in his pocket. “See? That wasn’t hard.”"
+              }
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  66,
+                  76
+                ],
+                [
+                  92,
+                  76
+                ],
+                [
+                  92,
+                  92
+                ],
+                [
+                  66,
+                  92
+                ]
+              ],
+              "label": {
+                "ro": "Refuză să semnezi",
+                "en": "Refuse to sign"
+              },
+              "when": {
+                "flag": "hat",
+                "unless": "statement"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "statement",
+                    "refused"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": 30
+                },
+                {
+                  "op": "changeTrust",
+                  "value": 1
+                }
+              ],
+              "message": {
+                "ro": "Împingi foaia înapoi. Omul își notează ceva. „Cum doriți. Ne mai vedem.”",
+                "en": "You push the sheet back. The man writes something down. “As you wish. We’ll meet again.”"
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  76
+                ],
+                [
+                  62,
+                  76
+                ],
+                [
+                  62,
+                  92
+                ],
+                [
+                  40,
+                  92
+                ]
+              ],
+              "label": {
+                "ro": "Mergi acasă",
+                "en": "Go home"
+              },
+              "when": {
+                "flag": "statement"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-5.5"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "home_search"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "home_search": {
+      "name": {
+        "ro": "Acasă, după percheziție",
+        "en": "Home, after the search"
+      },
+      "audio": "night",
+      "views": [
+        {
+          "images": {
+            "evening": "ch5_home_search_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  36,
+                  34
+                ],
+                [
+                  64,
+                  34
+                ],
+                [
+                  64,
+                  64
+                ],
+                [
+                  36,
+                  64
+                ]
+              ],
+              "label": {
+                "ro": "Privește camera",
+                "en": "Look round the room"
+              },
+              "when": {
+                "unless": "searched"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "searched",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "search"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "search",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Sertarele sunt trase, saltelele întoarse, cărțile pe jos. Cineva a căutat ceva anume.",
+                "en": "Drawers pulled out, mattresses turned over, books on the floor. Someone was looking for something in particular."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  8,
+                  56
+                ],
+                [
+                  32,
+                  56
+                ],
+                [
+                  32,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Verifică borcanul de zahăr",
+                "en": "Check the sugar jar"
+              },
+              "when": {
+                "flag": "hide",
+                "equals": "jar",
+                "unless": "found"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "found",
+                    "lost"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -5
+                }
+              ],
+              "message": {
+                "ro": "Zahărul e vărsat pe masă. Borcanul e gol. Rola și ce mai ascunseseși în el au dispărut.",
+                "en": "The sugar is spilt across the table. The jar is empty. The film and everything else you hid in it are gone."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  38,
+                  76
+                ],
+                [
+                  62,
+                  76
+                ],
+                [
+                  62,
+                  94
+                ],
+                [
+                  38,
+                  94
+                ]
+              ],
+              "label": {
+                "ro": "Verifică în spatele icoanei",
+                "en": "Check behind the icon"
+              },
+              "when": {
+                "flag": "hide",
+                "equals": "icon",
+                "unless": "found"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "found",
+                    "safe"
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Bunica stă pe scaun, sub icoană. „N-au îndrăznit s-o dea jos cât m-am uitat la ei.” Rola e la locul ei.",
+                "en": "Grandma sits on a chair beneath the icon. “They didn’t dare take it down while I was watching them.” The film is where you left it."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  68,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  68,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Pipăie căptușeala paltonului",
+                "en": "Feel the lining of your coat"
+              },
+              "when": {
+                "flag": "hide",
+                "equals": "coat",
+                "unless": "found"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "found",
+                    "safe"
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Ai purtat paltonul toată ziua. Rola e încă acolo, cusută în căptușeală.",
+                "en": "You wore your coat all day. The film is still there, sewn into the lining."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  68,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  68,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Caută ce ai adus acasă",
+                "en": "Look for what you brought home"
+              },
+              "when": {
+                "unless": "hide"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "found",
+                    "lost"
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Ascunzătoarea a fost găsită. Rola de acolo a dispărut.",
+                "en": "The hiding place was found. The film you kept there is gone."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  8,
+                  30
+                ],
+                [
+                  32,
+                  30
+                ],
+                [
+                  32,
+                  50
+                ],
+                [
+                  8,
+                  50
+                ]
+              ],
+              "label": {
+                "ro": "Verifică sertarul cu filmele vechi",
+                "en": "Check the drawer with the old films"
+              },
+              "when": {
+                "flag": "stash",
+                "equals": "home",
+                "unless": "drawer"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "drawer",
+                    "lost"
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Sertarul e gol. Filmul developat sâmbătă a fost luat.",
+                "en": "The drawer is empty. The film you developed on Saturday has been taken."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  40,
+                  30
+                ],
+                [
+                  60,
+                  30
+                ],
+                [
+                  60,
+                  70
+                ],
+                [
+                  40,
+                  70
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bunica",
+                "en": "Talk to Grandma"
+              },
+              "when": {
+                "flag": "found",
+                "unless": "asked"
+              },
+              "effects": [],
+              "dialog": "grandmother"
+            },
+            {
+              "kind": "pickup",
+              "polygon": [
+                [
+                  40,
+                  76
+                ],
+                [
+                  62,
+                  76
+                ],
+                [
+                  62,
+                  92
+                ],
+                [
+                  40,
+                  92
+                ]
+              ],
+              "label": {
+                "ro": "Strânge ce a rămas",
+                "en": "Gather what is left"
+              },
+              "when": {
+                "flag": "asked"
+              },
+              "effects": [
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "times": [
+    {
+      "fact": "F-5.1",
+      "period": "morning",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Sirena fabricii tace. Oamenii stau în fața porții.",
+        "en": "The factory siren is silent. People stand outside the gate."
+      }
+    },
+    {
+      "fact": "F-5.2",
+      "period": "morning",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Utilajele sunt oprite. Afară, motorul unui camion.",
+        "en": "The machines are still. Outside, a lorry engine."
+      }
+    },
+    {
+      "fact": "F-5.3",
+      "period": "morning",
+      "audio": "night",
+      "report": false,
+      "caption": {
+        "ro": "Focuri afară. Oamenii se lipesc de pereți.",
+        "en": "Shots outside. People press themselves against the walls."
+      }
+    },
+    {
+      "fact": "F-5.4",
+      "period": "afternoon",
+      "audio": "city",
+      "report": false,
+      "caption": {
+        "ro": "Telefonul din redacție sună și nimeni nu răspunde.",
+        "en": "The newsroom phone rings and nobody answers."
+      }
+    },
+    {
+      "fact": "F-5.5",
+      "period": "evening",
+      "audio": "night",
+      "report": true,
+      "clock": {
+        "ro": "Seara",
+        "en": "Evening"
+      },
+      "caption": {
+        "ro": "Ușa apartamentului e întredeschisă.",
+        "en": "The flat door is ajar."
+      }
+    }
+  ],
+  "claims": {
+    "strike": {
+      "ro": "Muncitorii de la ELBA au oprit lucrul.",
+      "en": "The ELBA workers have stopped work."
+    },
+    "electrotimis": {
+      "ro": "Muncitorii de la Electrotimiș au oprit lucrul.",
+      "en": "The Electrotimiș workers have stopped work."
+    },
+    "truck": {
+      "ro": "Un camion militar a venit la ELBA.",
+      "en": "An army lorry came to ELBA."
+    },
+    "weapons": {
+      "ro": "Muncitorii de la ELBA nu au predat armele Gărzilor Patriotice.",
+      "en": "The ELBA workers did not hand over the Patriotic Guards’ weapons."
+    },
+    "shots": {
+      "ro": "S-a tras lângă ELBA.",
+      "en": "Shots were fired near ELBA."
+    },
+    "wounded": {
+      "ro": "Lângă ELBA au fost răniți oameni.",
+      "en": "People were wounded near ELBA."
+    },
+    "secretary": {
+      "ro": "Prim-secretarul județului a fost la ELBA și a fost scos de acolo de armată.",
+      "en": "The county’s First Secretary went to ELBA and the army had to get him out."
+    },
+    "search": {
+      "ro": "Apartamentul tău a fost percheziționat.",
+      "en": "Your flat has been searched."
+    },
+    "general": {
+      "ro": "Oamenii își transmit chemarea la grevă generală.",
+      "en": "People are passing on the call for a general strike."
+    }
+  },
+  "sources": {
+    "petru": {
+      "name": {
+        "ro": "Nea Petru, muncitor la ELBA",
+        "en": "Uncle Petru, ELBA worker"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Își riscă slujba și familia.",
+        "en": "He is risking his job and his family."
+      }
+    },
+    "courier": {
+      "name": {
+        "ro": "Muncitorul de la Electrotimiș",
+        "en": "The worker from Electrotimiș"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea ca și ELBA să se oprească.",
+        "en": "He wants ELBA to stop work too."
+      }
+    },
+    "worker": {
+      "name": {
+        "ro": "Muncitoarea de la strung",
+        "en": "The woman at the lathe"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Nu vrea să fie recunoscută.",
+        "en": "She does not want to be identified."
+      }
+    },
+    "gate_word": {
+      "name": {
+        "ro": "Vestea venită de la poartă",
+        "en": "Word from the gate"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Nimeni nu a văzut-o direct.",
+        "en": "Nobody you spoke to saw it directly."
+      }
+    },
+    "editor": {
+      "name": {
+        "ro": "Bârsan, la telefon",
+        "en": "Bârsan, from a phone call"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Vrea să nu aibă probleme cu nimeni.",
+        "en": "He wants no trouble with anyone."
+      }
+    },
+    "grandmother": {
+      "name": {
+        "ro": "Bunica, de la coadă",
+        "en": "Grandma, from the queue"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să știi că lumea nu mai tace.",
+        "en": "She wants you to know people are no longer silent."
+      }
+    },
+    "self": {
+      "name": {
+        "ro": "Însemnarea mea",
+        "en": "My notes"
+      },
+      "kind": "direct",
+      "interest": {
+        "ro": "Am nevoie de o știre.",
+        "en": "I need a story."
+      }
+    }
+  },
+  "photos": {},
+  "dialogs": {
+    "petru": {
+      "name": {
+        "ro": "Nea Petru · muncitor la ELBA",
+        "en": "Uncle Petru · ELBA worker"
+      },
+      "line": {
+        "ro": "Nu știu dacă bine facem. Am trei copii acasă.",
+        "en": "I don’t know if we’re doing the right thing. I’ve got three children at home."
+      },
+      "extra": {
+        "ro": "Toată viața am tăcut. Acum n-o să mai pot.",
+        "en": "I’ve kept quiet all my life. I won’t be able to now."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Atunci de ce sunteți aici?",
+            "en": "Then why are you here?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "strike"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "strike",
+                "petru",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "petru",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Pentru că și băiatul vecinului a fost duminică pe stradă. Nu s-a mai întors. Azi nu lucrăm.",
+            "en": "Because the neighbour’s boy was out on the street on Sunday. He never came back. Today we’re not working."
+          }
+        },
+        {
+          "label": {
+            "ro": "Vă pot cita cu numele?",
+            "en": "Can I quote you by name?"
+          },
+          "effects": [
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "addClaim",
+              "value": "strike"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "strike",
+                "petru",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "petru",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Cu numele? Nu. Scrie că un muncitor de la ELBA a spus că azi nu lucrăm.",
+            "en": "By name? No. Write that a worker at ELBA said we’re not working today."
+          }
+        }
+      ]
+    },
+    "courier": {
+      "name": {
+        "ro": "Muncitor venit de la Electrotimiș",
+        "en": "Worker from Electrotimiș"
+      },
+      "line": {
+        "ro": "Am venit pe jos, pe Calea Buziașului. La noi s-a oprit lucrul de la opt.",
+        "en": "I walked here along Calea Buziașului. We stopped work at eight."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ați văzut cu ochii dumneavoastră?",
+            "en": "Did you see it yourself?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "electrotimis"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "electrotimis",
+                "courier",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "courier",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Eram acolo. Am oprit mașinile și am ieșit în curte. Apoi m-au trimis aici, să vă spun.",
+            "en": "I was there. We switched off the machines and went out into the yard. Then they sent me here to tell you."
+          }
+        },
+        {
+          "label": {
+            "ro": "Câți sunteți?",
+            "en": "How many of you are there?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "electrotimis"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "electrotimis",
+                "courier",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "courier",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu i-am numărat. Destui.",
+            "en": "I didn’t count them. Enough."
+          }
+        }
+      ]
+    },
+    "arms": {
+      "name": {
+        "ro": "Nea Petru · muncitor la ELBA",
+        "en": "Uncle Petru · ELBA worker"
+      },
+      "line": {
+        "ro": "Au venit după armele Gărzilor Patriotice. Nu le-am dat.",
+        "en": "They came for the Patriotic Guards’ weapons. We didn’t hand them over."
+      },
+      "extra": {
+        "ro": "Le-am spus că sunt ale fabricii. N-au insistat. Încă.",
+        "en": "We told them they belong to the factory. They didn’t insist. Not yet."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "De ce le-ați refuzat?",
+            "en": "Why did you refuse?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "weapons"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "weapons",
+                "petru",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "arms",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ca să nu tragă cu ele în oameni. Ce să le spun copiilor, dacă le dădeam?",
+            "en": "So they couldn’t be used to shoot at people. What would I tell my children if we’d handed them over?"
+          }
+        },
+        {
+          "label": {
+            "ro": "Nu vă e frică?",
+            "en": "Aren’t you afraid?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "weapons"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "weapons",
+                "petru",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "arms",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ba da. Dar frica mea e mai mică decât a lor. Ei au venit cu camionul, noi suntem o mie.",
+            "en": "Of course I am. But my fear is smaller than theirs. They came with one lorry; there are a thousand of us."
+          }
+        }
+      ]
+    },
+    "worker": {
+      "name": {
+        "ro": "Muncitoare la strung",
+        "en": "Woman at the lathe"
+      },
+      "line": {
+        "ro": "Eram de față când a venit ofițerul. Maistrul i-a spus că armele nu pleacă din fabrică.",
+        "en": "I was there when the officer came. The foreman told him the weapons weren’t leaving the factory."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Pot să scriu asta?",
+            "en": "May I write that down?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "weapons"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "weapons",
+                "worker",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "worker",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Scrie. Fără numele meu.",
+            "en": "Write it. Without my name."
+          }
+        },
+        {
+          "label": {
+            "ro": "Cum se numește maistrul?",
+            "en": "What’s the foreman’s name?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addClaim",
+              "value": "weapons"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "weapons",
+                "worker",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "worker",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Asta n-o să afli de la mine.",
+            "en": "You won’t get that from me."
+          }
+        }
+      ]
+    },
+    "after": {
+      "name": {
+        "ro": "Muncitoare la strung",
+        "en": "Woman at the lathe"
+      },
+      "line": {
+        "ro": "A venit cineva de la poartă. Zice că sunt răniți afară, lângă fabrică.",
+        "en": "Someone came in from the gate. They say people have been wounded outside, near the factory."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Câți?",
+            "en": "How many?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "wounded"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "wounded",
+                "gate_word",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "wounded",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu știe. Câțiva. I-au dus cu o mașină.",
+            "en": "He doesn’t know. A few. They took them away in a car."
+          }
+        },
+        {
+          "label": {
+            "ro": "Mă duc să văd.",
+            "en": "I’ll go and see."
+          },
+          "effects": [
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "addClaim",
+              "value": "wounded"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "wounded",
+                "gate_word",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "wounded",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Stai aici! Vrei să fii al următorul?",
+            "en": "Stay here! Do you want to be next?"
+          }
+        }
+      ]
+    },
+    "editor": {
+      "name": {
+        "ro": "Tovarășul Bârsan · redactor-șef",
+        "en": "Comrade Bârsan · editor"
+      },
+      "line": {
+        "ro": "Ai un musafir. Te așteaptă de o oră în biroul meu.",
+        "en": "You have a visitor. He’s been waiting in my office for an hour."
+      },
+      "extra": {
+        "ro": "Eu nu știu nimic, ai înțeles? Nici despre tine, nici despre el.",
+        "en": "I know nothing, understood? Not about you, not about him."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce s-a întâmplat la ELBA după ce am plecat?",
+            "en": "What happened at ELBA after I left?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "secretary"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "secretary",
+                "editor",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "editor",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Am auzit la telefon că a venit prim-secretarul să le vorbească muncitorilor și că l-a scos armata de acolo. Atât știu și nu de la mine ai auzit.",
+            "en": "I heard on the phone that the First Secretary came to speak to the workers and that the army had to get him out. That’s all I know, and you didn’t hear it from me."
+          }
+        },
+        {
+          "label": {
+            "ro": "Cine e?",
+            "en": "Who is he?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "editor",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu întreba. Răspunde scurt și nu promite nimic.",
+            "en": "Don’t ask. Keep your answers short and promise nothing."
+          }
+        }
+      ]
+    },
+    "hat": {
+      "name": {
+        "ro": "Omul cu căciulă",
+        "en": "The man in the fur hat"
+      },
+      "line": {
+        "ro": "Ați fost azi-dimineață la ELBA. Și aseară la spital. Ce căutați acolo?",
+        "en": "You were at ELBA this morning. And at the hospital last night. What were you doing there?"
+      },
+      "extra": {
+        "ro": "Noi vrem doar liniște. Și dumneavoastră vreți liniște, nu?",
+        "en": "All we want is calm. You want calm too, don’t you?"
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Eram în interes de serviciu.",
+            "en": "I was there for work."
+          },
+          "effects": [
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "hat",
+                "work"
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Desigur. Atunci nu vă deranjează să semnați asta.",
+            "en": "Of course. Then you won’t mind signing this."
+          }
+        },
+        {
+          "label": {
+            "ro": "Nu răspunzi și îl privești.",
+            "en": "Say nothing and look at him."
+          },
+          "effects": [
+            {
+              "op": "changeEye",
+              "value": 10
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "hat",
+                "silent"
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Tăcerea e tot un răspuns. Semnați aici și plecați acasă.",
+            "en": "Silence is an answer too. Sign here and go home."
+          }
+        },
+        {
+          "label": {
+            "ro": "Îi arăți carnetul.",
+            "en": "Show him your notebook."
+          },
+          "effects": [
+            {
+              "op": "changeEye",
+              "value": 15
+            },
+            {
+              "op": "changeTrust",
+              "value": -3
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "hat",
+                "shown"
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "exposed",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Răsfoiește. Se oprește la o pagină cu un nume și o oră. Zâmbește. „Doina. Mulțumesc.” Apoi îți întinde o foaie.",
+            "en": "He leafs through it. He stops at a page with a name and a time. He smiles. “Doina. Thank you.” Then he hands you a sheet of paper."
+          },
+          "when": {
+            "flag": "source",
+            "equals": "named"
+          }
+        },
+        {
+          "label": {
+            "ro": "Îi arăți carnetul.",
+            "en": "Show him your notebook."
+          },
+          "effects": [
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "hat",
+                "shown"
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Răsfoiește. Ore, străzi, „o sursă din spital”. Închide carnetul, nemulțumit, și îți întinde o foaie.",
+            "en": "He leafs through it. Times, streets, “a source at the hospital”. He closes the notebook, displeased, and hands you a sheet of paper."
+          },
+          "when": {
+            "flag": "source",
+            "equals": "anonymous"
+          }
+        },
+        {
+          "label": {
+            "ro": "Îi arăți carnetul.",
+            "en": "Show him your notebook."
+          },
+          "effects": [
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "hat",
+                "shown"
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Răsfoiește. Ore, străzi, nicio sursă numită. Închide carnetul, nemulțumit, și îți întinde o foaie.",
+            "en": "He leafs through it. Times, streets, no named source. He closes the notebook, displeased, and hands you a sheet of paper."
+          },
+          "when": {
+            "flag": "source",
+            "equals": "asked"
+          }
+        }
+      ]
+    },
+    "grandmother": {
+      "name": {
+        "ro": "Bunica Veta",
+        "en": "Grandmother Veta"
+      },
+      "line": {
+        "ro": "Au fost doi. N-au spus ce caută. Au plecat cu o pungă.",
+        "en": "There were two of them. They didn’t say what they were looking for. They left with a bag."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ești bine, bunico?",
+            "en": "Are you all right, Grandma?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "general"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "general",
+                "grandmother",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Sunt. Ascultă: la coadă se spune că mâine nu mai lucrează nimeni în oraș. Toate fabricile. Din gură în gură.",
+            "en": "I am. Listen: in the queue they’re saying that tomorrow nobody in the city will work. Every factory. Word of mouth."
+          }
+        },
+        {
+          "label": {
+            "ro": "Ce au luat?",
+            "en": "What did they take?"
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "general"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "general",
+                "grandmother",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ce au găsit. Mâine, la coadă, toți vorbesc de grevă. N-o să mai poată lua tot.",
+            "en": "Whatever they found. In the queue everyone’s talking about a strike tomorrow. They won’t be able to take everything."
+          }
+        }
+      ]
+    }
+  },
+  "archive": {
+    "facts": [
+      "F-5.1",
+      "F-5.2",
+      "F-5.3",
+      "F-5.4",
+      "F-5.5"
+    ],
+    "places": [
+      "buziasului",
+      "elba"
+    ],
+    "sketch": "ch5_elba_hall_0_sketch",
+    "annotation": "F-5.2"
+  },
+  "timeline": [
+    {
+      "fact": "F-5.1",
+      "label": {
+        "ro": "Electrotimiș oprește lucrul",
+        "en": "Electrotimiș stops work"
+      }
+    },
+    {
+      "fact": "F-5.2",
+      "label": {
+        "ro": "Camionul vine după arme",
+        "en": "The lorry comes for the weapons"
+      }
+    },
+    {
+      "fact": "F-5.3",
+      "label": {
+        "ro": "Focuri lângă ELBA",
+        "en": "Shots near ELBA"
+      }
+    },
+    {
+      "fact": "F-5.4",
+      "label": {
+        "ro": "Prim-secretarul e scos de la ELBA",
+        "en": "The First Secretary is brought out of ELBA"
+      }
+    }
+  ],
+  "paper": {
+    "name": "Steagul Banatului",
+    "headline": {
+      "ro": "Vizita oficială continuă",
+      "en": "The official visit continues"
+    },
+    "body": {
+      "ro": "Convorbiri rodnice la Teheran. În întreprinderile timișene, producția se desfășoară normal.",
+      "en": "Fruitful talks in Tehran. In Timiș factories, production is proceeding normally."
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "statement",
+          "equals": "signed"
+        },
+        "text": {
+          "ro": "Răsfoiești ziarul și te gândești la foaia pe care ai semnat-o.",
+          "en": "You leaf through the paper and think of the sheet you signed."
+        }
+      }
+    ]
+  },
+  "summary": {
+    "statement": {
+      "signed": {
+        "ro": "Ai semnat declarația. Ochiul te slăbește, dar foaia e la ei.",
+        "en": "You signed the statement. The Eye eases off, but they keep the sheet."
+      },
+      "refused": {
+        "ro": "Ai refuzat să semnezi. Mâine vei fi urmărit îndeaproape.",
+        "en": "You refused to sign. Tomorrow you will be watched closely."
+      }
+    },
+    "exposed": {
+      "true": {
+        "ro": "Omul cu căciulă a citit numele Doinei în carnetul tău.",
+        "en": "The man in the fur hat read Doina’s name in your notebook."
+      }
+    },
+    "found": {
+      "lost": {
+        "ro": "Ascunzătoarea ta a fost găsită la percheziție.",
+        "en": "Your hiding place was found in the search."
+      },
+      "safe": {
+        "ro": "Ascunzătoarea ta a rezistat percheziției.",
+        "en": "Your hiding place survived the search."
+      }
+    },
+    "drawer": {
+      "lost": {
+        "ro": "Filmul de sâmbătă, ținut acasă, a fost luat.",
+        "en": "Saturday’s film, kept at home, was taken."
+      }
+    },
+    "checked": {
+      "true": {
+        "ro": "Vecinii au fost întrebați despre tine.",
+        "en": "Your neighbours were asked about you."
+      }
+    }
+  },
+  "lesson": {
+    "ro": "Pe 19 decembrie, muncitorii de la ELBA au refuzat să predea armele, ca să nu fie folosite împotriva oamenilor. Securitatea încerca între timp să sperie martorii: declarații semnate, percheziții, întrebări la vecini. Ce scrii și unde ții notițele poate proteja sau expune oameni.",
+    "en": "On 19 December, the ELBA workers refused to hand over the weapons, so they could not be used against people. Meanwhile, the Securitate tried to frighten witnesses with signed statements, house searches and questions to neighbours. What you write down and where you keep your notes can protect people or expose them."
+  }
+}

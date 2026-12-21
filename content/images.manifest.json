@@ -846,5 +846,113 @@
       "en": "The Cathedral steps with candles"
     },
     "status": "planned"
+  },
+  {
+    "id": "ch5_elba_gate_0_morning",
+    "type": "scene",
+    "path": "assets/images/ch5_elba_gate_0_morning.webp",
+    "chapter": "ch5",
+    "node": "elba_gate",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Cold grey morning outside the gate of a large 1980s electrical factory, hundreds of workers in blue overalls and winter coats standing still, faces not in focus, a closed metal gate.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Muncitorii în fața porții ELBA",
+      "en": "Morning · Workers outside the ELBA gate"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch5_elba_hall_0_morning",
+    "type": "scene",
+    "path": "assets/images/ch5_elba_hall_0_morning.webp",
+    "chapter": "ch5",
+    "node": "elba_hall",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning in a large factory workshop with idle lathes, unfinished metal parts on benches, workers standing in small groups between the machines.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Hala cu utilaje oprite",
+      "en": "Morning · Workshop with idle machines"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch5_elba_hall_1_morning",
+    "type": "scene",
+    "path": "assets/images/ch5_elba_hall_1_morning.webp",
+    "chapter": "ch5",
+    "node": "elba_hall",
+    "view": 1,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning, view through a dirty factory window onto a yard where an army lorry is parked, a few soldiers standing beside it, not moving.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Camionul militar în curte",
+      "en": "Morning · The army lorry in the yard"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch5_newsroom_0_afternoon",
+    "type": "scene",
+    "path": "assets/images/ch5_newsroom_0_afternoon.webp",
+    "chapter": "ch5",
+    "node": "newsroom",
+    "view": 0,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Afternoon in a cramped provincial newspaper office, typewriters, a portrait frame on the wall, a man in a dark coat and fur hat seated with his back half-turned, a sheet of paper on the desk.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Redacția, omul cu căciulă așteaptă",
+      "en": "Afternoon · Newsroom, the man in the fur hat waits"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch5_home_search_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch5_home_search_0_evening.webp",
+    "chapter": "ch5",
+    "node": "home_search",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening in a small apartment after a house search, drawers pulled out, books on the floor, mattress overturned, an elderly woman seated beneath an icon, a sugar jar on the table.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Apartamentul răvășit după percheziție",
+      "en": "Evening · The flat turned over after the search"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch5_elba_hall_0_sketch",
+    "type": "sketch",
+    "path": "assets/images/ch5_elba_hall_0_sketch.webp",
+    "chapter": "ch5",
+    "node": "elba_hall",
+    "view": 0,
+    "timeOfDay": "sketch",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. A factory workshop with idle lathes and a window onto a yard with a parked lorry, a few anonymous workers.",
+    "negative": "no photograph, no photorealism, no color, no text, no letters, no numbers, no recognizable real people, no faces in detail, no blood, no weapons pointed at the viewer, no watermark.",
+    "alt": {
+      "ro": "Hala ELBA cu utilaje oprite",
+      "en": "The ELBA workshop with idle machines"
+    },
+    "status": "planned"
   }
 ]
