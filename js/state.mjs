@@ -42,6 +42,8 @@ export function apply(ch,s,effects) {
 export function status(ch,entries) {
   const kinds=entries.map(e=>ch.sources[e.source].kind)
   if(entries.some(e=>e.against)) return 'conflict'
-  if(kinds.includes('document') || new Set(entries.map(e=>e.source)).size>=2) return 'confirmed'
+  // Hearsay repeats someone else's account, so it never counts as an independent source.
+  const firsthand=new Set(entries.filter(e=>ch.sources[e.source].kind!=='hearsay').map(e=>e.source))
+  if(kinds.includes('document') || firsthand.size>=2) return 'confirmed'
   return kinds.every(k=>k==='hearsay') ? 'rumour' : 'unconfirmed'
 }

@@ -1334,6 +1334,17 @@
         "ro": "Promisiunea poate liniști mulțimea.",
         "en": "The promise may calm the crowd."
       }
+    },
+    "street": {
+      "name": {
+        "ro": "Trecătorul, din spusele altora",
+        "en": "Passerby, repeating others"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Repetă ce i-au spus cei de la ușă.",
+        "en": "He repeats what the people at the door told him."
+      }
     }
   },
   "photos": {
@@ -1485,7 +1496,7 @@
               "op": "addEvidence",
               "value": [
                 "vigil",
-                "man",
+                "street",
                 false
               ]
             },
@@ -1532,7 +1543,7 @@
               "op": "addEvidence",
               "value": [
                 "vigil",
-                "man",
+                "street",
                 false
               ]
             },
@@ -1588,6 +1599,14 @@
               "value": 1
             },
             {
+              "op": "addEvidence",
+              "value": [
+                "vigil",
+                "student",
+                false
+              ]
+            },
+            {
               "op": "addClaim",
               "value": "eviction"
             },
@@ -1633,6 +1652,14 @@
             {
               "op": "changeTrust",
               "value": -1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "vigil",
+                "student",
+                false
+              ]
             },
             {
               "op": "addClaim",
