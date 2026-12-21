@@ -48,7 +48,7 @@ function shadows(add,plane){
 export function buildStreet(scene,barriers,redraw){
   const {add,finish}=batch(scene)
   const cube=new T.BoxGeometry(),plane=new T.PlaneGeometry()
-  const pole=new T.CylinderGeometry(.42,.55,1,7)
+  const pole=new T.CylinderGeometry(.42,.55,1,5,1,true)
   const matte=new T.MeshLambertMaterial()
   const loader=new T.TextureLoader()
   function surface(id,u,v,wet=false){
@@ -180,7 +180,7 @@ export function buildStreet(scene,barriers,redraw){
       branch(base,vector(Math.sin(a),.73,Math.cos(a)).normalize(),1.42,3)
     }
   }
-  const animate=populate({scene,barriers,add,shadow,random,matte,surface})
+  const animate=populate({scene,barriers,batch,shadow,random,matte,surface})
   for(const mat of [...fronts,plaster])mat.userData.reflect=true
   finish()
   return {animate,reflect}

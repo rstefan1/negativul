@@ -236,11 +236,14 @@ function hud(line,place){
 function street(){
   const pad=['w','a','s','d'].map((k,i)=>
     `<button data-step="${k}" aria-label="${[t.forward,t.left,t.backward,t.right][i]}">${'↑←↓→'[i]}</button>`).join('')
-  return `<div class="scene street">
+  const edge=62-Math.floor(s.eye/25)*10
+  return `<div class="scene street ${prefs.film} still" style="--edge:${edge}%">
+    <div class="shade"></div><div class="grain"></div>
     ${hud(clock(s.time),'<span data-place></span>')}
     <small class="tag">${t.walkTag}</small>
     ${button('E · '+t.inspectStreet,inspectStreet,'inspect','hidden')}
-    <div class="pad">${pad}</div><div class="bar">${t.walkHint}</div></div>`
+    <div class="pad">${pad}</div>
+    <div class="bar"><span data-guide role="status"></span></div></div>`
 }
 function play(){
   if(walking())return street()
@@ -364,7 +367,9 @@ function render(keep=false){
   const road=app.querySelector('.street')
   if(road){
     const labels=ch.walk.route.map(id=>local(ch.nodes[id].name))
-    unmount=walk(road,s,labels,save,prefs.motion,ch.walk.route.indexOf(s.node))
+    const hints=[navigator.maxTouchPoints?t.touchHint:t.walkHint,t.streetHint,
+      s.cards.vigil?(s.cards.watch?t.sourcesHint:t.observeHint):t.vigilHint]
+    unmount=walk(road,s,{labels,hints,save,still:prefs.motion,start:ch.walk.route.indexOf(s.node)})
   }
   const map=app.querySelector('#map')
   if(map){

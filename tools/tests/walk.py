@@ -66,6 +66,7 @@ def run(browser, touch=False, fallback=False):
             return
         page.wait_for_selector('.street canvas')
         page.wait_for_timeout(700)
+        assert t['touchHint' if touch else 'walkHint'] in page.inner_text('.bar')
         shot('station')
         press('e')
         assert page.locator('.street').count()
@@ -83,6 +84,7 @@ def run(browser, touch=False, fallback=False):
         page.wait_for_timeout(250)
         saved=pose()
         assert saved[2]<-.3 and saved[3]<-.1,saved
+        assert t['vigilHint'] in page.inner_text('.bar')
         shot('house')
         def interact():
             select('.inspect') if touch else press('e')
@@ -123,6 +125,7 @@ def run(browser, touch=False, fallback=False):
         select('.primary')
         page.wait_for_selector('.street canvas')
         assert state()['flags']['woman'] and pose()==saved
+        assert t['sourcesHint'] in page.inner_text('.bar')
         if not touch:
             page.mouse.move(830,350)
             page.mouse.down()

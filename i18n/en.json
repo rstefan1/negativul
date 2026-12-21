@@ -95,5 +95,10 @@
   "noGL": "3D unavailable · photo route",
   "inspectStreet": "Observe the group at the parish house",
   "resumeWalk": "Back to the pavement",
-  "boardHint": "A/D · Change views to find more clues."
+  "boardHint": "A/D · Change views to find more clues.",
+  "touchHint": "Hold an arrow to walk. Drag across the screen to look around.",
+  "streetHint": "Look for the group on the pavement by the church entrance.",
+  "vigilHint": "Why are they keeping watch? Ask the woman in the burgundy scarf.",
+  "observeHint": "Switch views in the scene. What are the men in plain clothes doing?",
+  "sourcesHint": "Compare your own observations with the woman’s account in your notebook."
 }

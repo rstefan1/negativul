@@ -95,5 +95,10 @@
   "noGL": "3D indisponibil · traseu fotografic",
   "inspectStreet": "Observă grupul de la casa parohială",
   "resumeWalk": "Înapoi pe trotuar",
-  "boardHint": "A/D · Schimbă vederea pentru alte indicii."
+  "boardHint": "A/D · Schimbă vederea pentru alte indicii.",
+  "touchHint": "Ține apăsată o săgeată pentru mers. Trage pe ecran ca să privești.",
+  "streetHint": "Caută grupul de pe trotuar, lângă intrarea bisericii.",
+  "vigilHint": "De ce veghează oamenii? Întreabă enoriașa cu basma vișinie.",
+  "observeHint": "Schimbă vederea pe planșă. Ce fac bărbații în civil?",
+  "sourcesHint": "În carnet, compară ce ai văzut cu ce ți-a spus enoriașa."
 }

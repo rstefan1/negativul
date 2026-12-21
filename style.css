@@ -98,3 +98,8 @@ figcaption{padding:.35rem 0 0}
 @media (pointer:fine){.pad{display:none}}
 .inspect{touch-action:manipulation;position:absolute;z-index:3;bottom:10%;left:50%;transform:translateX(-50%);background:#101b1bf5;color:var(--gold);max-width:49%;border:1px solid var(--gold)}
 .inspect:hover,.inspect:focus-visible{background:var(--gold);color:var(--ink)}
+.street .shade{opacity:.55}
+.street .grain{opacity:.04}
+.street.reduced .grain{opacity:.017}
+.street .bar{justify-content:center;text-align:center}
+@media (any-pointer:coarse){.pad{display:grid}}

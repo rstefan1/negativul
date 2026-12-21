@@ -14,7 +14,7 @@ function profile(rows,folds=0){
   return shape
 }
 
-export function populate({scene,barriers,add,shadow,random,matte,surface}){
+export function populate({scene,barriers,batch,shadow,random,matte,surface}){
   const wool=[0x554843,0x35373b,0x4b3835,0x2d3034,0x675c51,0x414544,0x394252]
   const weave=surface('detail-1',4,3)
   weave.map.colorSpace=T.NoColorSpace
@@ -25,6 +25,12 @@ export function populate({scene,barriers,add,shadow,random,matte,surface}){
   const sleeve=profile([[0,0],[0,.43],[.38,.46],[.82,.54],[.94,.48],[1,0]])
   const box=new T.BoxGeometry()
   const pin=new T.CylinderGeometry(.5,.5,1,7)
+  // Keep the entire vigil in place, but skip tailoring and facial detail
+  // whenever the viewer is still on the other side of the junction.
+  const near=new T.Group(),far=new T.Group()
+  const detail=batch(near),silhouette=batch(far)
+  const simpleCoat=new T.CylinderGeometry(.45,.55,1,7)
+  const simpleHead=new T.SphereGeometry(.5,6,4)
   const walkers=[]
   const movingParts=new Map()
   function person(x,z,angle,role='group'){
@@ -54,7 +60,16 @@ export function populate({scene,barriers,add,shadow,random,matte,surface}){
         movingParts.get(key).parts.push({o,c})
       }else{
         o.applyMatrix4(body.matrix)
-        add(shape,material,c,...o.position.toArray(),...o.scale.toArray(),o.quaternion)
+        const transform=[...o.position.toArray(),...o.scale.toArray(),o.quaternion]
+        detail.add(shape,material,c,...transform)
+        if(shape===coat || shape===sleeve || shape===cap){
+          const center=new T.Vector3(0,.5,0).applyMatrix4(o.matrix)
+          silhouette.add(simpleCoat,matte,c,...center.toArray(),...o.scale.toArray(),o.quaternion)
+        }else if(shape===ball && w>.18){
+          silhouette.add(simpleHead,matte,c,...transform)
+        }else if(shape===pin && w>.1){
+          silhouette.add(pin,matte,c,...transform)
+        }
       }
       return o
     }
@@ -126,8 +141,13 @@ export function populate({scene,barriers,add,shadow,random,matte,surface}){
     group.parts.forEach(({c},i)=>mesh.setColorAt(i,new T.Color(c)))
     scene.add(mesh)
   }
+  detail.finish()
+  silhouette.finish()
+  scene.add(near,far)
   let previous
   return (time,player)=>{
+    near.visible=player.z<1
+    far.visible=!near.visible
     const travel=Math.min(11,time)
     if(previous===travel)return
     previous=travel

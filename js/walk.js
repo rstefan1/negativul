@@ -29,7 +29,7 @@ export function createWalk(lost){
       return Math.abs(u)<b.w/2+.32 && Math.abs(v)<b.d/2+.32
     })
   }
-  return function mount(root,state,labels,save,still,start){
+  return function mount(root,state,{labels,hints,save,still,start}){
     const p=state.walk??={x:0,z:[24,1,-14][start]??24,yaw:start===2?-.62:0,pitch:-.025}
     p.elapsed??=0
     root.prepend(canvas)
@@ -39,6 +39,7 @@ export function createWalk(lost){
     let frame,settle,last=performance.now(),drag,slow=0,quality=1
     const location=root.querySelector('[data-place]')
     const action=root.querySelector('.inspect')
+    const guide=root.querySelector('[data-guide]')
     function draw(){
       animate(p.elapsed,p)
       camera.position.set(p.x,1.64,p.z)
@@ -47,16 +48,19 @@ export function createWalk(lost){
       renderer.render(scene,camera)
       const place=p.z>19?0:p.z>-11.5?1:2
       if(location.textContent!==labels[place])location.textContent=labels[place]
-      action.hidden=Math.hypot(p.x-1.05,p.z-clamp(p.z,-23.4,-15.6))>4
+      const hidden=Math.hypot(p.x-1.05,p.z-clamp(p.z,-23.4,-15.6))>4
+      if(action.hidden!==hidden)action.hidden=hidden
+      const hint=hints[hidden?Math.min(place,1):2]
+      if(guide.textContent!==hint)guide.textContent=hint
     }
     redraw=draw
-    function resize(){
+    function resize(render=true){
       const w=root.clientWidth,h=root.clientHeight
       camera.aspect=w/h
       camera.updateProjectionMatrix()
       const scale=Math.min(1,Math.sqrt((navigator.maxTouchPoints?460000:940000)/(w*h)))
       renderer.setSize(w*scale*quality,h*scale*quality,false)
-      draw()
+      if(render)draw()
     }
     function tick(now){
       frame=null
@@ -64,7 +68,7 @@ export function createWalk(lost){
       if(dt>.06 && quality>.55 && ++slow===6){
         slow=0
         quality*=.72
-        resize()
+        resize(false)
       }
       last=now
       if(!still)p.elapsed+=dt
