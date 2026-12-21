@@ -4,34 +4,17 @@
 const seen=new Set()
 let run=null,ctx=null,bus=null,noise=null
 
-function seed(text){
-  let h=2166136261
-  for(const c of text)h=Math.imul(h^c.codePointAt(0),16777619)
-  return ()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}
-}
-
-// Each glyph is pressed a little differently: lighter or heavier ink, slightly off the line.
 function ink(el){
-  const text=el.textContent,rand=seed(el.dataset.typed+text)
+  const text=el.textContent
   const visible=document.createElement('span'),copy=document.createElement('span')
-  visible.setAttribute('aria-hidden','true');visible.className='ink'
+  visible.setAttribute('aria-hidden','true')
   copy.className='sr';copy.textContent=text
-  const keys=[]
-  const key=c=>{
+  const keys=Array.from(text,c=>{
     const k=document.createElement('span')
     k.className='k';k.textContent=c
-    const light=rand()<.08
-    k.style.cssText=`--o:${(light?.55+rand()*.15:.8+rand()*.2).toFixed(2)};--y:${((rand()-.5)*1.2).toFixed(2)}px;--r:${((rand()-.5)*2).toFixed(2)}deg`
-    keys.push(k)
     return k
-  }
-  // Words stay whole when the line wraps; the spaces between them are where it may break.
-  for(const part of text.match(/\s+|\S+/g)??[]){
-    if(/\s/.test(part)){visible.append(...Array.from(part,key));continue}
-    const word=document.createElement('span')
-    word.className='w';word.append(...Array.from(part,key))
-    visible.append(word)
-  }
+  })
+  visible.append(...keys)
   el.replaceChildren(visible,copy)
   return keys
 }

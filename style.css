@@ -114,9 +114,6 @@ figcaption{padding:.35rem 0 0}
 .street .bar{justify-content:center;text-align:center}
 @media (any-pointer:coarse){.pad{display:grid}}
 .sr{display:inline-block;vertical-align:top;margin-right:-1px;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.typed .w{white-space:nowrap}
-.typed .k{display:inline-block;white-space:pre;opacity:var(--o);transform:translateY(var(--y)) rotate(var(--r));text-shadow:0 0 .35px currentColor}
-.typed .ink>.k{display:inline;white-space:normal}
 .typed .k.wait{visibility:hidden}
 .typed .k.hit{animation:strike .11s ease-out}
-@keyframes strike{from{opacity:1;transform:translateY(calc(var(--y) - .6px)) scale(1.07);text-shadow:0 0 1.2px currentColor,.4px .3px 0 currentColor}}
+@keyframes strike{from{text-shadow:0 0 1px currentColor,.3px 0 0 currentColor}}
