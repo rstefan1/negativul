@@ -557,7 +557,7 @@
       "ro": "Tramvai oprit în Piața Maria, mulțime în jur",
       "en": "A stopped tram in Maria Square, crowd around it"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch3_boulevard_0_morning",
