@@ -14,4 +14,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Traseu integral, salvare, setări, carnet și import local de imagini
 
-În lucru / urmează — validare, teste Playwright, documentare
+- [x] Playwright pe Chromium, patru combinații tastatură, touch simulat, mouse, resetare, reluare, hartă. DevTools a măsurat 2,4 ms pe firul principal în 2 s de repaus.
+
+În lucru / urmează — scheme, validare, verificări finale și documentare

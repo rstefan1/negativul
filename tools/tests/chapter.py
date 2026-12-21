@@ -1,0 +1,190 @@
+"""Run from the repository root with Python Playwright and Chromium."""
+import json
+import os
+import threading
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+class Site(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if not self.path.startswith('/negativul/'):
+            self.send_error(404)
+            return
+        self.path = self.path[len('/negativul'):]
+        super().do_GET()
+
+    def log_message(self, *args):
+        pass
+
+server = ThreadingHTTPServer(('127.0.0.1', 0), Site)
+threading.Thread(target=server.serve_forever, daemon=True).start()
+url = f'http://127.0.0.1:{server.server_port}/negativul/'
+chapter = json.loads(Path('content/chapters/ch1.json').read_text())
+
+def run(browser, lang, junior, method='keyboard'):
+    errors = []
+    touch = method == 'touch'
+    page = browser.new_page(viewport={'width':1024, 'height':768}, has_touch=touch)
+    page.set_default_timeout(4000)
+    page.on('pageerror', lambda e:errors.append(str(e)))
+    page.on('console', lambda m:errors.append(m.text) if m.type=='error' else None)
+    page.on('request', lambda r:errors.append(r.url) if not r.url.startswith(url) else None)
+    t = json.loads(Path(f'i18n/{lang}.json').read_text())
+    press = page.keyboard.press
+    photo='Fotografiază' if lang=='ro' else 'Photograph'
+    def inspect(name):
+        if method=='mouse' and os.getenv('QA_DIR'):
+            page.screenshot(path=str(Path(os.environ['QA_DIR'])/(name+'.png')))
+    def click(selector):
+        assert not errors, errors
+        target = page.locator(selector).first
+        target.wait_for(state='attached')
+        if touch:
+            target.tap()
+        elif method=='mouse':
+            target.click()
+        else:
+            for _ in range(32):
+                if target.evaluate('e=>e===document.activeElement'):
+                    press('Enter')
+                    break
+                press('Tab')
+            else:
+                raise AssertionError(selector)
+
+    def label(key):
+        click('button:has-text('+json.dumps(t.get(key,key),ensure_ascii=False)+')')
+
+    def spot(part=''):
+        click('.spot'+(':has-text("'+part+'")' if part else ':not(:has-text("'+photo+'"))'))
+        while page.locator('.dialog .primary').count():
+            click('.dialog .primary')
+
+    def talk(part=''):
+        spot(part)
+        if method=='keyboard':
+            press('1' if junior else '2')
+        else:
+            click('[data-option="1"]')
+        click('.dialog .primary')
+
+    def state():
+        return page.evaluate("JSON.parse(localStorage['negative.save']).runs.ch1")
+
+    try:
+        page.goto(url)
+        page.wait_for_selector('.primary')
+        inspect('warning')
+        click('.primary')
+        label('Română' if lang=='ro' else 'English')
+        label('junior' if junior else 'senior')
+        label('Ana')
+        click('.primary')
+        click('.primary')
+        assert page.locator('html').get_attribute('lang')==lang
+        if touch:
+            session=page.context.new_cdp_session(page)
+            for event,x in [('touchStart',820),('touchMove',560),('touchEnd',0)]:
+                session.send('Input.dispatchTouchEvent',{'type':event,'touchPoints':[{'x':x,'y':380}] if x else []})
+            assert state()['view']==1
+            click('.prev')
+        else:
+            press('d')
+            assert state()['view']==1
+            press('ArrowLeft')
+        spot()
+        spot()
+        inspect('scene')
+        if method=='mouse':
+            session=page.context.new_cdp_session(page)
+            session.send('Performance.enable')
+            def busy():
+                return next(m['value'] for m in session.send('Performance.getMetrics')['metrics'] if m['name']=='TaskDuration')
+            page.wait_for_timeout(600)
+            initial=busy()
+            page.wait_for_timeout(2000)
+            print('Idle main thread time over 2 seconds:',busy()-initial)
+        spot(photo)
+        assert state()['flags']['checked']
+        talk()
+        before=state()
+        page.reload()
+        click('.primary')
+        label('Română' if lang=='ro' else 'English')
+        click('.primary')
+        assert state()==before
+        label('menu')
+        label('settings')
+        label('English' if lang=='ro' else 'Română')
+        assert page.locator('html').get_attribute('lang')!=lang
+        label('Română' if lang=='ro' else 'English')
+        press('Escape')
+        press('Escape')
+        assert state()==before
+        spot()
+        talk()
+        spot(photo)
+        click('.next')
+        spot()
+        click('.prev')
+        spot()
+        spot(photo)
+        click('.next')
+        spot(photo)
+        click('.prev')
+        spot('Apropie' if lang=='ro' else 'Move')
+        talk()
+        for _ in range(3):
+            spot()
+        label('book')
+        assert t['conflict'] in page.inner_text('body')
+        assert t['confirmed'] in page.inner_text('body')
+        label('photos')
+        assert page.locator('.print').count()==4
+        label('timeline')
+        assert page.locator('.sketch').count()==1
+        label('map')
+        inspect('map')
+        click('.pin:nth-of-type(2)')
+        click('.row button')
+        label('center')
+        label('close')
+        spot()
+        talk()
+        spot()
+        talk()
+        spot('Borcan' if lang=='ro' else 'Sugar')
+        for event in chapter['timeline']:
+            label(event['label'][lang])
+        label('check')
+        assert chapter['paper']['name'] in page.inner_text('body')
+        click('.primary')
+        assert page.locator('article').count()==8
+        click('.primary')
+        assert t['demo'] in page.inner_text('body')
+        assert state()['flags']['article']==('delay' if junior or method!='keyboard' else 'write')
+        label('menu')
+        label('reset')
+        click('.primary')
+        assert page.evaluate("Object.keys(JSON.parse(localStorage['negative.save']).runs).length")==0
+        page.goto(url+'?dev=1&places=1')
+        page.wait_for_selector('.pin')
+        assert page.locator('.pin').count()==2
+        assert not errors,errors
+        print(lang,junior,method,'OK')
+    except Exception:
+        print(errors, page.inner_text('body')[:600])
+        raise
+    finally:
+        page.close()
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
+    for lang in ['ro','en']:
+        for junior in [True,False]:
+            run(browser,lang,junior)
+    run(browser,'ro',True,'touch')
+    run(browser,'en',True,'mouse')
+    browser.close()
+server.shutdown()
