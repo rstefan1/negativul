@@ -8,6 +8,12 @@ Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul f
 
 Explorarea 3D din Capitolul 1 poate folosi WebGL. Proba folosește Three.js local cu WebGL 2. Traseul A/D rămâne disponibil fără accelerare 3D.
 
+### Proba 3D de dimineață
+
+Adaugă `?dev=1&explore=3d` la adresa jocului. La 8:30 mergi drept înainte cu W până la grupul din dreapta. Folosește WASD pentru mers, săgețile sau tragerea cu mouse-ul pentru privire. Pe tabletă ține apăsată o săgeată de pe ecran și trage pe stradă pentru a privi. Apasă E sau atinge butonul de observare lângă enoriașa cu basma vișinie. Pe planșă folosește A/D sau glisează. E te aduce înapoi pe trotuar. După conversație poți continua ziua în prima vedere, pe traseul fotografic.
+
+Cele două variante împart salvarea. Folosește o fereastră privată pentru o probă nouă dacă ai trecut de dimineață. Geometria, materialele generate și siluetele sunt provizorii. Pozițiile se bazează pe harta actuală © OpenStreetMap contributors (ODbL) și necesită verificare. Rezoluția scade la randare lentă. Biblioteca Three.js r180 și licența MIT sunt în `vendor/three`.
+
 ### Imagini și sunet
 
 Cele cinci vederi de dimineață din Piața Maria și de la casa parohială sunt reconstituiri generate. Celelalte 15 scene și schița au substitute temporare separate pe limbi. Ambianțele sunt silențioase. Creditele sunt în `assets/audio/CREDITS.md`. Pentru uneltele media folosește Node.js 22+ și ImageMagick cu WebP (comanda `convert` sau variabila `MAGICK=magick`). Comenzile se rulează din rădăcină.
@@ -30,6 +36,12 @@ Static Chapter 1 trial. From the repository root run `python3 -m http.server 800
 
 Chapter 1 allows WebGL for 3D exploration. The prototype uses a local copy of Three.js with WebGL 2. The A/D route remains available without 3D acceleration.
 
+### Morning 3D prototype
+
+Append `?dev=1&explore=3d` to the game URL. At 8:30, hold W until you reach the group on the right. Move with WASD and look with arrow keys or mouse drag. On a tablet hold an on-screen arrow and drag on the street to look around. Press E or tap the observation button near the parishioner in a burgundy scarf. Switch views with A/D or swipe. Press E to return to the pavement. After the conversation, use the first view to continue into the afternoon on the photo route.
+
+Both routes share a save. Use a private window to try a fresh morning if your save is further along. Geometry, generated materials and figures are provisional. Positions based on the present-day map © OpenStreetMap contributors (ODbL) need review. Render resolution decreases on slower devices. Three.js r180 and its MIT license are in `vendor/three`.
+
 ### Media
 
 The five morning views of Maria Square and the parish house are generated reconstructions. The other 15 scenes and the sketch use localized placeholders. Ambient tracks are silent. See `assets/audio/CREDITS.md`. Media tools require Node.js 22+ and ImageMagick with WebP (`convert` or set `MAGICK=magick`).
@@ -49,6 +61,7 @@ node tools/validate-content.mjs
 python3 -m pip install playwright
 python3 -m playwright install chromium
 python3 tools/tests/chapter.py
+python3 tools/tests/walk.py
 ```
 
 Playwright pornește singur serverul la `/negativul/`. Playwright starts its own server at that subpath. Set `CHROMIUM` to use an existing browser executable.
