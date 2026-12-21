@@ -6,4 +6,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Fapte F și Z, locuri pentru 15 decembrie
 
-În lucru / urmează — imagini, capitol, motor, teste și livrare
+- [x] Manifest, 21 substitute WebP, unelte de generare și audio
+
+În lucru / urmează — capitol, motor, hartă, validare, teste, livrare

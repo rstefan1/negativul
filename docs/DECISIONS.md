@@ -4,3 +4,4 @@
 - Folosim orele din anexă, inclusiv 20–25 de persoane, iar după dispersare indicăm doar noaptea. Nu atribuim ore redacției și bucătăriei.
 - Nominatim a returnat relația 15723937 și clădirea 442996980. Sunt foarte apropiate, deci pornim cu planul mărit. Verificarea rămâne la profesor.
 - Fără cheie, livrăm doar substitute. Nu introducem televizor, laborator sau epilog în această zi.
+- Inventarul explicit dă 20 de scene (6 + 4 + 8 + 1 + 1) și o schiță. Păstrăm toate vederile în locul estimării de 14–18. Înlocuirea imaginilor presupune și controlul manual al poligoanelor. Ambianțe silențioase, obturator sintetic original.

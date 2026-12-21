@@ -1,0 +1,380 @@
+[
+  {
+    "id": "maria_square_0_morning",
+    "type": "scene",
+    "path": "assets/images/maria_square_0_morning.webp",
+    "chapter": "ch1",
+    "node": "maria_square",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Maria Square, tram stop. A Timiș 2 tram on the left. Street entrance centre. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Piața Maria, stația de tramvai",
+      "en": "Morning · Maria Square, tram stop"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "maria_square_1_morning",
+    "type": "scene",
+    "path": "assets/images/maria_square_1_morning.webp",
+    "chapter": "ch1",
+    "node": "maria_square",
+    "view": 1,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. A Timiș 2 tram rounding the bend.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Tramvai Timiș 2 în curbă",
+      "en": "Morning · A Timiș 2 tram rounding the bend"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "maria_square_2_morning",
+    "type": "scene",
+    "path": "assets/images/maria_square_2_morning.webp",
+    "chapter": "ch1",
+    "node": "maria_square",
+    "view": 2,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Maria Square facing old townhouses.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Piața Maria, spre case",
+      "en": "Morning · Maria Square facing old townhouses"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "cipariu_street_0_morning",
+    "type": "scene",
+    "path": "assets/images/cipariu_street_0_morning.webp",
+    "chapter": "ch1",
+    "node": "cipariu_street",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Narrow street leading to the Reformed church. Church ahead, centre. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Strada îngustă spre biserică",
+      "en": "Morning · Narrow street leading to the Reformed church"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "cipariu_street_1_morning",
+    "type": "scene",
+    "path": "assets/images/cipariu_street_1_morning.webp",
+    "chapter": "ch1",
+    "node": "cipariu_street",
+    "view": 1,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Looking back towards the tram stop.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Dinspre biserică spre stație",
+      "en": "Morning · Looking back towards the tram stop"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_0_morning",
+    "type": "scene",
+    "path": "assets/images/parish_house_0_morning.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Parish house · 20–25 parishioners and plainclothes men. Old narrow street. Reformed church and adjoining parish house. Elderly woman left, men writing in notebooks right. Front view. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Casa parohială · 20–25 de enoriași și bărbați în civil",
+      "en": "Morning · Parish house · 20–25 parishioners and plainclothes men"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_1_morning",
+    "type": "scene",
+    "path": "assets/images/parish_house_1_morning.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 1,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Morning. Church pavement · 20–25 parishioners and plainclothes men. Old narrow street. Reformed church and adjoining parish house. Elderly woman left, men writing in notebooks right. Side view along sidewalk. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Trotuarul bisericii · 20–25 de enoriași și bărbați în civil",
+      "en": "Morning · Church pavement · 20–25 parishioners and plainclothes men"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_0_afternoon",
+    "type": "scene",
+    "path": "assets/images/parish_house_0_afternoon.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 0,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Afternoon. Parish house · About 100 peaceful people. Old narrow street. Reformed church and adjoining parish house. Passerby left, gloved hand with folded bilingual note at right. Front view. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Casa parohială · Circa 100 de oameni pașnici",
+      "en": "Afternoon · Parish house · About 100 peaceful people"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_1_afternoon",
+    "type": "scene",
+    "path": "assets/images/parish_house_1_afternoon.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 1,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Afternoon. Church pavement · About 100 peaceful people. Old narrow street. Reformed church and adjoining parish house. Passerby left, gloved hand with folded bilingual note at right. Side view along sidewalk. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Trotuarul bisericii · Circa 100 de oameni pașnici",
+      "en": "Afternoon · Church pavement · About 100 peaceful people"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "maria_square_0_evening",
+    "type": "scene",
+    "path": "assets/images/maria_square_0_evening.webp",
+    "chapter": "ch1",
+    "node": "maria_square",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Maria Square, tram stop. A Timiș 2 tram on the left. Street entrance centre. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Piața Maria, stația de tramvai",
+      "en": "Evening · Maria Square, tram stop"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "maria_square_1_evening",
+    "type": "scene",
+    "path": "assets/images/maria_square_1_evening.webp",
+    "chapter": "ch1",
+    "node": "maria_square",
+    "view": 1,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. A Timiș 2 tram rounding the bend.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Tramvai Timiș 2 în curbă",
+      "en": "Evening · A Timiș 2 tram rounding the bend"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "maria_square_2_evening",
+    "type": "scene",
+    "path": "assets/images/maria_square_2_evening.webp",
+    "chapter": "ch1",
+    "node": "maria_square",
+    "view": 2,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Maria Square facing old townhouses.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Piața Maria, spre case",
+      "en": "Evening · Maria Square facing old townhouses"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "cipariu_street_0_evening",
+    "type": "scene",
+    "path": "assets/images/cipariu_street_0_evening.webp",
+    "chapter": "ch1",
+    "node": "cipariu_street",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Narrow street leading to the Reformed church. Church ahead, centre. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Strada îngustă spre biserică",
+      "en": "Evening · Narrow street leading to the Reformed church"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "cipariu_street_1_evening",
+    "type": "scene",
+    "path": "assets/images/cipariu_street_1_evening.webp",
+    "chapter": "ch1",
+    "node": "cipariu_street",
+    "view": 1,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Looking back towards the tram stop.  Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Dinspre biserică spre stație",
+      "en": "Evening · Looking back towards the tram stop"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_0_evening",
+    "type": "scene",
+    "path": "assets/images/parish_house_0_evening.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Parish house · Crowd at a candlelight vigil. Old narrow street. Reformed church and adjoining parish house. Student left, candles on pavement on right, people shoulder to shoulder, distant dim anonymous windows. Front view. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Casa parohială · Mulțime cu lumânări",
+      "en": "Evening · Parish house · Crowd at a candlelight vigil"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_1_evening",
+    "type": "scene",
+    "path": "assets/images/parish_house_1_evening.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 1,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Evening. Church pavement · Crowd at a candlelight vigil. Old narrow street. Reformed church and adjoining parish house. Student left, candles on pavement on right, people shoulder to shoulder, distant dim anonymous windows. Side view along sidewalk. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Trotuarul bisericii · Mulțime cu lumânări",
+      "en": "Evening · Church pavement · Crowd at a candlelight vigil"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_0_night",
+    "type": "scene",
+    "path": "assets/images/parish_house_0_night.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 0,
+    "timeOfDay": "night",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night. Parish house · People dispersing. Old narrow street. Reformed church and adjoining parish house. A few departing silhouettes. Front view. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Noapte · Casa parohială · Oamenii se împrăștie",
+      "en": "Night · Parish house · People dispersing"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_1_night",
+    "type": "scene",
+    "path": "assets/images/parish_house_1_night.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 1,
+    "timeOfDay": "night",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night. Church pavement · People dispersing. Old narrow street. Reformed church and adjoining parish house. A few departing silhouettes. Side view along sidewalk. Anonymous people from behind, no identifiable faces, original composition, never replicate archival photographs. Clean wide 16:9 frame without baked overlays, grain texture or vignette.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Noapte · Trotuarul bisericii · Oamenii se împrăștie",
+      "en": "Night · Church pavement · People dispersing"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "newsroom_0_night",
+    "type": "scene",
+    "path": "assets/images/newsroom_0_night.webp",
+    "chapter": "ch1",
+    "node": "newsroom",
+    "view": 0,
+    "timeOfDay": "night",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night in a 1980s newspaper office, editor from behind at centre, typewriters, rotary phones, official wall portrait blurred beyond recognition.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Biroul redactorului-șef",
+      "en": "The editor’s desk"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "home_kitchen_0_night",
+    "type": "scene",
+    "path": "assets/images/home_kitchen_0_night.webp",
+    "chapter": "ch1",
+    "node": "home_kitchen",
+    "view": 0,
+    "timeOfDay": "night",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night, cold Romanian apartment kitchen, elderly woman seen from behind in centre, sugar jar left, vintage radio and small icon on the right.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Bucătăria bunicii, borcan de zahăr și radio",
+      "en": "Grandmother’s kitchen, sugar jar and radio"
+    },
+    "status": "placeholder"
+  },
+  {
+    "id": "parish_house_0_sketch",
+    "type": "sketch",
+    "path": "assets/images/parish_house_0_sketch.webp",
+    "chapter": "ch1",
+    "node": "parish_house",
+    "view": 0,
+    "timeOfDay": "sketch",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. Reformed parish house at dusk with candles along the pavement.",
+    "negative": "no photograph, no photorealism, no color, no text, no letters, no numbers, no recognizable real people, no faces in detail, no blood, no weapons pointed at the viewer, no watermark.",
+    "alt": {
+      "ro": "Casa parohială, lumânări pe trotuar",
+      "en": "Parish house, candles on the pavement"
+    },
+    "status": "placeholder"
+  }
+]
