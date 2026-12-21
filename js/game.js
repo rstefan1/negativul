@@ -385,9 +385,11 @@ function archive(review=false){
     (review?'':foot(local(c.date),primary(t.next,()=>advance('end')))),true)
 }
 function end(){
-  return page(head(t.subtitle,menu())+`<h1>${ch.id==='ch0'?t.prologueEnd:t.end+' '+ch.id.slice(2)}</h1><p class="lead">${local(ch.lesson)}</p>
+  // The day's record is typed first; the lesson follows once it is done.
+  return page(head(t.subtitle,menu())+`<h1>${ch.id==='ch0'?t.prologueEnd:t.end+' '+ch.id.slice(2)}</h1>
     ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>typed(local(v[s.flags[k]]),ch.id+':end:'+k,'p')).join('')}
-    <p>${t.photos} · ${s.photos.length} / ${ch.frames}</p>${following()?'':'<p class="red">'+t.demo+'</p>'}`+
+    ${typed(t.photos+' · '+s.photos.length+' / '+ch.frames,ch.id+':end:photos','p')}
+    <div data-after><p class="lead">${local(ch.lesson)}</p>${following()?'':'<p class="red">'+t.demo+'</p>'}</div>`+
     foot(book()+button(t.archive,()=>advance('archive')),following()?primary(t.nextChapter,()=>enter(following())):''))
 }
 function render(keep=false){
