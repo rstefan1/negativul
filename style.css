@@ -49,6 +49,9 @@ time,.red{color:var(--red);font-weight:bold}
 .scene{position:relative;height:100dvh;overflow:hidden;background:#101918;touch-action:pan-y}
 .view,.shade,.grain,.leak,.flash{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .view{height:calc(100% + 12px);width:calc(100% + 12px);inset:-6px;object-fit:cover;filter:saturate(var(--sat)) contrast(.96) sepia(.1)}
+/* Keep edge clues visible and map percentage polygons to the entire 16:9 image. */
+img.view,img.view~.targets{position:absolute;inset:0;margin:auto;width:min(100%, 1600dvh / 9);height:min(100%, 56.25vw)}
+img.view{object-fit:contain}
 .scene:not(.still) .view{animation:appear .32s ease-out}
 .shade{background:radial-gradient(ellipse,transparent var(--edge),#030908ad)}
 .grain{inset:-24px;width:auto;height:auto;opacity:.07;background:url(assets/grain.png)}

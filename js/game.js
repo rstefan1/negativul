@@ -297,7 +297,7 @@ function play(){
     ${hud(line,local(n.name))}
     <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${n.dark?t.darkTag:mark(img)}</small>
     ${!layer && hybrid()?button('E · '+t.resumeWalk,inspectStreet,'inspect'):''}
-    ${!layer?spots.map(spot).join(''):''}
+    ${!layer?`<div class="targets">${spots.map(spot).join('')}</div>`:''}
     ${!layer&&n.views.length>1?[-1,1].map(d=>button(d<0?'‹':'›',()=>turn(d),'turn '+(d<0?'prev':'next'),'aria-label="'+(d<0?t.left:t.right)+'"')).join(''):''}
     ${layer||`<div class="bar"><span id="hint">${hybrid()?t.boardHint:hint<4?t['hint'+hint]:junior()?t.guide:''}</span>
     <span>${n.views.length>1?s.view+1+' / '+n.views.length:''}</span></div>`}

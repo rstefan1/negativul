@@ -105,8 +105,15 @@ def run(browser, lang, junior, method='keyboard'):
             press('ArrowLeft')
         spot()
         spot()
-        if 'placeholder' in page.locator('.tag').inner_text().lower() or 'Substitut' in page.locator('.tag').inner_text():
-            assert ('.en.webp' in page.locator('.view').get_attribute('src'))==(lang=='en')
+        assert t['scene'] in page.locator('.tag').inner_text()
+        # On a 4:3 tablet the photographer must still see the notebook on the right.
+        image=page.locator('img.view')
+        image.evaluate('img=>img.decode()')
+        assert image.evaluate('img=>[img.naturalWidth,img.naturalHeight]')==[2560,1440]
+        frame=page.locator('.targets').bounding_box()
+        assert abs(frame['width']/frame['height']-16/9)<0.001
+        assert abs(image.bounding_box()['width']-frame['width'])<1
+        assert abs(image.bounding_box()['height']-frame['height'])<1
         page.wait_for_timeout(550)
         inspect('scene')
         if method=='mouse':
