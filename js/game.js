@@ -63,7 +63,7 @@ function button(label,fn,cls='',attrs=''){
 const primary=(label,fn)=>button(label+' →',fn,'primary')
 const pressed=value=>'aria-pressed="'+value+'"'
 const stamp=label=>`<span class="stamp">${label}</span>`
-// Text struck on a typewriter the first time it is shown; without a key it only carries the uneven ink.
+// Text struck on a typewriter the first time it is shown; without a key it is shown whole.
 const typed=(text,key='',tag='span',cls='')=>`<${tag} class="typed ${cls}" data-typed="${key}">${text}</${tag}>`
 const head=(label,extra='')=>`<header><span class="eyebrow">${label}</span>${extra}</header>`
 const foot=(left,right)=>`<footer>${left}${right}</footer>`
