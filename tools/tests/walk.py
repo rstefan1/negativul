@@ -13,10 +13,11 @@ def run(browser, touch=False):
     def state():
         return page.evaluate("JSON.parse(localStorage['negative.save']).runs.ch1")
     def move(key,seconds):
+        page.evaluate("window.framesDrawn=0; window.sample=()=>{framesDrawn++;window.raf=requestAnimationFrame(sample)};sample()")
         page.keyboard.down(key)
         page.wait_for_timeout(seconds*1000)
         page.keyboard.up(key)
-        print(key,state()['walk'])
+        print(key,state()['walk'],'fps',round(page.evaluate('cancelAnimationFrame(raf);framesDrawn')/seconds,1))
     def shot(name):
         if os.getenv('QA_DIR'):
             page.screenshot(path=os.path.join(os.environ['QA_DIR'],name+'.png'))
@@ -31,6 +32,7 @@ def run(browser, touch=False):
         assert state()['walk']['z'] < -12
         move('d',2)
         assert state()['walk']['x'] < 4.5
+        move('a',1.45)
         move('s',17)
         assert state()['walk']['z'] > 19
         assert not errors,errors
