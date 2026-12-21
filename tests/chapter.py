@@ -28,6 +28,7 @@ fourth = json.loads(Path('content/chapters/ch4.json').read_text())
 fifth = json.loads(Path('content/chapters/ch5.json').read_text())
 sixth = json.loads(Path('content/chapters/ch6.json').read_text())
 seventh = json.loads(Path('content/chapters/ch7.json').read_text())
+epilogue = json.loads(Path('content/epilogue.json').read_text())
 
 def run(browser, lang, junior, method='keyboard'):
     errors = []
@@ -52,7 +53,7 @@ def run(browser, lang, junior, method='keyboard'):
         elif method=='mouse':
             target.click()
         else:
-            for _ in range(32):
+            for _ in range(64):
                 if target.evaluate('e=>e===document.activeElement'):
                     press('Enter')
                     break
@@ -242,7 +243,6 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==8
         click('.primary')
-        assert t['demo'] not in page.inner_text('body')
         assert state()['flags']['article']==('delay' if junior or method!='keyboard' else 'write')
         eye=state()['eye']
         label('nextChapter')
@@ -294,7 +294,6 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(second['archive']['facts'])
         click('.primary')
-        assert t['demo'] not in page.inner_text('body')
         assert state('ch2')['flags']['faces']==('cut' if face else 'back')
         assert state('ch2')['flags']['stash']=='lab'
         label('nextChapter')
@@ -333,7 +332,6 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(third['archive']['facts'])
         click('.primary')
-        assert t['demo'] not in page.inner_text('body')
         assert state('ch3')['flags']['help'] and state('ch3')['flags']['hide']=='jar'
         label('nextChapter')
         click('.primary')
@@ -373,7 +371,6 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(fourth['archive']['facts'])
         click('.primary')
-        assert t['demo'] not in page.inner_text('body')
         assert state('ch4')['flags']['source']=='anonymous'
         label('nextChapter')
         click('.primary')
@@ -407,7 +404,6 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(fifth['archive']['facts'])
         click('.primary')
-        assert t['demo'] not in page.inner_text('body')
         label('nextChapter')
         click('.primary')
         assert state('ch6')['eye']==100 and state('ch6')['alert']
@@ -445,7 +441,6 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(sixth['archive']['facts'])
         click('.primary')
-        assert t['demo'] not in page.inner_text('body')
         label('nextChapter')
         click('.primary')
         spot('oamenii care coboară' if ro else 'people getting off')
@@ -484,7 +479,35 @@ def run(browser, lang, junior, method='keyboard'):
         click('.primary')
         assert page.locator('article').count()==len(seventh['archive']['facts'])
         click('.primary')
-        assert t['demo'] in page.inner_text('body')
+        label('epilogue')
+        assert epilogue['intro'][lang] in page.inner_text('body')
+        click('.primary')
+        for _ in range(4):
+            click('.picks button[aria-pressed=false]:has(b:text-is("'+t['confirmed']+'"))')
+        if page.locator('.shot').count():
+            click('.shot')
+        label('submit')
+        ending=page.locator('[data-ending]').get_attribute('data-ending')
+        assert ending in [e['id'] for e in epilogue['endings']]
+        assert page.locator('.press p').count()==4 and '/ 10' in page.inner_text('body')
+        click('.primary')
+        assert epilogue['lesson']['title'][lang] in page.inner_text('body')
+        assert epilogue['lesson'][('junior' if junior else 'senior')][lang] in page.inner_text('body')
+        click('.primary')
+        page.wait_for_selector('.pin')
+        label('silence')
+        assert page.locator('.silence .candle').count()==1
+        if method=='keyboard':
+            press('Escape')
+        else:
+            click('.silence button')
+        assert not page.locator('.silence').count()
+        click('.primary')
+        for q in epilogue['quiz']:
+            label(next(o for o in q['options'] if o.get('correct'))['text'][lang])
+        assert t['score']+' · 5 / 5' in page.inner_text('body')
+        click('.primary')
+        assert epilogue['final'][lang] in page.inner_text('body')
         flags=state('ch7')['flags']
         assert flags['rumour']==('refused' if junior else 'flagged') and flags['handed']=='notes'
         assert state('ch7')['cards']['fled'] and state('ch7')['cards']['thousands']

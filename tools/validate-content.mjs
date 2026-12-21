@@ -1,6 +1,7 @@
 import {readFileSync,statSync} from 'node:fs'
 import assert from 'node:assert/strict'
 import {start,available,allows,apply,imageAt} from '../js/state.mjs'
+import {review} from '../js/epilogue.mjs'
 
 const read=file=>readFileSync(file,'utf8')
 function schema(v,r,path){
@@ -46,7 +47,7 @@ for(const img of Object.values(images)){
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
-for(const file of ['index.html','js/game.js','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','style.css']){
+for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','style.css']){
   assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
 }
 function validate(ch){
@@ -130,4 +131,25 @@ for(const id of ids){
   assert.equal(ch.id,id)
   validate(ch)
 }
+// The epilogue: facts exist, each question has one right answer and every ending can be reached.
+const chapters={}
+for(const id of ids)chapters[id]=JSON.parse(read('content/chapters/'+id+'.json'))
+const epi=load('content/epilogue')
+for(const r of [...epi.rules,...epi.removed,...epi.faces.photos])assert(chapters[r.chapter],r.chapter)
+for(const r of epi.rules)assert(epi.base[r.score]!==undefined&&Number.isFinite(r.points),r.flag)
+for(const days of Object.values(epi.pictures.days))for(const id of days)assert(chapters[id],id)
+for(const id of Object.values(epi.lesson.facts).flat())assert(facts[id],id)
+for(const q of epi.quiz){
+  assert.equal(q.options.filter(o=>o.correct).length,1,q.question.ro)
+  if(q.fact)assert(facts[q.fact],q.fact)
+}
+const run=(flags={},trust=0)=>({flags,trust,cards:{},photos:[]})
+const picked={cards:[],photos:[]}
+for(const [ending,runs] of Object.entries({
+  sensational:{ch7:run({rumour:'published'})},
+  burned:{ch2:run({faces:'kept'}),ch7:run({rumour:'refused'})},
+  silent:{ch5:run({statement:'signed'})},
+  witness:{ch5:run({statement:'refused',found:'safe'}),ch7:run({rumour:'refused',quotes:'consent'},8)}
+}))assert.equal(review(epi,chapters,runs,picked).ending.id,ending)
+console.log('epilogue',epi.endings.length,'endings,',epi.quiz.length,'questions')
 console.log(Object.keys(facts).length,'facts,',Object.keys(images).length,'images. OK')

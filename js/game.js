@@ -1,13 +1,14 @@
 import {start,allows,available,imageAt,apply,status} from './state.mjs'
 import {mountMap} from './map.js'
+import {cards as allCards,photos as allPhotos,review as reviewArticle} from './epilogue.mjs'
 import {typeset} from './type.js'
 
 const app=document.querySelector('#app')
 const json=async path=>(await fetch(path+'.json')).json()
 const index=rows=>Object.fromEntries(rows.map(row=>[row.id,row]))
-const [ro,en,ids,history,locations,manifest,meta]=await Promise.all([
+const [ro,en,ids,history,locations,manifest,meta,epilogue]=await Promise.all([
   'i18n/ro','i18n/en','content/chapters/index','content/history/facts',
-  'content/history/places','content/images.manifest','assets/map/map-meta'
+  'content/history/places','content/images.manifest','assets/map/map-meta','content/epilogue'
 ].map(json))
 const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))))
 const facts=index(history),places=index(locations),images=index(manifest)
@@ -29,7 +30,7 @@ const defaults={lang:'ro',mode:'junior',size:17,motion:matchMedia('(prefers-redu
   points:true,film:'on',volume:50,captions:true}
 let stored,volatile=false
 try { stored=JSON.parse(localStorage.getItem(key)) } catch { volatile=true }
-const data=stored?.version===1 && chapters[stored.active] ? stored :
+const data=stored?.version===1 && (chapters[stored.active]||stored.active==='epilogue') ? stored :
   {version:1,active:ids[0],runs:{},settings:defaults,person:'Andrei'}
 if(jump){
   data.active=jump
@@ -41,8 +42,9 @@ if(jump){
   }
 }
 const prefs=data.settings
-let ch=chapters[data.active], s=data.runs[ch.id]
-let screen=dev?'dev':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong
+// The epilogue is not a day of its own: it reads every run and keeps the last day loaded.
+let ch=chapters[data.active]??chapters[ids.at(-1)], s=data.runs[ch.id]
+let screen=dev?'dev':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence
 let t,handlers=[],hint=0,timer,focusBefore,lastFlash=0,lastTransition=0
 const ambient=new Audio(),shutter=new Audio('assets/audio/shutter.wav')
 ambient.loop=true
@@ -103,6 +105,21 @@ function enter(id=ch.id){
   render()
 }
 function advance(id){s.page=id;render()}
+const finale=()=>data.active==='epilogue'
+function enterEpilogue(){
+  data.active='epilogue'
+  data.epilogue??={page:'intro',cards:[],photos:[],answers:[]}
+  screen='epilogue';panel=back='';render()
+}
+function go(page){data.epilogue.page=page;quiet(false)}
+// The minute of silence ends by itself after sixty seconds.
+let silenceTimer
+function quiet(on){
+  clearTimeout(silenceTimer)
+  silence=on
+  if(on)silenceTimer=setTimeout(()=>quiet(false),60000)
+  render()
+}
 const following=()=>ids[ids.indexOf(ch.id)+1]
 // A chapter opens once the previous day has reached its archive file, or once it has been started.
 const open=id=>!ids.indexOf(id)||data.runs[id]||data.runs[ids[ids.indexOf(id)-1]]?.unlocked
@@ -163,10 +180,10 @@ function about(){
   [...new Set([...ch.context,...ch.archive.facts].flatMap(id=>facts[id].sources))].map(src=>'<p>'+src+'</p>').join('')
 }
 function menuPage(){
-  const resume=screen==='resume'
-  return page(head(t.subtitle,stamp(t.title))+`<h1>${resume?local(ch.title):t.menu}</h1>
-    ${s?'<p>'+name()+' · '+local(ch.date)+'</p>':''}
-    <nav>${primary(t.next,resume?()=>enter():dismiss)}
+  const resume=screen==='resume',last=finale()?epilogue:ch
+  return page(head(t.subtitle,stamp(t.title))+`<h1>${resume?local(last.title):t.menu}</h1>
+    ${s?'<p>'+name()+' · '+local(last.date)+'</p>':''}
+    <nav>${primary(t.next,resume?(finale()?enterEpilogue:()=>enter()):dismiss)}
     ${['settings','chapters','archives','about',...(s?['reset']:[])].map(id=>button(t[id],()=>openPanel(id))).join('')}</nav>`)
 }
 function panelPage(){
@@ -176,11 +193,12 @@ function panelPage(){
   const contents={
     settings,about,
     reset:()=>`<p class="lead">${t.sure}</p>${button(t.cancel,dismiss)} ${button(t.reset,()=>{
-      data.runs={};data.active=ids[0];ch=chapters[data.active];s=null
+      data.runs={};data.epilogue=undefined;data.active=ids[0];ch=chapters[data.active];s=null
       screen='setup';panel=back='';hint=0;tab='cards';wrong=false;render()
     },'primary')}`,
     chapters:()=>ids.filter(open).map(id=>button(heading(chapters[id])+' · '+local(chapters[id].title),
-      ()=>{if(s)enter(id);else dismiss()})).join(''),
+      ()=>{if(s)enter(id);else dismiss()})).join('')+
+      (data.runs[ids.at(-1)]?.unlocked?button(t.epilogue+' · '+local(epilogue.title),enterEpilogue):''),
     archives:()=>ids.filter(id=>data.runs[id]?.unlocked).map(id=>button(local(chapters[id].date),()=>{
       archiveChapter=chapters[id];panel='archive';back='archives';render()
     })).join('')||t.empty
@@ -389,8 +407,100 @@ function end(){
   return page(head(t.subtitle,menu())+`<h1>${ch.id==='ch0'?t.prologueEnd:t.end+' '+ch.id.slice(2)}</h1>
     ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>typed(local(v[s.flags[k]]),ch.id+':end:'+k,'p')).join('')}
     ${typed(t.photos+' · '+s.photos.length+' / '+ch.frames,ch.id+':end:photos','p')}
-    <div data-after><p class="lead">${local(ch.lesson)}</p>${following()?'':'<p class="red">'+t.demo+'</p>'}</div>`+
-    foot(book()+button(t.archive,()=>advance('archive')),following()?primary(t.nextChapter,()=>enter(following())):''))
+    <div data-after><p class="lead">${local(ch.lesson)}</p></div>`+
+    foot(book()+button(t.archive,()=>advance('archive')),
+      following()?primary(t.nextChapter,()=>enter(following())):primary(t.epilogue,enterEpilogue)))
+}
+// The epilogue reads every day played: the article, its review, the lesson, the places and a short quiz.
+const fill=(text,values)=>text.replace(/\{(\w+)\}/g,(_,k)=>values[k])
+function pool(){
+  const keys=new Set(allCards(chapters,data.runs).map(c=>c.key)),shots=allPhotos(epilogue,data.runs)
+  const e=data.epilogue,photoKeys=new Set(shots.map(p=>p.key))
+  e.cards=e.cards.filter(k=>keys.has(k));e.photos=e.photos.filter(k=>photoKeys.has(k))
+  return {cards:allCards(chapters,data.runs),shots}
+}
+function toggle(list,key,max){
+  const i=list.indexOf(key)
+  if(i>=0)list.splice(i,1)
+  else if(list.length<max)list.push(key)
+  render(true)
+}
+function headline(){
+  const h=epilogue.headline
+  return local(h.values[data.runs[h.chapter]?.flags[h.flag]]??h.fallback)
+}
+const claimText=c=>local(chapters[c.chapter].claims[c.claim])
+const shotTitle=p=>local(chapters[p.chapter].photos[p.id].title)
+function epilogueHead(){
+  return head(t.epilogue+' · '+typed(local(epilogue.date),'epilogue:date'),menu())
+}
+function epilogueIntro(){
+  return page(epilogueHead()+`<h1>${local(epilogue.title)}</h1><p class="lead">${local(epilogue.intro)}</p>`+
+    foot(stamp(name()),primary(t.next,()=>go('article'))))
+}
+function epilogueArticle(){
+  const {cards:all,shots}=pool(),e=data.epilogue,[cmin,cmax]=epilogue.limits.cards,[pmin,pmax]=epilogue.limits.photos
+  const least=Math.min(cmin,all.length),ready=e.cards.length>=least&&e.cards.length<=cmax&&(!shots.length||e.photos.length>=pmin)
+  const days=ids.filter(id=>all.some(c=>c.chapter===id))
+  return page(epilogueHead()+`<h1>${t.article}</h1><p class="lead">${fill(t.pickCards,{min:least,max:cmax})}</p>
+    <p role="status">${t.chosen} · ${e.cards.length} / ${cmax}</p>`+
+    days.map(id=>`<h2>${local(chapters[id].date)}</h2><div class="picks">`+all.filter(c=>c.chapter===id).map(c=>
+      button(`<b class="red">${t[c.verdict]}</b> ${claimText(c)}`,()=>toggle(e.cards,c.key,cmax),'',pressed(e.cards.includes(c.key)))).join('')+'</div>').join('')+
+    `<h2>${t.photos}</h2>`+(shots.length?`<p>${fill(t.pickPhotos,{min:pmin,max:pmax})} · ${e.photos.length} / ${pmax}</p><div class="columns">`+
+      shots.map(p=>button(`<figure class="print"><div>${picture(images[p.image])}</div><figcaption>${local(chapters[p.chapter].date)} · ${shotTitle(p)}</figcaption></figure>`,
+        ()=>toggle(e.photos,p.key,pmax),'shot',pressed(e.photos.includes(p.key)))).join('')+'</div>':`<p>${t.noPhotos}</p>`)+
+    foot(book(),ready?primary(t.submit,()=>go('review')):`<small>${fill(t.pickCards,{min:least,max:cmax})}</small>`),true)
+}
+function epilogueReview(){
+  const {cards:all,shots}=pool(),e=data.epilogue
+  const {total,lines,ending}=reviewArticle(epilogue,chapters,data.runs,e)
+  const chosen=all.filter(c=>e.cards.includes(c.key)),prints=shots.filter(p=>e.photos.includes(p.key))
+  return page(epilogueHead()+`<div class="columns"><div class="press edition"><h2>${t.freeEdition}</h2><hr><h3>${headline()}</h3>
+    ${chosen.map(c=>'<p>'+claimText(c)+'</p>').join('')}
+    ${prints.map(p=>`<figure class="print"><div>${picture(images[p.image])}</div><figcaption>${shotTitle(p)}</figcaption></figure>`).join('')}</div>
+    <div><h2>${t.verdict}</h2>`+Object.keys(epilogue.scores).map(k=>`<h3>${local(epilogue.scores[k])} · ${total[k]} / 10</h3>
+      <ul>${lines[k].map(l=>`<li>${l.points>0?'+':''}${l.points} · ${local(l.text)}</li>`).join('')}</ul>`).join('')+`</div></div>
+    <h2>${t.ending} · ${stamp(local(ending.title))}</h2><p class="lead" data-ending="${ending.id}">${local(ending.text)}</p>`+
+    foot(button(t.change,()=>go('article')),primary(t.next,()=>go('lesson'))),true)
+}
+function epilogueLesson(){
+  const l=epilogue.lesson,level=junior()?'junior':'senior'
+  const printed=['published','flagged'].includes(data.runs.ch7?.flags.rumour)
+  return page(epilogueHead()+`<h1>${local(l.title)}</h1><p class="lead">${local(l[level])}</p>`+
+    l.facts[level].map(id=>{
+      const f=facts[id],when=f.time??(f.date?day(f.date):'')
+      return `<article>${when?'<time>'+when+'</time>':''}<p>${local(f.text)}</p><small>${f.sources.join(' · ')}</small></article>`
+    }).join('')+
+    `<h2>${local(l.rumour[printed?'published':'avoided'])}</h2><div class="press edition"><h2>${ch.paper.name}</h2><hr>
+    <h3>${local(l.rumour.headline)}</h3></div><p>${local(l.rumour.note)}</p>`+
+    foot(menu(),primary(t.next,()=>go('present'))),true)
+}
+function epiloguePresent(){
+  const p=epilogue.present
+  return page(epilogueHead()+`<h1>${local(p.title)}</h1><p class="lead">${local(p.text)}</p>${mapHTML}
+    <p>${local(p.silence)}</p>${button(t.silence,()=>quiet(true))}`+
+    (silence?`<div class="silence" role="dialog" aria-label="${t.silence}"><div class="candle ${prefs.motion?'still':''}"><i></i></div><p>${local(p.silence)}</p>
+      ${button(t.close,()=>quiet(false))}</div>`:'')+
+    foot(menu(),primary(t.next,()=>go('quiz'))),true)
+}
+function epilogueQuiz(){
+  const e=data.epilogue,done=epilogue.quiz.every((_,i)=>e.answers[i]!==undefined)
+  const right=epilogue.quiz.filter((q,i)=>q.options[e.answers[i]]?.correct).length
+  return page(epilogueHead()+`<h1>${t.learned}</h1>`+epilogue.quiz.map((q,i)=>{
+    const a=e.answers[i]
+    return `<fieldset><legend>${i+1}. ${local(q.question)}</legend><div class="row">`+q.options.map((o,j)=>
+      button((a!==undefined&&o.correct?'✓ ':'')+local(o.text),()=>{if(a===undefined){e.answers[i]=j;render(true)}},'',pressed(a===j)+(a!==undefined?' aria-disabled="true"':''))).join('')+
+      '</div>'+(a===undefined?'':`<p role="status"><b class="red">${q.options[a].correct?t.right:t.wrong}</b> ${local(q.why)}</p>`)+'</fieldset>'
+  }).join('')+(done?`<p class="lead">${t.score} · ${right} / ${epilogue.quiz.length}</p>`:'')+
+    foot(menu(),done?primary(t.next,()=>go('final')):''),true)
+}
+function epilogueFinal(){
+  return page(epilogueHead()+`<h1>${local(epilogue.title)}</h1><p class="lead">${local(epilogue.final)}</p>
+    <nav>${button(t.archives,()=>openPanel('archives'))}${button(t.again,()=>openPanel('reset'))}</nav>`+foot(stamp(name()),''))
+}
+function epiloguePage(){
+  return {intro:epilogueIntro,article:epilogueArticle,review:epilogueReview,lesson:epilogueLesson,
+    present:epiloguePresent,quiz:epilogueQuiz,final:epilogueFinal}[data.epilogue.page]()
 }
 function render(keep=false){
   const focused=document.activeElement?.dataset.action,scroll=window.scrollY
@@ -404,7 +514,7 @@ function render(keep=false){
   document.querySelector('#rotate').textContent=t.rotate
   const explore=screen==='run' && s.page==='play' && !panel
   app.className=explore?'explore':''
-  const pages={warning,language,setup,resume:menuPage,notice,context,play,quiz,paper,archive,end,dev:()=>page(mapHTML,true)}
+  const pages={warning,language,setup,resume:menuPage,notice,context,play,quiz,paper,archive,end,epilogue:epiloguePage,dev:()=>page(mapHTML,true)}
   app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
   const road=app.querySelector('.street')
   if(road){
@@ -415,10 +525,11 @@ function render(keep=false){
   }
   const map=app.querySelector('#map')
   if(map){
-    const c=panel==='archive'?archiveChapter:ch
-    mountMap(map,{places:dev?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev,
-      shown:dev?null:new Set(c.archive.facts)})
+    const c=panel==='archive'?archiveChapter:ch,all=dev||(screen==='epilogue'&&!panel)
+    mountMap(map,{places:all?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev,
+      shown:all?null:new Set(c.archive.facts)})
   }
+
   if(explore && !road && prefs.captions && !overlayVisible()){
     const n=node()
     const caption=n.caption??(!n.noClock?moment().caption:null)
@@ -458,7 +569,8 @@ document.addEventListener('keydown',e=>{
       else app.querySelector('.dialog button').click()
     }
     else if(screen==='run'&&s.page==='play'&&hybrid()&&s.walk?.board)inspectStreet()
-    else if(screen==='run'||screen==='setup')openPanel('menu')
+    else if(silence)quiet(false)
+    else if(screen==='run'||screen==='setup'||screen==='epilogue')openPanel('menu')
     return
   }
   if(!app.classList.contains('explore'))return

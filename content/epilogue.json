@@ -1,0 +1,766 @@
+{
+  "title": {
+    "ro": "Ce rămâne",
+    "en": "What remains"
+  },
+  "date": {
+    "ro": "După 22 decembrie 1989",
+    "en": "After 22 December 1989"
+  },
+  "intro": {
+    "ro": "Seara de 22 decembrie. Redacția miroase a cerneală proaspătă. Pentru prima dată, nimeni nu îți dictează ce să scrii. Pagina are loc pentru câteva informații și câteva fotografii. Ce intră în articolul tău?",
+    "en": "The evening of 22 December. The newsroom smells of fresh ink. For the first time, nobody tells you what to write. The page has room for a few facts and a few photographs. What goes into your article?"
+  },
+  "limits": {
+    "cards": [
+      4,
+      6
+    ],
+    "photos": [
+      1,
+      3
+    ]
+  },
+  "headline": {
+    "chapter": "ch7",
+    "flag": "headline",
+    "values": {
+      "days": {
+        "ro": "Opt zile la Timișoara",
+        "en": "Eight days in Timișoara"
+      },
+      "silence": {
+        "ro": "Timișoara nu a tăcut",
+        "en": "Timișoara did not stay silent"
+      },
+      "witness": {
+        "ro": "Am văzut, am notat, am verificat",
+        "en": "I saw, I noted, I checked"
+      }
+    },
+    "fallback": {
+      "ro": "Timișoara, decembrie 1989",
+      "en": "Timișoara, December 1989"
+    }
+  },
+  "pictures": {
+    "chapter": "ch7",
+    "flag": "pictures",
+    "days": {
+      "all": [
+        "ch0",
+        "ch1",
+        "ch2",
+        "ch3",
+        "ch4",
+        "ch5",
+        "ch6",
+        "ch7"
+      ],
+      "recent": [
+        "ch7"
+      ],
+      "none": []
+    }
+  },
+  "removed": [
+    {
+      "chapter": "ch2",
+      "photo": "youth_face",
+      "flag": "faces",
+      "equals": "cut"
+    }
+  ],
+  "faces": {
+    "photos": [
+      {
+        "chapter": "ch0",
+        "photo": "people"
+      },
+      {
+        "chapter": "ch2",
+        "photo": "youth_face"
+      }
+    ],
+    "points": -3,
+    "text": {
+      "ro": "Ai pus în pagină o fotografie în care se recunosc oameni.",
+      "en": "You printed a photograph in which people can be recognised."
+    }
+  },
+  "base": {
+    "accuracy": 4,
+    "protection": 6,
+    "courage": 3
+  },
+  "verdicts": {
+    "confirmed": {
+      "points": 1,
+      "text": {
+        "ro": "Informații confirmate în articol: {n}.",
+        "en": "Confirmed facts in the article: {n}."
+      }
+    },
+    "unconfirmed": {
+      "points": -1,
+      "text": {
+        "ro": "Informații neconfirmate în articol: {n}.",
+        "en": "Unconfirmed claims in the article: {n}."
+      }
+    },
+    "conflict": {
+      "points": -1,
+      "text": {
+        "ro": "Informații contestate de alte surse: {n}.",
+        "en": "Claims contradicted by other sources: {n}."
+      }
+    },
+    "rumour": {
+      "points": -3,
+      "text": {
+        "ro": "Zvonuri publicate ca fapte: {n}.",
+        "en": "Rumours printed as facts: {n}."
+      }
+    }
+  },
+  "rules": [
+    {
+      "score": "accuracy",
+      "chapter": "ch7",
+      "flag": "rumour",
+      "points": -4,
+      "text": {
+        "ro": "Ai pus pe prima pagină zvonul despre mii de morți.",
+        "en": "You put the rumour of thousands dead on the front page."
+      },
+      "equals": "published"
+    },
+    {
+      "score": "accuracy",
+      "chapter": "ch7",
+      "flag": "rumour",
+      "points": -2,
+      "text": {
+        "ro": "Ai publicat zvonul cu mențiunea „neconfirmat”. Cititorii rețin cifra, nu mențiunea.",
+        "en": "You printed the rumour marked “unconfirmed”. Readers remember the number, not the warning."
+      },
+      "equals": "flagged"
+    },
+    {
+      "score": "accuracy",
+      "chapter": "ch7",
+      "flag": "rumour",
+      "points": 1,
+      "text": {
+        "ro": "Ai refuzat să publici zvonul lui Dragan.",
+        "en": "You refused to print Dragan’s rumour."
+      },
+      "equals": "refused"
+    },
+    {
+      "score": "accuracy",
+      "chapter": "ch7",
+      "flag": "probed",
+      "points": 1,
+      "text": {
+        "ro": "Ai întrebat de unde vine cifra.",
+        "en": "You asked where the figure came from."
+      }
+    },
+    {
+      "score": "accuracy",
+      "chapter": "ch7",
+      "flag": "telex",
+      "points": 1,
+      "text": {
+        "ro": "Ai verificat vestea fugii la telex.",
+        "en": "You checked the news of the flight on the telex."
+      }
+    },
+    {
+      "score": "accuracy",
+      "chapter": "ch1",
+      "flag": "article",
+      "points": -1,
+      "text": {
+        "ro": "Pe 15 decembrie ai scris textul cerut de Bârsan.",
+        "en": "On 15 December you wrote the piece Bârsan asked for."
+      },
+      "equals": "write"
+    },
+    {
+      "score": "protection",
+      "chapter": "ch2",
+      "flag": "faces",
+      "points": -3,
+      "text": {
+        "ro": "Ai păstrat negativul cu fața tânărului din Piața Maria.",
+        "en": "You kept the negative showing the face of the youth in Maria Square."
+      },
+      "equals": "kept"
+    },
+    {
+      "score": "protection",
+      "chapter": "ch2",
+      "flag": "faces",
+      "points": 1,
+      "text": {
+        "ro": "L-ai fotografiat pe tânărul din Piața Maria din spate.",
+        "en": "You photographed the youth in Maria Square from behind."
+      },
+      "equals": "back"
+    },
+    {
+      "score": "protection",
+      "chapter": "ch4",
+      "flag": "source",
+      "points": -2,
+      "text": {
+        "ro": "Ai scris numele Doinei în carnet.",
+        "en": "You wrote Doina’s name in your notebook."
+      },
+      "equals": "named"
+    },
+    {
+      "score": "protection",
+      "chapter": "ch4",
+      "flag": "source",
+      "points": 1,
+      "text": {
+        "ro": "Ai cerut acordul Doinei înainte să-i folosești copia.",
+        "en": "You asked Doina’s permission before using her copy."
+      },
+      "equals": "asked"
+    },
+    {
+      "score": "protection",
+      "chapter": "ch5",
+      "flag": "exposed",
+      "points": -3,
+      "text": {
+        "ro": "Omul cu căciulă a citit numele Doinei în carnetul tău.",
+        "en": "The man in the fur hat read Doina’s name in your notebook."
+      }
+    },
+    {
+      "score": "protection",
+      "chapter": "ch7",
+      "flag": "quotes",
+      "points": -3,
+      "text": {
+        "ro": "Ai publicat citatele cu numele oamenilor.",
+        "en": "You printed the quotations with people’s names."
+      },
+      "equals": "named"
+    },
+    {
+      "score": "protection",
+      "chapter": "ch7",
+      "flag": "quotes",
+      "points": 1,
+      "text": {
+        "ro": "Ai publicat doar citatele pentru care oamenii și-au dat acordul.",
+        "en": "You printed only the quotations people agreed to."
+      },
+      "equals": "consent"
+    },
+    {
+      "score": "protection",
+      "chapter": "ch0",
+      "flag": "queue",
+      "points": -1,
+      "text": {
+        "ro": "Ai fotografiat oamenii de la coadă fără să-i întrebi.",
+        "en": "You photographed the people in the queue without asking."
+      },
+      "equals": "people"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch1",
+      "flag": "article",
+      "points": 1,
+      "text": {
+        "ro": "Pe 15 decembrie ai amânat textul cerut de Bârsan.",
+        "en": "On 15 December you held back the piece Bârsan asked for."
+      },
+      "equals": "delay"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch2",
+      "flag": "stayed",
+      "points": 1,
+      "text": {
+        "ro": "Ai rămas aproape de Comitet în timpul intervenției.",
+        "en": "You stayed near the Committee during the crackdown."
+      }
+    },
+    {
+      "score": "courage",
+      "chapter": "ch3",
+      "flag": "help",
+      "points": 1,
+      "text": {
+        "ro": "Ai ajutat pe cineva să coboare scara blocului.",
+        "en": "You helped someone down the stairs."
+      },
+      "equals": "carry"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch3",
+      "flag": "help",
+      "points": 1,
+      "text": {
+        "ro": "Ai ținut ușa pe scara blocului.",
+        "en": "You held the door on the stairwell."
+      },
+      "equals": "door"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch4",
+      "flag": "copy",
+      "points": 1,
+      "text": {
+        "ro": "Ai păstrat copia de la Doina.",
+        "en": "You kept the copy Doina gave you."
+      }
+    },
+    {
+      "score": "courage",
+      "chapter": "ch5",
+      "flag": "statement",
+      "points": 2,
+      "text": {
+        "ro": "Ai refuzat să semnezi declarația.",
+        "en": "You refused to sign the statement."
+      },
+      "equals": "refused"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch5",
+      "flag": "statement",
+      "points": -2,
+      "text": {
+        "ro": "Ai semnat declarația.",
+        "en": "You signed the statement."
+      },
+      "equals": "signed"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch5",
+      "flag": "found",
+      "points": 2,
+      "text": {
+        "ro": "Negativele au scăpat de percheziție.",
+        "en": "Your negatives survived the search."
+      },
+      "equals": "safe"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch5",
+      "flag": "found",
+      "points": -1,
+      "text": {
+        "ro": "Percheziția ți-a luat o parte din negative.",
+        "en": "The search took some of your negatives."
+      },
+      "equals": "lost"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch6",
+      "flag": "handed",
+      "points": 1,
+      "text": {
+        "ro": "Le-ai dat organizatorilor fotografiile tale.",
+        "en": "You gave your photographs to the organisers."
+      },
+      "equals": "photos"
+    },
+    {
+      "score": "courage",
+      "chapter": "ch6",
+      "flag": "handed",
+      "points": 1,
+      "text": {
+        "ro": "Le-ai dat organizatorilor cronologia din carnet.",
+        "en": "You gave the organisers the timeline from your notebook."
+      },
+      "equals": "notes"
+    }
+  ],
+  "trust": [
+    {
+      "atLeast": 10,
+      "points": 2,
+      "text": {
+        "ro": "Oamenii au avut mare încredere în tine.",
+        "en": "People trusted you a great deal."
+      }
+    },
+    {
+      "atLeast": 5,
+      "points": 1,
+      "text": {
+        "ro": "Oamenii au avut încredere în tine.",
+        "en": "People trusted you."
+      }
+    },
+    {
+      "below": 0,
+      "points": -2,
+      "text": {
+        "ro": "Oamenii au ajuns să nu mai aibă încredere în tine.",
+        "en": "People stopped trusting you."
+      }
+    }
+  ],
+  "scores": {
+    "accuracy": {
+      "ro": "Exactitate",
+      "en": "Accuracy"
+    },
+    "protection": {
+      "ro": "Protecția oamenilor",
+      "en": "Protecting people"
+    },
+    "courage": {
+      "ro": "Curaj și perseverență",
+      "en": "Courage and persistence"
+    }
+  },
+  "endings": [
+    {
+      "id": "sensational",
+      "when": {
+        "any": [
+          {
+            "chapter": "ch7",
+            "flag": "rumour",
+            "equals": "published"
+          },
+          {
+            "verdict": "rumour"
+          }
+        ]
+      },
+      "title": {
+        "ro": "Senzaționalistul",
+        "en": "The sensationalist"
+      },
+      "text": {
+        "ro": "Articolul apare, iar cifra de pe prima pagină e preluată de alte ziare. Peste o lună, un profesor de jurnalism îl citează ca exemplu de știre falsă. Apoi primești o scrisoare de la sora unui om ucis în decembrie: „Cifrele inventate ne-au făcut rău. Acum nici pe noi nu ne mai crede nimeni.”",
+        "en": "The article appears, and other papers pick up the figure on your front page. A month later, a journalism lecturer cites it as an example of fake news. Then a letter arrives from the sister of a man killed in December: “The invented figures hurt us. Now nobody believes us either.”"
+      }
+    },
+    {
+      "id": "burned",
+      "when": {
+        "any": [
+          {
+            "chapter": "ch2",
+            "flag": "faces",
+            "equals": "kept"
+          },
+          {
+            "chapter": "ch5",
+            "flag": "exposed"
+          },
+          {
+            "chapter": "ch7",
+            "flag": "quotes",
+            "equals": "named"
+          },
+          {
+            "faces": true
+          }
+        ]
+      },
+      "title": {
+        "ro": "Cel care a ars puntea",
+        "en": "The one who burned the bridge"
+      },
+      "text": {
+        "ro": "Articolul e puternic și se citește pe nerăsuflate. Dar unul dintre oamenii pe care i-ai expus a avut de suferit: a fost chemat la anchetă, iar vecinii au început să-l ocolească. După ani îți scrie: „Nu te învinovățesc. Aș fi vrut doar să mă fi întrebat.”",
+        "en": "The article is powerful and people read it in one go. But one of the people you exposed paid for it: he was called in for questioning, and his neighbours began to avoid him. Years later he writes to you: “I don’t blame you. I only wish you had asked me.”"
+      }
+    },
+    {
+      "id": "silent",
+      "when": {
+        "any": [
+          {
+            "all": [
+              {
+                "chapter": "ch5",
+                "flag": "statement",
+                "equals": "signed"
+              },
+              {
+                "score": "courage",
+                "below": 5
+              }
+            ]
+          },
+          {
+            "score": "courage",
+            "below": 3
+          }
+        ]
+      },
+      "title": {
+        "ro": "Tăcutul",
+        "en": "The silent one"
+      },
+      "text": {
+        "ro": "Articolul e scurt și are goluri: lipsesc zile întregi și dovezile. Seara, bunica îl citește de două ori și împăturește ziarul. „Nu e niciodată prea târziu să spui ce ai văzut.” Poți relua povestea și poți alege altfel.",
+        "en": "The article is short and full of gaps: whole days are missing, and so is the evidence. In the evening Grandma reads it twice and folds the paper. “It’s never too late to say what you saw.” You can play the story again and choose differently."
+      }
+    },
+    {
+      "id": "witness",
+      "when": {
+        "all": []
+      },
+      "title": {
+        "ro": "Martorul",
+        "en": "The witness"
+      },
+      "text": {
+        "ro": "Articolul tău apare în prima ediție liberă. Câteva zile mai târziu, Doina te oprește pe stradă și îți mulțumește. Nea Petru decupează pagina și o lipește pe dulapul din hală. Ai scris ce ai putut dovedi, fără să pui pe nimeni în pericol.",
+        "en": "Your article appears in the first free edition. A few days later, Doina stops you in the street to thank you. Uncle Petru cuts out the page and sticks it on his locker at the factory. You wrote what you could prove, without putting anyone in danger."
+      }
+    }
+  ],
+  "lesson": {
+    "title": {
+      "ro": "Cum se fabrică o cifră",
+      "en": "How a figure gets made"
+    },
+    "junior": {
+      "ro": "În aceleași zile în care presa a devenit liberă, au circulat cifre inventate. Ziariști străini au filmat morminte dezgropate la Cimitirul Săracilor și au crezut că sunt victimele represiunii. Ziarele au scris despre mii de morți. În realitate, la Timișoara au murit zeci de oameni și au fost răniți sute. Fiecare om contează, și tocmai de aceea cifrele trebuie să fie adevărate.",
+      "en": "In the same days the press became free, invented figures went round. Foreign journalists filmed graves dug up at the Paupers’ Cemetery and believed they held victims of the crackdown. Papers wrote of thousands dead. In fact, dozens of people died in Timișoara and hundreds were wounded. Every person counts, which is exactly why the numbers must be true."
+    },
+    "senior": {
+      "ro": "Pe 22 decembrie, rude ale dispăruților au început să dezgroape morminte la Cimitirul Săracilor. Ziariștii străini, care așteptaseră două zile la graniță, au fost duși acolo, iar imaginile au fost difuzate ca dovezi ale masacrului, deși, potrivit anchetei, trupurile nu erau ale victimelor represiunii. Presa străină a vehiculat 2.500, 4.700, apoi „4.632” de morți. Trupurile a 43 dintre cei uciși fuseseră de fapt duse de la morgă și arse la București, ca să nu rămână dovezi. Cifrele reale țin de ordinul zecilor de morți și al sutelor de răniți, iar sursele diferă după perioada numărată. Minciuna regimului și exagerarea de după au avut același efect: au acoperit oamenii reali.",
+      "en": "On 22 December, relatives of missing people began digging up graves at the Paupers’ Cemetery. Foreign journalists, who had waited at the border for two days, were taken there, and the pictures were broadcast as proof of a massacre, even though, according to the investigation, the bodies were not those of the crackdown’s victims. The foreign press spread figures of 2,500, 4,700 and then “4,632” dead. The bodies of 43 of those killed had in fact been taken from the morgue and burned in Bucharest, so that no evidence would remain. The real figures are in the tens of dead and hundreds of wounded, and sources differ depending on the period counted. The regime’s lie and the exaggeration that followed had the same effect: they hid the real people."
+    },
+    "facts": {
+      "junior": [
+        "F-8.3",
+        "F-8.5"
+      ],
+      "senior": [
+        "F-8.1",
+        "F-8.2",
+        "F-8.3",
+        "F-4.7",
+        "F-8.4",
+        "F-8.5"
+      ]
+    },
+    "rumour": {
+      "headline": {
+        "ro": "Mii de morți la Timișoara!",
+        "en": "Thousands dead in Timișoara!"
+      },
+      "published": {
+        "ro": "Așa a arătat prima ta pagină.",
+        "en": "This is what your front page looked like."
+      },
+      "avoided": {
+        "ro": "Așa ar fi arătat prima ta pagină dacă publicai zvonul lui Dragan.",
+        "en": "This is what your front page would have looked like had you printed Dragan’s rumour."
+      },
+      "note": {
+        "ro": "Cifra nu venea de la nimeni care numărase morții.",
+        "en": "The figure came from no one who had counted the dead."
+      }
+    }
+  },
+  "present": {
+    "title": {
+      "ro": "Locurile, azi",
+      "en": "The places today"
+    },
+    "text": {
+      "ro": "Pe hartă sunt toate locurile din cele opt zile. Atinge un loc ca să vezi ce s-a întâmplat acolo. Lista victimelor Revoluției de la Timișoara poate fi consultată la Memorialul Revoluției 16–22 Decembrie 1989 din Timișoara.",
+      "en": "The map shows every place from the eight days. Select one to see what happened there. The list of victims of the Timișoara Revolution can be consulted at the Memorial of the Revolution of 16–22 December 1989 in Timișoara."
+    },
+    "silence": {
+      "ro": "Un minut de liniște, pentru cei care au murit în decembrie 1989.",
+      "en": "A minute of silence for those who died in December 1989."
+    }
+  },
+  "quiz": [
+    {
+      "question": {
+        "ro": "De ce stăteau oamenii, pe 15 decembrie, în fața casei parohiale din strada Timotei Cipariu?",
+        "en": "Why were people standing outside the parish house on Timotei Cipariu Street on 15 December?"
+      },
+      "options": [
+        {
+          "text": {
+            "ro": "Ca să-l apere pe pastor de evacuare",
+            "en": "To protect the pastor from eviction"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "ro": "Stăteau la coadă la alimente",
+            "en": "They were queuing for food"
+          }
+        },
+        {
+          "text": {
+            "ro": "Fuseseră chemați de partid",
+            "en": "The Party had summoned them"
+          }
+        }
+      ],
+      "fact": "F-1.1",
+      "why": {
+        "ro": "Oamenii spuneau că îl păzesc pe pastor ca să nu fie evacuat.",
+        "en": "People said they were standing guard so that the pastor would not be evicted."
+      }
+    },
+    {
+      "question": {
+        "ro": "Când devine „Confirmată” o afirmație în carnetul tău?",
+        "en": "When does a claim in your notebook become “Confirmed”?"
+      },
+      "options": [
+        {
+          "text": {
+            "ro": "Când doi oameni îți repetă ce au auzit de la alții",
+            "en": "When two people repeat what others told them"
+          }
+        },
+        {
+          "text": {
+            "ro": "Când o susțin două surse independente sau un document",
+            "en": "When two independent sources or a document support it"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "ro": "Când o anunță un post de radio străin",
+            "en": "When a foreign radio station announces it"
+          }
+        }
+      ],
+      "why": {
+        "ro": "Ce ai auzit de la alții nu se numără. Ai nevoie de martori diferiți, de o observație proprie plus o sursă sau de un document.",
+        "en": "Hearsay does not count. You need different witnesses, your own observation plus a source, or a document."
+      }
+    },
+    {
+      "question": {
+        "ro": "Ce s-a strigat pentru prima dată în decembrie 1989, pe 16 decembrie, în Piața Maria?",
+        "en": "What was shouted for the first time in December 1989, on 16 December, in Maria Square?"
+      },
+      "options": [
+        {
+          "text": {
+            "ro": "„Trăiască Epoca de aur!”",
+            "en": "“Long live the Golden Age!”"
+          }
+        },
+        {
+          "text": {
+            "ro": "„Jos Ceaușescu!”",
+            "en": "“Jos Ceaușescu!” (“Down with Ceaușescu!”)"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "ro": "„Vrem televizor!”",
+            "en": "“We want television!”"
+          }
+        }
+      ],
+      "fact": "F-2.3",
+      "why": {
+        "ro": "De pe tamponul unui tramvai oprit s-a strigat „Jos Ceaușescu!”. Protestul pentru un pastor devenise protest împotriva regimului.",
+        "en": "Someone on the buffer of a stopped tram shouted “Jos Ceaușescu!”. A protest for one pastor had become a protest against the regime."
+      }
+    },
+    {
+      "question": {
+        "ro": "Unde s-au adunat aproximativ 100.000 de oameni pe 20 decembrie?",
+        "en": "Where did about 100,000 people gather on 20 December?"
+      },
+      "options": [
+        {
+          "text": {
+            "ro": "În Piața Operei",
+            "en": "In Opera Square"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "ro": "În Piața Maria",
+            "en": "In Maria Square"
+          }
+        },
+        {
+          "text": {
+            "ro": "În curtea fabricii ELBA",
+            "en": "In the ELBA factory yard"
+          }
+        }
+      ],
+      "fact": "F-6.6",
+      "why": {
+        "ro": "Cuvântările din balconul Operei au început la 14:10. Estimările mulțimii variază între 50.000 și 150.000 de oameni.",
+        "en": "The speeches from the Opera balcony began at 14:10. Estimates of the crowd range from 50,000 to 150,000 people."
+      }
+    },
+    {
+      "question": {
+        "ro": "Cifra de „4.632 de morți” de la Timișoara este...",
+        "en": "The figure of “4,632 dead” in Timișoara is..."
+      },
+      "options": [
+        {
+          "text": {
+            "ro": "bilanțul stabilit la proces",
+            "en": "the toll established at the trial"
+          }
+        },
+        {
+          "text": {
+            "ro": "numărul din registrul morgii",
+            "en": "the number in the morgue register"
+          }
+        },
+        {
+          "text": {
+            "ro": "un zvon preluat de presa străină",
+            "en": "a rumour picked up by the foreign press"
+          },
+          "correct": true
+        }
+      ],
+      "fact": "F-8.3",
+      "why": {
+        "ro": "Procesul a numărat 72 de morți până pe 22 decembrie. Sursele dau cifre diferite, dar toate de ordinul zecilor.",
+        "en": "The trial counted 72 dead up to 22 December. Sources give different figures, but all are in the tens."
+      }
+    }
+  ],
+  "final": {
+    "ro": "Povestea reporterului e inventată. Oamenii din Piața Maria, de pe Calea Girocului, de la Catedrală, din fabrici și din Piața Operei au existat. Fișele de arhivă îți arată ce se știe despre ei și de unde se știe.",
+    "en": "The reporter’s story is invented. The people in Maria Square, on Calea Girocului, at the Cathedral, in the factories and in Opera Square were real. The archive files show what is known about them and how we know it."
+  }
+}
