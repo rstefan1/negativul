@@ -2,7 +2,7 @@
 
 ## Română
 
-Probă statică, Capitolele 1–4. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
+Probă statică, Capitolele 1–5. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
@@ -32,6 +32,10 @@ Duminică, 17 decembrie, începe cu un avertisment. Traseul merge de pe bulevard
 
 Luni, 18 decembrie. Treci pe lângă cordoanele militare și ajungi la poarta Spitalului Județean, păzită. Seara ești la Catedrală, unde scena se încheie prin text și sunet. Apoi o întâlnești pe Doina în spital. Alegi cum îi protejezi identitatea când îți dă copia din registru. Pe coridorul spre morgă vezi registrul cu pagini rupte. La Liceu poți încerca ușa, iar Ochiul crește mult. Afirmația despre morgă rămâne neconfirmată. F-4.7 („Trandafirul”) apare abia în epilog. Șapte scene și schița sunt `planned`.
 
+### Stadiul Capitolului 5
+
+Marți, 19 decembrie. La poarta ELBA vorbești cu nea Petru și cu un muncitor venit de la Electrotimiș. În hală vezi camionul din curte și afli de la doi martori că armele nu au fost predate. La redacție te așteaptă „Omul cu căciulă”. Dacă i-ai scris numele Doinei în carnet, el îl citește. Alegi dacă semnezi declarația. Acasă afli ce a găsit percheziția: borcanul de zahăr și filmul ținut acasă din Capitolul 2 sunt pierdute, iar icoana și paltonul rezistă. Cinci scene și schița sunt `planned`.
+
 ### Testarea unui capitol
 
 `?dev=true&chapter=3` deschide direct capitolul 3, cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Pentru o reluare de la zero folosește Meniu → Resetează progresul. Această acțiune golește doar salvarea de test.
@@ -54,7 +58,7 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 ## English · Negative — Timișoara, December 1989
 
-Static trial of Chapters 1–4. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
+Static trial of Chapters 1–5. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
 Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
 
@@ -81,6 +85,10 @@ Sunday, 17 December, opens with a content warning. The route runs from the boule
 ### Chapter 4 status
 
 Monday, 18 December. You pass the army cordons and reach the guarded gate of the County Hospital. In the evening you are at the Cathedral, where the scene ends in text and sound. Later you meet Doina at the hospital and decide how to protect her when she hands you a copy from the register. In the corridor to the morgue you find a register with torn-out pages. At High school level you can also try the door, which raises the Eye sharply. The claim about the morgue stays unconfirmed. F-4.7 (Operation “Rose”) appears only in the epilogue. Seven scenes and the sketch are `planned`.
+
+### Chapter 5 status
+
+Tuesday, 19 December. At the ELBA gate you talk to Uncle Petru and to a worker from Electrotimiș. In the workshop you see the lorry in the yard, and two witnesses tell you the weapons were not handed over. At the newsroom the “man in the fur hat” is waiting. If you wrote Doina’s name in your notebook, he reads it. You decide whether to sign his statement. At home you find out what the search turned up: the sugar jar and the Chapter 2 film kept at home are lost, while the icon and the coat survive. Five scenes and the sketch are `planned`.
 
 ### Testing a chapter
 
