@@ -395,7 +395,7 @@
       "ro": "Amurg · Piața Maria, oameni adunați lângă stație",
       "en": "Dusk · Maria Square, people gathering by the tram stop"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch2_maria_square_1_dusk",
@@ -413,7 +413,7 @@
       "ro": "Amurg · Spre casa parohială, fereastra luminată",
       "en": "Dusk · Towards the parish house, a lit window"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch2_maria_square_0_evening",
@@ -431,7 +431,7 @@
       "ro": "Seară · Tramvai oprit în stație, mulțime în jur",
       "en": "Evening · A stopped tram at the stop, crowd all around"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch2_maria_square_1_evening",
