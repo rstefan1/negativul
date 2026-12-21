@@ -22,7 +22,7 @@ Filmul e unul pentru tot jocul: două role de 12 cadre (`FILM` în `js/state.mjs
 
 Cuvintele epocii (Securitate, miliție, Gărzile Patriotice, prim-secretar, stare de necesitate, cartelă, grevă generală…) sunt subliniate în dialoguri, cartonașe, cronologie și fișele de arhivă. Selectate cu mouse-ul, la atingere sau cu tastatura, deschid o explicație scurtă, fără să închidă dialogul. Toate stau în carnet, la „Cuvinte”. Explicațiile care afirmă un fapt citează fișa din `facts.json`. Glosarul e în `content/history/glossary.json`, iar validatorul verifică trimiterile și faptul că fiecare cuvânt apare în joc, în ambele limbi.
 
-Joi seara, 14 decembrie, înainte de Capitolul 1. În redacție, Bârsan îți spune că ziarul nu va scrie nimic despre pastorul din Piața Maria. La coada de la alimentară alegi dacă fotografiezi oamenii, rafturile goale sau nimic. Acasă, bunica îți spune ce a auzit de la o vecină, iar televizorul și programul din ziar arată cum se confirmă o afirmație. Ascunzi rola, citești ziarul oficial și deschizi prima fișă de arhivă. Ordonarea evenimentelor lipsește, fiindcă seara nu are momente datate. Cele șase scene și schița sunt `planned`.
+Joi seara, 14 decembrie, înainte de Capitolul 1. În redacție, Bârsan îți spune că ziarul nu va scrie nimic despre pastorul din Piața Maria. La coada de la alimentară alegi dacă fotografiezi oamenii, rafturile goale sau nimic. Acasă, bunica îți spune ce a auzit de la o vecină, iar televizorul și programul din ziar arată cum se confirmă o afirmație. Ascunzi rola, citești ziarul oficial și deschizi prima fișă de arhivă. Ordonarea evenimentelor lipsește, fiindcă seara nu are momente datate. Cele șase scene și schița sunt generate.
 
 ### Stadiul Capitolului 1
 
@@ -102,7 +102,7 @@ Before the prologue, the “Timișoara, 1989” screen shows in about a minute w
 
 Period words (Securitate, militia, Patriotic Guards, first secretary, state of emergency, ration card, general strike…) are underlined in dialogues, cards, the timeline and archive records. Selecting one with the mouse, by touch or with the keyboard opens a short explanation without closing the dialogue. They are all in the notebook under “Words”. Explanations that state a fact cite its record in `facts.json`. The glossary lives in `content/history/glossary.json`; the validator checks its references and that every word appears in the game, in both languages.
 
-Thursday evening, 14 December, before Chapter 1. In the newsroom Bârsan tells you the paper will print nothing about the pastor in Maria Square. In the food queue you choose whether to photograph the people, the empty shelves or nothing. At home Grandma repeats what a neighbour told her, while the television and the printed TV listings show how a claim gets confirmed. You hide the film, read the official paper and open your first archive file. There is no event ordering, since the evening has no dated moments. Its six scenes and the sketch are `planned`.
+Thursday evening, 14 December, before Chapter 1. In the newsroom Bârsan tells you the paper will print nothing about the pastor in Maria Square. In the food queue you choose whether to photograph the people, the empty shelves or nothing. At home Grandma repeats what a neighbour told her, while the television and the printed TV listings show how a claim gets confirmed. You hide the film, read the official paper and open your first archive file. There is no event ordering, since the evening has no dated moments. All six scenes and the sketch have been generated.
 
 ### Chapter 1 status
 

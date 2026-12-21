@@ -15,7 +15,7 @@
       "ro": "Seara în redacție. Bârsan stă cu spatele la tine, aplecat peste birou, sub lampa verde.",
       "en": "Evening in the newsroom. Bârsan sits with his back to you, bent over his desk under a green lamp."
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch0_newsroom_1_evening",
@@ -33,7 +33,7 @@
       "ro": "Cealaltă parte a redacției: fereastra spre stradă, cuierul cu paltoane și ușa spre hol.",
       "en": "The other side of the newsroom: the window onto the street, a coat stand and the door to the corridor."
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch0_queue_0_evening",
@@ -51,7 +51,7 @@
       "ro": "Coada de seară la alimentară. Oamenii stau cu spatele, în paltoane. În vitrină sunt doar câteva borcane.",
       "en": "An evening queue outside the food shop. People in coats stand with their backs to you. Only a few jars sit in the window."
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch0_living_room_0_evening",
@@ -69,7 +69,7 @@
       "ro": "Sufrageria bunicii. Bunica stă cu spatele, aplecată spre radio. În dreapta, ușa spre bucătărie.",
       "en": "Grandmother’s living room. She sits with her back to you, leaning towards the radio. The kitchen door is on the right."
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch0_living_room_1_evening",
@@ -87,7 +87,7 @@
       "ro": "Cealaltă parte a sufrageriei: televizorul cu purici pe ecran, ziarul pe măsuță și caloriferul de sub fereastră.",
       "en": "The other side of the living room: the television showing static, a newspaper on the side table and the radiator under the window."
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch0_home_kitchen_0_evening",
@@ -105,7 +105,7 @@
       "ro": "Bucătăria bunicii seara: borcanul de zahăr pe bufet și icoana de pe perete.",
       "en": "Grandmother’s kitchen in the evening: the sugar jar on the counter and the icon on the wall."
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch0_queue_0_sketch",
@@ -123,7 +123,7 @@
       "ro": "Coada de la alimentară, seara",
       "en": "The food shop queue in the evening"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "maria_square_0_morning",
