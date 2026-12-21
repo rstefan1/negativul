@@ -1,0 +1,91 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name1989": {
+        "type": "object",
+        "properties": {
+          "ro": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ro",
+          "en"
+        ]
+      },
+      "nameToday": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "properties": {
+          "ro": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ro",
+          "en"
+        ]
+      },
+      "factIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "lat": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "lon": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "coordsSource": {
+        "enum": [
+          "OpenStreetMap"
+        ]
+      },
+      "status": {
+        "enum": [
+          "verified",
+          "needs_verification"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "name1989",
+      "nameToday",
+      "factIds",
+      "lat",
+      "lon",
+      "coordsSource",
+      "status"
+    ]
+  },
+  "minItems": 1
+}

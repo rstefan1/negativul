@@ -1,0 +1,70 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "text": {
+        "type": "object",
+        "properties": {
+          "ro": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ro",
+          "en"
+        ]
+      },
+      "date": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "time": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "place": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "status": {
+        "enum": [
+          "verified"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "text",
+      "date",
+      "time",
+      "place",
+      "sources",
+      "status"
+    ]
+  },
+  "minItems": 1
+}

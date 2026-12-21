@@ -1,0 +1,123 @@
+import {readFileSync,statSync} from 'node:fs'
+import assert from 'node:assert/strict'
+import {start,available,allows,apply,imageAt} from '../js/state.mjs'
+
+const read=file=>readFileSync(file,'utf8')
+function schema(v,r,path){
+  const type=v===null?'null':Array.isArray(v)?'array':typeof v
+  if(r.type)assert([r.type].flat().includes(type),path+' expected '+r.type)
+  if(r.enum)assert(r.enum.includes(v),path+' invalid '+v)
+  if(type==='object'){
+    for(const k of r.required??[])assert(Object.hasOwn(v,k),path+' missing '+k)
+    if('ro' in v||'en' in v)assert(v.ro?.trim() && v.en?.trim(),path+' translation')
+    for(const [k,item] of Object.entries(v))schema(item,r.properties?.[k]??r.additionalProperties??{},path+'.'+k)
+  }
+  if(type==='array'){
+    assert(v.length>=(r.minItems??0),path+' empty')
+    v.forEach((item,i)=>schema(item,r.items??{},path+'['+i+']'))
+  }
+  if(type==='string'){
+    assert(v.trim().length>=(r.minLength??0),path+' empty text')
+    assert(!/[şŞŢţ<>]|(?:https?:|mailto:|javascript:|www\.|\/\/)/i.test(v),path+' unsafe text or cedilla')
+  }
+}
+function load(file,kind){
+  const value=JSON.parse(read(file+'.json'))
+  schema(value,kind?JSON.parse(read('content/schemas/'+kind+'.json')):{},file)
+  return value
+}
+function unique(list){
+  const map=Object.fromEntries(list.map(item=>[item.id,item]))
+  assert.equal(Object.keys(map).length,list.length)
+  return map
+}
+const facts=unique(load('content/history/facts','facts'))
+const places=unique(load('content/history/places','places'))
+const images=unique(load('content/images.manifest','images'))
+const ids=load('content/chapters/index')
+for(const p of Object.values(places))for(const id of p.factIds)assert(facts[id],id)
+for(const f of Object.values(facts))if(f.place)assert(places[f.place],f.id)
+for(const img of Object.values(images)){
+  assert(/^assets\/images\/[\w-]+\.webp$/.test(img.path) && statSync(img.path).size<=350000,img.id)
+  assert(ids.includes(img.chapter) && img.width===2560 && img.height===1440,img.id)
+}
+const ro=load('i18n/ro'),en=load('i18n/en')
+assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
+for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
+for(const file of ['index.html','js/game.js','js/map.js','js/state.mjs','style.css']){
+  assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
+}
+function validate(ch){
+  const times=ch.times.map(t=>t.fact)
+  const a=ch.archive
+  for(const id of [...ch.context,...a.facts,...times,a.annotation])assert(facts[id],id)
+  for(const id of a.places)assert(places[id],id)
+  assert(images[a.sketch]?.type==='sketch'&&places[facts[a.annotation].place])
+  for(const m of ch.times)statSync('assets/audio/'+m.audio+'.wav')
+  for(const [i,event] of ch.timeline.entries()){
+    assert(times.includes(event.fact)&&(!i||times.indexOf(event.fact)>times.indexOf(ch.timeline[i-1].fact)),event.fact)
+  }
+  for(const p of Object.values(ch.photos))if(p.claim)assert(ch.claims[p.claim])
+  const flags=new Set(),conditions=[...ch.paper.variants]
+  function action(item){
+    conditions.push(item)
+    for(const {op,value:v} of item.effects){
+      if(op==='setFlag')flags.add(v[0])
+      if(op==='gotoNode')assert(ch.nodes[v],v)
+      if(op==='advanceTime')assert(times.includes(v),v)
+      if(op==='addClaim')assert(ch.claims[v],v)
+      if(op==='addEvidence')assert(ch.claims[v[0]]&&ch.sources[v[1]],String(v))
+      if(op.startsWith('change'))assert(Number.isFinite(v))
+    }
+  }
+  for(const d of Object.values(ch.dialogs))d.choices.forEach(action)
+  for(const [id,n] of Object.entries(ch.nodes)){
+    if(n.audio)statSync('assets/audio/'+n.audio+'.wav')
+    assert(n.views.length<=4)
+    for(const [i,v] of n.views.entries()){
+      for(const [period,ref] of Object.entries(v.images)){
+        const img=images[ref]
+        assert(img?.node===id&&img.view===i&&img.timeOfDay===period&&img.chapter===ch.id,ref)
+      }
+      for(const item of v.spots){
+        if(item.kind==='talk')assert(ch.dialogs[item.dialog],item.dialog)
+        if(item.kind==='photograph')assert(ch.photos[item.photo],item.photo)
+        assert(item.polygon.length>=3&&item.polygon.every(pair=>pair.length===2&&pair.every(x=>x>=0&&x<=100)))
+        action(item)
+      }
+    }
+  }
+  for(const {when:w} of conditions){
+    if(w?.time)assert(times.includes(w.time),w.time)
+    for(const k of [w?.flag,w?.unless])if(k)assert(flags.has(k),k)
+  }
+  // Conditions depend only on time and flags. Ignore counters when closing cycles.
+  const queue=[start(ch)],visited=new Set()
+  let won=false
+  for(const s of queue){
+    if(s.page==='quiz'){won=true;continue}
+    const key=JSON.stringify([s.node,s.time,s.flags])
+    if(visited.has(key))continue
+    visited.add(key)
+    for(let i=0;i<ch.nodes[s.node].views.length;i++){
+      s.view=i
+      assert(images[imageAt(ch,s)],s.node+' '+s.time)
+      for(const spot of available(ch,s)){
+        const options=spot.dialog?ch.dialogs[spot.dialog].choices:[spot]
+        for(const opt of options.filter(o=>allows(s,o.when))){
+          const next=structuredClone(s)
+          apply(ch,next,opt.effects)
+          queue.push(next)
+        }
+      }
+    }
+  }
+  assert(won,ch.id+' has no reachable ending')
+  console.log(ch.id,visited.size,'reachable states')
+}
+for(const id of ids){
+  const ch=load('content/chapters/'+id,'chapter')
+  assert.equal(ch.id,id)
+  validate(ch)
+}
+console.log(Object.keys(facts).length,'facts,',Object.keys(images).length,'images. OK')

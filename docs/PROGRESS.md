@@ -16,4 +16,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Playwright pe Chromium, patru combinații tastatură, touch simulat, mouse, resetare, reluare, hartă. DevTools a măsurat 2,4 ms pe firul principal în 2 s de repaus.
 
-În lucru / urmează — scheme, validare, verificări finale și documentare
+- [x] Scheme și validator trecut, 70 fapte și 21 imagini
+
+În lucru / urmează — verificări finale, documentare

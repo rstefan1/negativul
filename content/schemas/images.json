@@ -1,0 +1,90 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "type": {
+        "enum": [
+          "scene",
+          "sketch"
+        ]
+      },
+      "path": {
+        "type": "string",
+        "minLength": 1
+      },
+      "chapter": {
+        "type": "string",
+        "minLength": 1
+      },
+      "node": {
+        "type": "string",
+        "minLength": 1
+      },
+      "view": {
+        "type": "number"
+      },
+      "timeOfDay": {
+        "type": "string",
+        "minLength": 1
+      },
+      "width": {
+        "type": "number"
+      },
+      "height": {
+        "type": "number"
+      },
+      "prompt": {
+        "type": "string",
+        "minLength": 1
+      },
+      "negative": {
+        "type": "string",
+        "minLength": 1
+      },
+      "alt": {
+        "type": "object",
+        "properties": {
+          "ro": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ro",
+          "en"
+        ]
+      },
+      "status": {
+        "enum": [
+          "placeholder",
+          "generated"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "type",
+      "path",
+      "chapter",
+      "node",
+      "view",
+      "timeOfDay",
+      "width",
+      "height",
+      "prompt",
+      "negative",
+      "alt",
+      "status"
+    ]
+  },
+  "minItems": 1
+}

@@ -1,0 +1,694 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "object",
+      "properties": {
+        "ro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ro",
+        "en"
+      ]
+    },
+    "date": {
+      "type": "object",
+      "properties": {
+        "ro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ro",
+        "en"
+      ]
+    },
+    "start": {
+      "type": "string",
+      "minLength": 1
+    },
+    "frames": {
+      "type": "number"
+    },
+    "threshold": {
+      "type": "number"
+    },
+    "warning": {
+      "type": "object",
+      "properties": {
+        "ro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ro",
+        "en"
+      ]
+    },
+    "context": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "nodes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          },
+          "views": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "images": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "spots": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "navigate",
+                          "look",
+                          "photograph",
+                          "talk",
+                          "pickup",
+                          "hide"
+                        ]
+                      },
+                      "polygon": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 1
+                        },
+                        "minItems": 1
+                      },
+                      "label": {
+                        "type": "object",
+                        "properties": {
+                          "ro": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "en": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "ro",
+                          "en"
+                        ]
+                      },
+                      "when": {
+                        "type": "object"
+                      },
+                      "effects": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "op": {
+                              "enum": [
+                                "setFlag",
+                                "addClaim",
+                                "addEvidence",
+                                "changeEye",
+                                "changeTrust",
+                                "advanceTime",
+                                "gotoNode",
+                                "endChapter"
+                              ]
+                            },
+                            "value": {}
+                          },
+                          "required": [
+                            "op",
+                            "value"
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "polygon",
+                      "label",
+                      "when",
+                      "effects"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "images",
+                "spots"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "name",
+          "views"
+        ]
+      }
+    },
+    "times": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fact": {
+            "type": "string",
+            "minLength": 1
+          },
+          "period": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "caption": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          }
+        },
+        "required": [
+          "fact",
+          "period",
+          "audio",
+          "caption"
+        ]
+      },
+      "minItems": 1
+    },
+    "claims": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "ro": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ro",
+          "en"
+        ]
+      }
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "witness",
+              "direct",
+              "hearsay",
+              "document"
+            ]
+          },
+          "interest": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "kind",
+          "interest"
+        ]
+      }
+    },
+    "photos": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          },
+          "claim": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "title",
+          "claim"
+        ]
+      }
+    },
+    "dialogs": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          },
+          "line": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          },
+          "choices": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "object",
+                  "properties": {
+                    "ro": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "en": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "ro",
+                    "en"
+                  ]
+                },
+                "reply": {
+                  "type": "object",
+                  "properties": {
+                    "ro": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "en": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "ro",
+                    "en"
+                  ]
+                },
+                "effects": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "op": {
+                        "enum": [
+                          "setFlag",
+                          "addClaim",
+                          "addEvidence",
+                          "changeEye",
+                          "changeTrust",
+                          "advanceTime",
+                          "gotoNode",
+                          "endChapter"
+                        ]
+                      },
+                      "value": {}
+                    },
+                    "required": [
+                      "op",
+                      "value"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "label",
+                "reply",
+                "effects"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "name",
+          "line",
+          "choices"
+        ]
+      }
+    },
+    "archive": {
+      "type": "object",
+      "properties": {
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "sketch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "annotation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "facts",
+        "places",
+        "sketch",
+        "annotation"
+      ]
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fact": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "object",
+            "properties": {
+              "ro": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "ro",
+              "en"
+            ]
+          }
+        },
+        "required": [
+          "fact",
+          "label"
+        ]
+      },
+      "minItems": 1
+    },
+    "paper": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "headline": {
+          "type": "object",
+          "properties": {
+            "ro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "ro",
+            "en"
+          ]
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "ro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "ro",
+            "en"
+          ]
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "when": {
+                "type": "object"
+              },
+              "text": {
+                "type": "object",
+                "properties": {
+                  "ro": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "ro",
+                  "en"
+                ]
+              }
+            },
+            "required": [
+              "when",
+              "text"
+            ]
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "name",
+        "headline",
+        "body",
+        "variants"
+      ]
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "ro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "ro",
+            "en"
+          ]
+        }
+      }
+    },
+    "lesson": {
+      "type": "object",
+      "properties": {
+        "ro": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ro",
+        "en"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "date",
+    "start",
+    "frames",
+    "threshold",
+    "warning",
+    "context",
+    "nodes",
+    "times",
+    "claims",
+    "sources",
+    "photos",
+    "dialogs",
+    "archive",
+    "timeline",
+    "paper",
+    "summary",
+    "lesson"
+  ]
+}
