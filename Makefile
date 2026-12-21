@@ -13,7 +13,7 @@ help:
 	@echo "make tools          install pinned Node, Playwright and Chromium into bin/"
 	@echo "make test           run every test"
 	@echo "make test-content   validate chapters, facts, places and images (seconds)"
-	@echo "make test-chapters  play chapters 1-7 in six combinations (about 20 min)"
+	@echo "make test-chapters  play the prologue and chapters 1-7 in six combinations (about 20 min)"
 	@echo "make test-walk      check the 3D walk of chapter 1"
 	@echo "make clean-tools    delete bin/"
 

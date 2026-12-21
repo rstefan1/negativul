@@ -2,7 +2,7 @@
 
 ## Română
 
-Probă statică, Capitolele 1–7. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
+Probă statică: prologul și Capitolele 1–7. Din rădăcină rulează `python3 -m http.server 8000` sau `npx serve .`. Deschide în browser adresa locală indicată de server. Nu deschide direct fișierul HTML. Nu există build, backend sau cheie necesară pentru joc. Progresul rămâne în browserul folosit, separat pe fiecare origine.
 
 Alege limba înainte de avertisment. În meniu poți schimba limba și nivelul fără resetare. A/D, săgețile sau glisarea schimbă direcția privirii. Apasă pe destinație pentru a înainta. Tab și Enter selectează acțiunile, Esc închide panourile, 1–4 aleg replica. Pentru tablete folosește orientarea orizontală. Punctele de interes se activează de la ◎. La casa parohială revino la prima vedere pentru conversații și avansarea zilei. Fotografiile sunt opționale. În carnet compară sursele și orele.
 
@@ -13,6 +13,10 @@ Capitolul 1 pornește implicit în varianta hibridă: planșe fotografice plus o
 La 8:30 mergi drept înainte cu W până la grupul din dreapta. Folosește WASD pentru mers, săgețile sau tragerea cu mouse-ul pentru privire. Pe tabletă ține apăsată o săgeată de pe ecran și trage pe stradă pentru a privi. Apasă E sau atinge butonul de observare lângă enoriașa cu basma vișinie. Pe planșă folosește A/D sau glisează. E te aduce înapoi pe trotuar. După conversație poți continua ziua în prima vedere, pe traseul fotografic.
 
 Cele două variante împart salvarea. Folosește o fereastră privată pentru o probă nouă dacă ai trecut de dimineață. Fațadele, stația, tramvaiul, automobilele și personajele sunt reconstituiri artistice. Pozițiile se bazează pe harta actuală © OpenStreetMap contributors (ODbL) și necesită verificare. Rezoluția scade la randare lentă. Biblioteca Three.js r180 și licența MIT sunt în `vendor/three`.
+
+### Prologul
+
+Joi seara, 14 decembrie, înainte de Capitolul 1. În redacție, Bârsan îți spune că ziarul nu va scrie nimic despre pastorul din Piața Maria. La coada de la alimentară alegi dacă fotografiezi oamenii, rafturile goale sau nimic. Acasă, bunica îți spune ce a auzit de la o vecină, iar televizorul și programul din ziar arată cum se confirmă o afirmație. Ascunzi rola, citești ziarul oficial și deschizi prima fișă de arhivă. Ordonarea evenimentelor lipsește, fiindcă seara nu are momente datate. Cele șase scene și schița sunt `planned`.
 
 ### Stadiul Capitolului 1
 
@@ -46,7 +50,7 @@ Joi și vineri, 21–22 decembrie. La gară vorbești cu un om adus cu trenul di
 
 ### Testarea unui capitol
 
-`?dev=true&chapter=3` deschide direct capitolul 3, cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Pentru o reluare de la zero folosește Meniu → Resetează progresul. Această acțiune golește doar salvarea de test.
+`?dev=true&chapter=3` deschide direct capitolul 3 (`chapter=0` deschide prologul), cu o salvare separată de cea normală. Zilele anterioare sunt marcate ca terminate. Alegerile preluate din zilele anterioare se pot da în adresă, de exemplu `&article=write&faces=face`. Adaugă `&explore=photo` pentru traseul cu planșe. Pentru o reluare de la zero folosește Meniu → Resetează progresul. Această acțiune golește doar salvarea de test.
 
 ### Imagini și sunet
 
@@ -68,7 +72,7 @@ Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Dep
 
 ## English · Negative — Timișoara, December 1989
 
-Static trial of Chapters 1–7. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
+Static trial of the prologue and Chapters 1–7. From the repository root run `python3 -m http.server 8000` or `npx serve .` and open the server address. No build, backend or API key is needed to play. Saves are local to the browser and origin. Choose a language first. Settings let you change language and school level mid-game. Turn with A/D, the arrow keys or a swipe. Select a destination to move. Use Tab and Enter, Esc to close panels, 1–4 during conversations and ◎ to reveal hotspots. Use landscape orientation on tablets. Return to the first parish view to conduct interviews and advance time. Photos are optional.
 
 Chapter 1 starts in the hybrid version by default: photo views plus a 3D street at 8:30. The street uses a local copy of Three.js with WebGL 2. Without WebGL 2 the game falls back to photo views. “Photo views only” in Settings turns 3D walking off, and so does `?explore=photo` in the URL.
 
@@ -77,6 +81,10 @@ Chapter 1 starts in the hybrid version by default: photo views plus a 3D street 
 At 8:30, hold W until you reach the group on the right. Move with WASD and look with arrow keys or mouse drag. On a tablet hold an on-screen arrow and drag on the street to look around. Press E or tap the observation button near the parishioner in a burgundy scarf. Switch views with A/D or swipe. Press E to return to the pavement. After the conversation, use the first view to continue into the afternoon on the photo route.
 
 Both routes share a save. Use a private window to try a fresh morning if your save is further along. The facades, stop, tram, cars and people are artistic reconstructions. Positions based on the present-day map © OpenStreetMap contributors (ODbL) need review. Render resolution decreases on slower devices. Three.js r180 and its MIT license are in `vendor/three`.
+
+### Prologue
+
+Thursday evening, 14 December, before Chapter 1. In the newsroom Bârsan tells you the paper will print nothing about the pastor in Maria Square. In the food queue you choose whether to photograph the people, the empty shelves or nothing. At home Grandma repeats what a neighbour told her, while the television and the printed TV listings show how a claim gets confirmed. You hide the film, read the official paper and open your first archive file. There is no event ordering, since the evening has no dated moments. Its six scenes and the sketch are `planned`.
 
 ### Chapter 1 status
 
@@ -110,7 +118,7 @@ Thursday and Friday, 21–22 December. At the station you talk to a man brought 
 
 ### Testing a chapter
 
-`?dev=true&chapter=3` opens Chapter 3 directly on a save kept apart from the normal one. Earlier days count as finished. Carried-over choices can be set in the address, e.g. `&article=write&faces=face`. Add `&explore=photo` for the photo route. Menu → Reset progress starts over and only clears the test save.
+`?dev=true&chapter=3` opens Chapter 3 directly (`chapter=0` opens the prologue) on a save kept apart from the normal one. Earlier days count as finished. Carried-over choices can be set in the address, e.g. `&article=write&faces=face`. Add `&explore=photo` for the photo route. Menu → Reset progress starts over and only clears the test save.
 
 ### Media
 
@@ -132,7 +140,7 @@ The supplied SVG is styled with sepia, contrast and paper blending in CSS. The p
 make tools          # o singură dată / once: Node, Playwright, Chromium → bin/
 make test           # toate testele / every test
 make test-content   # conținutul, în câteva secunde / content, in seconds
-make test-chapters  # tests/chapter.py: Capitolele 1–7, 6 combinații, ~20 min / chapters 1–7, six combinations
+make test-chapters  # tests/chapter.py: prologul și Capitolele 1–7, 6 combinații, ~20 min / prologue and chapters 1–7, six combinations
 make test-walk      # tests/walk.py: mersul 3D din Capitolul 1 / the 3D walk of chapter 1
 ```
 
