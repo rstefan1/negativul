@@ -75,9 +75,11 @@ def run(browser, lang, junior, method='keyboard'):
     try:
         page.goto(url)
         page.wait_for_selector('.primary')
-        inspect('warning')
-        click('.primary')
         label('Română' if lang=='ro' else 'English')
+        inspect('warning')
+        other=json.loads(Path('i18n/'+('en' if lang=='ro' else 'ro')+'.json').read_text())
+        assert t['warning'] in page.inner_text('body') and other['warning'] not in page.inner_text('body')
+        click('.primary')
         label('junior' if junior else 'senior')
         label('Ana')
         click('.primary')
@@ -95,6 +97,9 @@ def run(browser, lang, junior, method='keyboard'):
             press('ArrowLeft')
         spot()
         spot()
+        if 'placeholder' in page.locator('.tag').inner_text().lower() or 'Substitut' in page.locator('.tag').inner_text():
+            assert ('.en.webp' in page.locator('.view').get_attribute('src'))==(lang=='en')
+        page.wait_for_timeout(550)
         inspect('scene')
         if method=='mouse':
             session=page.context.new_cdp_session(page)
@@ -110,8 +115,8 @@ def run(browser, lang, junior, method='keyboard'):
         talk()
         before=state()
         page.reload()
-        click('.primary')
         label('Română' if lang=='ro' else 'English')
+        click('.primary')
         click('.primary')
         assert state()==before
         label('menu')

@@ -18,4 +18,6 @@ Decizii în DECISIONS.md. Lipsesc cheia de imagini și sunetele licențiate, dec
 
 - [x] Scheme și validator trecut, 70 fapte și 21 imagini
 
-În lucru / urmează — verificări finale, documentare
+- [x] Alegerea limbii înaintea avertismentului, 21 perechi de substitute localizate. Șase trasee retestate.
+
+În lucru / urmează — documentare și verificarea deplasării

@@ -21,7 +21,7 @@ const data=stored?.version===1 && chapters[stored.active] ? stored :
   {version:1,active:ids[0],runs:{},settings:defaults,person:'Andrei'}
 const prefs=data.settings
 let ch=chapters[data.active], s=data.runs[ch.id]
-let screen=dev?'dev':'warning',panel='',back='',tab='cards',dialog,reply,message,report,wrong
+let screen=dev?'dev':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong
 let t,handlers=[],hint=0,timer,focusBefore,lastFlash=0,lastTransition=0
 const ambient=new Audio(),shutter=new Audio('assets/audio/shutter.wav')
 ambient.loop=true
@@ -47,6 +47,7 @@ const title=()=>t.chapter+' '+number()+' · '+local(ch.date)
 const menu=()=>button(t.menu,()=>openPanel('menu'))
 const book=()=>button('▤ '+t.book,()=>openPanel('book'))
 const close=()=>button(t.close+' ×',dismiss)
+const pathFor=img=>img.status==='placeholder' && prefs.lang==='en'?img.path.replace('.webp','.en.webp'):img.path
 const mark=img=>img.status==='placeholder'?t.placeholder:t[img.type]
 const name=()=>data.person+' Mureșan'
 function openPanel(id){
@@ -77,18 +78,17 @@ function choice(prop,values){
     render(true)
   },'',pressed((prop==='person'?data.person:prefs[prop])===v))).join('')+'</div>'
 }
-function warning(){
-  return page(head('Timișoara · XII / 1989',stamp('01'))+
-    `<h1 class="hero">Negativul</h1><div class="eyebrow" lang="en">Negative · Timișoara, December 1989</div>
-    <div class="warning"><b class="red">Avertisment / <span lang="en">Content warning</span></b>
-    <p class="lead" lang="ro">${ro.warning}</p><p lang="en">${en.warning}</p></div>`+
-    foot('RO / EN',primary('Continuă / Continue',()=>{screen='language';render()})))
-}
 function language(){
-  return page(head('Negativul / Negative')+'<h1>Limba / Language</h1><div class="row">'+
-    ['ro','en'].map(lang=>button(lang==='ro'?'Română':'English',()=>{
-      prefs.lang=lang;screen=s?'resume':'setup';render()
-    },'primary','lang="'+lang+'"')).join('')+'</div>')
+  return page(head('Timișoara · XII / 1989',stamp('01'))+
+    `<h1 class="hero">${t.title}</h1><div class="eyebrow">${t.subtitle}</div>
+    <footer>${['ro','en'].map(lang=>button(lang==='ro'?'Română':'English',()=>{
+      prefs.lang=lang;screen='warning';render()
+    },lang===prefs.lang?'primary':'','lang="'+lang+'"')).join('')}</footer>`)
+}
+function warning(){
+  return page(head(t.subtitle,stamp(t.notice))+
+    `<h1 class="hero">${t.title}</h1><div class="warning"><p class="lead">${t.warning}</p></div>`+
+    foot(t.chapter+' '+number(),primary(t.next,()=>{screen=s?'resume':'setup';render()})))
 }
 function setup(){
   return page(head(t.subtitle,menu())+`<h1>${t.title}</h1>
@@ -211,7 +211,7 @@ function play(){
       if(fx.op==='gotoNode')neighbors.push(imageAt(ch,s,fx.value,0))
     }
   }
-  for(const id of new Set(neighbors))if(id!==img.id)new Image().src=images[id].path
+  for(const id of new Set(neighbors))if(id!==img.id)new Image().src=pathFor(images[id])
   const show=prefs.points
   const step=Math.floor(s.eye/25)
   const active=prefs.film!=='off'
@@ -219,7 +219,7 @@ function play(){
   if(leak)lastTransition=Date.now()
   const line=n.noClock?t.night:clock(s.time)
   return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
-    <img class="view" src="${img.path}" alt="${local(img.alt)}"><div class="shade"></div><div class="grain"></div>
+    <img class="view" src="${pathFor(img)}" alt="${local(img.alt)}"><div class="shade"></div><div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     <header class="hud"><b>${line} · ${local(n.name)}</b><div class="row">
     <span title="${t.eye}" aria-label="${t.eye} ${s.eye}"><i style="--open:${6+step*3}px"></i> ${s.eye}</span>
@@ -247,7 +247,7 @@ function cards(short=false){
 }
 function sketch(c){
   const img=images[c.archive.sketch],fact=facts[c.archive.annotation]
-  return `<figure class="sketch"><img src="${img.path}" alt="${local(img.alt)}">
+  return `<figure class="sketch"><img src="${pathFor(img)}" alt="${local(img.alt)}">
     <i>${local(places[fact.place].name1989)} · ${fact.time}</i>
     <figcaption>${mark(img)}</figcaption></figure>`
 }
@@ -255,7 +255,7 @@ function prints(){
   return s.photos.map(({id,image,polygon,time},i)=>{
     const img=images[image]
     const [x,y]=[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
-    return `<figure class="print"><div><img src="${img.path}" alt="${local(img.alt)}"
+    return `<figure class="print"><div><img src="${pathFor(img)}" alt="${local(img.alt)}"
       style="transform-origin:${x}% ${y}%"></div><figcaption>${t.frame} ${i+1} · ${clock(time)} · ${local(ch.photos[id].title)}
       <br><small>${mark(img)}</small></figcaption></figure>`
   }).join('')||t.empty

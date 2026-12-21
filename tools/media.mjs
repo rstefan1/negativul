@@ -11,5 +11,5 @@ export function convert(item,args,input){
   ],{input})
   if(buffer.length>350000) throw Error('Oversized: '+item.id)
   writeFileSync(item.path,buffer)
-  writeFileSync(file,JSON.stringify(images,null,2)+'\n')
+  if(item.status==='generated')writeFileSync(file,JSON.stringify(images,null,2)+'\n')
 }
