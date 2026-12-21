@@ -132,7 +132,7 @@ function notice(){
 function context(){
   return page(head(title(),menu())+`<h1>${local(ch.title)}</h1>
     ${ch.context.map((id,i)=>`<p class="${i?'':'lead'}">${local(facts[id].text)}</p>`).join('')}
-    <p>${local(ch.intro)}</p>`+
+    <p class="${ch.context.length?'':'lead'}">${local(ch.intro)}</p>`+
     foot(stamp(name()),primary(t.start,()=>advance('play'))))
 }
 function setting(id,type='checkbox',limits=''){
