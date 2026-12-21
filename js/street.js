@@ -1,5 +1,6 @@
 import * as T from '../vendor/three/three.module.min.js'
 import {wetStone} from './pavement.js'
+import {transport} from './transport.js'
 import {populate} from './people.js'
 
 // Bake repeated details into one draw call per geometry and surface.
@@ -71,7 +72,6 @@ export function buildStreet(scene,barriers,redraw){
   }
   const shadow=shadows(add,plane)
   const slabs=surface('detail-0',2,.5)
-  const paint=surface(0,2,1)
   const iron=0x343338
   box(0,-.17,0,124,.2,124,0xb7bac3,0,stone)
   for(const [x,w] of [[2.3,5.2],[-7.8,2.4]]){
@@ -160,51 +160,7 @@ export function buildStreet(scene,barriers,redraw){
   facade(32,16,-side,36,13,0xcccbc5,0)
   facade(-33,21,side,26,10,0xdfd3cb,1)
 
-  // Local tangent of the tram line through the projected square.
-  const angle=.256,cos=Math.cos(angle),sin=Math.sin(angle)
-  const cx=-9,cz=20.65
-  function tram(u,y,v,w,h,d,c){
-    box(cx+u*cos+v*sin,y,cz-u*sin+v*cos,w,h,d,c,angle)
-  }
-  for(const v of [0,-3.3]){
-    for(const offset of [-.72,.72]){
-      tram(0,-.064,v+offset,100,.02,.16,iron)
-      tram(0,-.049,v+offset,100,.014,.072,0xbab9b8)
-    }
-    tram(0,5.6,v,100,.027,.027,iron)
-    tram(0,6.1,v,100,.02,.02,iron)
-  }
-  for(let x=-32;x<=32;x+=12){
-    beam([x,0,25],[x,7,25],.14,iron)
-    beam([x,6.7,25],[x,5.4,4],.028,iron)
-  }
-  const cream=0xd4cbb2,yellow=0xbd8327,glass=0x374047
-  barriers.push({x:cx,z:cz,w:14,d:2.4,angle})
-  tram(0,.36,0,13,.75,2,iron)
-  shadow(cx,-.06,cz,23,5.6,angle)
-  box(cx,1,cz,14,1,2.4,0xffdca0,angle,paint)
-  tram(0,1.45,0,14.05,.05,2.45,yellow)
-  tram(0,2.23,0,14,1.5,2.4,cream)
-  tram(0,3,0,14.1,.14,2.45,0x706d63)
-  tram(0,3.15,0,9,.2,1.8,0x88847b)
-  for(const dir of [-1,1]){
-    for(let i=-4;i<=4;i++){
-      const doorPanel=Math.abs(i)===3||i===0
-      const u=i*1.5
-      if(doorPanel)tram(u,1.64,dir*1.21,1.38,2.36,.04,cream)
-      tram(u,2.19,dir*1.236,1.32,1.11,.03,iron)
-      tram(u,2.19,dir*1.26,1.22,1,.03,glass)
-      tram(u,2.49,dir*1.28,1.3,.04,.02,cream)
-      if(doorPanel)for(const k of [-.64,0,.64])tram(u+k,1.65,dir*1.29,.033,2.42,.03,iron)
-    }
-    tram(dir*7.02,2.21,0,.06,1.24,2.2,iron)
-    tram(dir*7.06,2.21,0,.04,1.12,2.06,glass)
-    tram(dir*7.1,2.21,0,.045,1.12,.06,iron)
-    tram(dir*7.1,.56,0,.26,.23,2.45,iron)
-    for(const v of [-.87,.87])tram(dir*7.04,1.05,v,.13,.21,.23,0xffefbf)
-    beam([cx,3.24,cz],[cx+dir*1.25,4.42,cz],.065,iron)
-    beam([cx+dir*1.25,4.42,cz],[cx,5.6,cz],.065,iron)
-  }
+  transport({add,box,beam,shadow,barriers,surface})
   let seed=1989
   function random(){seed=seed*16807%2147483647;return seed/2147483647}
   function branch(base,heading,length,depth){
@@ -219,9 +175,13 @@ export function buildStreet(scene,barriers,redraw){
     barriers.push({x,z,w:.44,d:.44,angle:0})
     shadow(x,.012,z,2.6,2.3)
     branch(vector(x,0,z),vector(.03,1,.02),3.1,5)
+    for(let i=0;i<4;i++){
+      const a=i*1.57+random(),base=vector(x+.06,2.1+random()*1.8,z+.04)
+      branch(base,vector(Math.sin(a),.73,Math.cos(a)).normalize(),1.42,3)
+    }
   }
   const animate=populate({scene,barriers,add,shadow,random,matte})
-  for(const mat of [...fronts,plaster,paint])mat.userData.reflect=true
+  for(const mat of [...fronts,plaster])mat.userData.reflect=true
   finish()
   return {animate,reflect}
 }
