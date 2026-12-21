@@ -586,8 +586,8 @@
   {
     "id": "F-6.1",
     "text": {
-      "ro": "După ora 10:00 muncitorii ies din fabrici și merg în coloane spre centru.",
-      "en": "Workers leave factories and march downtown."
+      "ro": "După ora 10:00, muncitorii ies din fabrici și merg în coloane spre centru.",
+      "en": "After 10:00, workers leave the factories and march in columns towards the centre."
     },
     "date": "1989-12-20",
     "time": "10:00",
@@ -600,11 +600,11 @@
   {
     "id": "F-6.2",
     "text": {
-      "ro": "11:00 — se repetă ordinul de interzicere totală a uzului de armă; până la ora 12:00 militarii sunt retrași din centrul orașului, cu mici excepții (Duțu, 2010). 13:55 — ordin ca toate trupele să se retragă în cazărmi.",
-      "en": "Orders against firing are repeated. Most troops leave the centre by noon and all are later ordered back to barracks."
+      "ro": "La 11:00 se repetă ordinul care interzice complet folosirea armelor. Până la 12:00, militarii sunt retrași din centrul orașului, cu mici excepții. La 13:55, toate trupele primesc ordin să se retragă în cazărmi.",
+      "en": "At 11:00 the order banning any use of weapons is repeated. By 12:00 the troops have been withdrawn from the city centre, with a few exceptions. At 13:55 all units are ordered back to barracks."
     },
     "date": "1989-12-20",
-    "time": "11:00, 12:00, 13:55",
+    "time": "11:00",
     "place": null,
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
@@ -615,12 +615,12 @@
   {
     "id": "F-6.3",
     "text": {
-      "ro": "În jurul orei 13:00 dispozitivul militar din fața Operei e copleșit; soldații refuză să înainteze, oamenii urcă pe transportoarele blindate cu steaguri.",
-      "en": "The military cordon outside the opera house gives way. Soldiers refuse to advance and people climb onto armoured vehicles."
+      "ro": "În jurul orei 13:00, cordonul militar din fața Operei e copleșit. Soldații refuză să înainteze, iar oamenii urcă pe transportoarele blindate cu steaguri.",
+      "en": "Around 13:00 the military cordon in front of the Opera is overwhelmed. The soldiers refuse to advance, and people climb onto the armoured carriers with flags."
     },
     "date": "1989-12-20",
     "time": "13:00",
-    "place": null,
+    "place": "opera",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec."
     ],
@@ -629,11 +629,11 @@
   {
     "id": "F-6.4",
     "text": {
-      "ro": "13:11 — aterizează avionul cu prim-ministrul Constantin Dăscălescu și cu Emil Bobu (ora sosirii lor la Comitetul Județean variază în surse între 13:00 și 14:40).",
-      "en": "The plane carrying Dăscălescu and Bobu lands. Accounts differ about when they reach headquarters."
+      "ro": "La 13:11 aterizează avionul cu prim-ministrul Constantin Dăscălescu și cu Emil Bobu. Sursele dau ore diferite, între 13:00 și 14:40, pentru sosirea lor la Comitetul Județean.",
+      "en": "At 13:11 the plane carrying Prime Minister Constantin Dăscălescu and Emil Bobu lands. Sources give different times, between 13:00 and 14:40, for their arrival at the County Committee."
     },
     "date": "1989-12-20",
-    "time": "13:11, 13:00, 14:40",
+    "time": "13:11",
     "place": null,
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec."
@@ -643,12 +643,12 @@
   {
     "id": "F-6.5",
     "text": {
-      "ro": "13:30 — Lorin Fortuna și alți demonstranți intră în clădirea Operei (Suciu și Bogdan, 2011).",
-      "en": "Lorin Fortuna and other demonstrators enter the opera house."
+      "ro": "La 13:30, Lorin Fortuna și alți demonstranți intră în clădirea Operei.",
+      "en": "At 13:30, Lorin Fortuna and other demonstrators enter the Opera building."
     },
     "date": "1989-12-20",
     "time": "13:30",
-    "place": null,
+    "place": "opera",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
       "Suciu și Bogdan, 2011"
@@ -658,12 +658,12 @@
   {
     "id": "F-6.6",
     "text": {
-      "ro": "14:10 — încep cuvântările din balconul Operei; în piață sunt aproximativ 100.000 de oameni (Milin, 1990). Alte surse dau estimări între 50.000 și 150.000.",
-      "en": "Speeches begin from the balcony. Crowd estimates range from 50,000 to 150,000."
+      "ro": "La 14:10 încep cuvântările din balconul Operei. În piață sunt aproximativ 100.000 de oameni. Alte surse dau estimări între 50.000 și 150.000.",
+      "en": "At 14:10 the speeches from the Opera balcony begin. About 100,000 people fill the square. Other sources estimate between 50,000 and 150,000."
     },
     "date": "1989-12-20",
     "time": "14:10",
-    "place": null,
+    "place": "opera",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
       "Milin, 1990"
@@ -673,27 +673,28 @@
   {
     "id": "F-6.7",
     "text": {
-      "ro": "14:35–14:40 — se formează comitetul de inițiativă al „Frontului Democrat Român” (numit apoi Frontul Democratic Român), cu Lorin Fortuna președinte (Suciu și Bogdan, 2011; Balint, 2007).",
-      "en": "A committee forms under Lorin Fortuna, later known as the Romanian Democratic Front."
+      "ro": "Între 14:35 și 14:40 se formează comitetul de inițiativă al „Frontului Democrat Român”, numit apoi Frontul Democratic Român. Președinte este Lorin Fortuna.",
+      "en": "Between 14:35 and 14:40 the initiative committee of the “Romanian Democratic Front” is formed. Lorin Fortuna is its president."
     },
     "date": "1989-12-20",
     "time": "14:35–14:40",
-    "place": null,
+    "place": "opera",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
-      "Suciu și Bogdan, 2011; Balint, 2007"
+      "Suciu și Bogdan, 2011",
+      "Balint, 2007"
     ],
     "status": "verified"
   },
   {
     "id": "F-6.8",
     "text": {
-      "ro": "Negocierile delegației manifestanților cu Dăscălescu la Comitetul Județean de Partid nu duc la niciun rezultat; 19:00 — se citește lista revendicărilor, începând cu: 1. Demisia președintelui Ceaușescu; 2. Demisia Guvernului; 3. Alegeri libere (Milin, 1990).",
-      "en": "Talks fail. Demands include Ceaușescu’s resignation, the government’s resignation and free elections."
+      "ro": "Delegația manifestanților negociază fără rezultat cu Dăscălescu la Comitetul Județean de Partid. La 19:00 se citește lista revendicărilor. Primele sunt: demisia președintelui Ceaușescu, demisia Guvernului și alegeri libere.",
+      "en": "The demonstrators’ delegation negotiates with Dăscălescu at the County Party Committee, without result. At 19:00 the list of demands is read out. The first are: the resignation of President Ceaușescu, the resignation of the Government, and free elections."
     },
     "date": "1989-12-20",
     "time": "19:00",
-    "place": null,
+    "place": "opera",
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
       "Milin, 1990"
@@ -703,8 +704,8 @@
   {
     "id": "F-6.9",
     "text": {
-      "ro": "18:00 — o parte dintre cei arestați sunt eliberați (Duțu, 2010). Vestea declarării Timișoarei oraș liber e transmisă în străinătate prin Consulatul Iugoslaviei.",
-      "en": "Some detainees are freed. News of the city’s liberation reaches other countries via the Yugoslav consulate."
+      "ro": "La 18:00, o parte dintre cei arestați sunt eliberați. Vestea că Timișoara s-a declarat oraș liber ajunge în străinătate prin Consulatul Iugoslaviei.",
+      "en": "At 18:00, some of those arrested are released. News that Timișoara has declared itself a free city reaches the outside world through the Yugoslav Consulate."
     },
     "date": "1989-12-20",
     "time": "18:00",
@@ -718,23 +719,24 @@
   {
     "id": "F-6.10",
     "text": {
-      "ro": "Seara, discursul televizat al lui Nicolae Ceaușescu, întors din Iran. Citate exacte (transcrierile de pe historia.ro și flagrantct.ro coincid cuvânt cu cuvânt): - „câteva grupuri de elemente huliganice au organizat o serie de manifestări și incidente, trecând la atacarea unor instituții de stat” - „cercuri reacționare imperialiste, iredentiste, șoviniste și cu serviciile de spionaj din diferite țări străine” Surse: Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”; flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”. Ora exactă a difuzării nu e confirmată de aceste surse; în joc: „seara”.",
-      "en": "Back from Iran, Ceaușescu gives a televised evening speech. He blames groups of hooligans and foreign interests. The broadcast time remains uncertain."
+      "ro": "Seara, Nicolae Ceaușescu, întors din Iran, vorbește la televizor. Spune că „câteva grupuri de elemente huliganice au organizat o serie de manifestări și incidente, trecând la atacarea unor instituții de stat” și acuză „cercuri reacționare imperialiste, iredentiste, șoviniste și cu serviciile de spionaj din diferite țări străine”.",
+      "en": "In the evening, Nicolae Ceaușescu, back from Iran, speaks on television. He says that “a few groups of hooligan elements organised a series of demonstrations and incidents, going as far as attacking state institutions”, and blames “reactionary, imperialist, irredentist, chauvinist circles and the espionage services of various foreign countries” (translated from Romanian)."
     },
     "date": "1989-12-20",
     "time": null,
     "place": null,
     "sources": [
       "Asociația Memorialul Revoluției 16–22 Decembrie 1989, Cronologia Revoluției de la Timișoara din 1989, 20 dec.",
-      "Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”; flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”."
+      "Historia, „Discursul lui Ceaușescu din 20 decembrie 1989”",
+      "flagrantct.ro, „Discursul lui Nicolae Ceaușescu din 20.12.1989”"
     ],
     "status": "verified"
   },
   {
     "id": "F-6.11",
     "text": {
-      "ro": "20:30 — Ceaușescu semnează decretul privind starea de necesitate în județul Timiș (interzicerea întrunirilor și a circulației în grupuri mai mari de cinci persoane).",
-      "en": "Ceaușescu signs an emergency decree banning meetings and movement in groups of more than five."
+      "ro": "La 20:30, Ceaușescu semnează decretul privind starea de necesitate în județul Timiș. Sunt interzise întrunirile și circulația în grupuri mai mari de cinci persoane.",
+      "en": "At 20:30, Ceaușescu signs the decree declaring a state of emergency in Timiș County. Gatherings and groups of more than five people are banned."
     },
     "date": "1989-12-20",
     "time": "20:30",
