@@ -21,8 +21,8 @@ if(requested){
     walk=createWalk(()=>{walk=null;render()})
   }catch(error){console.warn(error)}
 }
-// Testing shortcut: ?dev=true&chapter=3 opens a chapter directly, on a separate save.
-const jump=testing ? ids[query.get('chapter')-1] : null
+// Testing shortcut: ?dev=true&chapter=3 opens a chapter directly, on a separate save; chapter=0 is the prologue.
+const jump=testing ? ids.find(id=>id==='ch'+query.get('chapter')) : null
 const key=jump?'negative.dev':'negative.save'
 const defaults={lang:'ro',mode:'junior',size:17,motion:matchMedia('(prefers-reduced-motion: reduce)').matches,
   points:true,film:'on',volume:50,captions:true}
@@ -47,7 +47,8 @@ const ambient=new Audio(),shutter=new Audio('assets/audio/shutter.wav')
 ambient.loop=true
 const local=value=>value[prefs.lang]
 const junior=()=>prefs.mode==='junior'
-const number=()=>ids.indexOf(ch.id)+1
+// Chapter ids carry their number: ch0 is the prologue, ch1 is the first day.
+const heading=(c=ch)=>c.id==='ch0'?t.prologue:t.chapter+' '+c.id.slice(2)
 const moment=()=>ch.times.find(m=>m.fact===s.time)
 const node=()=>ch.nodes[s.node]
 // Facts without an attested hour use the moment's own label, such as “Evening”.
@@ -64,7 +65,7 @@ const stamp=label=>`<span class="stamp">${label}</span>`
 const head=(label,extra='')=>`<header><span class="eyebrow">${label}</span>${extra}</header>`
 const foot=(left,right)=>`<footer>${left}${right}</footer>`
 const page=(html,wide=false)=>`<section class="sheet ${wide?'':'narrow'}">${html}</section>`
-const title=()=>t.chapter+' '+number()+' · '+local(ch.date)
+const title=()=>heading()+' · '+local(ch.date)
 const menu=()=>button(t.menu,()=>openPanel('menu'))
 const book=()=>button('▤ '+t.book,()=>openPanel('book'))
 const close=()=>button(t.close+' ×',dismiss)
@@ -96,8 +97,8 @@ function enter(id=ch.id){
 }
 function advance(id){s.page=id;render()}
 const following=()=>ids[ids.indexOf(ch.id)+1]
-// A chapter opens once the previous day has reached its archive file.
-const open=id=>!ids.indexOf(id)||data.runs[ids[ids.indexOf(id)-1]]?.unlocked
+// A chapter opens once the previous day has reached its archive file, or once it has been started.
+const open=id=>!ids.indexOf(id)||data.runs[id]||data.runs[ids[ids.indexOf(id)-1]]?.unlocked
 function choice(prop,values){
   return '<div class="row">'+values.map(v=>button(t[v]??v,()=>{
     if(prop==='person')data.person=v
@@ -116,13 +117,13 @@ function language(){
 function warning(){
   return page(head(t.subtitle,stamp(t.notice))+
     `<h1 class="hero">${t.title}</h1><div class="warning"><p class="lead">${t.warning}</p></div>`+
-    foot(t.chapter+' '+number(),primary(t.next,()=>{screen=s?'resume':'setup';render()})))
+    foot(heading(),primary(t.next,()=>{screen=s?'resume':'setup';render()})))
 }
 function setup(){
   return page(head(t.subtitle,menu())+`<h1>${t.title}</h1>
     <fieldset><legend>${t.mode}</legend>${choice('mode',['junior','senior'])}</fieldset>
     <fieldset><legend>${t.character} · Mureșan</legend>${choice('person',['Andrei','Ana'])}</fieldset>`+
-    foot(t.chapter+' '+number(),primary(t.next,()=>enter())))
+    foot(heading(),primary(t.next,()=>enter())))
 }
 function notice(){
   return page(head(title(),menu())+`<h1>${local(ch.title)}</h1>
@@ -171,7 +172,7 @@ function panelPage(){
       data.runs={};data.active=ids[0];ch=chapters[data.active];s=null
       screen='setup';panel=back='';hint=0;tab='cards';wrong=false;render()
     },'primary')}`,
-    chapters:()=>ids.filter(open).map(id=>button(t.chapter+' '+(ids.indexOf(id)+1)+' · '+local(chapters[id].title),
+    chapters:()=>ids.filter(open).map(id=>button(heading(chapters[id])+' · '+local(chapters[id].title),
       ()=>{if(s)enter(id);else dismiss()})).join(''),
     archives:()=>ids.filter(id=>data.runs[id]?.unlocked).map(id=>button(local(chapters[id].date),()=>{
       archiveChapter=chapters[id];panel='archive';back='archives';render()
@@ -317,8 +318,10 @@ function cards(short=false){
 }
 function sketch(c){
   const img=images[c.archive.sketch],fact=facts[c.archive.annotation]
+  // A sketch of a place that is not on the map carries its own margin note.
+  const note=c.archive.note?local(c.archive.note):local(places[fact.place].name1989)+(fact.time?' · '+fact.time:'')
   return `<figure class="sketch">${picture(img)}
-    <i>${local(places[fact.place].name1989)} · ${fact.time}</i>
+    <i>${note}</i>
     <figcaption>${mark(img)}</figcaption></figure>`
 }
 function prints(){
@@ -374,7 +377,7 @@ function archive(review=false){
     (review?'':foot(local(c.date),primary(t.next,()=>advance('end')))),true)
 }
 function end(){
-  return page(head(t.subtitle,menu())+`<h1>${t.end} ${number()}</h1><p class="lead">${local(ch.lesson)}</p>
+  return page(head(t.subtitle,menu())+`<h1>${ch.id==='ch0'?t.prologueEnd:t.end+' '+ch.id.slice(2)}</h1><p class="lead">${local(ch.lesson)}</p>
     ${Object.entries(ch.summary).filter(([k,v])=>v[s.flags[k]]).map(([k,v])=>'<p>'+local(v[s.flags[k]])+'</p>').join('')}
     <p>${t.photos} · ${s.photos.length} / ${ch.frames}</p>${following()?'':'<p class="red">'+t.demo+'</p>'}`+
     foot(book()+button(t.archive,()=>advance('archive')),following()?primary(t.nextChapter,()=>enter(following())):''))

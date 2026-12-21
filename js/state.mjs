@@ -38,7 +38,8 @@ export function apply(ch,s,effects) {
       case 'changeTrust': s.trust+=v; break
       case 'advanceTime': s.time=v; s.view=0; break
       case 'gotoNode': s.node=v; s.view=0; break
-      case 'endChapter': s.page='quiz'; break
+      // A day without events to order, such as the prologue, goes straight to the paper.
+      case 'endChapter': s.page=ch.timeline.length?'quiz':'paper'; break
       default: throw Error(op)
     }
   }

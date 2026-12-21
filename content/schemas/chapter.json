@@ -503,13 +503,29 @@
         "annotation": {
           "type": "string",
           "minLength": 1
+        },
+        "note": {
+          "type": "object",
+          "properties": {
+            "ro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "ro",
+            "en"
+          ]
         }
       },
       "required": [
         "facts",
         "places",
-        "sketch",
-        "annotation"
+        "sketch"
       ]
     },
     "timeline": {
@@ -544,7 +560,7 @@
           "label"
         ]
       },
-      "minItems": 1
+      "minItems": 0
     },
     "paper": {
       "type": "object",

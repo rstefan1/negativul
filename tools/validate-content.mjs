@@ -57,9 +57,9 @@ function validate(ch){
     for(const id of ch.walk.route)assert(ch.nodes[id],id)
   }
   const a=ch.archive
-  for(const id of [...ch.context,...a.facts,...times,a.annotation])assert(facts[id],id)
+  for(const id of [...ch.context,...a.facts,...times,...(a.annotation?[a.annotation]:[])])assert(facts[id],id)
   for(const id of a.places)assert(places[id],id)
-  assert(images[a.sketch]?.type==='sketch'&&places[facts[a.annotation].place])
+  assert(images[a.sketch]?.type==='sketch'&&(a.note||places[facts[a.annotation]?.place]),a.sketch)
   for(const m of ch.times){statSync('assets/audio/'+m.audio+'.wav');assert(facts[m.fact].time||m.clock,m.fact)}
   for(const [i,event] of ch.timeline.entries()){
     assert(times.includes(event.fact)&&(!i||times.indexOf(event.fact)>times.indexOf(ch.timeline[i-1].fact)),event.fact)
@@ -104,7 +104,7 @@ function validate(ch){
   const queue=['junior','senior'].map(mode=>({...start(ch),mode})),visited=new Set()
   let won=false
   for(const s of queue){
-    if(s.page==='quiz'){won=true;continue}
+    if(s.page==='quiz'||s.page==='paper'){won=true;continue}
     const key=JSON.stringify([s.mode,s.node,s.time,s.flags])
     if(visited.has(key))continue
     visited.add(key)
