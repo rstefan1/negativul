@@ -2,18 +2,19 @@
 export function start(ch,prev) {
   const flags={}
   for(const k of ch.carry??[])if(prev?.flags[k]!==undefined)flags[k]=prev.flags[k]
-  return {chapter:ch.id,page:'context',node:ch.start,view:0,time:ch.times[0].fact,
+  return {chapter:ch.id,page:ch.notice?'notice':'context',node:ch.start,view:0,time:ch.times[0].fact,
     eye:prev?.eye??0,trust:prev?.trust??0,flags,cards:{},photos:[],order:[],alert:false}
 }
-export function allows(s,{flag,equals,unless,time}={}) {
-  return (!time || time===s.time) && (!unless || !s.flags[unless]) &&
+export function allows(s,{flag,equals,unless,time,level}={}) {
+  return (!time || time===s.time) && (!unless || !s.flags[unless]) && (!level || level===s.mode) &&
     (!flag || (equals===undefined ? !!s.flags[flag] : s.flags[flag]===equals))
 }
 export function available(ch,s) {
   return ch.nodes[s.node].views[s.view].spots.filter(a=>allows(s,a.when))
 }
 export function imageAt(ch,s,node=s.node,view=s.view) {
-  const period=ch.times.find(t=>t.fact===s.time).period
+  // Scenes set on the following morning keep their own light whatever the clock says.
+  const period=ch.nodes[node].period??ch.times.find(t=>t.fact===s.time).period
   return ch.nodes[node].views[view].images[period]
 }
 export function apply(ch,s,effects) {

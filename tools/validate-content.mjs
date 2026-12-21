@@ -99,16 +99,18 @@ function validate(ch){
     for(const k of [w?.flag,w?.unless])if(k)assert(flags.has(k),k)
   }
   // Conditions depend only on time and flags. Ignore counters when closing cycles.
-  const queue=[start(ch)],visited=new Set()
+  // School level can change mid-chapter, so explore both.
+  const queue=['junior','senior'].map(mode=>({...start(ch),mode})),visited=new Set()
   let won=false
   for(const s of queue){
     if(s.page==='quiz'){won=true;continue}
-    const key=JSON.stringify([s.node,s.time,s.flags])
+    const key=JSON.stringify([s.mode,s.node,s.time,s.flags])
     if(visited.has(key))continue
     visited.add(key)
+    for(const mode of ['junior','senior'])if(mode!==s.mode)queue.push({...structuredClone(s),mode})
     for(let i=0;i<ch.nodes[s.node].views.length;i++){
       s.view=i
-      assert(images[imageAt(ch,s)],s.node+' '+s.time)
+      if(!ch.nodes[s.node].dark)assert(images[imageAt(ch,s)],s.node+' '+s.time)
       for(const spot of available(ch,s)){
         const options=spot.dialog?ch.dialogs[spot.dialog].choices:[spot]
         for(const opt of options.filter(o=>allows(s,o.when))){

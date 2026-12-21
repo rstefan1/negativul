@@ -111,6 +111,11 @@ function setup(){
     <fieldset><legend>${t.character} · Mureșan</legend>${choice('person',['Andrei','Ana'])}</fieldset>`+
     foot(t.chapter+' '+number(),primary(t.next,()=>enter())))
 }
+function notice(){
+  return page(head(title(),menu())+`<h1>${local(ch.title)}</h1>
+    <div class="warning"><p class="lead">${t.warning}</p><p>${local(ch.notice)}</p></div>`+
+    foot(stamp(name()),primary(t.next,()=>advance('context'))))
+}
 function context(){
   return page(head(title(),menu())+`<h1>${local(ch.title)}</h1>
     ${ch.context.map((id,i)=>`<p class="${i?'':'lead'}">${local(facts[id].text)}</p>`).join('')}
@@ -256,7 +261,7 @@ function street(){
 }
 function play(){
   if(walking())return street()
-  const img=images[imageAt(ch,s)],n=node(),m=moment(),layer=overlay()
+  const img=images[imageAt(ch,s)]??{},n=node(),m=moment(),layer=overlay()
   const spots=available(ch,s).filter(a=>!hybrid() || a.kind!=='navigate')
   const neighbors=[...n.views.map((_,v)=>imageAt(ch,s,s.node,v))]
   for(const a of spots){
@@ -266,7 +271,7 @@ function play(){
       if(fx.op==='gotoNode')neighbors.push(imageAt(ch,{...s,time},fx.value,0))
     }
   }
-  for(const id of new Set(neighbors))if(id!==img.id&&images[id].status!=='planned')new Image().src=pathFor(images[id])
+  for(const id of new Set(neighbors))if(id&&id!==img.id&&images[id].status!=='planned')new Image().src=pathFor(images[id])
   const show=prefs.points
   const step=Math.floor(s.eye/25)
   const active=prefs.film!=='off'
@@ -274,10 +279,10 @@ function play(){
   if(leak)lastTransition=Date.now()
   const line=n.noClock?t.night:clock(s.time)
   return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
-    ${picture(img,'','view')}<div class="shade"></div><div class="grain"></div>
+    ${n.dark?`<div class="view dark"><p>${local(n.text)}</p></div>`:picture(img,'','view')}<div class="shade"></div><div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     ${hud(line,local(n.name))}
-    <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${mark(img)}</small>
+    <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${n.dark?t.darkTag:mark(img)}</small>
     ${!layer && hybrid()?button('E · '+t.resumeWalk,inspectStreet,'inspect'):''}
     ${!layer?spots.map(spot).join(''):''}
     ${!layer&&n.views.length>1?[-1,1].map(d=>button(d<0?'‹':'›',()=>turn(d),'turn '+(d<0?'prev':'next'),'aria-label="'+(d<0?t.left:t.right)+'"')).join(''):''}
@@ -366,13 +371,14 @@ function render(keep=false){
   unmount?.();unmount=null
   handlers=[]
   t={ro,en}[prefs.lang]
+  if(s)s.mode=prefs.mode
   document.documentElement.lang=prefs.lang
   document.documentElement.style.fontSize=prefs.size+'px'
   document.title=t.title+' — '+t.subtitle
   document.querySelector('#rotate').textContent=t.rotate
   const explore=screen==='run' && s.page==='play' && !panel
   app.className=explore?'explore':''
-  const pages={warning,language,setup,resume:menuPage,context,play,quiz,paper,archive,end,dev:()=>page(mapHTML,true)}
+  const pages={warning,language,setup,resume:menuPage,notice,context,play,quiz,paper,archive,end,dev:()=>page(mapHTML,true)}
   app.innerHTML=(panel?panelPage():pages[screen==='run'?s.page:screen]())+(volatile?'<p role="alert">'+t.volatile+'</p>':'')
   const road=app.querySelector('.street')
   if(road){
