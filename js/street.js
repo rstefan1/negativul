@@ -1,4 +1,5 @@
 import * as T from '../vendor/three/three.module.min.js'
+import {wetStone} from './pavement.js'
 import {populate} from './people.js'
 
 // Bake repeated details into one draw call per geometry and surface.
@@ -22,6 +23,7 @@ function batch(scene){
         mesh.setMatrixAt(i,matrix)
         mesh.setColorAt(i,color)
       })
+      if(material.userData.reflect)mesh.layers.enable(1)
       scene.add(mesh)
     }
   }
@@ -58,7 +60,7 @@ export function buildStreet(scene,barriers,redraw){
       :new T.MeshLambertMaterial({map})
   }
   const plaster=surface(0,3,2),stone=surface(1,36,36,true)
-  const windowFrame=surface(2,1,1),door=surface(3,1,1)
+  const reflect=wetStone(stone)
   const box=(x,y,z,w,h,d,c,angle=0,material=matte)=>add(cube,material,c,x,y,z,w,h,d,angle)
   const vector=(...v)=>new T.Vector3(...v)
   function beam(a,b,size,c){
@@ -68,79 +70,95 @@ export function buildStreet(scene,barriers,redraw){
     add(pole,matte,c,...center.toArray(),size,delta.length(),size,rotation)
   }
   const shadow=shadows(add,plane)
-  const slabs=surface(1,1.8,.33)
-  slabs.map.offset.y=.3
+  const slabs=surface('detail-0',2,.5)
   const paint=surface(0,2,1)
-  const iron=0x343338,trim=0xb6ab99
+  const iron=0x343338
   box(0,-.17,0,124,.2,124,0xb7bac3,0,stone)
   for(const [x,w] of [[2.3,5.2],[-7.8,2.4]]){
     box(x,-.06,-24,w,.12,57,0x6a6865)
     const edge=x>0?-.3:-6.6
     for(let i=0;i<57;i++){
       box(edge,-.035,4-i,.23,.09,.986,i%3?0x989590:0x858280)
-      box(x,.002,4-i,w-.24,.006,.985,i%4?0xefefed:0xd9d9db,0,slabs)
+      box(x,.002,4-i,w-.24,.006,.985,i%4?0xeeeae4:0xd9d7d4,0,slabs)
     }
   }
-  box(0,-.04,30,120,.08,13,0xcfcccc,0,surface(1,34,4))
+  box(0,-.04,30,120,.08,13,0xdddada,0,surface('detail-0',48,5))
   for(let i=-22;i<22;i++)box(i,-.03,23.5,.98,.08,.28,0xaaa49c)
 
-  // Each facade is authored left to right, looking at its front.
-  function facade(x,z,angle,width,height,tint,church=false){
+  // Cornices, window ledges, pilasters and downpipes project from the
+  // plaster. Local u follows the street, out points towards the viewer.
+  const fronts=['facade-0','facade-1','church'].map(id=>surface(id,1,1))
+  const column=surface(0,.14,1.3)
+  const roof=new T.CylinderGeometry(.63,1,1,4,1,false,Math.PI/4)
+  const side=Math.PI/2
+  function facade(x,z,angle,width,height,tint,style){
     const sin=Math.sin(angle),cos=Math.cos(angle)
     function part(u,y,out,w,h,d,c,material){
       box(x+u*cos+out*sin,y,z-u*sin+out*cos,w,h,d,c,angle,material)
     }
-    function panel(u,y,w,h,material){
-      add(plane,material,tint,x+u*cos+.1*sin,y,z-u*sin+.1*cos,w,h,1,angle)
+    function pipe(u,y,out,h,w){
+      add(pole,matte,0x514b44,x+u*cos+out*sin,y,z-u*sin+out*cos,w,h,w,angle)
     }
-    part(0,height/2,-5,width,height,10,tint,plaster)
-    part(0,.35,.01,width,.7,.13,0x686460)
-    for(const y of [.72,4.35,height-.44,height-.15])part(0,y,.07,width+.1,.12,.19,trim)
-    part(0,height+.5,-4,width+.25,1,9,0x5c4944)
-    for(let u=-width/2+.24;u<width/2;u+=width-.48)
-      part(u,height/2,.045,.36,height,.16,0xa29280)
-    const count=Math.floor(width/3)
-    for(let i=0;i<count;i++){
-      const u=(i+.5-count/2)*width/count
-      const entry=i===Math.floor(count/2)
-      if(entry)panel(u,2.1,2.85,4.2,door)
-      if(church){
-        const bottom=entry?4.5:1.6
-        const top=7.6
-        part(u,(top+bottom)/2,.05,1.58,top-bottom,.09,0x34373a)
-        for(const offset of [-.84,-.27,.27,.84])
-          part(u+offset,(top+bottom)/2,.13,.09,top-bottom,.1,trim)
-        for(let y=bottom;y<=top;y+=.66)part(u,y,.14,1.6,.04,.05,0x827a6a)
-        for(let j=0;j<13;j++)
-          part(u,top+j*.1,.05,1.6-j*.12,.11,.08,0x34373a)
-        for(const dir of [-1,1]){
-          beam([x+.16*sin,9,z+.16*cos-u*sin],[x+.16*sin,top,z+.16*cos-(u+.87*dir)*sin],.17,trim)
-          part(u+dir*1.35,4.6,.15,.25,9.2,.36,0xab9883)
-        }
-      }else{
-        for(let y=2.42;y<height-1;y+=3.8){
-          if(entry && y<4)continue
-          panel(u,y,2.1,2.95,windowFrame)
-          part(u,y-1.42,.15,1.66,.14,.3,trim)
-          part(u,y+1.47,.11,1.77,.09,.19,trim)
-        }
+    const church=style===2
+    const front=fronts[style]
+    const ledge=0x938879
+    add(plane,front,tint,x,height/2,z,width,height,1,angle)
+    // Keep side walls inset behind the decorative face at corners.
+    part(0,height/2,-4.04,width-.06,height,8,tint,plaster)
+    part(0,height+.01,0,width+.1,.17,.48,0x62584f)
+    add(roof,matte,0x654e49,x-4*sin,height+1.23,z-4*cos,width*.72,2.4,5.86,angle)
+    for(const dir of [-1,1]){
+      const u=dir*width*.47
+      pipe(u,height*.5,.087,height,.118)
+      for(let y=.4;y<height;y+=2)pipe(u,y,.087,.11,.158)
+      part(dir*width*.27,height+1.3,-4,.56,3,.6,0x907264,plaster)
+      part(dir*width*.27,height+2.8,-4,.69,.18,.72,0x564744)
+    }
+    if(church){
+      for(const dir of [-1,1]){
+        const u=dir*width*.24
+        part(u,height*.32,.12,.59,height*.64,.42,0xbfc4cd,column)
+        for(const y of [.45,height*.57,height*.635])
+          part(u,y,.18,.76,.15,.49,ledge)
+        part(dir*width*.37,height*.25,.09,1.8,.14,.31,ledge)
       }
+      part(0,.067,.29,3.8,.13,.61,0x766e66)
+      part(0,.18,.14,3.6,.1,.32,ledge)
+      return
+    }
+    part(0,height*.467,.055,width,.13,.19,ledge)
+    for(let i=0;i<4;i++){
+      const u=width*(i-1.5)*.238
+      part(u,height*.567,.07,width*.166,.107,.24,ledge)
+      part(u,height*.85,.055,width*.174,.12,.22,ledge)
+      if(!style && i)part(u,height*.123,.065,width*.17,.12,.22,ledge)
+    }
+    if(style===1){
+      part(0,height*.482,.37,width*.53,.16,.85,0x60584e)
+      part(0,height*.6,.77,width*.51,.056,.055,iron)
+      for(let i=-13;i<=13;i++)part(i*width*.019,height*.54,.77,.033,height*.12,.035,iron)
+      for(const dir of [-1,1])part(dir*width*.25,height*.6,.39,.04,.05,.79,iron)
     }
   }
-  const side=Math.PI/2
-  facade(4.9,-7.6,-side,12,8.6,0xcac9c8)
-  facade(4.9,-19.6,-side,12,11.4,0xd5ccbc,true)
-  facade(14.9,-1.6,0,20,8.6,0xcac9c8)
-  for(let i=0;i<3;i++){
-    facade(-9,-2-20*i,side,20,9+i*1.8,[0xcacfd5,0xe0b6a5,0xc2cbcc][i])
-    facade(4.9,-35.6-20*i,-side,20,12,0xb7bec7)
+  facade(4.9,-7.6,-side,12,8.6,0xf2e8de,0)
+  facade(4.9,-19.6,-side,12,9.5,0xf7ece1,2)
+  facade(10.9,-1.6,0,12,8.6,0xe9e0d9,0)
+  facade(-15,8,0,12,9.1,0xeee7db,0)
+  for(let i=0;i<5;i++){
+    const tint=[0xecdfd5,0xeaccc4,0xd7e2eb,0xe2dbcd,0xcdc6c1][i]
+    facade(-9,2-12*i,side,12,9.1+i*.7,tint,i%2)
+    facade(4.9,-31.6-12*i,-side,12,10+i%2,tint,1-i%2)
   }
-  facade(-19,8,0,20,9,0xcacfd5)
-  facade(-1,-51,0,28,16,0xadafb4)
   for(let i=-2;i<=2;i++){
-    facade(i*20,34,Math.PI,20,9+(i%2)*.5,0xc2bfc1)
-    if(Math.abs(i)===2)facade(i*22,0,0,20,10,0xb4b6bb)
+    facade(i*12,-51,0,12,12+i%2,0xd7dadb,i%2?0:1)
+    facade(i*12,34,Math.PI,12,9.8+i%2,0xe4dbd0,i%2?1:0)
   }
+  for(let i=0;i<3;i++){
+    facade(22.9+12*i,-1.6,0,12,10+i,0xdfd7c6,(i+1)%2)
+    facade(-27-12*i,8,0,12,10+i,0xe2d7cd,i%2)
+  }
+  facade(32,16,-side,36,13,0xcccbc5,0)
+  facade(-33,21,side,26,10,0xdfd3cb,1)
 
   // Local tangent of the tram line through the projected square.
   const angle=.256,cos=Math.cos(angle),sin=Math.sin(angle)
@@ -203,6 +221,7 @@ export function buildStreet(scene,barriers,redraw){
     branch(vector(x,0,z),vector(.03,1,.02),3.1,5)
   }
   const animate=populate({scene,barriers,add,shadow,random,matte})
+  for(const mat of [...fronts,plaster,paint])mat.userData.reflect=true
   finish()
-  return animate
+  return {animate,reflect}
 }

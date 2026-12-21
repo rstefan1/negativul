@@ -8,16 +8,16 @@ export function createWalk(lost){
   const context=canvas.getContext('webgl2',{alpha:false,antialias:false})
   if(!context)return
   const renderer=new T.WebGLRenderer({canvas,context})
-  const camera=new T.PerspectiveCamera(62,1,.06,110)
+  const camera=new T.PerspectiveCamera(58,1,.06,110)
   const scene=new T.Scene()
   scene.background=new T.Color(0xc8ced6)
-  scene.fog=new T.FogExp2(0xc4cad3,.024)
+  scene.fog=new T.FogExp2(0xc4cad3,.017)
   const sun=new T.DirectionalLight(0xffefd9,1.3)
   sun.position.set(-5,9,3)
   scene.add(new T.HemisphereLight(0xe4eeff,0xa59a95,2.1),sun)
   const barriers=[]
   let redraw=()=>{}
-  const animate=buildStreet(scene,barriers,()=>redraw())
+  const {animate,reflect}=buildStreet(scene,barriers,()=>redraw())
   canvas.addEventListener('webglcontextlost',lost)
 
   function clear(x,z){
@@ -30,19 +30,20 @@ export function createWalk(lost){
     })
   }
   return function mount(root,state,labels,save,still,start){
-    const p=state.walk??={x:0,z:[24,1,-14][start]??24,yaw:start===2?-.62:0,pitch:-.07}
+    const p=state.walk??={x:0,z:[24,1,-14][start]??24,yaw:start===2?-.62:0,pitch:-.025}
     p.elapsed??=0
     root.prepend(canvas)
     const abort=new AbortController()
     const on=(el,type,fn)=>el.addEventListener(type,fn,{signal:abort.signal})
     const keys=new Set()
-    let frame,last=performance.now(),drag,slow=0,quality=1
+    let frame,settle,last=performance.now(),drag,slow=0,quality=1
     const location=root.querySelector('[data-place]')
     const action=root.querySelector('.inspect')
     function draw(){
       animate(p.elapsed,p)
       camera.position.set(p.x,1.64,p.z)
       camera.rotation.set(p.pitch,p.yaw,0,'YXZ')
+      reflect(renderer,scene,camera)
       renderer.render(scene,camera)
       const place=p.z>19?0:p.z>-11.5?1:2
       if(location.textContent!==labels[place])location.textContent=labels[place]
@@ -83,12 +84,15 @@ export function createWalk(lost){
       if(keys.size)frame=requestAnimationFrame(tick)
     }
     function hold(k){
+      clearTimeout(settle)
       keys.add(k)
       if(!frame){last=performance.now();frame=requestAnimationFrame(tick)}
     }
     function release(k){keys.delete(k);if(!keys.size)stop()}
     function stop(){
       keys.clear();drag=null
+      clearTimeout(settle)
+      if(quality<1)settle=setTimeout(()=>{quality=1;slow=0;resize()},180)
       cancelAnimationFrame(frame);frame=null
       save()
     }
@@ -124,6 +128,6 @@ export function createWalk(lost){
     })
     on(canvas,'lostpointercapture',()=>{drag=null;save()})
     resize()
-    return ()=>{abort.abort();stop();redraw=()=>{}}
+    return ()=>{abort.abort();stop();clearTimeout(settle);redraw=()=>{}}
   }
 }
