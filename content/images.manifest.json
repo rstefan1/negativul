@@ -335,13 +335,13 @@
     "timeOfDay": "night",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night in a 1980s newspaper office, editor from behind at centre, typewriters, rotary phones, official wall portrait blurred beyond recognition.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night in a 1980s newspaper office, editor from behind at centre, typewriters, rotary phones, official wall portrait blurred beyond recognition. Interior only, no vehicles or street scene. Observer entering a cramped Romanian county newspaper newsroom in December 1989. At center, halfway into the room, a single middle-aged male editor seen entirely from the back, thinning grey hair and a brown tweed jacket, shoulders stooped facing his cluttered wooden desk. Foreground a heavily used grey mechanical typewriter with a page in the roller, carbon copies, a black rotary telephone with coiled cable, blue pencil, folded newspapers out of focus, no legible print. Green metal task lamp spilling warm light, cold grey filing cabinets, grimy cream walls, indistinct small blurred framed portrait high in deep background, window black. Nothing digital. Quiet tension. Single full-bleed wide landscape 16:9 photograph. Candid, lived-in, restrained and optically detailed. Anonymous fictional people seen from behind only, no visible faces, no archival photograph imitation, no readable writing, overlays, baked grain or vignette.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
-      "ro": "Biroul redactorului-șef",
-      "en": "The editor’s desk"
+      "ro": "Noaptea în redacție. Bârsan stă cu spatele la tine, între mașinile de scris, lângă lampa aprinsă și telefonul cu disc.",
+      "en": "Night in the newsroom. Bârsan sits with his back to you among typewriters, a desk lamp and a rotary phone."
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "home_kitchen_0_night",
@@ -353,13 +353,13 @@
     "timeOfDay": "night",
     "width": 2560,
     "height": 1440,
-    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night, cold Romanian apartment kitchen, elderly woman seen from behind in centre, sugar jar left, vintage radio and small icon on the right.",
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Night, cold Romanian apartment kitchen, elderly woman seen from behind in centre, sugar jar left, vintage radio and small icon on the right. Interior only. Very small lived-in working class kitchen in a 1970s Romanian concrete apartment block in December 1989. A practical low tungsten pendant softly lights a worn patterned oilcloth table. Distinct focal objects: LEFT foreground a large clear PRESERVING JAR filled with white granulated sugar, metal lid, at x22% y64%. In the center the back of a grey haired grandmother in a thick knitted cardigan over apron, facing an old white enamel gas cooker with a kettle. RIGHT a small dark framed Orthodox icon on the wall at x78% y34%, beneath it a woodgrain vintage Romanian transistor radio with analog tuning scale and knobs. Old cream cabinets, simple white tiles, condensation on dark window, lace curtain. Quiet intimate photographic realism, soft cold shadows. No legible text, no vehicles or outdoor scene. Single full-bleed wide landscape 16:9 photograph. Candid, lived-in, restrained and optically detailed. Anonymous fictional people seen from behind only, no visible faces, no archival photograph imitation, no readable writing, overlays, baked grain or vignette.",
     "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
     "alt": {
-      "ro": "Bucătăria bunicii, borcan de zahăr și radio",
-      "en": "Grandmother’s kitchen, sugar jar and radio"
+      "ro": "Bunica stă la aragaz. În stânga e borcanul cu zahăr, iar în dreapta se vede icoana deasupra radioului.",
+      "en": "Grandma stands at the stove. The sugar jar is on the left and the icon hangs above the radio on the right."
     },
-    "status": "placeholder"
+    "status": "generated"
   },
   {
     "id": "parish_house_0_sketch",
