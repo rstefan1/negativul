@@ -558,5 +558,149 @@
       "en": "A stopped tram in Maria Square, crowd around it"
     },
     "status": "planned"
+  },
+  {
+    "id": "ch3_boulevard_0_morning",
+    "type": "scene",
+    "path": "assets/images/ch3_boulevard_0_morning.webp",
+    "chapter": "ch3",
+    "node": "boulevard",
+    "view": 0,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Overcast Sunday morning, a wide city-centre boulevard, columns of soldiers in winter uniforms marching away from the viewer behind a flag, onlookers on the pavement seen from behind.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Militari defilează pe bulevard",
+      "en": "Morning · Soldiers parading down the boulevard"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch3_boulevard_1_morning",
+    "type": "scene",
+    "path": "assets/images/ch3_boulevard_1_morning.webp",
+    "chapter": "ch3",
+    "node": "boulevard",
+    "view": 1,
+    "timeOfDay": "morning",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Overcast morning, people on a city pavement watching soldiers pass, some whistling, anonymous figures from behind and in profile at a distance.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Dimineață · Oameni pe trotuar privesc defilarea",
+      "en": "Morning · People on the pavement watch the parade"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch3_continental_0_afternoon",
+    "type": "scene",
+    "path": "assets/images/ch3_continental_0_afternoon.webp",
+    "chapter": "ch3",
+    "node": "continental",
+    "view": 0,
+    "timeOfDay": "afternoon",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Grey afternoon outside a tall 1970s hotel in the city centre, groups of anonymous people on the pavement, a socialist-era administrative building down the boulevard, an armoured vehicle far away.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "După-amiază · Lângă Hotelul Continental",
+      "en": "Afternoon · Near the Hotel Continental"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch3_giroc_0_evening",
+    "type": "scene",
+    "path": "assets/images/ch3_giroc_0_evening.webp",
+    "chapter": "ch3",
+    "node": "giroc",
+    "view": 0,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Early evening on a long avenue lined with apartment blocks, several stopped tanks surrounded by a crowd of anonymous people, seen from a distance, sodium street lights.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Tancuri oprite pe Calea Girocului",
+      "en": "Evening · Tanks stopped on Calea Girocului"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch3_giroc_1_evening",
+    "type": "scene",
+    "path": "assets/images/ch3_giroc_1_evening.webp",
+    "chapter": "ch3",
+    "node": "giroc",
+    "view": 1,
+    "timeOfDay": "evening",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Early evening, stopped trams and a trolleybus on an avenue, a tank silhouette further away, people standing in small groups, no weapons aimed.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Seară · Tramvaie oprite, un tanc în depărtare",
+      "en": "Evening · Stopped trams, a tank in the distance"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch3_empty_street_0_dawn",
+    "type": "scene",
+    "path": "assets/images/ch3_empty_street_0_dawn.webp",
+    "chapter": "ch3",
+    "node": "empty_street",
+    "view": 0,
+    "timeOfDay": "dawn",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Cold grey dawn on an empty avenue between apartment blocks, trams and a trolleybus with broken windows left on the line, burnt shop windows, no people, no bodies.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Zori · Stradă goală, tramvaie cu geamuri sparte",
+      "en": "Dawn · Empty street, trams with smashed windows"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch3_home_kitchen_0_dawn",
+    "type": "scene",
+    "path": "assets/images/ch3_home_kitchen_0_dawn.webp",
+    "chapter": "ch3",
+    "node": "home_kitchen",
+    "view": 0,
+    "timeOfDay": "dawn",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Hyperrealistic photograph, shot on 35mm color negative film in December 1989 in Timișoara, Romania, eye-level first-person point of view, natural perspective, 35mm lens, fine film grain, slightly desaturated cold palette, cold winter atmosphere, overcast sky by day, no snow, Central European Austro-Hungarian and socialist-era architecture, period-accurate details: Dacia 1300 and Oltcit cars, Timiș 2 trams, grey concrete apartment blocks with few lit windows, communist-era signage, people in heavy winter coats and fur hats, orange sodium street lighting at night, documentary realism. Grey dawn in a cold apartment kitchen, a sugar jar, an old radio switched off, a cup of tea, an elderly woman seen from behind at the window.",
+    "negative": "no blood, no wounds, no dead bodies, no gore, no weapons, no recognizable real people, no political leaders' faces, no readable modern signage, no modern cars, no smartphones, no LED lights, no text artifacts, no watermark, no cartoon, no 3D render look, no oversaturated colors.",
+    "alt": {
+      "ro": "Zori · Bucătăria bunicii",
+      "en": "Dawn · Grandmother’s kitchen"
+    },
+    "status": "planned"
+  },
+  {
+    "id": "ch3_giroc_0_sketch",
+    "type": "sketch",
+    "path": "assets/images/ch3_giroc_0_sketch.webp",
+    "chapter": "ch3",
+    "node": "giroc",
+    "view": 0,
+    "timeOfDay": "sketch",
+    "width": 2560,
+    "height": 1440,
+    "prompt": "Pencil sketch on a page of a small lined reporter's notebook, graphite lines and cross-hatching, quick but skilled hand drawing, slightly smudged, off-white paper with faint blue lines, December 1989, Timișoara, Romania, people only as loose anonymous silhouettes. A long avenue between apartment blocks in the evening, stopped tanks seen from far away, people around them.",
+    "negative": "no photograph, no photorealism, no color, no text, no letters, no numbers, no recognizable real people, no faces in detail, no blood, no weapons pointed at the viewer, no watermark.",
+    "alt": {
+      "ro": "Calea Girocului, tancuri oprite văzute de departe",
+      "en": "Calea Girocului, stopped tanks seen from afar"
+    },
+    "status": "planned"
   }
 ]

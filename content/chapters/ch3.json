@@ -1,0 +1,2032 @@
+{
+  "id": "ch3",
+  "carry": [
+    "article",
+    "hide",
+    "stash",
+    "faces"
+  ],
+  "title": {
+    "ro": "Ziua în care s-a tras",
+    "en": "The day they opened fire"
+  },
+  "date": {
+    "ro": "Duminică, 17 decembrie 1989",
+    "en": "Sunday, 17 December 1989"
+  },
+  "start": "boulevard",
+  "frames": 12,
+  "threshold": 90,
+  "notice": {
+    "ro": "Acest capitol descrie ziua în care armata a tras asupra oamenilor din Timișoara. Violența nu este arătată, dar se aude și se povestește. Poți face pauză oricând din meniu.",
+    "en": "This chapter covers the day the army opened fire on the people of Timișoara. The violence is not shown, but it is heard and described. You can pause at any time from the menu."
+  },
+  "warning": {
+    "ro": "Doi bărbați în civil îți cer actele și se uită lung la aparat. Te lasă să pleci, dar îți rețin numele.",
+    "en": "Two men in plain clothes ask for your papers and stare at your camera. They let you go, but they keep your name."
+  },
+  "context": [
+    "F-3.1"
+  ],
+  "intro": {
+    "ro": "Duminică dimineață, vestea trece din casă în casă. Pe bulevard se aud pași cadențați. Iei aparatul, dar azi s-ar putea să-ți fie mai util carnetul.",
+    "en": "On Sunday morning the news spreads from house to house. Marching boots echo on the boulevard. You take your camera, but today your notebook may be more use."
+  },
+  "nodes": {
+    "boulevard": {
+      "name": {
+        "ro": "Bulevardul din centru",
+        "en": "City-centre boulevard"
+      },
+      "report": true,
+      "views": [
+        {
+          "images": {
+            "morning": "ch3_boulevard_0_morning"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  10,
+                  44
+                ],
+                [
+                  28,
+                  44
+                ],
+                [
+                  28,
+                  80
+                ],
+                [
+                  10,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bătrânul de pe trotuar",
+                "en": "Talk to the old man on the pavement"
+              },
+              "when": {
+                "time": "F-3.2",
+                "unless": "elder"
+              },
+              "effects": [],
+              "dialog": "elder"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  40,
+                  30
+                ],
+                [
+                  66,
+                  30
+                ],
+                [
+                  66,
+                  60
+                ],
+                [
+                  40,
+                  60
+                ]
+              ],
+              "label": {
+                "ro": "Observă defilarea",
+                "en": "Watch the parade"
+              },
+              "when": {
+                "time": "F-3.2"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "parade"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "parade",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Coloane de militari trec pe bulevard, cu drapelul de luptă în față. Notezi ora și locul.",
+                "en": "Columns of soldiers march down the boulevard behind their battle flag. You note the time and place."
+              }
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  70,
+                  24
+                ],
+                [
+                  92,
+                  24
+                ],
+                [
+                  92,
+                  54
+                ],
+                [
+                  70,
+                  54
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Militarii care defilează",
+                "en": "Photograph · The parading soldiers"
+              },
+              "when": {
+                "time": "F-3.2"
+              },
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 15
+                }
+              ],
+              "photo": "parade"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  40,
+                  66
+                ],
+                [
+                  66,
+                  66
+                ],
+                [
+                  66,
+                  88
+                ],
+                [
+                  40,
+                  88
+                ]
+              ],
+              "label": {
+                "ro": "Mergi spre Comitetul Județean",
+                "en": "Head for the County Committee"
+              },
+              "when": {
+                "time": "F-3.2",
+                "flag": "elder"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-3.3"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "continental"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "images": {
+            "morning": "ch3_boulevard_1_morning"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  30,
+                  40
+                ],
+                [
+                  60,
+                  40
+                ],
+                [
+                  60,
+                  70
+                ],
+                [
+                  30,
+                  70
+                ]
+              ],
+              "label": {
+                "ro": "Ascultă mulțimea",
+                "en": "Listen to the crowd"
+              },
+              "when": {
+                "time": "F-3.2"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "jeer"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "jeer",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Oamenii de pe trotuar fluieră și huiduie. Cineva le strigă soldaților să meargă acasă.",
+                "en": "People on the pavement whistle and jeer. Someone shouts at the soldiers to go home."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "continental": {
+      "name": {
+        "ro": "Lângă Hotelul Continental",
+        "en": "Near the Hotel Continental"
+      },
+      "report": true,
+      "views": [
+        {
+          "images": {
+            "afternoon": "ch3_continental_0_afternoon"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  10,
+                  42
+                ],
+                [
+                  28,
+                  42
+                ],
+                [
+                  28,
+                  78
+                ],
+                [
+                  10,
+                  78
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu studentul",
+                "en": "Talk to the student"
+              },
+              "when": {
+                "time": "F-3.3",
+                "unless": "student"
+              },
+              "effects": [],
+              "dialog": "student"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  40,
+                  26
+                ],
+                [
+                  66,
+                  26
+                ],
+                [
+                  66,
+                  54
+                ],
+                [
+                  40,
+                  54
+                ]
+              ],
+              "label": {
+                "ro": "Privește spre Comitet",
+                "en": "Look towards the Committee"
+              },
+              "when": {
+                "time": "F-3.3"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "committee"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "committee",
+                    "self",
+                    false
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "armour"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "armour",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Ușile de la intrare sunt deschise. Oameni ies din clădire, alții sunt împinși înapoi. Pe bulevard apar tancuri.",
+                "en": "The front doors are open. People are coming out of the building, others are being pushed back. Tanks appear on the boulevard."
+              }
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  70,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  70,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Rămâi lângă hotel",
+                "en": "Stay by the hotel"
+              },
+              "when": {
+                "time": "F-3.3",
+                "flag": "student"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-3.4"
+                },
+                {
+                  "op": "addClaim",
+                  "value": "shooting"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "shooting",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Spre seară, dinspre Piața Libertății se aud rafale. Oamenii fug pe lângă tine. Notezi ora.",
+                "en": "Towards evening, bursts of gunfire come from Liberty Square. People run past you. You note the time."
+              }
+            },
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  40,
+                  40
+                ],
+                [
+                  58,
+                  40
+                ],
+                [
+                  58,
+                  76
+                ],
+                [
+                  40,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Oprește femeia care vine în fugă",
+                "en": "Stop the woman running towards you"
+              },
+              "when": {
+                "time": "F-3.4",
+                "unless": "runner"
+              },
+              "effects": [],
+              "dialog": "runner"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  70,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  70,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Pleacă spre casă",
+                "en": "Head home"
+              },
+              "when": {
+                "time": "F-3.4",
+                "flag": "runner",
+                "level": "junior"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-3.7"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "stairwell"
+                }
+              ],
+              "message": {
+                "ro": "Pe drum spre casă se întunecă. Pe Calea Girocului se aud focuri. Intri în prima scară de bloc deschisă.",
+                "en": "It grows dark on your way home. Shots ring out on Calea Girocului. You slip into the first open stairwell."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  70,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  70,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Pleacă spre casă pe Calea Girocului",
+                "en": "Head home along Calea Girocului"
+              },
+              "when": {
+                "time": "F-3.4",
+                "flag": "runner",
+                "level": "senior"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-3.6"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "giroc"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "giroc": {
+      "name": {
+        "ro": "Calea Girocului",
+        "en": "Calea Girocului"
+      },
+      "report": true,
+      "views": [
+        {
+          "images": {
+            "evening": "ch3_giroc_0_evening"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  12,
+                  44
+                ],
+                [
+                  30,
+                  44
+                ],
+                [
+                  30,
+                  80
+                ],
+                [
+                  12,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bărbatul de lângă tancuri",
+                "en": "Talk to the man by the tanks"
+              },
+              "when": {
+                "time": "F-3.6",
+                "unless": "neighbour"
+              },
+              "effects": [],
+              "dialog": "neighbour"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  40,
+                  30
+                ],
+                [
+                  68,
+                  30
+                ],
+                [
+                  68,
+                  60
+                ],
+                [
+                  40,
+                  60
+                ]
+              ],
+              "label": {
+                "ro": "Notează ce vezi",
+                "en": "Note what you see"
+              },
+              "when": {
+                "time": "F-3.6"
+              },
+              "effects": [
+                {
+                  "op": "addClaim",
+                  "value": "blocked"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "blocked",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "La intersecția cu strada Lidia stau cinci tancuri oprite. În jurul lor, oameni. Mai încolo, tramvaie oprite. Notezi ora: 18:35.",
+                "en": "Five tanks stand at the junction with Lidia Street. People surround them. Further on, trams have stopped. You note the time: 18:35."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  72,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  72,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Intră în scara unui bloc",
+                "en": "Go into a stairwell"
+              },
+              "when": {
+                "time": "F-3.6",
+                "flag": "neighbour"
+              },
+              "effects": [
+                {
+                  "op": "advanceTime",
+                  "value": "F-3.7"
+                },
+                {
+                  "op": "gotoNode",
+                  "value": "stairwell"
+                }
+              ],
+              "message": {
+                "ro": "Se aud focuri aproape. Oamenii aleargă spre blocuri. O ușă de scară e deschisă.",
+                "en": "Shots ring out close by. People run for the apartment blocks. A stairwell door is open."
+              }
+            }
+          ]
+        },
+        {
+          "images": {
+            "evening": "ch3_giroc_1_evening"
+          },
+          "spots": [
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  40,
+                  30
+                ],
+                [
+                  68,
+                  30
+                ],
+                [
+                  68,
+                  60
+                ],
+                [
+                  40,
+                  60
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Tancurile, de departe",
+                "en": "Photograph · The tanks, from a distance"
+              },
+              "when": {
+                "time": "F-3.6"
+              },
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 20
+                }
+              ],
+              "photo": "tanks"
+            }
+          ]
+        }
+      ]
+    },
+    "stairwell": {
+      "name": {
+        "ro": "Scara blocului",
+        "en": "Stairwell"
+      },
+      "noClock": true,
+      "dark": true,
+      "text": {
+        "ro": "Întuneric. Pe scară sunt mai mulți oameni. Cineva respiră greu. Afară se aud focuri înfundate, apoi liniște.",
+        "en": "Darkness. Several people are on the stairs. Someone is breathing hard. Outside, muffled shots, then silence."
+      },
+      "views": [
+        {
+          "images": {},
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  36,
+                  62
+                ],
+                [
+                  64,
+                  62
+                ],
+                [
+                  64,
+                  76
+                ],
+                [
+                  36,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Răspunde vecinei",
+                "en": "Answer the neighbour"
+              },
+              "when": {
+                "unless": "help"
+              },
+              "effects": [],
+              "dialog": "stairs"
+            },
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  8,
+                  62
+                ],
+                [
+                  32,
+                  62
+                ],
+                [
+                  32,
+                  76
+                ],
+                [
+                  8,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Notează ora și locul",
+                "en": "Note the time and place"
+              },
+              "when": {
+                "unless": "noted"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "noted",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "gunfire"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "gunfire",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Pe genunchi, la lumina unui chibrit, scrii: Calea Girocului, după ora nouă seara, focuri aproape de blocuri.",
+                "en": "On your knee, by the light of a match, you write: Calea Girocului, after nine in the evening, shots close to the flats."
+              }
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  68,
+                  62
+                ],
+                [
+                  92,
+                  62
+                ],
+                [
+                  92,
+                  76
+                ],
+                [
+                  68,
+                  76
+                ]
+              ],
+              "label": {
+                "ro": "Așteaptă până se liniștește",
+                "en": "Wait until it is quiet"
+              },
+              "when": {
+                "flag": "help"
+              },
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "empty_street"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "empty_street": {
+      "name": {
+        "ro": "Calea Girocului, a doua zi",
+        "en": "Calea Girocului, the next morning"
+      },
+      "noClock": true,
+      "period": "dawn",
+      "caption": {
+        "ro": "Liniște. Pași rari pe trotuar.",
+        "en": "Silence. A few footsteps on the pavement."
+      },
+      "views": [
+        {
+          "images": {
+            "dawn": "ch3_empty_street_0_dawn"
+          },
+          "spots": [
+            {
+              "kind": "look",
+              "polygon": [
+                [
+                  30,
+                  36
+                ],
+                [
+                  64,
+                  36
+                ],
+                [
+                  64,
+                  66
+                ],
+                [
+                  30,
+                  66
+                ]
+              ],
+              "label": {
+                "ro": "Privește tramvaiele",
+                "en": "Look at the trams"
+              },
+              "when": {
+                "unless": "seen"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "seen",
+                    true
+                  ]
+                },
+                {
+                  "op": "addClaim",
+                  "value": "trams"
+                },
+                {
+                  "op": "addEvidence",
+                  "value": [
+                    "trams",
+                    "self",
+                    false
+                  ]
+                }
+              ],
+              "message": {
+                "ro": "Tramvaie și un troleibuz cu geamurile sparte stau pe linie. Câteva vitrine sunt arse.",
+                "en": "Trams and a trolleybus with smashed windows stand on the line. Several shop windows are burnt out."
+              }
+            },
+            {
+              "kind": "photograph",
+              "polygon": [
+                [
+                  66,
+                  30
+                ],
+                [
+                  90,
+                  30
+                ],
+                [
+                  90,
+                  60
+                ],
+                [
+                  66,
+                  60
+                ]
+              ],
+              "label": {
+                "ro": "Fotografiază · Tramvaiele oprite",
+                "en": "Photograph · The stranded trams"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "changeEye",
+                  "value": 5
+                }
+              ],
+              "photo": "morning"
+            },
+            {
+              "kind": "navigate",
+              "polygon": [
+                [
+                  8,
+                  60
+                ],
+                [
+                  30,
+                  60
+                ],
+                [
+                  30,
+                  84
+                ],
+                [
+                  8,
+                  84
+                ]
+              ],
+              "label": {
+                "ro": "Mergi acasă",
+                "en": "Go home"
+              },
+              "when": {},
+              "effects": [
+                {
+                  "op": "gotoNode",
+                  "value": "home_kitchen"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "home_kitchen": {
+      "name": {
+        "ro": "Bucătăria bunicii",
+        "en": "Grandmother’s kitchen"
+      },
+      "noClock": true,
+      "period": "dawn",
+      "audio": "night",
+      "caption": {
+        "ro": "Radioul e închis.",
+        "en": "The radio is switched off."
+      },
+      "views": [
+        {
+          "images": {
+            "dawn": "ch3_home_kitchen_0_dawn"
+          },
+          "spots": [
+            {
+              "kind": "talk",
+              "polygon": [
+                [
+                  40,
+                  32
+                ],
+                [
+                  60,
+                  32
+                ],
+                [
+                  60,
+                  72
+                ],
+                [
+                  40,
+                  72
+                ]
+              ],
+              "label": {
+                "ro": "Vorbește cu bunica",
+                "en": "Talk to Grandma"
+              },
+              "when": {
+                "unless": "asked"
+              },
+              "effects": [],
+              "dialog": "grandmother"
+            },
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  8,
+                  56
+                ],
+                [
+                  32,
+                  56
+                ],
+                [
+                  32,
+                  80
+                ],
+                [
+                  8,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Borcanul de zahăr",
+                "en": "Sugar jar"
+              },
+              "when": {
+                "flag": "asked"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "jar"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            },
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  38,
+                  76
+                ],
+                [
+                  62,
+                  76
+                ],
+                [
+                  62,
+                  94
+                ],
+                [
+                  38,
+                  94
+                ]
+              ],
+              "label": {
+                "ro": "În spatele icoanei",
+                "en": "Behind the icon"
+              },
+              "when": {
+                "flag": "asked"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "icon"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            },
+            {
+              "kind": "hide",
+              "polygon": [
+                [
+                  68,
+                  56
+                ],
+                [
+                  92,
+                  56
+                ],
+                [
+                  92,
+                  80
+                ],
+                [
+                  68,
+                  80
+                ]
+              ],
+              "label": {
+                "ro": "Cusut în căptușeala paltonului",
+                "en": "Sewn into your coat lining"
+              },
+              "when": {
+                "flag": "asked"
+              },
+              "effects": [
+                {
+                  "op": "setFlag",
+                  "value": [
+                    "hide",
+                    "coat"
+                  ]
+                },
+                {
+                  "op": "changeEye",
+                  "value": -10
+                },
+                {
+                  "op": "endChapter",
+                  "value": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "times": [
+    {
+      "fact": "F-3.2",
+      "period": "morning",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Pași cadențați și fluierături.",
+        "en": "Marching boots and whistling."
+      }
+    },
+    {
+      "fact": "F-3.3",
+      "period": "afternoon",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Mulțimea se îndreaptă spre Comitet.",
+        "en": "The crowd heads for the Committee."
+      }
+    },
+    {
+      "fact": "F-3.4",
+      "period": "afternoon",
+      "audio": "night",
+      "report": false,
+      "caption": {
+        "ro": "Rafale în depărtare, apoi tăcere.",
+        "en": "Bursts of gunfire in the distance, then silence."
+      }
+    },
+    {
+      "fact": "F-3.6",
+      "period": "evening",
+      "audio": "crowd",
+      "report": true,
+      "caption": {
+        "ro": "Motoare care merg în gol, oameni în jurul tancurilor.",
+        "en": "Idling engines, people around the tanks."
+      }
+    },
+    {
+      "fact": "F-3.7",
+      "period": "evening",
+      "audio": "night",
+      "report": false,
+      "caption": {
+        "ro": "Focuri înfundate, departe. Respirații pe scară.",
+        "en": "Muffled shots, far off. Breathing on the stairs."
+      }
+    }
+  ],
+  "claims": {
+    "parade": {
+      "ro": "Militarii defilează prin oraș cu drapelul de luptă.",
+      "en": "Soldiers are parading through the city with their battle flag."
+    },
+    "jeer": {
+      "ro": "Oamenii îi huiduie pe militari.",
+      "en": "People are jeering at the soldiers."
+    },
+    "taken": {
+      "ro": "Pastorul a fost dus cu forța în timpul nopții.",
+      "en": "The pastor was taken away by force during the night."
+    },
+    "committee": {
+      "ro": "Mulțimea a intrat în Comitetul Județean și a fost respinsă.",
+      "en": "The crowd got into the County Committee and was driven out."
+    },
+    "armour": {
+      "ro": "Armata a scos tancuri pe străzi.",
+      "en": "The army has brought tanks onto the streets."
+    },
+    "shooting": {
+      "ro": "S-a tras în Piața Libertății.",
+      "en": "Shots were fired in Liberty Square."
+    },
+    "blocked": {
+      "ro": "Tancuri sunt blocate pe Calea Girocului.",
+      "en": "Tanks are blocked on Calea Girocului."
+    },
+    "gunfire": {
+      "ro": "S-a tras pe Calea Girocului, și spre blocuri.",
+      "en": "Shots were fired on Calea Girocului, including at the flats."
+    },
+    "trams": {
+      "ro": "Pe Calea Girocului au rămas tramvaie cu geamurile sparte.",
+      "en": "Trams with smashed windows were left on Calea Girocului."
+    }
+  },
+  "sources": {
+    "elder": {
+      "name": {
+        "ro": "Bătrânul de pe trotuar",
+        "en": "Old man on the pavement"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "E furios și vrea să fie auzit.",
+        "en": "He is angry and wants to be heard."
+      }
+    },
+    "neighbours": {
+      "name": {
+        "ro": "Ce spun vecinii bătrânului",
+        "en": "What the old man’s neighbours say"
+      },
+      "kind": "hearsay",
+      "interest": {
+        "ro": "Vestea a trecut prin mai multe guri până la el.",
+        "en": "The news passed through several people before reaching him."
+      }
+    },
+    "student": {
+      "name": {
+        "ro": "Studentul",
+        "en": "Student"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea să se știe că nimeni nu i-a condus.",
+        "en": "He wants it known that nobody led them."
+      }
+    },
+    "runner": {
+      "name": {
+        "ro": "Femeia din Piața Libertății",
+        "en": "Woman from Liberty Square"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "E speriată și vrea să plece.",
+        "en": "She is frightened and wants to get away."
+      }
+    },
+    "neighbour": {
+      "name": {
+        "ro": "Bărbatul de pe Calea Girocului",
+        "en": "Man on Calea Girocului"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Se teme că o fotografie i-ar putea da de gol pe oameni.",
+        "en": "He fears a photograph could give people away."
+      }
+    },
+    "stairs": {
+      "name": {
+        "ro": "Vecina de pe scară",
+        "en": "Neighbour on the stairs"
+      },
+      "kind": "witness",
+      "interest": {
+        "ro": "Vrea ca rănitul să ajungă la spital.",
+        "en": "She wants the wounded man to reach hospital."
+      }
+    },
+    "self": {
+      "name": {
+        "ro": "Însemnarea mea",
+        "en": "My notes"
+      },
+      "kind": "direct",
+      "interest": {
+        "ro": "Am nevoie de o știre.",
+        "en": "I need a story."
+      }
+    }
+  },
+  "photos": {
+    "parade": {
+      "title": {
+        "ro": "Militarii care defilează",
+        "en": "The parading soldiers"
+      },
+      "claim": "parade"
+    },
+    "tanks": {
+      "title": {
+        "ro": "Tancurile, de departe",
+        "en": "The tanks, from a distance"
+      },
+      "claim": "blocked"
+    },
+    "morning": {
+      "title": {
+        "ro": "Tramvaiele oprite",
+        "en": "The stranded trams"
+      },
+      "claim": "trams"
+    }
+  },
+  "dialogs": {
+    "elder": {
+      "name": {
+        "ro": "Bătrân pe trotuar",
+        "en": "Old man on the pavement"
+      },
+      "line": {
+        "ro": "Cu drapel de luptă prin oraș, ca la război. Împotriva cui? A noastră e armata asta.",
+        "en": "Marching through town behind a battle flag, as if it were war. Against whom? This is our own army."
+      },
+      "extra": {
+        "ro": "Am făcut și eu armata. Așa ceva n-am văzut niciodată.",
+        "en": "I did my service too. I never saw anything like this."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce s-a întâmplat azi-noapte?",
+            "en": "What happened last night?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "parade"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "parade",
+                "elder",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "taken"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "taken",
+                "neighbours",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "elder",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Pe pastor l-au luat pe la patru, cu mașina. Așa zic vecinii de pe Cipariu. Și acum, uite, soldați.",
+            "en": "They took the pastor away at about four, by car. That’s what the neighbours on Cipariu say. And now, look, soldiers."
+          }
+        },
+        {
+          "label": {
+            "ro": "Nu strigați, vă aud și ei.",
+            "en": "Keep your voice down, they can hear you."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addClaim",
+              "value": "parade"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "parade",
+                "elder",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "elder",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Să audă! Băieții ăștia nici nu știu de ce i-au scos pe stradă.",
+            "en": "Let them hear! These lads don’t even know why they’ve been sent out."
+          }
+        }
+      ]
+    },
+    "student": {
+      "name": {
+        "ro": "Student la Politehnică",
+        "en": "Polytechnic student"
+      },
+      "line": {
+        "ro": "Am fost înăuntru. Câteva minute. Apoi ne-au împins afară.",
+        "en": "I was inside. For a few minutes. Then they pushed us out."
+      },
+      "extra": {
+        "ro": "Eram mulți, din toate cartierele. Nu ne-a condus nimeni.",
+        "en": "There were lots of us, from every part of town. Nobody was leading us."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Ce ați văzut înăuntru?",
+            "en": "What did you see inside?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "addClaim",
+              "value": "committee"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "committee",
+                "student",
+                false
+              ]
+            },
+            {
+              "op": "addClaim",
+              "value": "armour"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "armour",
+                "student",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "student",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Holuri și birouri goale. Am stat câteva minute, apoi au venit soldații și ne-au scos. Acum scot tancurile.",
+            "en": "Corridors and empty offices. We were there a few minutes, then soldiers came and threw us out. Now they’re bringing out the tanks."
+          }
+        },
+        {
+          "label": {
+            "ro": "Cine v-a dus acolo?",
+            "en": "Who took you there?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "changeEye",
+              "value": 10
+            },
+            {
+              "op": "addClaim",
+              "value": "committee"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "committee",
+                "student",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "student",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nimeni nu ne-a dus! Am mers singuri. Scrieți asta, dacă vreți. Numele meu, nu.",
+            "en": "Nobody took us! We went ourselves. Write that if you like. Not my name."
+          }
+        }
+      ]
+    },
+    "runner": {
+      "name": {
+        "ro": "Femeie care vine dinspre Piața Libertății",
+        "en": "Woman coming from Liberty Square"
+      },
+      "line": {
+        "ro": "Nu mergeți acolo! Au tras… din clădirea diviziei.",
+        "en": "Don’t go there! They fired… from the division building."
+      },
+      "extra": {
+        "ro": "Am văzut oameni căzând. N-am stat să văd mai mult.",
+        "en": "I saw people fall. I didn’t stay to see more."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Sunteți bine? Ce ați văzut?",
+            "en": "Are you all right? What did you see?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "shooting",
+                "runner",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "runner",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Sunt bine. Eram pe colț. Au tras în oameni, din clădire. Plecați de aici.",
+            "en": "I’m all right. I was on the corner. They fired at people, from the building. Get away from here."
+          }
+        },
+        {
+          "label": {
+            "ro": "Unde exact? Câți erau?",
+            "en": "Where exactly? How many were there?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "shooting",
+                "runner",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "runner",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Nu știu câți! În Piața Libertății. Lăsați-mă.",
+            "en": "I don’t know how many! In Liberty Square. Let me go."
+          }
+        }
+      ]
+    },
+    "neighbour": {
+      "name": {
+        "ro": "Bărbat de pe Calea Girocului",
+        "en": "Man on Calea Girocului"
+      },
+      "line": {
+        "ro": "Le-am ieșit în cale. De atunci stau pe loc.",
+        "en": "We stepped out in front of them. They haven’t moved since."
+      },
+      "extra": {
+        "ro": "Unii le dau soldaților țigări. Și băieții din tancuri sunt speriați.",
+        "en": "Some people are handing the soldiers cigarettes. The lads in the tanks are scared too."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Unde mergeau tancurile?",
+            "en": "Where were the tanks going?"
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "blocked",
+                "neighbour",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "neighbour",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Spre centru. Le-am oprit aici, la strada Lidia. Sunt cinci.",
+            "en": "Into the centre. We stopped them here, at Lidia Street. There are five."
+          }
+        },
+        {
+          "label": {
+            "ro": "Dați-vă la o parte, vreau să fotografiez.",
+            "en": "Step aside, I want to take a photo."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": -1
+            },
+            {
+              "op": "changeEye",
+              "value": 10
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "blocked",
+                "neighbour",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "neighbour",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Să fotografiați? Ca să ne găsească după poză? Lăsați aparatul jos.",
+            "en": "A photo? So they can find us from the picture? Put that camera down."
+          }
+        }
+      ]
+    },
+    "stairs": {
+      "name": {
+        "ro": "Vecină de pe scară",
+        "en": "Neighbour on the stairs"
+      },
+      "line": {
+        "ro": "Au tras și spre blocuri. Omul ăsta e rănit la picior și trebuie dus la spital. Jos așteaptă o mașină.",
+        "en": "They fired at the flats as well. This man has a leg wound and needs a hospital. There’s a car waiting downstairs."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Îl ajut să coboare la mașină.",
+            "en": "I’ll help him down to the car."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 2
+            },
+            {
+              "op": "changeEye",
+              "value": 5
+            },
+            {
+              "op": "addClaim",
+              "value": "gunfire"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "gunfire",
+                "stairs",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "help",
+                "carry"
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Ține-l de braț. Încet, pe trepte. Mașina merge la Spitalul Județean.",
+            "en": "Hold his arm. Slowly, on the stairs. The car is going to the County Hospital."
+          }
+        },
+        {
+          "label": {
+            "ro": "Țin ușa și fac loc pe scară.",
+            "en": "I’ll hold the door and clear the stairs."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "addClaim",
+              "value": "gunfire"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "gunfire",
+                "stairs",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "help",
+                "door"
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Bine. Și asta ajută. Ceilalți îl duc jos.",
+            "en": "Good. That helps too. The others will carry him down."
+          }
+        },
+        {
+          "label": {
+            "ro": "Rămân aici și notez ce aud.",
+            "en": "I’ll stay here and write down what I hear."
+          },
+          "effects": [
+            {
+              "op": "addClaim",
+              "value": "gunfire"
+            },
+            {
+              "op": "addEvidence",
+              "value": [
+                "gunfire",
+                "stairs",
+                false
+              ]
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "help",
+                "notes"
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Notează, dacă poți. Cineva trebuie să țină minte ce s-a întâmplat aici.",
+            "en": "Write it down, if you can. Someone has to remember what happened here."
+          }
+        }
+      ]
+    },
+    "grandmother": {
+      "name": {
+        "ro": "Bunica Veta",
+        "en": "Grandmother Veta"
+      },
+      "line": {
+        "ro": "Ai venit… Toată noaptea am stat lângă fereastră. Se auzea până aici.",
+        "en": "You’re back… I sat by the window all night. We could hear it from here."
+      },
+      "choices": [
+        {
+          "label": {
+            "ro": "Sunt bine, bunico. Am notat tot.",
+            "en": "I’m all right, Grandma. I wrote everything down."
+          },
+          "effects": [
+            {
+              "op": "changeTrust",
+              "value": 1
+            },
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Atunci ascunde carnetul odată cu filmul. După noaptea asta, nimic nu mai e sigur.",
+            "en": "Then hide the notebook along with the film. After last night, nothing is safe."
+          }
+        },
+        {
+          "label": {
+            "ro": "Nu pot vorbi acum.",
+            "en": "I can’t talk now."
+          },
+          "effects": [
+            {
+              "op": "setFlag",
+              "value": [
+                "asked",
+                true
+              ]
+            }
+          ],
+          "reply": {
+            "ro": "Bine. Îți fac un ceai. Dar ascunde filmul.",
+            "en": "All right. I’ll make you some tea. But hide the film."
+          }
+        }
+      ]
+    }
+  },
+  "archive": {
+    "facts": [
+      "F-3.1",
+      "F-3.2",
+      "F-3.3",
+      "F-3.4",
+      "F-3.5",
+      "F-3.6",
+      "F-3.7",
+      "F-3.8",
+      "F-3.9",
+      "F-3.10"
+    ],
+    "places": [
+      "house",
+      "committee",
+      "liberty",
+      "cathedral",
+      "decebal",
+      "lipovei",
+      "giroc"
+    ],
+    "sketch": "ch3_giroc_0_sketch",
+    "annotation": "F-3.6"
+  },
+  "timeline": [
+    {
+      "fact": "F-3.2",
+      "label": {
+        "ro": "Militarii defilează prin oraș",
+        "en": "Soldiers parade through the city"
+      }
+    },
+    {
+      "fact": "F-3.3",
+      "label": {
+        "ro": "Mulțimea intră în Comitet",
+        "en": "The crowd enters the Committee"
+      }
+    },
+    {
+      "fact": "F-3.4",
+      "label": {
+        "ro": "Primele focuri, în Piața Libertății",
+        "en": "The first shots, in Liberty Square"
+      }
+    },
+    {
+      "fact": "F-3.6",
+      "label": {
+        "ro": "Tancuri blocate pe Calea Girocului",
+        "en": "Tanks blocked on Calea Girocului"
+      }
+    },
+    {
+      "fact": "F-3.7",
+      "label": {
+        "ro": "Se trage în mai multe cartiere",
+        "en": "Shooting in several districts"
+      }
+    }
+  ],
+  "paper": {
+    "name": "Steagul Banatului",
+    "headline": {
+      "ro": "Puternice angajamente pentru noul an de plan",
+      "en": "Firm pledges for the new plan year"
+    },
+    "body": {
+      "ro": "În întreprinderile județului, activitatea se desfășoară normal. Oamenii muncii își exprimă adeziunea deplină la politica partidului.",
+      "en": "In the county’s enterprises, work continues as normal. Working people express their full support for the policy of the party."
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "article",
+          "equals": "write"
+        },
+        "text": {
+          "ro": "O notă scurtă vorbește despre „acte huliganice” în centrul orașului. Nu pomenește niciun rănit.",
+          "en": "A short note mentions “hooligan acts” in the city centre. It says nothing about anyone wounded."
+        }
+      },
+      {
+        "when": {
+          "flag": "article",
+          "equals": "delay"
+        },
+        "text": {
+          "ro": "Despre duminică, ziarul nu scrie niciun rând.",
+          "en": "The paper prints not a single line about Sunday."
+        }
+      }
+    ]
+  },
+  "summary": {
+    "help": {
+      "carry": {
+        "ro": "L-ai ajutat pe rănit să ajungă la mașina spre spital.",
+        "en": "You helped the wounded man reach the car to the hospital."
+      },
+      "door": {
+        "ro": "Ai ținut ușa și ai făcut loc celor care l-au dus pe rănit.",
+        "en": "You held the door and made room for those carrying the wounded man."
+      },
+      "notes": {
+        "ro": "Ai rămas pe scară și ai notat ce ai auzit.",
+        "en": "You stayed on the stairs and wrote down what you heard."
+      }
+    },
+    "hide": {
+      "jar": {
+        "ro": "Rola e în borcanul de zahăr.",
+        "en": "The film is in the sugar jar."
+      },
+      "icon": {
+        "ro": "Rola e în spatele icoanei.",
+        "en": "The film is behind the icon."
+      },
+      "coat": {
+        "ro": "Rola e cusută în căptușeala paltonului.",
+        "en": "The film is sewn into your coat lining."
+      }
+    },
+    "checked": {
+      "true": {
+        "ro": "Doi bărbați în civil ți-au reținut numele.",
+        "en": "Two men in plain clothes took down your name."
+      }
+    }
+  },
+  "lesson": {
+    "ro": "Pe 17 decembrie, armata a tras în oameni neînarmați, în mai multe locuri din oraș. Reporterul n-a putut fotografia, dar a notat ore și locuri. Uneori, un carnet ținut cu grijă e o dovadă mai bună decât o fotografie.",
+    "en": "On 17 December, the army fired on unarmed people in several parts of the city. The reporter could not take photographs, but noted times and places. Sometimes a carefully kept notebook is better evidence than a photograph."
+  }
+}
