@@ -43,7 +43,8 @@ Licences: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [CC BY 
 | `answer.mp3` | The square answers, no words | [Audience_Booing_2](https://freesound.org/s/150959/), unchaz, CC BY 3.0<br>[audience ClapYell outoors 01.wav](https://freesound.org/s/189830/), klankbeeld, CC BY 3.0<br>[cheeringcrowd_01.wav](https://freesound.org/s/223745/), xtrgamr, CC BY 3.0<br>[angry mob loop.aiff](https://freesound.org/s/316640/), benjaminharveydesign, CC0 1.0<br>[boo 01.wav](https://freesound.org/s/336997/), Corsica_S, CC BY 3.0<br>[cheer 01.wav](https://freesound.org/s/337000/), Corsica_S, CC BY 3.0 |
 | `breath.mp3` | Heavy breathing in the dark | [Respi_calma.wav](https://freesound.org/s/403451/), anez, CC BY 3.0 |
 | `breath2.mp3` | A quick breath in the dark | [29. Respiración agitada.wav](https://freesound.org/s/409743/), las98, CC0 1.0 |
-| `burst.mp3` | Bursts, distant and muffled | [Distant shotgun 1.wav](https://freesound.org/s/431822/), moosegravy, CC0 1.0 |
+| `burst.mp3` | Bursts, distant and muffled | [Maxim Russian machinegun](https://freesound.org/s/160773/), poissonmort, CC BY 3.0 |
+| `burst2.mp3` | A longer burst and an answer, distant and muffled | [Maxim Russian machinegun](https://freesound.org/s/160773/), poissonmort, CC BY 3.0 |
 | `carriage_doors.mp3` | Carriage doors | [Doorslam.wav](https://freesound.org/s/131991/), a-row, CC0 1.0<br>[1950 Ford Mercury interior door slam x2](https://freesound.org/s/319497/), peridactyloptrix, CC BY 3.0 |
 | `cloth.mp3` | Cloth | [paper_rustle_1.wav](https://freesound.org/s/426816/), StarTowerStudio, CC0 1.0 |
 | `cough1.mp3` | A cough outdoors | [Dry cough.wav](https://freesound.org/s/432380/), Fedor_Ogon, CC0 1.0 |
@@ -71,8 +72,8 @@ Licences: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [CC BY 
 | `radio_car.mp3` | Police car radio, unintelligible | [Limits of science and technology](https://freesound.org/s/400726/), Fynixx, CC0 1.0<br>[New home in the stars](https://freesound.org/s/400727/), Fynixx, CC0 1.0 |
 | `running.mp3` | People running past | [RunningPast.wav](https://freesound.org/s/250940/), edwar64896, CC BY 3.0 |
 | `scissors.mp3` | Scissors cutting paper | [Scissors cutting paper 2](https://freesound.org/s/397609/), swordofkings128, CC0 1.0 |
-| `shots1.mp3` | One shot, distant and muffled | [Distant shotgun 1.wav](https://freesound.org/s/431822/), moosegravy, CC0 1.0 |
-| `shots2.mp3` | Two shots, distant and muffled | [Distant shotgun 1.wav](https://freesound.org/s/431822/), moosegravy, CC0 1.0<br>[Very distant shot.wav](https://freesound.org/s/431828/), moosegravy, CC0 1.0 |
+| `shots1.mp3` | One shot, distant and muffled | [Rifle-223 cal (take 1)](https://freesound.org/s/87562/), knufds, CC BY 3.0 |
+| `shots2.mp3` | Two shots, distant and muffled | [Distent gunshot](https://freesound.org/s/387477/), CosmicEmbers, CC BY 3.0<br>[Rifle-223 cal (take 1)](https://freesound.org/s/87562/), knufds, CC BY 3.0 |
 | `shutter.mp3` | Mechanical film camera: shutter and film advance | Synthetic, made for this project |
 | `siren.mp3` | A siren far away | [20061012.distant.ambulance.wav](https://freesound.org/s/23750/), dobroide, CC BY 3.0 |
 | `stairs.mp3` | Steps on a staircase | [Stairs.wav](https://freesound.org/s/138462/), campl, CC BY 3.0 |
