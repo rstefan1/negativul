@@ -80,11 +80,6 @@ function strike(c){
   burst(hit+vary(.045,.25),{type:'highpass',f:4300,peak:.2,decay:.007})
   tone(hit+vary(.047,.25),{f:vary(6100),peak:.03,decay:.012})
 }
-function bell(){
-  const t=ctx.currentTime+.005
-  burst(t,{type:'highpass',f:5000,peak:.08,decay:.006})
-  for(const [f,g,d] of [[2093,.2,1.3],[5650,.07,.55],[9120,.025,.25]])tone(t,{f,peak:g,decay:d,at:.002})
-}
 // The return lever: the platen turns one line, then the carriage slides back to the margin and stops.
 function carriage(){
   const t=ctx.currentTime+.005
@@ -129,14 +124,13 @@ export function typeset(root,{still=false,volume=0}={}){
   }
   if(!queue.length)return
   const sound=audio(volume)
-  // Lines as they wrap on screen: the bell rings a few letters before the margin.
+  // Lines as they wrap on screen: the carriage returns at each new line.
   const steps=[]
   queue.forEach((keys,n)=>{
     if(n)steps.push({cr:true})
     const top=keys.map(k=>k.offsetTop),wraps=(a,b)=>top[b]>top[a]+2
     keys.forEach((k,i)=>{
       if(i&&wraps(i-1,i))steps.push({cr:true})
-      if(wraps(i,i+7)&&!wraps(i,i+6))steps.push({bell:true})
       steps.push({k})
     })
   })
@@ -153,11 +147,6 @@ export function typeset(root,{still=false,volume=0}={}){
     if(step.cr){
       if(sound)carriage()
       run.timer=setTimeout(tick,420+Math.random()*120)
-      return
-    }
-    if(step.bell){
-      if(sound)bell()
-      tick()
       return
     }
     const c=step.k.textContent
