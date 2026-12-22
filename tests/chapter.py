@@ -575,7 +575,29 @@ def run(browser, lang, junior, method='keyboard'):
         flags=state('ch5')['flags']
         assert flags['statement']=='refused' and flags['found']=='lost' and flags['hat']==('work' if junior else 'silent')
         assert state('ch5')['cards']['weapons']
+        # A finished day can be played again from the chapter list; the other days keep their record.
+        kept={id: state(id) for id in ['ch0','ch1','ch3','ch7']}
+        label('chapters')
+        click('button:has-text("'+second['title'][lang]+'")')
+        assert t['replayDay'] in page.inner_text('body') and t['replayArticle'] in page.inner_text('body')
+        label('seeEnd')
+        assert second['lesson'][lang] in page.inner_text('body')
+        # The next day is finished as well, so it is offered again instead of opening on its last page.
+        label('nextChapter')
+        assert t['replayDay'] in page.inner_text('body') and third['title'][lang] in page.inner_text('body')
+        press('Escape')
         label('menu')
+        label('chapters')
+        click('button:has-text("'+second['title'][lang]+'")')
+        label('again')
+        again=state('ch2')
+        assert again['page'] in ['consequence','notice','context'] and again['cards']=={} and again['photos']==[]
+        assert {id: state(id) for id in kept}==kept
+        label('menu')
+        label('chapters')
+        assert page.locator('button:has-text("'+third['title'][lang]+'")').count()==1
+        # Escape goes back to the menu the list was opened from.
+        press('Escape')
         label('reset')
         assert t['sure'] in page.inner_text('body')
         click('.primary')

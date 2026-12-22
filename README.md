@@ -56,6 +56,8 @@ Joi și vineri, 21–22 decembrie. La gară vorbești cu un om adus cu trenul di
 
 ### Epilogul
 
+O zi terminată apare cu ✓ în meniul Capitole și poate fi jucată din nou. Se înlocuiesc doar notițele, fotografiile și alegerile din acea zi, iar articolul din epilog se scrie din nou.
+
 „Ce rămâne” se deschide de la finalul Capitolului 7 sau din meniul Capitole. Alegi 4–6 informații din carnetul tuturor zilelor, fiecare cu starea ei (confirmat, neconfirmat, zvon), și 1–3 fotografii dintre cele aduse la masa de scris. Recenzia redacției libere dă trei note din 10: exactitate, protecția oamenilor, curaj și perseverență. Fiecare notă își arată motivele: zvonurile publicate, fețele și numele expuse, declarația, percheziția, încrederea. Urmează unul dintre cele patru finaluri: Martorul, Senzaționalistul, Cel care a ars puntea, Tăcutul. Apoi lecția despre cifrele umflate (mai scurtă la Gimnaziu), harta cu toate locurile (alegi un loc și compari ce ai notat acolo cu ce arată arhiva), un minut de liniște opțional cu o lumânare desenată din cod și cinci întrebări. Epilogul nu are imagini noi. Regulile și textele sunt în `content/epilogue.json`, iar calculul notelor e în `js/epilogue.mjs`.
 
 
@@ -139,6 +141,8 @@ Wednesday, 20 December. You march in the workers’ column with Uncle Petru, and
 Thursday and Friday, 21–22 December. At the station you talk to a man brought by train from Oltenia, who was told Timișoara was full of hooligans. In Opera Square, people hand out bread to the newcomers, and some of them leave their clubs by the wall. In the evening you stand at the printing works gate. After a night told only in text, on the 22nd you pick up the manifesto “A căzut tirania!” in four languages and hear on the radio that Ceaușescu has fled. The news only becomes confirmed once you check it against the newsroom telex. Bârsan tells you: “Write.” At your desk you choose the headline, the quotations and the photographs. Dragan brings the rumour of “thousands dead” (Z-3), which you can refuse, mark as unconfirmed or publish. The shooting on the evening of the 22nd is only heard, without saying who is firing. Your choices carry over into the epilogue, which comes next. Nine scenes and the sketch are `planned`.
 
 ### Epilogue
+
+A finished day is marked ✓ in the Chapters menu and can be played again. Only the notes, photographs and choices from that day are replaced, and the article in the epilogue is written again.
 
 “What remains” opens from the end of Chapter 7 or from the Chapters menu. You pick 4–6 facts from your notebook across every day, each shown with its status (confirmed, unconfirmed, rumour), and 1–3 of the photographs that reached your desk. The free newsroom’s review gives three marks out of 10: accuracy, protecting people, and courage and persistence. Each mark lists its reasons: rumours printed, faces and names exposed, the statement, the search, people’s trust. One of four endings follows: The witness, The sensationalist, The one who burned the bridge, The silent one. Then come the lesson on inflated death tolls (shorter at middle-school level), the map of every place (select one to compare what you noted there with what the archive shows), an optional minute of silence with a candle drawn in code, and five questions. The epilogue has no new images. Rules and texts live in `content/epilogue.json`; the marks are worked out in `js/epilogue.mjs`.
 

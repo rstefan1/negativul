@@ -49,7 +49,7 @@ const prefs=data.settings
 // The epilogue is not a day of its own: it reads every run and keeps the last day loaded.
 let ch=chapters[data.active]??chapters[ids.at(-1)], s=data.runs[ch.id]
 // A returning player with a saved day goes straight to the resume screen, with the language already chosen.
-let screen=dev?'dev':!jump&&(s||data.active==='epilogue')?'resume':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence,term
+let screen=dev?'dev':!jump&&(s||data.active==='epilogue')?'resume':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence,term,chosen
 let t,handlers=[],hint=0,timer,focusBefore,lastFlash=0,lastTransition=0
 const audio=createAudio(soundtrack)
 const local=value=>value[prefs.lang]
@@ -149,6 +149,21 @@ function quiet(on){
   if(on)silenceTimer=setTimeout(()=>quiet(false),60000)
   render()
 }
+// A finished day stays on its last page. Choosing it again offers to play it from the start or to see how it ended.
+const finished=id=>id==='epilogue'?['final','development'].includes(data.epilogue?.page):
+  !!data.runs[id]?.unlocked&&['archive','end'].includes(data.runs[id].page)
+const resume=id=>id==='epilogue'?enterEpilogue():enter(id)
+function visit(id){
+  if(finished(id)){chosen=id;openPanel('finished')}
+  else resume(id)
+}
+// Only the chosen day starts over; its archive and the days after it stay open.
+function replay(id){
+  // The article quotes the notebook of every day, so it is written again.
+  delete data.epilogue
+  if(id!=='epilogue')data.runs[id]={...start(chapters[id],data.runs[ids[ids.indexOf(id)-1]]),unlocked:true}
+  resume(id)
+}
 const following=()=>ids[ids.indexOf(ch.id)+1]
 // A chapter opens once the previous day has reached its archive file, or once it has been started.
 const open=id=>!ids.indexOf(id)||data.runs[id]||data.runs[ids[ids.indexOf(id)-1]]?.unlocked
@@ -244,9 +259,15 @@ function panelPage(){
       try{localStorage.removeItem('negative.save');localStorage.removeItem('negative.dev')}catch{}
       location.replace(location.pathname)
     },'primary')}`,
-    chapters:()=>ids.filter(open).map(id=>button(heading(chapters[id])+' · '+local(chapters[id].title),
-      ()=>{if(s)enter(id);else dismiss()})).join('')+
-      (data.runs[ids.at(-1)]?.unlocked?button(t.epilogue+' · '+local(epilogue.title),enterEpilogue):''),
+    chapters:()=>ids.filter(open).map(id=>button((finished(id)?'✓ ':'')+heading(chapters[id])+' · '+local(chapters[id].title),
+      ()=>{if(s)visit(id);else dismiss()})).join('')+
+      (finished(ids.at(-1))?button((finished('epilogue')?'✓ ':'')+t.epilogue+' · '+local(epilogue.title),()=>visit('epilogue')):''),
+    finished:()=>{
+      const last=chosen==='epilogue',c=last?epilogue:chapters[chosen]
+      return `<h1>${last?t.epilogue:heading(c)} · ${local(c.title)}</h1>
+        <p class="lead">${last?t.replayEpilogue:t.replayDay+(data.epilogue?' '+t.replayArticle:'')}</p>
+        <nav>${primary(t.again,()=>replay(chosen))}${button(t.seeEnd,()=>resume(chosen))}</nav>`
+    },
     archives:()=>ids.filter(id=>data.runs[id]?.unlocked).map(id=>button(local(chapters[id].date),()=>{
       archiveChapter=chapters[id];panel='archive';back='archives';render()
     })).join('')||t.empty
@@ -469,7 +490,7 @@ function end(){
     ${typed(t.photos+' · '+s.photos.length+' · '+t.filmLeft+' '+(frames(ch,s)-s.photos.length),ch.id+':end:photos','p')}
     <div data-after><p class="lead">${local(ch.lesson)}</p></div>`+
     foot(book()+button(t.archive,()=>advance('archive')),
-      following()?primary(t.nextChapter,()=>enter(following())):primary(t.epilogue,enterEpilogue)))
+      following()?primary(t.nextChapter,()=>visit(following())):primary(t.epilogue,()=>visit('epilogue'))))
 }
 // The epilogue reads every day played: the article, its review, the lesson, the places and a short quiz.
 const fill=(text,values)=>text.replace(/\{(\w+)\}/g,(_,k)=>values[k])
@@ -567,7 +588,7 @@ function epilogueQuiz(){
 }
 function epilogueFinal(){
   return page(epilogueHead()+`<h1>${local(epilogue.title)}</h1><p class="lead">${local(epilogue.final)}</p>
-    <nav>${button(t.archives,()=>openPanel('archives'))}${button(t.again,()=>openPanel('reset'))}</nav>`+
+    <nav>${button(t.archives,()=>openPanel('archives'))}${button(t.chapters,()=>openPanel('chapters'))}${button(t.restart,()=>openPanel('reset'))}</nav>`+
     foot(stamp(name()),primary(local(epilogue.development.title),()=>go('development'))))
 }
 // “Developing”: what came to light after 22 December.
