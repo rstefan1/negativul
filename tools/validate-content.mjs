@@ -39,6 +39,11 @@ const places=unique(load('content/history/places','places'))
 const images=unique(load('content/images.manifest','images'))
 const ids=load('content/chapters/index')
 for(const p of Object.values(places))for(const id of p.factIds)assert(facts[id],id)
+// Lists shown to the player run by day and hour. Rumours (Z) follow the facts; facts without an hour are skipped.
+const hour=f=>f.date+' '+f.time.match(/^\d+:\d+/)[0].padStart(5,'0')
+const chronological=(ids,where)=>ids.map(id=>facts[id]).filter(f=>f.id.startsWith('F')&&f.date&&f.time)
+  .reduce((prev,f)=>{assert(!prev||hour(prev)<=hour(f),where+' '+f.id+' out of order');return f},null)
+for(const p of Object.values(places))chronological(p.factIds,p.id)
 for(const f of Object.values(facts))if(f.place)assert(places[f.place],f.id)
 for(const img of Object.values(images)){
   if(img.status==='placeholder')assert(statSync(img.path.replace('.webp','.en.webp')).size<=350000,img.id)
@@ -60,6 +65,7 @@ function validate(ch){
     for(const id of ch.walk.route)assert(ch.nodes[id],id)
   }
   const a=ch.archive
+  chronological(a.facts,ch.id)
   for(const id of [...ch.context,...a.facts,...times,...(a.annotation?[a.annotation]:[])])assert(facts[id],id)
   for(const id of a.places)assert(places[id],id)
   for(const [id,n] of Object.entries(ch.nodes))if(n.place)assert(places[n.place],id)
