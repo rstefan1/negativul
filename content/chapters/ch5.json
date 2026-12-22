@@ -150,6 +150,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   40,
@@ -397,6 +398,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   40,
@@ -573,6 +575,7 @@
             },
             {
               "kind": "look",
+              "sound": "page",
               "polygon": [
                 [
                   36,
@@ -616,6 +619,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "pen",
               "polygon": [
                 [
                   8,
@@ -666,6 +670,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "leaflets",
               "polygon": [
                 [
                   66,
@@ -716,6 +721,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   40,
@@ -761,7 +767,7 @@
         "ro": "Acasă, după percheziție",
         "en": "Home, after the search"
       },
-      "audio": "night",
+      "audio": "searched_home",
       "views": [
         {
           "images": {
@@ -823,6 +829,7 @@
             },
             {
               "kind": "look",
+              "sound": "jar",
               "polygon": [
                 [
                   8,
@@ -870,6 +877,7 @@
             },
             {
               "kind": "look",
+              "sound": "wood",
               "polygon": [
                 [
                   38,
@@ -913,6 +921,7 @@
             },
             {
               "kind": "look",
+              "sound": "cloth",
               "polygon": [
                 [
                   68,
@@ -997,6 +1006,7 @@
             },
             {
               "kind": "look",
+              "sound": "wood",
               "polygon": [
                 [
                   8,
@@ -1071,6 +1081,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "leaflets",
               "polygon": [
                 [
                   40,
@@ -1112,7 +1123,7 @@
     {
       "fact": "F-5.1",
       "period": "morning",
-      "audio": "crowd",
+      "audio": "factory_gate",
       "report": true,
       "caption": {
         "ro": "Sirena fabricii tace. Oamenii stau în fața porții.",
@@ -1122,7 +1133,7 @@
     {
       "fact": "F-5.2",
       "period": "morning",
-      "audio": "crowd",
+      "audio": "factory_hall",
       "report": true,
       "caption": {
         "ro": "Utilajele sunt oprite. Afară, motorul unui camion.",
@@ -1132,7 +1143,7 @@
     {
       "fact": "F-5.3",
       "period": "morning",
-      "audio": "night",
+      "audio": "factory_shots",
       "report": false,
       "caption": {
         "ro": "Focuri afară. Oamenii se lipesc de pereți.",
@@ -1142,7 +1153,7 @@
     {
       "fact": "F-5.4",
       "period": "afternoon",
-      "audio": "city",
+      "audio": "newsroom_phone",
       "report": false,
       "caption": {
         "ro": "Telefonul din redacție sună și nimeni nu răspunde.",
@@ -1152,7 +1163,7 @@
     {
       "fact": "F-5.5",
       "period": "evening",
-      "audio": "night",
+      "audio": "searched_home",
       "report": true,
       "clock": {
         "ro": "Seara",

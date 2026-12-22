@@ -533,12 +533,14 @@
         "ro": "Mulțimea cântă. Dinspre parc se aud focuri. Oamenii fug. Fugi și tu, pe o stradă laterală, fără să te uiți înapoi.",
         "en": "The crowd is singing. Shots ring out from the direction of the park. People run. You run too, down a side street, without looking back."
       },
+      "audio": "cathedral_dark",
       "views": [
         {
           "images": {},
           "spots": [
             {
               "kind": "look",
+              "sound": "pen",
               "polygon": [
                 [
                   8,
@@ -592,6 +594,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   66,
@@ -674,6 +677,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "leaflets",
               "polygon": [
                 [
                   10,
@@ -724,6 +728,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "pen",
               "polygon": [
                 [
                   10,
@@ -816,6 +821,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "pen",
               "polygon": [
                 [
                   66,
@@ -912,6 +918,7 @@
         "ro": "Miros de clor. Un bec bâzâie.",
         "en": "A smell of chlorine. A light bulb hums."
       },
+      "audio": "service_corridor",
       "views": [
         {
           "images": {
@@ -920,6 +927,7 @@
           "spots": [
             {
               "kind": "look",
+              "sound": "page",
               "polygon": [
                 [
                   30,
@@ -973,6 +981,7 @@
             },
             {
               "kind": "look",
+              "sound": "door",
               "polygon": [
                 [
                   62,
@@ -1019,6 +1028,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   8,
@@ -1058,11 +1068,11 @@
         "ro": "Bucătăria bunicii",
         "en": "Grandmother’s kitchen"
       },
-      "audio": "night",
       "caption": {
         "ro": "Televizorul, cu sonorul dat la minimum.",
         "en": "The television, with the sound turned right down."
       },
+      "audio": "kitchen_tv",
       "views": [
         {
           "images": {
@@ -1101,6 +1111,7 @@
             },
             {
               "kind": "hide",
+              "sound": "jar",
               "polygon": [
                 [
                   8,
@@ -1146,6 +1157,7 @@
             },
             {
               "kind": "hide",
+              "sound": "wood",
               "polygon": [
                 [
                   38,
@@ -1191,6 +1203,7 @@
             },
             {
               "kind": "hide",
+              "sound": "cloth",
               "polygon": [
                 [
                   68,
@@ -1243,7 +1256,7 @@
     {
       "fact": "F-4.2",
       "period": "morning",
-      "audio": "city",
+      "audio": "patrol",
       "report": true,
       "clock": {
         "ro": "Dimineața",
@@ -1257,7 +1270,7 @@
     {
       "fact": "F-4.3",
       "period": "morning",
-      "audio": "city",
+      "audio": "hospital_gate",
       "report": true,
       "caption": {
         "ro": "Motorul unei ambulanțe care nu e lăsată să intre.",
@@ -1267,7 +1280,7 @@
     {
       "fact": "F-4.5",
       "period": "dusk",
-      "audio": "singing",
+      "audio": "cathedral_steps",
       "report": false,
       "caption": {
         "ro": "Mulțimea cântă pe trepte.",
@@ -1277,7 +1290,7 @@
     {
       "fact": "F-4.6",
       "period": "evening",
-      "audio": "night",
+      "audio": "hospital_hall",
       "report": false,
       "clock": {
         "ro": "Seara",

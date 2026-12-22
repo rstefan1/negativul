@@ -127,6 +127,10 @@
                           "hide"
                         ]
                       },
+                      "sound": {
+                        "type": "string",
+                        "minLength": 1
+                      },
                       "polygon": {
                         "type": "array",
                         "items": {

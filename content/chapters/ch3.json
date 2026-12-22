@@ -466,6 +466,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   60,
@@ -652,6 +653,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   84,
@@ -786,6 +788,7 @@
             },
             {
               "kind": "look",
+              "sound": "match",
               "polygon": [
                 [
                   8,
@@ -839,6 +842,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   68,
@@ -891,6 +895,7 @@
         "ro": "Liniște. Pași rari pe trotuar.",
         "en": "Silence. A few footsteps on the pavement."
       },
+      "audio": "empty_dawn",
       "views": [
         {
           "images": {
@@ -985,6 +990,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   4,
@@ -1026,7 +1032,6 @@
       },
       "noClock": true,
       "period": "dawn",
-      "audio": "night",
       "clock": {
         "ro": "Zori · 18 decembrie",
         "en": "Dawn · 18 December"
@@ -1035,6 +1040,7 @@
         "ro": "Radioul e închis.",
         "en": "The radio is switched off."
       },
+      "audio": "kitchen",
       "views": [
         {
           "images": {
@@ -1089,6 +1095,7 @@
             },
             {
               "kind": "hide",
+              "sound": "jar",
               "polygon": [
                 [
                   11,
@@ -1134,6 +1141,7 @@
             },
             {
               "kind": "hide",
+              "sound": "wood",
               "polygon": [
                 [
                   84,
@@ -1179,6 +1187,7 @@
             },
             {
               "kind": "hide",
+              "sound": "cloth",
               "polygon": [
                 [
                   83,
@@ -1231,7 +1240,7 @@
     {
       "fact": "F-3.2",
       "period": "morning",
-      "audio": "crowd",
+      "audio": "parade",
       "report": true,
       "caption": {
         "ro": "Pași cadențați și fluierături.",
@@ -1241,7 +1250,7 @@
     {
       "fact": "F-3.3",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "crowd_marching",
       "report": true,
       "caption": {
         "ro": "Mulțimea se îndreaptă spre Comitet.",
@@ -1251,7 +1260,7 @@
     {
       "fact": "F-3.4",
       "period": "afternoon",
-      "audio": "night",
+      "audio": "shots_silence",
       "report": false,
       "caption": {
         "ro": "Rafale în depărtare, apoi tăcere.",
@@ -1261,7 +1270,7 @@
     {
       "fact": "F-3.6",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "tanks",
       "report": true,
       "caption": {
         "ro": "Motoare care merg în gol, oameni în jurul tancurilor.",
@@ -1271,7 +1280,7 @@
     {
       "fact": "F-3.7",
       "period": "evening",
-      "audio": "night",
+      "audio": "stairwell",
       "report": false,
       "caption": {
         "ro": "Focuri înfundate, departe. Respirații pe scară.",

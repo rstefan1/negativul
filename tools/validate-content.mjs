@@ -1,8 +1,9 @@
-import {readFileSync,statSync} from 'node:fs'
+import {readFileSync,readdirSync,statSync} from 'node:fs'
 import assert from 'node:assert/strict'
 import {start,available,allows,apply,imageAt,trust,choicesFor} from '../js/state.mjs'
 import {review,notes} from '../js/epilogue.mjs'
 import {matcher} from '../js/glossary.mjs'
+import {needs} from '../js/audio.js'
 
 const read=file=>readFileSync(file,'utf8')
 function schema(v,r,path){
@@ -34,6 +35,16 @@ function unique(list){
   assert.equal(Object.keys(map).length,list.length)
   return map
 }
+const {scenes,actions}=load('content/audio')
+// Every sound a scene or an action names exists, stays small and has its source credited; no file is left unused.
+const heard=new Set(Object.values(actions)),scenesUsed=new Set(['silence'])
+for(const [name,scene] of Object.entries(scenes)){
+  assert(scene.loops.length,name)
+  for(const l of scene.loops)assert(l.gain>0&&l.gain<=1&&(!l.to||l.to>(l.from??0)),name+' '+l.sound)
+  for(const e of scene.events??[])assert(e.sounds.length&&e.gain>0&&e.gain<=1&&e.every.length===2&&e.every[0]>0&&e.every[0]<=e.every[1],name+' '+e.sounds)
+  needs(scene).forEach(n=>heard.add(n))
+}
+function plays(name,where){assert(scenes[name],where+' has no sound scene '+name);scenesUsed.add(name)}
 const facts=unique(load('content/history/facts','facts'))
 const places=unique(load('content/history/places','places'))
 const images=unique(load('content/images.manifest','images'))
@@ -54,7 +65,7 @@ for(const img of Object.values(images)){
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
-for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/glossary.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','style.css']){
+for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/glossary.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','js/audio.js','style.css']){
   assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
 }
 function validate(ch){
@@ -70,7 +81,7 @@ function validate(ch){
   for(const id of a.places)assert(places[id],id)
   for(const [id,n] of Object.entries(ch.nodes))if(n.place)assert(places[n.place],id)
   assert(images[a.sketch]?.type==='sketch'&&(a.note||places[facts[a.annotation]?.place]),a.sketch)
-  for(const m of ch.times){statSync('assets/audio/'+m.audio+'.wav');assert(facts[m.fact].time||m.clock,m.fact)}
+  for(const m of ch.times){plays(m.audio,m.fact);assert(facts[m.fact].time||m.clock,m.fact)}
   for(const [i,event] of ch.timeline.entries()){
     assert(times.includes(event.fact)&&(!i||times.indexOf(event.fact)>times.indexOf(ch.timeline[i-1].fact)),event.fact)
   }
@@ -90,7 +101,7 @@ function validate(ch){
   for(const d of Object.values(ch.dialogs))[...d.choices,...(d.wary?.choices??[])].forEach(action)
   for(const rule of ch.enter??[])action(rule)
   for(const [id,n] of Object.entries(ch.nodes)){
-    if(n.audio)statSync('assets/audio/'+n.audio+'.wav')
+    if(n.audio)plays(n.audio,ch.id+' '+id)
     assert(n.views.length<=4)
     for(const [i,v] of n.views.entries()){
       for(const [period,ref] of Object.entries(v.images)){
@@ -98,6 +109,7 @@ function validate(ch){
         assert(img?.node===id&&img.view===i&&img.timeOfDay===period&&img.chapter===ch.id,ref)
       }
       for(const item of v.spots){
+        if(item.sound)heard.add(item.sound)
         if(item.kind==='talk')assert(ch.dialogs[item.dialog],item.dialog)
         if(item.kind==='photograph')assert(ch.photos[item.photo],item.photo)
         assert(item.polygon.length>=3&&item.polygon.every(pair=>pair.length===2&&pair.every(x=>x>=0&&x<=100)))
@@ -145,6 +157,13 @@ for(const id of ids){
   assert.equal(ch.id,id)
   validate(ch)
 }
+assert.deepEqual(Object.keys(scenes).filter(n=>!scenesUsed.has(n)),[],'unused sound scenes')
+const credits=read('assets/audio/CREDITS.md')
+for(const name of heard){
+  assert(statSync('assets/audio/'+name+'.mp3').size<=400000,name)
+  assert(credits.includes('`'+name+'.mp3`'),name+' has no credit')
+}
+assert.deepEqual(readdirSync('assets/audio').filter(f=>f.endsWith('.mp3')&&!heard.has(f.slice(0,-4))),[],'unused sounds')
 // The epilogue: facts exist, each question has one right answer and every ending can be reached.
 const chapters={}
 for(const id of ids)chapters[id]=JSON.parse(read('content/chapters/'+id+'.json'))

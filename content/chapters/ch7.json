@@ -38,7 +38,7 @@
     {
       "fact": "F-7.1",
       "period": "dawn",
-      "audio": "city",
+      "audio": "station",
       "report": true,
       "caption": {
         "ro": "Frâne de tren, uși trântite, pași mulți pe peron.",
@@ -48,7 +48,7 @@
     {
       "fact": "F-7.2",
       "period": "morning",
-      "audio": "crowd",
+      "audio": "bread_and_tea",
       "report": true,
       "caption": {
         "ro": "Oameni care împart pâine și ceai.",
@@ -58,7 +58,7 @@
     {
       "fact": "F-7.4",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "closed_gate",
       "report": true,
       "caption": {
         "ro": "Voci în fața unei porți închise.",
@@ -68,7 +68,7 @@
     {
       "fact": "F-7.5",
       "period": "morning",
-      "audio": "crowd",
+      "audio": "leaflets",
       "report": true,
       "caption": {
         "ro": "Foi de hârtie care trec din mână în mână.",
@@ -78,7 +78,7 @@
     {
       "fact": "F-7.6",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "news",
       "report": true,
       "caption": {
         "ro": "Un radio cu bruiaj, apoi piața strigă.",
@@ -88,7 +88,7 @@
     {
       "fact": "F-7.7",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "army_speech",
       "report": true,
       "caption": {
         "ro": "O voce în megafon. Aplauze lungi.",
@@ -98,7 +98,7 @@
     {
       "fact": "F-7.9",
       "period": "evening",
-      "audio": "night",
+      "audio": "desk",
       "report": false,
       "clock": {
         "ro": "Seara",
@@ -764,6 +764,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   66,
@@ -854,12 +855,14 @@
         "ro": "Nu dormi. Pe la trei, bunica pornește radioul, încet: un post străin vorbește despre Timișoara. Afară e liniște. Dimineața rupi o filă din calendarul din bucătărie. Vineri, 22 decembrie.",
         "en": "You cannot sleep. Around three, Grandma turns on the radio, quietly: a foreign station is talking about Timișoara. Outside, all is quiet. In the morning you tear a page off the kitchen calendar. Friday, 22 December."
       },
+      "audio": "night_radio",
       "views": [
         {
           "images": {},
           "spots": [
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   62,
@@ -913,6 +916,7 @@
           "spots": [
             {
               "kind": "pickup",
+              "sound": "leaflets",
               "polygon": [
                 [
                   34,
@@ -997,6 +1001,7 @@
             },
             {
               "kind": "look",
+              "sound": "tuning",
               "polygon": [
                 [
                   70,
@@ -1102,6 +1107,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   66,
@@ -1178,6 +1184,7 @@
         "ro": "Redacția",
         "en": "The newsroom"
       },
+      "audio": "newsroom_telex",
       "views": [
         {
           "images": {
@@ -1216,6 +1223,7 @@
             },
             {
               "kind": "look",
+              "sound": "telex_short",
               "polygon": [
                 [
                   66,
@@ -1265,6 +1273,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "wood",
               "polygon": [
                 [
                   66,
@@ -1507,6 +1516,7 @@
             },
             {
               "kind": "look",
+              "sound": "leaflets",
               "polygon": [
                 [
                   40,

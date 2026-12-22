@@ -29,6 +29,7 @@
         "ro": "Piața Maria",
         "en": "Maria Square"
       },
+      "audio": "tram_stop",
       "views": [
         {
           "images": {
@@ -151,7 +152,6 @@
           ]
         }
       ],
-      "audio": "tram",
       "caption": {
         "ro": "Se aude tramvaiul.",
         "en": "A tram rattles past."
@@ -740,6 +740,7 @@
                 }
               ],
               "kind": "look",
+              "sound": "door",
               "polygon": [
                 [
                   33,
@@ -926,6 +927,7 @@
                 }
               ],
               "kind": "look",
+              "sound": "leaflets",
               "polygon": [
                 [
                   66,
@@ -1004,6 +1006,7 @@
         "ro": "Redacția",
         "en": "Newsroom"
       },
+      "audio": "newsroom_night",
       "views": [
         {
           "images": {
@@ -1017,6 +1020,7 @@
               },
               "effects": [],
               "kind": "talk",
+              "sound": "door",
               "polygon": [
                 [
                   43,
@@ -1084,6 +1088,7 @@
         "ro": "Bucătăria bunicii",
         "en": "Grandmother’s kitchen"
       },
+      "audio": "kitchen",
       "views": [
         {
           "images": {
@@ -1097,6 +1102,7 @@
               },
               "effects": [],
               "kind": "talk",
+              "sound": "jar",
               "polygon": [
                 [
                   46,
@@ -1151,6 +1157,7 @@
                 }
               ],
               "kind": "hide",
+              "sound": "wood",
               "polygon": [
                 [
                   12,
@@ -1228,7 +1235,7 @@
     {
       "fact": "F-1.1",
       "period": "morning",
-      "audio": "city",
+      "audio": "morning_city",
       "caption": {
         "ro": "Orașul se trezește.",
         "en": "The city is waking up."
@@ -1238,7 +1245,7 @@
     {
       "fact": "F-1.2",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "pavement_voices",
       "caption": {
         "ro": "Voci pe trotuar.",
         "en": "Voices on the pavement."
@@ -1248,7 +1255,7 @@
     {
       "fact": "F-1.3",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "crowd_growing",
       "caption": {
         "ro": "Murmurul mulțimii.",
         "en": "The murmur of the crowd."
@@ -1258,7 +1265,7 @@
     {
       "fact": "F-1.3b",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "crowd_window",
       "caption": {
         "ro": "Voci sub fereastră.",
         "en": "Voices below the window."
@@ -1268,7 +1275,7 @@
     {
       "fact": "F-1.4",
       "period": "evening",
-      "audio": "singing",
+      "audio": "crowd_singing",
       "caption": {
         "ro": "Mulțimea cântă „Deșteaptă-te, române!”",
         "en": "The crowd sings “Deșteaptă-te, române!”."
@@ -1278,7 +1285,7 @@
     {
       "fact": "F-1.5",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "crowd_street",
       "caption": {
         "ro": "Murmurul se întinde pe stradă.",
         "en": "The murmur spreads down the street."
@@ -1288,7 +1295,7 @@
     {
       "fact": "F-1.6",
       "period": "night",
-      "audio": "night",
+      "audio": "crowd_leaving",
       "caption": {
         "ro": "Pașii se pierd în noapte.",
         "en": "Footsteps fade into the night."

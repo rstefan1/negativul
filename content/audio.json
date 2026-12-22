@@ -1,0 +1,638 @@
+{
+  "scenes": {
+    "newsroom_evening": {
+      "loops": [
+        {"sound": "typing", "gain": 0.8, "to": 16},
+        {"sound": "room", "gain": 0.3},
+        {"sound": "clock", "gain": 0.17}
+      ],
+      "events": [
+        {"sounds": ["cough3"], "gain": 0.25, "every": [25, 50]},
+        {"sounds": ["door_far"], "gain": 0.25, "every": [20, 45]}
+      ]
+    },
+    "queue": {
+      "loops": [
+        {"sound": "night", "gain": 0.7},
+        {"sound": "murmur", "gain": 0.14}
+      ],
+      "events": [
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.35, "every": [7, 18], "first": 2.5},
+        {"sounds": ["passer"], "gain": 0.45, "every": [9, 20]},
+        {"sounds": ["tram_far"], "gain": 0.2, "every": [40, 80], "first": 12},
+        {"sounds": ["dog"], "gain": 0.12, "every": [25, 50]}
+      ]
+    },
+    "living_room": {
+      "loops": [
+        {"sound": "room", "gain": 0.36},
+        {"sound": "clock", "gain": 0.31},
+        {"sound": "static", "gain": 0.14},
+        {"sound": "radio", "gain": 0.3},
+        {"sound": "night", "gain": 0.35, "muffle": 450}
+      ],
+      "events": [
+        {"sounds": ["dog"], "gain": 0.08, "every": [35, 70], "muffle": 900}
+      ]
+    },
+    "kitchen": {
+      "loops": [
+        {"sound": "room", "gain": 0.48},
+        {"sound": "clock", "gain": 0.34},
+        {"sound": "night", "gain": 0.35, "muffle": 450}
+      ],
+      "events": [
+        {"sounds": ["drip"], "gain": 0.35, "every": [6, 15]},
+        {"sounds": ["dog"], "gain": 0.09, "every": [30, 60], "muffle": 900}
+      ]
+    },
+    "tram_stop": {
+      "loops": [
+        {"sound": "city", "gain": 0.9},
+        {"sound": "murmur", "gain": 0.22}
+      ],
+      "events": [
+        {"sounds": ["tram_pass"], "gain": 0.55, "every": [38, 65], "first": 2},
+        {"sounds": ["tram_bell"], "gain": 0.4, "every": [16, 34], "first": 1},
+        {"sounds": ["passer"], "gain": 0.4, "every": [10, 22]},
+        {"sounds": ["passing_car"], "gain": 0.3, "every": [25, 50]}
+      ]
+    },
+    "morning_city": {
+      "loops": [
+        {"sound": "city", "gain": 0.9}
+      ],
+      "events": [
+        {"sounds": ["tram_far"], "gain": 0.35, "every": [35, 70], "first": 6},
+        {"sounds": ["passer"], "gain": 0.45, "every": [9, 20]},
+        {"sounds": ["passing_car"], "gain": 0.3, "every": [25, 50]},
+        {"sounds": ["crows"], "gain": 0.2, "every": [22, 45]}
+      ]
+    },
+    "pavement_voices": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.6},
+        {"sound": "city", "gain": 0.5}
+      ],
+      "events": [
+        {"sounds": ["passer"], "gain": 0.4, "every": [9, 19]},
+        {"sounds": ["tram_far"], "gain": 0.25, "every": [40, 70], "first": 9},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.25, "every": [18, 36]}
+      ]
+    },
+    "crowd_growing": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.6},
+        {"sound": "crowd", "gain": 0.4},
+        {"sound": "city", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["passer"], "gain": 0.4, "every": [8, 16]},
+        {"sounds": ["tram_far"], "gain": 0.25, "every": [40, 70], "first": 10},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.25, "every": [16, 34]}
+      ]
+    },
+    "crowd_window": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.7},
+        {"sound": "murmur", "gain": 0.45},
+        {"sound": "night", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.3, "every": [15, 30], "first": 5},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.25, "every": [15, 30]}
+      ]
+    },
+    "crowd_singing": {
+      "loops": [
+        {"sound": "singing", "gain": 0.9},
+        {"sound": "crowd", "gain": 0.3},
+        {"sound": "night", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.25, "every": [24, 45], "first": 14}
+      ]
+    },
+    "crowd_street": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.7},
+        {"sound": "feet", "gain": 0.4},
+        {"sound": "murmur", "gain": 0.35},
+        {"sound": "night", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["tram_bell"], "gain": 0.3, "every": [25, 50], "first": 8},
+        {"sounds": ["answer"], "gain": 0.3, "every": [18, 36]}
+      ]
+    },
+    "crowd_leaving": {
+      "loops": [
+        {"sound": "night", "gain": 0.9},
+        {"sound": "feet", "gain": 0.45, "to": 12},
+        {"sound": "murmur", "gain": 0.25, "to": 9}
+      ],
+      "events": [
+        {"sounds": ["passer"], "gain": 0.5, "every": [10, 22], "first": 11},
+        {"sounds": ["dog"], "gain": 0.15, "every": [22, 45]},
+        {"sounds": ["tram_far"], "gain": 0.15, "every": [50, 90]}
+      ]
+    },
+    "newsroom_night": {
+      "loops": [
+        {"sound": "room", "gain": 0.42},
+        {"sound": "clock", "gain": 0.34},
+        {"sound": "night", "gain": 0.3, "muffle": 500}
+      ],
+      "events": [
+        {"sounds": ["telex_short"], "gain": 0.2, "every": [28, 55], "muffle": 1600},
+        {"sounds": ["door_far"], "gain": 0.25, "every": [30, 60]}
+      ]
+    },
+    "tram_blocked": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.6, "from": 2},
+        {"sound": "murmur", "gain": 0.35},
+        {"sound": "roar", "gain": 0.45, "from": 5},
+        {"sound": "night", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["tram_bell"], "gain": 0.6, "every": [5, 12], "first": 0.6, "count": 4},
+        {"sounds": ["answer"], "gain": 0.45, "every": [12, 24], "first": 9}
+      ]
+    },
+    "crowd_joining": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.65},
+        {"sound": "feet", "gain": 0.55},
+        {"sound": "murmur", "gain": 0.3},
+        {"sound": "night", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.35, "every": [14, 28]},
+        {"sounds": ["passer"], "gain": 0.35, "every": [9, 18]}
+      ]
+    },
+    "column": {
+      "loops": [
+        {"sound": "feet", "gain": 0.85},
+        {"sound": "crowd", "gain": 0.5},
+        {"sound": "roar", "gain": 0.3},
+        {"sound": "night", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.45, "every": [9, 19], "first": 3},
+        {"sounds": ["whistle1", "whistle2"], "gain": 0.2, "every": [18, 36]}
+      ]
+    },
+    "committee_night": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.5},
+        {"sound": "roar", "gain": 0.45},
+        {"sound": "night", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["glass"], "gain": 0.45, "every": [22, 45], "first": 1.2},
+        {"sounds": ["siren"], "gain": 0.4, "every": [32, 60], "first": 6},
+        {"sounds": ["running"], "gain": 0.45, "every": [20, 40], "first": 11}
+      ]
+    },
+    "jets_far": {
+      "loops": [
+        {"sound": "hose", "gain": 0.4},
+        {"sound": "night", "gain": 0.5},
+        {"sound": "roar", "gain": 0.2, "muffle": 700}
+      ],
+      "events": [
+        {"sounds": ["running"], "gain": 0.6, "every": [14, 28], "first": 2},
+        {"sounds": ["siren"], "gain": 0.3, "every": [35, 65], "first": 8}
+      ]
+    },
+    "engine_corner": {
+      "loops": [
+        {"sound": "car", "gain": 0.35, "muffle": 1800},
+        {"sound": "night", "gain": 0.8}
+      ],
+      "events": [
+        {"sounds": ["dog"], "gain": 0.14, "every": [20, 45]},
+        {"sounds": ["door_far"], "gain": 0.2, "every": [35, 70]},
+        {"sounds": ["passer"], "gain": 0.3, "every": [28, 55]}
+      ]
+    },
+    "darkroom": {
+      "loops": [
+        {"sound": "sink", "gain": 0.6},
+        {"sound": "room", "gain": 0.36},
+        {"sound": "clock", "gain": 0.17}
+      ],
+      "events": [
+        {"sounds": ["drip"], "gain": 0.3, "every": [5, 12]},
+        {"sounds": ["door_far"], "gain": 0.14, "every": [40, 80]}
+      ]
+    },
+    "parade": {
+      "loops": [
+        {"sound": "march", "gain": 0.85},
+        {"sound": "murmur", "gain": 0.4},
+        {"sound": "city", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["whistle1", "whistle2"], "gain": 0.35, "every": [6, 14], "first": 2.5},
+        {"sounds": ["answer"], "gain": 0.35, "every": [13, 26], "first": 7},
+        {"sounds": ["passing_truck"], "gain": 0.2, "every": [35, 60]}
+      ]
+    },
+    "crowd_marching": {
+      "loops": [
+        {"sound": "feet", "gain": 0.7},
+        {"sound": "crowd", "gain": 0.55},
+        {"sound": "roar", "gain": 0.35},
+        {"sound": "city", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.4, "every": [10, 22], "first": 4},
+        {"sounds": ["whistle1", "whistle2"], "gain": 0.18, "every": [20, 40]}
+      ]
+    },
+    "shots_silence": {
+      "loops": [
+        {"sound": "night", "gain": 0.7},
+        {"sound": "crowd", "gain": 0.45, "to": 6}
+      ],
+      "events": [
+        {"sounds": ["burst"], "gain": 0.45, "every": [32, 60], "first": 2.5},
+        {"sounds": ["running"], "gain": 0.6, "every": [35, 65], "first": 5}
+      ]
+    },
+    "tanks": {
+      "loops": [
+        {"sound": "tanks", "gain": 0.95},
+        {"sound": "murmur", "gain": 0.28},
+        {"sound": "night", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["passer"], "gain": 0.3, "every": [12, 24]},
+        {"sounds": ["answer"], "gain": 0.2, "every": [24, 48]}
+      ]
+    },
+    "stairwell": {
+      "loops": [
+        {"sound": "room", "gain": 0.21},
+        {"sound": "night", "gain": 0.35, "muffle": 400}
+      ],
+      "events": [
+        {"sounds": ["shots1", "shots2", "burst"], "gain": 0.4, "every": [18, 36], "first": 4, "muffle": 600},
+        {"sounds": ["breath", "breath2"], "gain": 0.3, "every": [5, 11], "first": 1.5},
+        {"sounds": ["stairs"], "gain": 0.25, "every": [35, 65]},
+        {"sounds": ["cough3"], "gain": 0.15, "every": [30, 60]}
+      ]
+    },
+    "empty_dawn": {
+      "loops": [
+        {"sound": "night", "gain": 0.85},
+        {"sound": "city", "gain": 0.2}
+      ],
+      "events": [
+        {"sounds": ["passer"], "gain": 0.4, "every": [13, 28], "first": 4},
+        {"sounds": ["crows"], "gain": 0.25, "every": [18, 38], "first": 8},
+        {"sounds": ["dog"], "gain": 0.1, "every": [35, 70]}
+      ]
+    },
+    "patrol": {
+      "loops": [
+        {"sound": "city", "gain": 0.55},
+        {"sound": "truck", "gain": 0.35},
+        {"sound": "night", "gain": 0.35}
+      ],
+      "events": [
+        {"sounds": ["passer"], "gain": 0.45, "every": [9, 20], "first": 2},
+        {"sounds": ["crows"], "gain": 0.18, "every": [30, 60]},
+        {"sounds": ["radio_car"], "gain": 0.12, "every": [35, 70]}
+      ]
+    },
+    "hospital_gate": {
+      "loops": [
+        {"sound": "car", "gain": 0.5},
+        {"sound": "murmur", "gain": 0.3},
+        {"sound": "city", "gain": 0.5}
+      ],
+      "events": [
+        {"sounds": ["gate"], "gain": 0.25, "every": [28, 55]},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.25, "every": [16, 34]}
+      ]
+    },
+    "cathedral_steps": {
+      "loops": [
+        {"sound": "singing", "gain": 0.8},
+        {"sound": "murmur", "gain": 0.25},
+        {"sound": "candles", "gain": 0.3},
+        {"sound": "night", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.2, "every": [25, 50]}
+      ]
+    },
+    "cathedral_dark": {
+      "loops": [
+        {"sound": "singing", "gain": 0.6, "to": 4},
+        {"sound": "murmur", "gain": 0.3, "to": 5},
+        {"sound": "night", "gain": 0.7}
+      ],
+      "events": [
+        {"sounds": ["shots1", "shots2", "burst"], "gain": 0.45, "every": [24, 45], "first": 4.5},
+        {"sounds": ["running"], "gain": 0.7, "every": [26, 50], "first": 6.5}
+      ]
+    },
+    "hospital_hall": {
+      "loops": [
+        {"sound": "room", "gain": 0.33},
+        {"sound": "bulb", "gain": 0.07}
+      ],
+      "events": [
+        {"sounds": ["hallway"], "gain": 0.55, "every": [10, 22], "first": 1},
+        {"sounds": ["door_far"], "gain": 0.35, "every": [16, 34]},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.2, "every": [22, 45], "muffle": 1500}
+      ]
+    },
+    "service_corridor": {
+      "loops": [
+        {"sound": "bulb", "gain": 0.3},
+        {"sound": "room", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["drip"], "gain": 0.35, "every": [5, 12]},
+        {"sounds": ["door_far"], "gain": 0.25, "every": [24, 48]},
+        {"sounds": ["hallway"], "gain": 0.3, "every": [30, 60], "first": 14}
+      ]
+    },
+    "kitchen_tv": {
+      "loops": [
+        {"sound": "room", "gain": 0.42},
+        {"sound": "clock", "gain": 0.31},
+        {"sound": "radio", "gain": 0.22, "muffle": 1500},
+        {"sound": "night", "gain": 0.3, "muffle": 450}
+      ],
+      "events": [
+        {"sounds": ["drip"], "gain": 0.25, "every": [10, 22]}
+      ]
+    },
+    "factory_gate": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.6},
+        {"sound": "crowd", "gain": 0.4},
+        {"sound": "city", "gain": 0.35}
+      ],
+      "events": [
+        {"sounds": ["gate"], "gain": 0.3, "every": [18, 38], "first": 4},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.3, "every": [12, 26]}
+      ]
+    },
+    "factory_hall": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.4},
+        {"sound": "room", "gain": 0.36},
+        {"sound": "truck", "gain": 0.35, "muffle": 420}
+      ],
+      "events": [
+        {"sounds": ["door_far"], "gain": 0.35, "every": [16, 34]},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.3, "every": [12, 26]},
+        {"sounds": ["hallway"], "gain": 0.3, "every": [24, 48]}
+      ]
+    },
+    "factory_shots": {
+      "loops": [
+        {"sound": "room", "gain": 0.36},
+        {"sound": "night", "gain": 0.4, "muffle": 500},
+        {"sound": "murmur", "gain": 0.2, "to": 4}
+      ],
+      "events": [
+        {"sounds": ["shots1", "shots2", "burst"], "gain": 0.45, "every": [22, 42], "first": 2.5, "muffle": 800},
+        {"sounds": ["breath"], "gain": 0.2, "every": [14, 30], "first": 7},
+        {"sounds": ["door_far"], "gain": 0.2, "every": [35, 70]}
+      ]
+    },
+    "newsroom_phone": {
+      "loops": [
+        {"sound": "room", "gain": 0.42},
+        {"sound": "clock", "gain": 0.34},
+        {"sound": "city", "gain": 0.35, "muffle": 550}
+      ],
+      "events": [
+        {"sounds": ["phone"], "gain": 0.45, "every": [16, 28], "first": 1.5},
+        {"sounds": ["door_far"], "gain": 0.25, "every": [28, 55]}
+      ]
+    },
+    "searched_home": {
+      "loops": [
+        {"sound": "room", "gain": 0.45},
+        {"sound": "clock", "gain": 0.36},
+        {"sound": "night", "gain": 0.45, "muffle": 700}
+      ],
+      "events": [
+        {"sounds": ["stairs"], "gain": 0.25, "every": [24, 48], "first": 5},
+        {"sounds": ["door_far"], "gain": 0.28, "every": [26, 52]},
+        {"sounds": ["drip"], "gain": 0.25, "every": [10, 22]}
+      ]
+    },
+    "workers_column": {
+      "loops": [
+        {"sound": "feet", "gain": 0.7},
+        {"sound": "murmur", "gain": 0.6},
+        {"sound": "crowd", "gain": 0.4},
+        {"sound": "city", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["whistle1", "whistle2"], "gain": 0.3, "every": [8, 18], "first": 3},
+        {"sounds": ["answer"], "gain": 0.4, "every": [12, 26]}
+      ]
+    },
+    "carriers": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.65},
+        {"sound": "murmur", "gain": 0.4},
+        {"sound": "roar", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.45, "every": [9, 20], "first": 2},
+        {"sounds": ["door_far"], "gain": 0.15, "every": [30, 60]},
+        {"sounds": ["whistle1", "whistle2"], "gain": 0.18, "every": [20, 40]}
+      ]
+    },
+    "foyer": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.8, "muffle": 1400},
+        {"sound": "roar", "gain": 0.12, "muffle": 1200},
+        {"sound": "room", "gain": 0.18}
+      ],
+      "events": [
+        {"sounds": ["hallway"], "gain": 0.45, "every": [12, 26], "first": 2},
+        {"sounds": ["door_far"], "gain": 0.35, "every": [18, 36]},
+        {"sounds": ["answer"], "gain": 0.5, "every": [12, 24], "muffle": 1400}
+      ]
+    },
+    "balcony": {
+      "loops": [
+        {"sound": "megaphone", "gain": 0.5},
+        {"sound": "crowd", "gain": 0.55}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.75, "every": [9, 17], "first": 5}
+      ]
+    },
+    "ovation": {
+      "loops": [
+        {"sound": "applause", "gain": 1},
+        {"sound": "roar", "gain": 0.18},
+        {"sound": "crowd", "gain": 0.12}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.6, "every": [10, 20]},
+        {"sounds": ["whistle1", "whistle2"], "gain": 0.2, "every": [16, 34]}
+      ]
+    },
+    "candles": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.6},
+        {"sound": "crowd", "gain": 0.35},
+        {"sound": "candles", "gain": 0.3},
+        {"sound": "night", "gain": 0.35}
+      ],
+      "events": [
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.35, "every": [9, 20]},
+        {"sounds": ["answer"], "gain": 0.25, "every": [26, 50]}
+      ]
+    },
+    "demands": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.6},
+        {"sound": "megaphone", "gain": 0.4},
+        {"sound": "night", "gain": 0.2}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.8, "every": [8, 15], "first": 2.5}
+      ]
+    },
+    "television": {
+      "loops": [
+        {"sound": "jamming", "gain": 0.75},
+        {"sound": "room", "gain": 0.24},
+        {"sound": "clock", "gain": 0.17}
+      ]
+    },
+    "station": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.45},
+        {"sound": "feet", "gain": 0.65},
+        {"sound": "city", "gain": 0.4}
+      ],
+      "events": [
+        {"sounds": ["train"], "gain": 0.7, "every": [55, 95], "first": 0.5},
+        {"sounds": ["carriage_doors"], "gain": 0.5, "every": [20, 40], "first": 15},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.2, "every": [20, 40]}
+      ]
+    },
+    "bread_and_tea": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.6},
+        {"sound": "crowd", "gain": 0.35},
+        {"sound": "city", "gain": 0.3}
+      ],
+      "events": [
+        {"sounds": ["cups"], "gain": 0.45, "every": [4, 10], "first": 1.5},
+        {"sounds": ["passer"], "gain": 0.3, "every": [12, 24]},
+        {"sounds": ["cough1", "cough2", "cough3"], "gain": 0.25, "every": [18, 36]}
+      ]
+    },
+    "closed_gate": {
+      "loops": [
+        {"sound": "crowd", "gain": 0.7},
+        {"sound": "murmur", "gain": 0.35},
+        {"sound": "night", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["gate"], "gain": 0.45, "every": [12, 26], "first": 2},
+        {"sounds": ["answer"], "gain": 0.45, "every": [10, 22], "first": 5}
+      ]
+    },
+    "night_radio": {
+      "loops": [
+        {"sound": "room", "gain": 0.42},
+        {"sound": "clock", "gain": 0.34},
+        {"sound": "radio", "gain": 0.35},
+        {"sound": "night", "gain": 0.35, "muffle": 450}
+      ],
+      "events": [
+        {"sounds": ["dog"], "gain": 0.08, "every": [35, 70], "muffle": 900}
+      ]
+    },
+    "leaflets": {
+      "loops": [
+        {"sound": "murmur", "gain": 0.55},
+        {"sound": "crowd", "gain": 0.45},
+        {"sound": "city", "gain": 0.25}
+      ],
+      "events": [
+        {"sounds": ["leaflets"], "gain": 0.5, "every": [3, 8], "first": 1},
+        {"sounds": ["answer"], "gain": 0.35, "every": [18, 36]}
+      ]
+    },
+    "news": {
+      "loops": [
+        {"sound": "jamming", "gain": 0.5, "to": 5},
+        {"sound": "crowd", "gain": 0.5},
+        {"sound": "roar", "gain": 0.85, "from": 5},
+        {"sound": "applause", "gain": 0.35, "from": 8}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.8, "every": [7, 14], "first": 6},
+        {"sounds": ["whistle1", "whistle2"], "gain": 0.22, "every": [14, 28], "first": 9}
+      ]
+    },
+    "army_speech": {
+      "loops": [
+        {"sound": "megaphone", "gain": 0.5},
+        {"sound": "crowd", "gain": 0.5},
+        {"sound": "applause", "gain": 0.9, "from": 7}
+      ],
+      "events": [
+        {"sounds": ["answer"], "gain": 0.7, "every": [10, 20], "first": 7}
+      ]
+    },
+    "newsroom_telex": {
+      "loops": [
+        {"sound": "telex", "gain": 0.35},
+        {"sound": "room", "gain": 0.36},
+        {"sound": "typing", "gain": 0.2}
+      ],
+      "events": [
+        {"sounds": ["phone"], "gain": 0.22, "every": [35, 70], "first": 9},
+        {"sounds": ["door_far"], "gain": 0.25, "every": [24, 48]}
+      ]
+    },
+    "desk": {
+      "loops": [
+        {"sound": "room", "gain": 0.42},
+        {"sound": "clock", "gain": 0.36},
+        {"sound": "night", "gain": 0.45, "muffle": 600}
+      ],
+      "events": [
+        {"sounds": ["shots1", "shots2", "burst"], "gain": 0.42, "every": [22, 44], "first": 3, "muffle": 750},
+        {"sounds": ["door_far"], "gain": 0.6, "every": [35, 70], "first": 9},
+        {"sounds": ["stairs"], "gain": 0.3, "every": [40, 80], "first": 12}
+      ]
+    },
+    "silence": {
+      "loops": [
+        {"sound": "night", "gain": 0.35}
+      ],
+      "events": [
+        {"sounds": ["toll"], "gain": 0.55, "every": [11, 13], "first": 1.5}
+      ]
+    }
+  },
+  "actions": {
+    "photograph": "shutter",
+    "navigate": "walk",
+    "book": "page",
+    "paper": "newspaper"
+  }
+}

@@ -3,14 +3,15 @@ import {mountMap} from './map.js'
 import {cards as allCards,photos as allPhotos,review as reviewArticle,notes as notesAt} from './epilogue.mjs'
 import {matcher} from './glossary.mjs'
 import {typeset} from './type.js'
+import {createAudio} from './audio.js'
 
 const app=document.querySelector('#app')
 const json=async path=>(await fetch(path+'.json')).json()
 const index=rows=>Object.fromEntries(rows.map(row=>[row.id,row]))
-const [ro,en,ids,history,locations,manifest,meta,epilogue,background,words]=await Promise.all([
+const [ro,en,ids,history,locations,manifest,meta,epilogue,background,words,soundtrack]=await Promise.all([
   'i18n/ro','i18n/en','content/chapters/index','content/history/facts',
   'content/history/places','content/images.manifest','assets/map/map-meta','content/epilogue','content/background',
-  'content/history/glossary'
+  'content/history/glossary','content/audio'
 ].map(json))
 const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))))
 const facts=index(history),places=index(locations),images=index(manifest)
@@ -50,8 +51,7 @@ let ch=chapters[data.active]??chapters[ids.at(-1)], s=data.runs[ch.id]
 // A returning player with a saved day goes straight to the resume screen, with the language already chosen.
 let screen=dev?'dev':!jump&&(s||data.active==='epilogue')?'resume':'language',panel='',back='',tab='cards',dialog,reply,message,report,wrong,silence,term
 let t,handlers=[],hint=0,timer,focusBefore,lastFlash=0,lastTransition=0
-const ambient=new Audio(),shutter=new Audio('assets/audio/shutter.wav')
-ambient.loop=true
+const audio=createAudio(soundtrack)
 const local=value=>value[prefs.lang]
 const junior=()=>prefs.mode==='junior'
 // Chapter ids carry their number: ch0 is the prologue, ch1 is the first day.
@@ -117,6 +117,7 @@ function openPanel(id){
   if(!panel) focusBefore=document.activeElement?.dataset.action
   back=panel
   panel=id
+  audio.play(soundtrack.actions[id])
   render()
 }
 function dismiss(){
@@ -132,7 +133,7 @@ function enter(id=ch.id){
   screen='run';panel=back='';dialog=reply=message=report=null
   render()
 }
-function advance(id){s.page=id;render()}
+function advance(id){s.page=id;audio.play(soundtrack.actions[id]);render()}
 const finale=()=>data.active==='epilogue'
 function enterEpilogue(){
   data.active='epilogue'
@@ -253,15 +254,11 @@ function panelPage(){
   return page(head(t[panel],close())+contents[panel]())
 }
 let archiveChapter
+// The place's own sound comes first, then the sound of the hour. The minute of silence has a distant bell.
 function sound(){
-  ambient.volume=shutter.volume=prefs.volume/100
-  if(screen!=='run'||s.page!=='play'||panel){ambient.pause();return}
-  const track=node().audio??moment().audio
-  if(ambient.dataset.track!==track){
-    ambient.dataset.track=track
-    ambient.src='assets/audio/'+track+'.wav'
-  }
-  if(ambient.paused && prefs.volume)ambient.play().catch(()=>{})
+  audio.level(prefs.volume)
+  audio.scene(panel?null:screen==='run'&&s.page==='play'?node().audio??moment().audio:
+    screen==='epilogue'&&silence?'silence':null)
 }
 function perform(a){
   if(a.dialog){dialog=ch.dialogs[a.dialog];render();return}
@@ -270,9 +267,9 @@ function perform(a){
     const p=ch.photos[a.photo]
     s.photos.push({id:a.photo,image:imageAt(ch,s),polygon:a.polygon,time:s.time,node:s.node})
     if(p.claim)apply(ch,s,[{op:'addEvidence',value:[p.claim,'self',false]}])
-    shutter.currentTime=0;shutter.play().catch(()=>{})
     message=Object.fromEntries(['ro','en'].map(l=>[l,({ro,en})[l].frame+' '+s.photos.length+' · '+p.title[l]]))
   }else if(a.message)message=a.message
+  audio.play(a.sound??soundtrack.actions[a.kind])
   const moving=a.effects.some(e=>e.op==='advanceTime'||e.op==='gotoNode')
   apply(ch,s,a.effects)
   if(moving && node().report && moment().report)report=s.time

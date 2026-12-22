@@ -987,6 +987,7 @@
             },
             {
               "kind": "look",
+              "sound": "radio_car",
               "polygon": [
                 [
                   11,
@@ -1087,6 +1088,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   70,
@@ -1130,11 +1132,11 @@
       },
       "noClock": true,
       "safelight": true,
-      "audio": "night",
       "caption": {
         "ro": "Apa curge încet în chiuvetă.",
         "en": "Water trickles into the sink."
       },
+      "audio": "darkroom",
       "views": [
         {
           "images": {
@@ -1189,6 +1191,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "scissors",
               "polygon": [
                 [
                   8,
@@ -1242,6 +1245,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "leaflets",
               "polygon": [
                 [
                   76,
@@ -1291,6 +1295,7 @@
             },
             {
               "kind": "hide",
+              "sound": "wood",
               "polygon": [
                 [
                   76,
@@ -1337,6 +1342,7 @@
             },
             {
               "kind": "hide",
+              "sound": "cloth",
               "polygon": [
                 [
                   76,
@@ -1390,7 +1396,7 @@
     {
       "fact": "F-2.1",
       "period": "dusk",
-      "audio": "crowd",
+      "audio": "crowd_growing",
       "report": true,
       "caption": {
         "ro": "Mulțimea crește pe trotuar.",
@@ -1400,7 +1406,7 @@
     {
       "fact": "F-2.3",
       "period": "evening",
-      "audio": "singing",
+      "audio": "tram_blocked",
       "report": true,
       "caption": {
         "ro": "Clopoțelul tramvaiului, apoi strigăte.",
@@ -1410,7 +1416,7 @@
     {
       "fact": "F-2.2",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "crowd_joining",
       "report": true,
       "caption": {
         "ro": "Pași noi dinspre stradă.",
@@ -1420,7 +1426,7 @@
     {
       "fact": "F-2.4",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "column",
       "report": true,
       "caption": {
         "ro": "Mulțimea pornește în coloană.",
@@ -1430,7 +1436,7 @@
     {
       "fact": "F-2.5",
       "period": "night",
-      "audio": "crowd",
+      "audio": "committee_night",
       "report": true,
       "caption": {
         "ro": "Sticlă spartă, apoi sirene.",
@@ -1440,7 +1446,7 @@
     {
       "fact": "F-2.6",
       "period": "night",
-      "audio": "night",
+      "audio": "jets_far",
       "report": true,
       "caption": {
         "ro": "Jeturi de apă și pași în fugă, în depărtare.",
@@ -1450,7 +1456,7 @@
     {
       "fact": "F-2.7",
       "period": "night",
-      "audio": "night",
+      "audio": "engine_corner",
       "report": true,
       "caption": {
         "ro": "Liniște. Un motor merge în gol la colț.",

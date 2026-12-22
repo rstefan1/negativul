@@ -346,6 +346,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   66,
@@ -514,6 +515,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "leaflets",
               "polygon": [
                 [
                   8,
@@ -561,6 +563,7 @@
             },
             {
               "kind": "pickup",
+              "sound": "page",
               "polygon": [
                 [
                   38,
@@ -1056,6 +1059,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   66,
@@ -1112,6 +1116,7 @@
           "spots": [
             {
               "kind": "look",
+              "sound": "page",
               "polygon": [
                 [
                   8,
@@ -1214,7 +1219,7 @@
     {
       "fact": "F-6.1",
       "period": "morning",
-      "audio": "crowd",
+      "audio": "workers_column",
       "report": true,
       "caption": {
         "ro": "Pași mulți, în același ritm. Cineva fluieră.",
@@ -1224,7 +1229,7 @@
     {
       "fact": "F-6.3",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "carriers",
       "report": true,
       "caption": {
         "ro": "Motoare oprite. Oameni care urcă pe blindate.",
@@ -1234,7 +1239,7 @@
     {
       "fact": "F-6.5",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "foyer",
       "report": true,
       "caption": {
         "ro": "Piața se aude înfundat, prin ziduri.",
@@ -1244,7 +1249,7 @@
     {
       "fact": "F-6.6",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "balcony",
       "report": true,
       "caption": {
         "ro": "O voce în megafon, apoi piața răspunde.",
@@ -1254,7 +1259,7 @@
     {
       "fact": "F-6.7",
       "period": "afternoon",
-      "audio": "crowd",
+      "audio": "ovation",
       "report": true,
       "caption": {
         "ro": "Aplauze lungi.",
@@ -1264,7 +1269,7 @@
     {
       "fact": "F-6.9",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "candles",
       "report": true,
       "caption": {
         "ro": "Lumânări și voci răgușite.",
@@ -1274,7 +1279,7 @@
     {
       "fact": "F-6.8",
       "period": "evening",
-      "audio": "crowd",
+      "audio": "demands",
       "report": true,
       "caption": {
         "ro": "„Azi în Timișoara, mâine-n toată țara!”",
@@ -1284,7 +1289,7 @@
     {
       "fact": "F-6.10",
       "period": "evening",
-      "audio": "night",
+      "audio": "television",
       "report": false,
       "clock": {
         "ro": "Seara",

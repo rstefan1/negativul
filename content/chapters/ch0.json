@@ -30,11 +30,11 @@
         "ro": "Seara · 14 decembrie",
         "en": "Evening · 14 December"
       },
-      "audio": "night",
       "caption": {
         "ro": "Mașini de scris, apoi liniște.",
         "en": "Typewriters, then silence."
       },
+      "audio": "newsroom_evening",
       "views": [
         {
           "images": {
@@ -137,6 +137,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   67,
@@ -183,11 +184,11 @@
         "ro": "Seara · 14 decembrie",
         "en": "Evening · 14 December"
       },
-      "audio": "city",
       "caption": {
         "ro": "Pași pe loc. Cineva tușește.",
         "en": "Feet shuffling. Someone coughs."
       },
+      "audio": "queue",
       "views": [
         {
           "images": {
@@ -416,6 +417,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   2,
@@ -466,11 +468,11 @@
         "ro": "Seara · 14 decembrie",
         "en": "Evening · 14 December"
       },
-      "audio": "night",
       "caption": {
         "ro": "Radioul se aude abia șoptit.",
         "en": "The radio is barely a whisper."
       },
+      "audio": "living_room",
       "views": [
         {
           "images": {
@@ -525,6 +527,7 @@
             },
             {
               "kind": "navigate",
+              "sound": "door",
               "polygon": [
                 [
                   84,
@@ -615,6 +618,7 @@
             },
             {
               "kind": "look",
+              "sound": "newspaper",
               "polygon": [
                 [
                   63,
@@ -717,11 +721,11 @@
         "ro": "Seara · 14 decembrie",
         "en": "Evening · 14 December"
       },
-      "audio": "night",
       "caption": {
         "ro": "Bunica: „Ce fotografiezi și ce scrii ține ascuns.”",
         "en": "Grandma: “Keep what you photograph and write out of sight.”"
       },
+      "audio": "kitchen",
       "views": [
         {
           "images": {
@@ -730,6 +734,7 @@
           "spots": [
             {
               "kind": "hide",
+              "sound": "jar",
               "polygon": [
                 [
                   12,
@@ -773,6 +778,7 @@
             },
             {
               "kind": "hide",
+              "sound": "wood",
               "polygon": [
                 [
                   72,
@@ -823,7 +829,7 @@
     {
       "fact": "F-0.2",
       "period": "evening",
-      "audio": "night",
+      "audio": "newsroom_evening",
       "clock": {
         "ro": "Seara",
         "en": "Evening"
