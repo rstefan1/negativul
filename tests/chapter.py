@@ -317,6 +317,7 @@ def run(browser, lang, junior, method='keyboard'):
         assert (t['conflict'] in body)==(junior or method!='keyboard')
         label('close')
         spot('Mergi la Ilona' if ro else 'Go to Ilona')
+        assert page.locator('.safelight .glow').count()==1
         spot('Vorbește cu Ilona' if ro else 'Talk to Ilona')
         click('[data-option="1"]')
         click('.dialog .primary')

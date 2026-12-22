@@ -296,12 +296,20 @@ function overlay(){
     <p>${gloss(local(reply??(wary?dialog.wary.line:dialog.line))+' '+(!reply&&!junior()&&dialog.extra&&!wary?local(dialog.extra):'')+
       ' '+(!reply&&confide?local(dialog.trusted):''))}</p>
     ${!reply&&(wary||confide)?`<small class="trust">${t[wary?'lowTrust':'highTrust']}</small>`:''}
+    ${reply&&node().safelight&&s.flags.review?negatives():''}
     <div class="row">${reply?primary(t.next,()=>{dialog=reply=null;render()}):
       choices.map((a,i)=>button((i+1)+'. '+local(a.label),()=>choose(a),'','data-option="'+(i+1)+'"')).join('')}</div></section>`
   }
   if(s.alert||message||report)return `<section class="dialog" role="status">${gloss(s.alert?local(ch.warning):report?local(facts[report].text):local(message))}
     ${primary(t.next,()=>{if(s.alert)s.alert=false;else message=report=null;render()})}</section>`
   return ''
+}
+// Under the safelight the day's frames come up on the film one after another, as negatives.
+function negatives(){
+  return s.photos.length?`<div class="negatives">${s.photos.map(({id,image,polygon},i)=>{
+    const [x,y]=centre(polygon)
+    return `<div style="--i:${i}"><img src="${pathFor(images[image])}" alt="${local(ch.photos[id].title)}" style="transform-origin:${x}% ${y}%"></div>`
+  }).join('')}</div>`:''
 }
 function turn(delta){
   const n=node().views.length
@@ -368,8 +376,8 @@ function play(){
   const leak=active&&!prefs.motion&&prefs.film==='on'&&Date.now()-lastTransition>1300
   if(leak)lastTransition=Date.now()
   const line=n.clock?local(n.clock):n.noClock?t.night:clock(s.time)
-  return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
-    ${n.dark?`<div class="view dark"><p>${local(n.text)}</p></div>`:picture(img,'','view')}<div class="shade"></div><div class="grain"></div>
+  return `<div class="scene ${show?'show':''} ${prefs.film} ${prefs.motion?'still':''} ${n.safelight?'safelight':''}" style="--sat:${.83-step*.12};--edge:${54-step*10}%">
+    ${n.dark?`<div class="view dark"><p>${local(n.text)}</p></div>`:picture(img,'','view')}<div class="shade"></div>${n.safelight?'<div class="glow"></div>':''}<div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     ${hud(line,local(n.name))}
     <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${n.dark?t.darkTag:mark(img)}</small>
@@ -400,10 +408,11 @@ function sketch(c){
     <i>${note}</i>${img.status==='generated'?'':`
     <figcaption>${mark(img)}</figcaption>`}</figure>`
 }
+const centre=polygon=>[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
 function prints(){
   return s.photos.map(({id,image,polygon,time},i)=>{
     const img=images[image]
-    const [x,y]=[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
+    const [x,y]=centre(polygon)
     return `<figure class="print"><div>${picture(img,`style="transform-origin:${x}% ${y}%"`)}</div><figcaption>${t.frame} ${i+1} · ${clock(time)} · ${local(ch.photos[id].title)}
       <br><small>${mark(img)}</small></figcaption></figure>`
   }).join('')||t.empty
