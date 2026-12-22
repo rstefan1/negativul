@@ -80,6 +80,8 @@ const stamp=label=>`<span class="stamp">${label}</span>`
 // Text struck on a typewriter the first time it is shown; without a key it is shown whole.
 const typed=(text,key='',tag='span',cls='')=>`<${tag} class="typed ${cls}" data-typed="${key}">${text}</${tag}>`
 const head=(label,extra='')=>`<header><span class="eyebrow">${label}</span>${extra}</header>`
+// Options to choose from, one under the other.
+const stack=buttons=>`<nav class="menu">${buttons}</nav>`
 const foot=(left,right)=>`<footer>${left}${right}</footer>`
 const page=(html,wide=false)=>`<section class="sheet ${wide?'':'narrow'}">${html}</section>`
 const title=()=>heading()+' · '+local(ch.date)
@@ -249,8 +251,8 @@ function menuPage(){
   const resume=screen==='resume',last=finale()?epilogue:ch
   return page(head(t.subtitle,stamp(t.title))+`<h1>${resume?local(last.title):t.menu}</h1>
     ${s?'<p>'+name()+' · '+local(last.date)+'</p>':''}
-    <nav>${primary(t.next,resume?(finale()?enterEpilogue:()=>enter()):dismiss)}
-    ${['settings','chapters','archives','about','reset'].map(id=>button(t[id],()=>openPanel(id))).join('')}</nav>`)
+    ${stack(primary(t.next,resume?(finale()?enterEpilogue:()=>enter()):dismiss)+
+      ['settings','chapters','archives','about','reset'].map(id=>button(t[id],()=>openPanel(id))).join(''))}`)
 }
 function panelPage(){
   if(panel==='menu')return menuPage()
@@ -264,18 +266,21 @@ function panelPage(){
       try{localStorage.removeItem('negative.save');localStorage.removeItem('negative.dev')}catch{}
       location.replace(location.pathname)
     },'primary')}`,
-    chapters:()=>ids.filter(open).map(id=>button((finished(id)?'✓ ':'')+heading(chapters[id])+' · '+local(chapters[id].title),
+    chapters:()=>stack(ids.filter(open).map(id=>button((finished(id)?'✓ ':'')+heading(chapters[id])+' · '+local(chapters[id].title),
       ()=>{if(s)visit(id);else dismiss()})).join('')+
-      (finished(ids.at(-1))?button((finished('epilogue')?'✓ ':'')+t.epilogue+' · '+local(epilogue.title),()=>visit('epilogue')):''),
+      (finished(ids.at(-1))?button((finished('epilogue')?'✓ ':'')+t.epilogue+' · '+local(epilogue.title),()=>visit('epilogue')):'')),
     finished:()=>{
       const last=chosen==='epilogue',c=last?epilogue:chapters[chosen]
       return `<h1>${last?t.epilogue:heading(c)} · ${local(c.title)}</h1>
         <p class="lead">${last?t.replayEpilogue:t.replayDay+(data.epilogue?' '+t.replayArticle:'')}</p>
         <nav>${primary(t.again,()=>replay(chosen))}${button(t.seeEnd,()=>resume(chosen))}</nav>`
     },
-    archives:()=>ids.filter(id=>data.runs[id]?.unlocked).map(id=>button(local(chapters[id].date),()=>{
-      archiveChapter=chapters[id];panel='archive';back='archives';render()
-    })).join('')||t.empty
+    archives:()=>{
+      const days=ids.filter(id=>data.runs[id]?.unlocked)
+      return days.length?stack(days.map(id=>button(local(chapters[id].date),()=>{
+        archiveChapter=chapters[id];panel='archive';back='archives';render()
+      })).join('')):t.empty
+    }
   }
   return page(head(t[panel],close())+contents[panel]())
 }
@@ -593,7 +598,7 @@ function epilogueQuiz(){
 }
 function epilogueFinal(){
   return page(epilogueHead()+`<h1>${local(epilogue.title)}</h1><p class="lead">${local(epilogue.final)}</p>
-    <nav>${button(t.archives,()=>openPanel('archives'))}${button(t.chapters,()=>openPanel('chapters'))}${button(t.restart,()=>openPanel('reset'))}</nav>`+
+    ${stack(button(t.archives,()=>openPanel('archives'))+button(t.chapters,()=>openPanel('chapters'))+button(t.restart,()=>openPanel('reset')))}`+
     foot(stamp(name()),primary(local(epilogue.development.title),()=>go('development'))))
 }
 // “Developing”: what came to light after 22 December.
