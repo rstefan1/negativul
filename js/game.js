@@ -252,7 +252,7 @@ function menuPage(){
   return page(head(t.subtitle,stamp(t.title))+`<h1>${resume?local(last.title):t.menu}</h1>
     ${s?'<p>'+name()+' · '+local(last.date)+'</p>':''}
     ${stack(primary(t.next,resume?(finale()?enterEpilogue:()=>enter()):dismiss)+
-      ['settings','chapters','archives','about','reset'].map(id=>button(t[id],()=>openPanel(id))).join(''))}`)
+      ['chapters','archives','settings','about','reset'].map(id=>button(t[id],()=>openPanel(id))).join(''))}`)
 }
 function panelPage(){
   if(panel==='menu')return menuPage()
