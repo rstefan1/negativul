@@ -93,10 +93,10 @@ function carriage(){
 
 // A human rhythm: uneven, quicker inside words, slower after punctuation and before capitals.
 function gap(prev,c){
-  let ms=34+Math.random()*44+(Math.random()<.12?70*Math.random():0)
-  if(prev===' ')ms+=25*Math.random()
-  if(/[.,;:!?…–—]/.test(prev))ms+=140+Math.random()*160
-  if(/\p{Lu}/u.test(c))ms+=55
+  let ms=25+Math.random()*33+(Math.random()<.12?52*Math.random():0)
+  if(prev===' ')ms+=18*Math.random()
+  if(/[.,;:!?…–—]/.test(prev))ms+=105+Math.random()*120
+  if(/\p{Lu}/u.test(c))ms+=40
   return ms
 }
 
@@ -146,7 +146,7 @@ export function typeset(root,{still=false,volume=0}={}){
     if(!step){stop();return}
     if(step.cr){
       if(sound)carriage()
-      run.timer=setTimeout(tick,420+Math.random()*120)
+      run.timer=setTimeout(tick,390+Math.random()*60)
       return
     }
     const c=step.k.textContent
