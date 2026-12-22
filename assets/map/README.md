@@ -1,31 +1,32 @@
-# Base map of Timișoara (unstyled)
+# Plan of Timișoara
 
-> RO: Harta de bază a orașului, generată din datele OpenStreetMap. Codex o stilizează în stilul jocului; nu trebuie regenerată.
+> RO: Planul orașului, desenat în stilul unui plan tipărit în anii ’80, pe baza datelor OpenStreetMap. Desenul se schimbă în `tools/osm/build_base_map.py`, nu direct în SVG.
 
 Generated from OpenStreetMap data by `tools/osm/fetch_osm.py` + `tools/osm/build_base_map.py`.
 **Data © OpenStreetMap contributors, ODbL 1.0.** The attribution is kept here and in the main README; the game does not show it:
 „Hartă desenată pe baza datelor © OpenStreetMap contributors (ODbL). Rețeaua de străzi este cea de azi; unele străzi pot diferi de cele din 1989.”
 
-> **Do not open `timisoara-base.svg` or `timisoara-base.geojson` in full** (~210 KB and ~850 KB: hundreds of thousands of tokens). This README describes their structure; inspect them with `head -c`, `grep` or a script if needed.
+> **Do not open `timisoara-base.svg` or `timisoara-base.geojson` in full** (~250 KB and ~670 KB: hundreds of thousands of tokens). This README describes their structure; inspect them with `head -c`, `grep` or a script if needed.
 
 ## Files
 
 | File | Content |
 |---|---|
-| `timisoara-base.svg` | Layered SVG, neutral placeholder styling. Restyle it freely. |
-| `timisoara-base.geojson` | The same simplified features in lon/lat (`properties.class`, `osm_id`, optional `osm_name`, `key`). Use it if you prefer to regenerate a styled SVG yourself. |
+| `timisoara-base.svg` | The drawn plan shown in the game. Generated: change the drawing in the script, not here. |
+| `timisoara-base.geojson` | The same simplified features in lon/lat (`properties.class`, `osm_id`, optional `osm_name`, `key`). It keeps the surveyed shapes, before the drawing. |
 | `map-meta.json` | Bounding box, SVG size, projection, layer counts, key landmarks. |
 
-## Layers (`<g id="layer-…" class="…">`, drawn in this order)
+## Drawing
 
-`water`, `park`, `square`, `waterway` (the Bega and canals), `road-minor`, `road-medium`, `road-major`, `tram`, `rail`, `landmark`.
+The script draws parks with trees, squares, water, streets by class, tram lines, running rail lines and four small elevations, in that order.
 
-- Area layers (`park`, `square`, `landmark`) keep one `<path>` per feature with `data-osm-id` and, when OSM has one, `data-osm-name`. Line layers are merged into one `<path>` per layer to keep the file small.
+- Points are shifted by up to 3 units (about 6 m) and corners are softened, so the lines look hand-drawn. The shift depends only on the position, so streets still meet and the pins stay in place.
+- Small parks, squares and ponds, rail yards and ordinary buildings are left out. They remain in the GeoJSON, where each feature has a `class`.
 - **OSM names are today's names.** Never display them in the game: many streets and squares had other names in 1989. Labels come only from `content/history/places.json`.
 
 ## Key landmarks
 
-Four buildings have an `id` and `class="key-landmark"` (checked against their OSM names):
+Four buildings are drawn as small elevations, each in a group with an `id` (checked against their OSM names):
 
 | id | OSM feature |
 |---|---|

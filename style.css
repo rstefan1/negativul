@@ -40,9 +40,9 @@ input[type=checkbox]{min-width:23px}
 .card,article{border-top:1px solid #9a8b71;padding:.85rem 0;break-inside:avoid}
 .card p,article p{margin:.4em 0}
 time,.red{color:var(--red);font-weight:bold}
-.plan{position:relative;overflow:hidden;aspect-ratio:2400/2205;width:min(100%,calc(75vh * 2400 / 2205));margin:1rem auto;background:#e6d6ad;touch-action:none;cursor:grab;border:1px solid}
+.plan{position:relative;overflow:hidden;aspect-ratio:2400/2205;width:min(100%,calc(75vh * 2400 / 2205));margin:1rem auto;background:#e3cda2;touch-action:none;cursor:grab;border:1px solid}
 .plan img,.pin{position:absolute;left:50%;top:50%;transform-origin:0 0}
-.plan img{max-width:none;filter:sepia(.3) contrast(1.12) saturate(.85);mix-blend-mode:multiply;pointer-events:none}
+.plan img{max-width:none;pointer-events:none}
 .pin{background:var(--red);border:2px solid #fff9db;box-shadow:0 3px 4px #0006;color:white;border-radius:100%;width:44px;height:44px;padding:0}
 .legend{margin-top:.65rem}
 .compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.4rem}
