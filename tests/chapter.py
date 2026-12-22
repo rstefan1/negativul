@@ -513,6 +513,10 @@ def run(browser, lang, junior, method='keyboard'):
         assert t['rumour'] in page.inner_text('body') and t['confirmed'] in page.inner_text('body')
         label('close')
         spot('Predă' if ro else 'Hand in')
+        # The chapter covers two days, so the hours are shown with their day.
+        if junior:
+            body=page.inner_text('body')
+            assert all(x in body for x in (['21 decembrie, 19:30','22 decembrie, 10:30'] if ro else ['21 December, 19:30','22 December, 10:30'])), body
         for event in seventh['timeline']:
             label(event['label'][lang])
         label('check')

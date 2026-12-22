@@ -59,7 +59,12 @@ const heading=(c=ch)=>c.id==='ch0'?t.prologue:t.chapter+' '+c.id.slice(2)
 const moment=()=>ch.times.find(m=>m.fact===s.time)
 const node=()=>ch.nodes[s.node]
 // Facts without an attested hour use the moment's own label, such as “Evening”.
-const clock=id=>facts[id].time??(ch.times.find(m=>m.fact===id)?.clock?local(ch.times.find(m=>m.fact===id).clock):'')
+// A chapter that covers several days shows the day too: 19:30 on the 21st comes before 10:30 on the 22nd.
+const several=c=>new Set(c.times.map(m=>facts[m.fact].date).filter(Boolean)).size>1
+const clock=id=>{
+  const own=ch.times.find(m=>m.fact===id)?.clock,label=facts[id].time??(own?local(own):'')
+  return label&&facts[id].date&&several(ch)?day(facts[id].date)+', '+label.toLowerCase():label
+}
 // After “Delete all progress” nothing is written again, not even by the street view as the page unloads.
 let wiped=false
 function save(){
@@ -421,7 +426,7 @@ function cards(short=false){
 function sketch(c){
   const img=images[c.archive.sketch],fact=facts[c.archive.annotation]
   // A sketch of a place that is not on the map carries its own margin note.
-  const note=c.archive.note?local(c.archive.note):local(places[fact.place].name1989)+(fact.time?' · '+fact.time:'')
+  const note=c.archive.note?local(c.archive.note):local(places[fact.place].name1989)+(fact.time?' · '+(several(c)?dated(fact):fact.time):'')
   return `<figure class="sketch">${picture(img)}
     <i>${note}</i>${img.status==='generated'?'':`
     <figcaption>${mark(img)}</figcaption>`}</figure>`
@@ -477,7 +482,7 @@ function archive(review=false){
   return page(head(t.archive,review?close():menu())+stamp(local(c.date))+'<h1>'+local(c.title)+'</h1>'+
     c.archive.facts.map(id=>{
       const f=facts[id]
-      const when=f.time??(f.date?day(f.date):'')
+      const when=several(c)?dated(f):f.time??(f.date?day(f.date):'')
       return `<article>${when?typed(when,review?'':c.id+':archive:'+id,'time'):''}<p>${gloss(local(f.text))}</p></article>`
     }).join('')+'<h2>'+t.map+'</h2>'+mapHTML+sketch(c)+
     (review?'':foot(local(c.date),primary(t.next,()=>advance('end')))),true)
@@ -549,7 +554,7 @@ function epilogueLesson(){
   const printed=['published','flagged'].includes(data.runs.ch7?.flags.rumour)
   return page(epilogueHead()+`<h1>${local(l.title)}</h1><p class="lead">${local(l[level])}</p>`+
     l.facts[level].map(id=>{
-      const f=facts[id],when=f.time??(f.date?day(f.date):'')
+      const f=facts[id],when=dated(f)
       return `<article>${when?'<time>'+when+'</time>':''}<p>${gloss(local(f.text))}</p></article>`
     }).join('')+
     `<h2>${local(l.rumour[printed?'published':'avoided'])}</h2><div class="press edition"><h2>${ch.paper.name}</h2><hr>
