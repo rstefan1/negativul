@@ -84,7 +84,7 @@ Generează imaginile pe rând. Înainte de următorul cadru, compară imaginea c
 
 ### Hartă și publicare
 
-Planul cuprinde doar zona locurilor din joc (decupajul `CROP` din `tools/osm/build_base_map.py`) și e desenat la mărimea zoomului, ca liniile să rămână clare. Proiecția e în `map-meta.json`. Pe hartă nu apare text; mențiunea © OpenStreetMap contributors (ODbL) e în pagina Despre, cum cere licența. Coordonatele celor 13 locuri au fost verificate pe OpenStreetMap. `node tools/geocode-places.mjs` caută din nou toate locurile în Nominatim, rescrie coordonatele și resetează verificarea. Deschide `?dev=1&places=1` pe pagina jocului. Verifică punctele, corectează dacă este cazul și marchează manual `status` ca `verified` în `content/history/places.json`. Folosește tragere sau săgeți, + / − și butonul de centrare.
+Planul cuprinde doar zona locurilor din joc (decupajul `CROP` din `tools/osm/build_base_map.py`) și e desenat la mărimea zoomului, ca liniile să rămână clare. Proiecția e în `map-meta.json`. Pe hartă nu apare text; harta e desenată pe baza datelor © OpenStreetMap contributors (ODbL). Coordonatele celor 13 locuri au fost verificate pe OpenStreetMap. `node tools/geocode-places.mjs` caută din nou toate locurile în Nominatim, rescrie coordonatele și resetează verificarea. Deschide `?dev=1&places=1` pe pagina jocului. Verifică punctele, corectează dacă este cazul și marchează manual `status` ca `verified` în `content/history/places.json`. Folosește tragere sau săgeți, + / − și butonul de centrare.
 
 Pentru GitHub Pages publică pe ramura main și alege Settings → Pages → Deploy from a branch → main → / (root) → Save. Păstrează fișierul gol `.nojekyll`.
 
@@ -168,7 +168,7 @@ Generate one image at a time. Before moving on, compare it with photographs of t
 
 ### Map and deployment
 
-The plan covers only the area around the game's places (the `CROP` in `tools/osm/build_base_map.py`) and is drawn at the zoomed size so lines stay sharp. The projection is in `map-meta.json`. The map carries no text; the © OpenStreetMap contributors (ODbL) notice is on the About page, as the licence requires. The coordinates of all 13 places were checked against OpenStreetMap. Run `node tools/geocode-places.mjs` to replace coordinates via Nominatim and reset verification. Inspect `?dev=1&places=1`, adjust as necessary and set each reviewed entry to `verified` in `content/history/places.json`. Drag or use arrows, plus/minus and Centre. For GitHub Pages publish the root with the empty `.nojekyll` file and select Settings → Pages → Deploy from a branch → main → / (root) → Save.
+The plan covers only the area around the game's places (the `CROP` in `tools/osm/build_base_map.py`) and is drawn at the zoomed size so lines stay sharp. The projection is in `map-meta.json`. The map carries no text; it is drawn from © OpenStreetMap contributors data (ODbL). The coordinates of all 13 places were checked against OpenStreetMap. Run `node tools/geocode-places.mjs` to replace coordinates via Nominatim and reset verification. Inspect `?dev=1&places=1`, adjust as necessary and set each reviewed entry to `verified` in `content/history/places.json`. Drag or use arrows, plus/minus and Centre. For GitHub Pages publish the root with the empty `.nojekyll` file and select Settings → Pages → Deploy from a branch → main → / (root) → Save.
 
 ## Teste / Tests
 

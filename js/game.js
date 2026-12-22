@@ -244,8 +244,7 @@ function settings(){
 function about(){
   return `<p class="lead">${t.aboutLead}</p>
   ${['Story','History','Images'].map(k=>`<h2>${t['about'+k+'Title']}</h2><p>${t['about'+k]}</p>`).join('')}
-  ${button(local(background.title),()=>openPanel('background'))}<p>${t.credits}</p>
-  <small>${t.credit}</small>`
+  ${button(local(background.title),()=>openPanel('background'))}`
 }
 function menuPage(){
   const resume=screen==='resume',last=finale()?epilogue:ch

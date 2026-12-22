@@ -3,7 +3,7 @@
 > RO: Harta de bază a orașului, generată din datele OpenStreetMap. Codex o stilizează în stilul jocului; nu trebuie regenerată.
 
 Generated from OpenStreetMap data by `tools/osm/fetch_osm.py` + `tools/osm/build_base_map.py`.
-**Data © OpenStreetMap contributors, ODbL 1.0.** The game shows the attribution as plain text on the About page, not on the map:
+**Data © OpenStreetMap contributors, ODbL 1.0.** The attribution is kept here and in the main README; the game does not show it:
 „Hartă desenată pe baza datelor © OpenStreetMap contributors (ODbL). Rețeaua de străzi este cea de azi; unele străzi pot diferi de cele din 1989.”
 
 > **Do not open `timisoara-base.svg` or `timisoara-base.geojson` in full** (~210 KB and ~850 KB: hundreds of thousands of tokens). This README describes their structure; inspect them with `head -c`, `grep` or a script if needed.
