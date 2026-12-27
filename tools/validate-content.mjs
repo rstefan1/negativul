@@ -4,6 +4,7 @@ import {start,available,allows,apply,imageAt,trust,choicesFor} from '../js/state
 import {review,notes} from '../js/epilogue.mjs'
 import {matcher} from '../js/glossary.mjs'
 import {needs} from '../js/audio.js'
+import {recordings,licences} from '../js/credits.mjs'
 
 const read=file=>readFileSync(file,'utf8')
 function schema(v,r,path){
@@ -65,8 +66,9 @@ for(const img of Object.values(images)){
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
-for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/glossary.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','js/audio.js','style.css']){
-  assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
+// The page loads nothing from other sites. The one address in the code is the map credit players can open.
+for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/glossary.mjs','js/credits.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','js/audio.js','style.css']){
+  assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file).replace('https://www.openstreetmap.org/copyright','')),file)
 }
 function validate(ch){
   const times=ch.times.map(t=>t.fact)
@@ -164,6 +166,11 @@ for(const name of heard){
   assert(credits.includes('`'+name+'.mp3`'),name+' has no credit')
 }
 assert.deepEqual(readdirSync('assets/audio').filter(f=>f.endsWith('.mp3')&&!heard.has(f.slice(0,-4))),[],'unused sounds')
+// The credits page in the game shows every recording and the terms of its licence.
+const listed=recordings(credits),terms=licences(credits)
+const cited=new Set([...credits.matchAll(/\]\((https:\/\/(?:freesound|commons\.wikimedia)\S+?)\)[,. ]/g)].map(m=>m[1]))
+assert.deepEqual(listed.map(r=>r.url).sort(),[...cited].sort(),'recordings missing from the credits page')
+for(const r of listed)assert(terms[r.licence],r.licence)
 // The epilogue: facts exist, each question has one right answer and every ending can be reached.
 const chapters={}
 for(const id of ids)chapters[id]=JSON.parse(read('content/chapters/'+id+'.json'))

@@ -3,8 +3,7 @@
 > RO: Planul orașului, desenat în stilul unui plan tipărit în anii ’80, pe baza datelor OpenStreetMap. Desenul se schimbă în `tools/osm/build_base_map.py`, nu direct în SVG.
 
 Generated from OpenStreetMap data by `tools/osm/fetch_osm.py` + `tools/osm/build_base_map.py`.
-**Data © OpenStreetMap contributors, ODbL 1.0.** The attribution is kept here and in the main README; the game does not show it:
-„Hartă desenată pe baza datelor © OpenStreetMap contributors (ODbL). Rețeaua de străzi este cea de azi; unele străzi pot diferi de cele din 1989.”
+**Data © OpenStreetMap contributors, ODbL 1.0.** The game shows the attribution at the bottom of the menu, with a link to the terms, and on the Credits page. Keep both.
 
 > **Do not open `timisoara-base.svg` or `timisoara-base.geojson` in full** (~250 KB and ~670 KB: hundreds of thousands of tokens). This README describes their structure; inspect them with `head -c`, `grep` or a script if needed.
 
@@ -53,5 +52,5 @@ function project(lat, lon, meta) {
 
 ## Notes
 
-- The street network is **today's**. In the centre it is very close to 1989, but some roads were built or changed later; the attribution text says so.
+- The street network is **today's**. In the centre it is very close to 1989, but some roads were built or changed later; the Credits page says so.
 - The raw OSM download (`tools/osm/raw/osm.json`) is not in the repository (git-ignored); everything the game needs is in this folder. Do not download map data again unless asked. To rebuild the base map: `python3 tools/osm/fetch_osm.py` then `python3 tools/osm/build_base_map.py`.
