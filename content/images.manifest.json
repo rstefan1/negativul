@@ -845,7 +845,7 @@
       "ro": "Dimineață · Stradă goală, soldați la colț",
       "en": "Morning · Empty street, soldiers at the corner"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch4_hospital_gate_0_morning",
@@ -863,7 +863,7 @@
       "ro": "Dimineață · Poarta spitalului, acces blocat",
       "en": "Morning · Hospital gate, entry blocked"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch4_cathedral_0_dusk",
@@ -881,7 +881,7 @@
       "ro": "Amurg · Lumânări pe treptele Catedralei",
       "en": "Dusk · Candles on the Cathedral steps"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch4_cathedral_1_dusk",
@@ -899,7 +899,7 @@
       "ro": "Amurg · Steagul cu stema decupată",
       "en": "Dusk · The flag with the emblem cut out"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch4_hospital_hall_0_evening",
@@ -917,7 +917,7 @@
       "ro": "Seară · Holul spitalului, o asistentă lângă o ușă",
       "en": "Evening · Hospital corridor, a nurse by a door"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch4_service_corridor_0_evening",
@@ -935,7 +935,7 @@
       "ro": "Seară · Coridor gol, o ușă închisă și un registru",
       "en": "Evening · Empty corridor, a closed door and a register"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch4_home_kitchen_0_evening",
@@ -953,7 +953,7 @@
       "ro": "Seară · Bucătăria bunicii, televizorul aprins",
       "en": "Evening · Grandmother’s kitchen, the television on"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch4_cathedral_0_sketch",
@@ -971,7 +971,7 @@
       "ro": "Treptele Catedralei cu lumânări",
       "en": "The Cathedral steps with candles"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch5_elba_gate_0_morning",
@@ -989,7 +989,7 @@
       "ro": "Dimineață · Muncitorii în fața porții ELBA",
       "en": "Morning · Workers outside the ELBA gate"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch5_elba_hall_0_morning",
@@ -1007,7 +1007,7 @@
       "ro": "Dimineață · Hala cu utilaje oprite",
       "en": "Morning · Workshop with idle machines"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch5_elba_hall_1_morning",
@@ -1025,7 +1025,7 @@
       "ro": "Dimineață · Camionul militar în curte",
       "en": "Morning · The army lorry in the yard"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch5_newsroom_0_afternoon",
@@ -1043,7 +1043,7 @@
       "ro": "După-amiază · Redacția, omul cu căciulă așteaptă",
       "en": "Afternoon · Newsroom, the man in the fur hat waits"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch5_home_search_0_evening",
@@ -1061,7 +1061,7 @@
       "ro": "Seară · Apartamentul răvășit după percheziție",
       "en": "Evening · The flat turned over after the search"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch5_elba_hall_0_sketch",
@@ -1079,7 +1079,7 @@
       "ro": "Hala ELBA cu utilaje oprite",
       "en": "The ELBA workshop with idle machines"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch6_column_0_morning",
@@ -1097,7 +1097,7 @@
       "ro": "Dimineață · Coloana muncitorilor pe bulevard",
       "en": "Morning · The workers’ column on the boulevard"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch6_opera_edge_0_afternoon",
@@ -1115,7 +1115,7 @@
       "ro": "După-amiază · Oameni pe blindate în fața Operei",
       "en": "Afternoon · People on armoured carriers in front of the Opera"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch6_opera_edge_1_afternoon",
@@ -1133,7 +1133,7 @@
       "ro": "După-amiază · Steaguri cu stema decupată",
       "en": "Afternoon · Flags with the emblem cut out"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch6_foyer_0_afternoon",
@@ -1151,7 +1151,7 @@
       "ro": "După-amiază · Foaierul Operei, organizatorii la o masă",
       "en": "Afternoon · The Opera foyer, organisers at a table"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch6_balcony_0_afternoon",
@@ -1169,7 +1169,7 @@
       "ro": "După-amiază · Piața plină, văzută de lângă balcon",
       "en": "Afternoon · The full square, seen from beside the balcony"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch6_square_evening_0_evening",
@@ -1187,7 +1187,7 @@
       "ro": "Seară · Piața Operei cu lumânări",
       "en": "Evening · Opera Square with candles"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch6_opera_edge_0_sketch",
@@ -1205,7 +1205,7 @@
       "ro": "Piața Operei cu oameni pe blindate",
       "en": "Opera Square with people on armoured carriers"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_platform_0_dawn",
@@ -1223,7 +1223,7 @@
       "ro": "Zori · Peronul gării, oameni care coboară din tren",
       "en": "Dawn · The station platform, men getting off a train"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_square_food_0_morning",
@@ -1241,7 +1241,7 @@
       "ro": "Dimineață · Piața Operei, oameni care împart pâine",
       "en": "Morning · Opera Square, people handing out bread"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_square_food_1_morning",
@@ -1259,7 +1259,7 @@
       "ro": "Dimineață · Bâte lăsate lângă zidul Operei",
       "en": "Morning · Clubs left by the Opera wall"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_printing_0_evening",
@@ -1277,7 +1277,7 @@
       "ro": "Seara · Mulțimea în fața porții tipografiei",
       "en": "Evening · The crowd at the printing works gate"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_printing_1_evening",
@@ -1295,7 +1295,7 @@
       "ro": "Seara · Strada plină, în spatele tipografiei",
       "en": "Evening · The crowded street behind the printing works"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_square_manifesto_0_morning",
@@ -1313,7 +1313,7 @@
       "ro": "Dimineață · Piața Operei, oameni care citesc manifestul",
       "en": "Morning · Opera Square, people reading the leaflet"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_square_manifesto_1_morning",
@@ -1331,7 +1331,7 @@
       "ro": "Prânz · Piața plină, văzută de la margine",
       "en": "Midday · The full square, seen from the edge"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_newsroom_0_afternoon",
@@ -1349,7 +1349,7 @@
       "ro": "După-amiază · Redacția, telexul și fereastra",
       "en": "Afternoon · The newsroom, the telex and the window"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_desk_0_evening",
@@ -1367,7 +1367,7 @@
       "ro": "Seara · Masa de scris cu mașina de scris",
       "en": "Evening · The writing desk with the typewriter"
     },
-    "status": "planned"
+    "status": "generated"
   },
   {
     "id": "ch7_square_manifesto_0_sketch",
@@ -1385,6 +1385,6 @@
       "ro": "Piața Operei cu oameni care citesc manifestul",
       "en": "Opera Square with people reading the leaflet"
     },
-    "status": "planned"
+    "status": "generated"
   }
 ]
