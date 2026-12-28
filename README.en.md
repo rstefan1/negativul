@@ -36,7 +36,7 @@ The game does not ask you to memorise dates. It asks you to do a reporter's work
   </tr>
   <tr>
     <td><img src=".github/images/carnet.jpg" alt="The reporter's notebook, with unconfirmed claims and their sources"><br><sub>Compare sources in the notebook</sub></td>
-    <td><img src=".github/images/harta.jpg" alt="Hand-drawn map of central Timișoara"><br><sub>Follow the places on the map</sub></td>
+    <td><img src=".github/images/harta.jpg" alt="Notebook sketch of Timișoara with 13 places circled in red"><br><sub>Follow the places on the map</sub></td>
   </tr>
 </table>
 
@@ -116,7 +116,7 @@ The game can be played from the prologue to the epilogue in Romanian and English
 | Code: `js/`, `tools/`, `tests/`, `index.html`, `style.css`, `Makefile` | [MIT](LICENSE) |
 | Story, texts and images: `content/`, `i18n/`, `assets/images/`, `assets/materials/`, `assets/grain.png`, `.github/images/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
 | Sound mixes: `assets/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), made from [CC0 and CC BY recordings](assets/audio/CREDITS.md) |
-| Map: `assets/map/` | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) |
+| Map: `assets/map/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
 | Courier Prime and Caveat fonts: `assets/fonts/` | [SIL OFL 1.1](assets/fonts/courierprime-OFL.txt) |
 | Three.js: `vendor/three/` | [MIT](vendor/three/LICENSE) |
 

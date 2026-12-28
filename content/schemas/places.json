@@ -52,27 +52,19 @@
         },
         "minItems": 1
       },
-      "lat": {
-        "type": [
-          "number",
-          "null"
-        ]
-      },
-      "lon": {
-        "type": [
-          "number",
-          "null"
-        ]
-      },
-      "coordsSource": {
-        "enum": [
-          "OpenStreetMap"
-        ]
-      },
-      "status": {
-        "enum": [
-          "verified",
-          "needs_verification"
+      "point": {
+        "type": "object",
+        "properties": {
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "x",
+          "y"
         ]
       }
     },
@@ -81,10 +73,7 @@
       "name1989",
       "nameToday",
       "factIds",
-      "lat",
-      "lon",
-      "coordsSource",
-      "status"
+      "point"
     ]
   },
   "minItems": 1

@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" aria-hidden="true" fill="none" stroke="#463f37" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <!-- Pencil strokes, roof tiles and window bays -->
+    <pattern id="graphite" width="17" height="19" patternUnits="userSpaceOnUse">
+      <path d="M-3 6L5 -2M-3 12L9 -2M-2 17L15 -3M1 21L19 0M6 22L20 6M11 22L19 13" stroke-width="1.25" opacity=".56"/>
+      <path d="M0 13L10 1M9 17L18 6M5 15L12 6" opacity=".4"/>
+    </pattern>
+    <pattern id="wash" width="23" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0H23V24H0Z" fill="#82735f" stroke="none" opacity=".12"/>
+      <path d="M0 3L6 -1M-2 21L21 -1M5 23L24 4M14 23L23 14M1 12L11 1" opacity=".23"/>
+    </pattern>
+    <pattern id="windows" width="10" height="14" patternTransform="rotate(-2)" patternUnits="userSpaceOnUse">
+      <path d="M2 12V3H7V12M4 4V10M1 12L8 11M1 2H7" stroke-width="1.25"/>
+      <path d="M0 13H10" opacity=".5"/>
+    </pattern>
+    <pattern id="waves" width="48" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 4L12 3L19 4M25 14L47 12M14 10L32 9M36 5L41 4" stroke="#385765" stroke-width="1.6" opacity=".55"/>
+    </pattern>
+    <g id="twig" stroke-width="1.4">
+      <path d="M-8 1L11 0M-1 0Q2 -17 -3 -41M1 0L1 -28L8 -44M0 -12L-11 -26L-14 -38M1 -10L13 -28L15 -39M-5 -19L-5 -31L-8 -40M5 -17L15 -23L19 -32M-10 -25L-18 -29M-3 -23L-1 -33L-7 -49M0 -29L6 -52M10 -33L17 -44M-6 -27L-16 -44M12 -26L9 -39M-1 -38L-1 -49"/>
+      <path d="M-14 3L8 2L-2 5M-17 -36L-13 -32M-12 -40L-5 -31M19 -37L12 -28M-4 -46L0 -39M8 -38L14 -47M-16 -27L-9 -21M3 -28L5 -34" opacity=".62"/>
+    </g>
+    <g id="grove">
+      <use href="#twig" transform="translate(15 -7) scale(.8)"/>
+      <use href="#twig" transform="translate(39 0) scale(.9 1.16)"/>
+      <use href="#twig" transform="translate(57 -3) scale(-.71 .8)"/>
+      <use href="#twig" transform="translate(1 5) scale(-.86 .88)"/>
+      <path d="M-21 7L42 4L10 9M29 9L75 1M44 8L62 7"/>
+    </g>
+    <!-- Generalised side streets. Gaps along the canal are spanned below. -->
+    <path id="streets" d="
+      M6 143L344 238L482 250L577 220M19 219L314 279L353 283L524 294M63 288L281 321L356 312L523 329
+      M120 60L71 267M196 14L133 295M253 9L189 307M354 8L259 328M118 318L74 367M161 328L145 370M238 339L225 371
+      M358 257L371 204L470 43M450 245L532 118L552 37M498 239L500 176L625 69M518 290L477 309L454 346
+      M426 176L528 202L592 166L656 155L670 8M387 124L486 153M418 74L538 102M467 16L596 63L663 90L755 111
+      M751 61L1010 42L1117 8M767 139L921 118L1024 67L1167 48M836 24L851 126M913 20L928 120L982 151M1009 7L1024 90L1114 135
+      M1054 254L1104 283L1159 188L1232 115M1111 346L1129 265L1198 206L1278 114M1000 223L1085 190L1146 130L1331 75
+      M612 224L922 245M605 257L948 272M663 216L650 331M699 203L684 330M738 211L726 322M779 203L768 313M815 222L804 329
+      M861 226L849 340M910 250L898 353M593 307L876 332L946 317M822 349L1034 408L1090 401M880 336L855 451L793 535
+      M585 356L636 335L706 355M611 383L624 334M554 419L606 395L651 410M644 453L606 425L573 449
+      M803 432L881 448L953 432L1070 443M831 489L933 495L1004 472M731 516L778 476L848 405M925 463L928 532
+      M12 525L220 447L336 403L403 408M6 571L133 523L180 531L309 471L370 462M18 651L104 593L174 573L368 499M80 703L371 550
+      M37 494L107 684M128 478L196 628M211 447L256 607M272 425L325 569M333 402L389 550
+      M16 807L344 655L466 619M20 922L166 845L397 748L508 715M60 984L448 804L534 762M196 977L425 896L460 831
+      M129 1042L193 965L337 931L448 959L542 927L772 857M323 1072L379 989L448 959M468 1071L519 1005L745 921
+      M69 717L191 973M131 686L248 953M195 661L301 912M313 610L396 751L472 865M369 580L388 629L454 746L513 822M458 619L420 688L473 779
+      M505 611L545 673L529 773L576 892L650 1054M576 593L601 657L663 794L727 933L753 1057
+      M657 635L597 658L478 697M677 676L625 696L577 713M681 725L588 764L525 798M699 757L753 887L806 1020
+      M751 657L805 767L892 760L946 757M851 642L883 703L1027 685L1088 656M732 708L881 693L917 769L956 823M772 733L822 686L861 769
+      M553 983L680 935L909 848L1014 810L1208 729L1333 679M621 1050L844 977L971 923L1166 849L1225 840L1409 726
+      M801 835L869 974L905 1048M949 840L917 757L847 694M1021 654L1084 766L1153 943L1186 1065M1093 605L1156 722L1227 875L1303 1047
+      M1197 379L1273 465L1364 539L1539 475M1176 422L1242 506L1294 549L1462 591L1586 659M1123 485L1221 587L1324 563
+      M1091 529L1178 601L1314 635L1464 611L1572 549M1130 543L1194 483L1240 429L1397 259
+      M1252 215L1321 260L1436 201L1540 173M1301 197L1423 313L1513 341L1592 311M1373 222L1486 417L1568 447M1264 360L1305 410L1453 411L1584 381
+      M1323 473L1409 406L1501 297L1587 280M1437 496L1489 430L1586 446M1055 556L1163 674L1218 815L1277 925L1333 1052
+      M1259 911L1322 878L1386 837L1520 757M1315 961L1466 865L1590 835M1364 1008L1494 927L1590 886M1451 1037L1567 968M1344 697L1459 795L1528 885L1587 977M1457 617L1523 726L1586 778"/>
+    <path id="avenues" d="
+      M54 13Q202 135 356 238L510 279L563 278
+      M272 14L412 198L482 250L538 341L550 369
+      M512 2L593 168L659 213L749 184L766 123L751 12
+      M975 4L854 180L908 216L969 257L1049 304L1118 343L1177 334L1331 322L1406 336L1468 291L1572 234
+      M577 220Q730 164 877 194L978 188L1089 154L1219 106L1320 27
+      M788 299L926 318L1041 342L1118 343M926 318L949 430L968 566Q993 662 1007 675L1107 727L1333 819
+      M961 496L802 542L708 531L614 490L547 445L474 395L409 386L208 414L5 480
+      M427 389L399 467L370 548L350 593L277 675L189 715L3 837
+      M589 215L571 253L551 319L550 369L564 426L614 490L492 594L338 723L117 837L14 877
+      M563 278L788 299L926 318M492 594L538 744L649 788L835 810L956 826L978 929L1003 1065
+      M30 1043L250 952L338 723L254 631L211 447M284 1053L415 888L538 744L624 695L682 649L706 531
+      M324 990L442 951L660 887L844 825L1003 761L1197 667L1341 564L1459 451L1581 483
+      M968 566L864 681L806 767L777 849L746 1066M652 1078L829 1014L983 962L1136 916L1349 845
+      M1190 357L1181 452L1114 552L1296 744L1410 932L1501 1066M1330 324L1341 451L1341 564L1428 687L1569 717"/>
+    <path id="tram" d="M16 876L117 837L338 723L491 594L609 494Q616 488 600 478L564 426L550 369L551 319L564 287Q569 278 581 279L788 299L926 318L1041 342L1118 343L1177 334L1331 322L1405 336L1468 291L1570 235M491 594Q497 600 500 615L538 744L649 788L835 810L956 826"/>
+    <path id="canal" d="M-12 770L348 581Q402 551 448 545Q513 532 568 553C681 593 753 638 878 599Q1014 562 1080 465Q1134 382 1160 337Q1216 221 1329 166L1599 40"/>
+    <path id="rail" d="M-5 442Q174 370 279 373C450 368 451 277 578 193Q630 156 751 158Q1029 157 1254 37L1357 -6"/>
+    <radialGradient id="fade" r=".65">
+      <stop offset=".58" stop-color="white"/>
+      <stop offset=".83" stop-color="#b2b2b2"/>
+      <stop offset="1" stop-color="#101010"/>
+    </radialGradient>
+    <mask id="edge"><rect width="1600" height="1080" fill="url(#fade)" stroke="none"/></mask>
+  </defs>
+  <g mask="url(#edge)">
+    <g fill="url(#wash)" stroke-width="1.2" stroke-opacity=".54">
+      <path d="M442 412L527 383L560 451L490 519L383 530ZM613 508L756 556L850 539L950 495L946 557Q774 651 613 554ZM991 548L978 475L1107 368Q1068 474 991 548ZM1190 355L1251 486L1145 536L1090 492Z"/>
+      <path d="M277 694L368 604L433 628L335 703ZM417 801L520 764L572 874L509 894ZM86 470L248 418L306 538L136 612ZM797 833L1037 736L1093 848L841 955ZM1139 731L1223 688L1302 814L1202 879Z"/>
+      <path d="M634 222L924 242L896 310L633 289ZM632 313L699 321L636 406L580 383ZM811 334L915 346L901 431L803 417ZM1212 294L1300 213L1359 305ZM1347 353L1431 343L1475 412L1352 443ZM269 138L348 35L454 119L366 216Z"/>
+    </g>
+    <g stroke="#776859" opacity=".49" stroke-width="1.5">
+      <use href="#streets" stroke-width="6" stroke="#f8efdc"/>
+      <use href="#streets"/>
+      <use href="#streets" transform="translate(2 2)" stroke-width=".85"/>
+    </g>
+    <g opacity=".82">
+      <use href="#canal" stroke="#456475" stroke-width="39"/>
+      <use href="#canal" stroke="#a3bdbe" stroke-width="35"/>
+      <use href="#canal" stroke="url(#waves)" stroke-width="32"/>
+      <use href="#canal" stroke="#f3f5e9" stroke-width="2.5" stroke-dasharray="39 7 11 26 57 16" transform="translate(0 6)"/>
+      <use href="#canal" stroke="#465b66" stroke-width="1.4" stroke-dasharray="28 11 59 4" transform="translate(-9 -19)"/>
+    </g>
+    <g stroke-width="2" opacity=".73">
+      <use href="#avenues" stroke-width="15"/>
+      <use href="#avenues" stroke-width="12" stroke="#f8efdb"/>
+      <use href="#avenues" stroke-width="1.25" stroke-dasharray="53 6 22 17" transform="translate(-5 -6)"/>
+      <use href="#rail" stroke-width="8"/>
+      <use href="#rail" stroke-width="4" stroke="#f5ecda"/>
+      <use href="#rail" stroke-width="15" stroke-dasharray="2 8" stroke-linecap="butt"/>
+      <path d="M22 432Q129 382 256 384L327 370M63 408Q164 357 312 370M114 396Q183 385 271 393L316 378M126 389L283 366"/>
+    </g>
+    <g stroke-width="1.9" opacity=".77">
+      <use href="#tram" stroke-width="5"/><use href="#tram" stroke="#f7eedc" stroke-width="2.5"/>
+      <path d="M521 558L573 513M532 571L585 526M692 553L679 620M710 556L697 623M951 517L962 581M968 513L981 578M1119 334L1204 323M1122 353L1206 344" stroke-width="3.3"/>
+    </g>
+    <g opacity=".68" stroke-width="1.65">
+      <use href="#grove" x="400" y="506"/><use href="#grove" x="455" y="513"/><use href="#grove" x="444" y="443"/>
+      <use href="#twig" x="510" y="464"/><use href="#twig" x="423" y="514"/><use href="#twig" x="627" y="540"/>
+      <use href="#grove" x="726" y="575"/><use href="#grove" x="795" y="580"/><use href="#grove" x="873" y="551"/>
+      <use href="#grove" x="967" y="478"/><use href="#grove" x="1011" y="427"/>
+      <use href="#grove" x="1151" y="483"/><use href="#grove" x="1208" y="437"/><use href="#grove" x="1223" y="483"/>
+      <use href="#grove" x="579" y="657"/><use href="#twig" x="680" y="663"/><use href="#grove" x="1333" y="249"/>
+      <use href="#grove" x="210" y="322"/><use href="#grove" x="322" y="900"/><use href="#grove" x="1257" y="949"/>
+    </g>
+  </g>
+  <defs>
+    <g id="steeple" stroke-width="1.55">
+      <path d="M-15 0V-40L-18 -44L-13 -50V-73L-16 -75Q-7 -91 0 -115Q5 -92 16 -75L13 -73V-50L18 -44L15 -40V0" fill="#f3e7d0"/>
+      <path d="M-16 -75Q-7 -91 0 -115Q5 -92 16 -75Z M-18 -44L-13 -51L13 -51L18 -44Z" fill="url(#graphite)"/>
+      <path d="M-6 -75L0 -110L6 -75M0 -114V-128M-5 -123H5M-14 -72H14M-15 -69L13 -70M-14 -54H13M-15 -41H16M-15 -37H15M-11 -56V-64Q-9 -69 -7 -64V-56M-3 -56V-64Q0 -70 2 -64V-56M6 -56V-64Q8 -69 10 -64V-56M-13 -29H14M-13 -24H14M-14 -19H13M-13 -14H14"/>
+      <path d="M6 -73H13V-50L16 -42L14 0H7Z" fill="url(#graphite)" stroke="none"/>
+    </g>
+    <g id="colonnade">
+      <path d="M0 0V-48H6V0M3 -2V-46M-1 -48H7M-2 -51H8M1 -2H8M8 -24V-37Q13 -45 17 -38V-24M9 -19H16V-8H10ZM13 -38V-24"/>
+    </g>
+    <g id="block">
+      <path d="M-5 1L0 -52L59 -63L75 -57V-8L13 3Z" fill="#f6ecd7"/>
+      <path d="M1 -50L59 -60V-13L-3 -2Z" fill="url(#windows)"/>
+      <path d="M59 -60L75 -55V-8L59 -12Z" fill="url(#graphite)"/>
+      <path d="M-2 -48L62 -59L78 -56M-3 -37L58 -48M-3 -23L59 -33M-3 -10L58 -19M15 -44L12 -3M40 -53L38 -9M-14 3L39 -3L8 4L69 -5M39 2L83 -7"/>
+    </g>
+  </defs>
+
+  <!-- Paired façades on the pedestrian square, looking towards the Opera -->
+  <g opacity=".63" stroke-width="1.1" fill="url(#graphite)">
+    <path d="M624 340L598 359L659 351L674 347ZM606 494L573 510L673 498L713 490ZM951 318L925 335L1056 337L1080 330ZM335 615L296 639L404 619L455 607ZM468 697L450 715L532 709L592 702ZM127 455L80 470L193 462L282 443ZM78 603L45 623L181 592L223 584ZM1036 779L996 807L1110 792L1216 777ZM1382 839L1351 857L1475 837L1514 828Z"/>
+  </g>
+  <g stroke-width="1.85">
+    <g transform="translate(705 387) rotate(21)">
+      <path d="M-38 -3L-29 108L-3 116L27 96L34 0Z" fill="#f7eedb" stroke-width="1.15"/>
+      <path d="M-29 2L-24 92M29 5L21 92M-5 14Q-14 16 -13 67L-4 86Q5 76 8 21Z" fill="url(#wash)"/>
+      <path d="M-22 8L-19 79M15 5L13 69M-2 23L-6 69" opacity=".69"/>
+      <path d="M-67 -1L-56 -21L-49 -12L-56 44L-71 51Z M36 -7L55 7L55 80L33 71Z" fill="#f1e4ce"/>
+      <path d="M-64 1L-51 -7L-57 43L-68 48Z M38 1L53 10L53 76L36 68Z" fill="url(#windows)"/>
+    </g>
+    <g transform="translate(687 344) rotate(-3) scale(.9 .92)">
+      <path d="M-66 3L-65 -43L-55 -62L44 -64L69 -52L76 -39L76 3Z" fill="#f6ecd7"/>
+      <path d="M-66 -41L-55 -62L45 -63L77 -40Z" fill="url(#graphite)"/>
+      <path d="M-66 -39L-32 -42V-2H-66ZM38 -42L76 -39V0H38Z" fill="url(#windows)"/>
+      <path d="M-34 2L-33 -62L-27 -70L31 -71L37 -65V2Z" fill="#f8efde"/>
+      <path d="M-37 -62L39 -63M-37 -66L39 -67M-28 1V-36C-27 -68 28 -69 30 -36V1M-24 1V-33C-25 -64 24 -64 26 -34V1" stroke-width="2.4"/>
+      <path d="M-23 -29V-34C-21 -59 21 -62 25 -33V-29Z" fill="url(#graphite)"/>
+      <path d="M-23 -27H24V-13H-24ZM-23 0V-8H25V1Z" fill="url(#windows)"/>
+      <path d="M-27 -13H29L25 -10H-25ZM-9 -26V-14M10 -27V-14M-4 -1V-8H7V0M-72 4L55 3L28 6L84 3M-75 7L-27 6"/>
+    </g>
+    <!-- Catedrala Mitropolitană -->
+    <g transform="translate(654 492) rotate(-2) scale(.92 .84)">
+      <path d="M-43 -4V-55L-26 -80L24 -79L45 -52L44 0Z" fill="#f7edda"/>
+      <use href="#steeple" transform="translate(2 -47) scale(.8 .75)"/>
+      <use href="#steeple" transform="translate(-19 -31) scale(.62 .54)"/>
+      <use href="#steeple" transform="translate(21 -29) scale(.6 .59)"/>
+      <use href="#steeple" transform="translate(-35 0) scale(.76 .69)"/>
+      <use href="#steeple" transform="translate(35 0) scale(.78 .69)"/>
+      <path d="M-26 0V-36L-18 -46Q0 -64 17 -47L27 -35V0Z" fill="#f7efdc"/>
+      <path d="M-30 -32L0 -65L30 -32L18 -40Q0 -55 -17 -41Z" fill="url(#graphite)"/>
+      <path d="M-23 -3V-23Q1 -63 23 -23V-3M-20 -7V-23Q1 -55 20 -23V-7M-24 -22H24M-24 -19H24M-19 -3V-12Q-15 -22 -10 -12V-3M-6 -3V-12Q0 -24 6 -12V-3M10 -3V-12Q14 -21 19 -12V-3M-15 -6V-14M0 -5V-15M14 -5V-14M0 -35V-25M-11 -30L-10 -25M10 -30L11 -25M-53 0L45 1M-42 4L57 4M-55 7L21 7"/>
+    </g>
+    <!-- Piața Maria, corner of Timotei Cipariu -->
+    <g transform="translate(398 612) rotate(-7) scale(.91)">
+      <path d="M-64 4V-36L-51 -49L12 -56L29 -69L44 -48L71 -37V0L29 -7Z" fill="#f6ead3"/>
+      <path d="M-64 -34L-51 -49L18 -56L42 -50L71 -37L39 -40Z" fill="url(#graphite)"/>
+      <path d="M-63 -31L15 -37V-7L-63 2Z M41 -37L69 -34V-3L41 -7Z" fill="url(#windows)"/>
+      <path d="M12 -5L12 -47L19 -49Q28 -66 37 -48L43 -46L42 -5Z" fill="#f5e9d4"/>
+      <path d="M10 -44L27 -76L44 -46L38 -48L26 -57L16 -45Z" fill="url(#graphite)"/>
+      <path d="M27 -72V-83M12 -40H42M13 -21H42M17 -26V-33Q19 -38 21 -33V-26M25 -26V-33Q27 -39 29 -33V-26M33 -26V-33Q35 -38 37 -33V-26M22 -6V-14Q28 -23 34 -14V-6M27 -15V-6M-75 6L31 -5M-46 6L-2 1L-31 6M24 -4L74 2"/>
+    </g>
+    <!-- Reformed church, long wing with paired arches -->
+    <g transform="translate(532 701) rotate(-5) scale(.94 .81)">
+      <path d="M-69 1V-54L-45 -65L39 -51L57 -30V7Z" fill="#f9efdc"/>
+      <path d="M-31 -48L-13 -62L39 -51L57 -30Z" fill="url(#graphite)"/>
+      <path d="M-30 -43L56 -28L55 5L-29 -2Z" fill="url(#windows)"/>
+      <path d="M-66 0V-60L-50 -86L-32 -59V0Z" fill="#f8edda"/>
+      <path d="M-63 -65L-49 -101L-36 -65L-51 -72Z" fill="url(#graphite)"/>
+      <path d="M-49 -99V-110M-52 -60V-65H-48V-60M-65 -56H-33M-65 -30H-33M-65 -26H-33M-61 -34V-46Q-59 -56 -56 -46V-34M-53 -34V-46Q-50 -56 -47 -46V-34M-44 -34V-46Q-41 -56 -39 -46V-34M-61 -6V-19H-55V-6M-45 -6V-19H-39V-6M-30 -26L58 -15M-31 -21L56 -12M-26 0V-10Q-21 -20 -15 -10V0M-21 -12V0M-75 1L62 8M-73 5L0 6L-28 9L46 10"/>
+    </g>
+    <!-- Palatul Administrativ -->
+    <g transform="translate(1011 323) rotate(3)">
+      <path d="M-73 2V-53L-30 -56V-65L36 -64V-59L70 -56V1Z" fill="#f7edda"/>
+      <path d="M-72 -50H-34V-4H-72ZM38 -50L69 -52V0H38Z" fill="url(#windows)"/>
+      <path d="M-34 -58L37 -59V-3H-34Z" fill="url(#wash)"/>
+      <use href="#colonnade" x="-35" y="-3"/><use href="#colonnade" x="-17" y="-3"/>
+      <use href="#colonnade" x="1" y="-3"/><use href="#colonnade" x="19" y="-3"/>
+      <path d="M36 -3V-53M31 -3V-53M-76 -55L-34 -58L37 -59L74 -57M-39 -63H41M-77 2L74 1M-44 6L43 5M-52 9L56 8"/>
+    </g>
+    <!-- Gara de Nord -->
+    <g transform="translate(205 448) rotate(-5)">
+      <path d="M-82 0L-82 -48L-36 -52L-15 -40L71 -39V0Z" fill="#f3e7d2"/>
+      <path d="M71 -35H-6Q-57 -25 -6 -15L71 -14Z" fill="url(#windows)"/>
+      <path d="M-73 -51V0L-60 0V-50M-36 -48L-35 0M-57 -13L81 -10L62 -8L-58 -10ZM-39 -9V0M10 -10V0M54 -10V0M-95 4L86 0M-39 6L73 4"/>
+      <circle cx="-67" cy="-35" r="5"/>
+    </g>
+    <!-- ELBA industrial yard and arched entrance -->
+    <g transform="translate(148 590) rotate(-8) scale(.87)">
+      <path d="M-78 3V-49L-54 -53L-45 -43L-23 -48L-10 -37L57 -50L84 -27V3Z" fill="#f7edd6"/>
+      <path d="M-78 -46L-20 -35V-12L-77 -22ZM22 -34L79 -39V-15L20 -11Z" fill="url(#windows)"/>
+      <path d="M-84 -18L-21 -16Q-2 -49 22 -17L88 -18V4H-84Z" fill="#f6ecd7"/>
+      <path d="M-81 -13H-24V1H-81ZM22 -13H84V1H22ZM-15 3V-13H15V3Z" fill="url(#graphite)"/>
+      <path d="M-28 -13H28M-15 -17Q1 -43 17 -17ZM0 -12V2M-94 4L96 4M-52 8L82 7"/>
+    </g>
+    <g transform="translate(1122 785) rotate(-4)">
+      <use href="#block" transform="translate(-80 -4) scale(1.46 1.65)"/>
+      <use href="#block" transform="translate(51 -7) scale(.56 1.7)"/>
+      <use href="#block" transform="translate(-27 1) scale(1.85 .42)"/>
+      <path d="M-97 0L98 -6M-85 4L74 1"/>
+    </g>
+    <g opacity=".82">
+      <use href="#block" transform="translate(571 123) rotate(-4) scale(.84)"/>
+      <use href="#block" transform="translate(626 133) scale(1.03)"/>
+      <use href="#block" transform="translate(820 96) scale(.78)"/>
+      <use href="#block" transform="translate(837 996) rotate(-12) scale(1.13)"/>
+      <use href="#block" transform="translate(1012 932) rotate(-4) scale(.88)"/>
+      <use href="#block" transform="translate(1066 930) scale(.76)"/>
+    </g>
+    <g transform="translate(1442 834) rotate(-6)">
+      <path d="M-63 0L-57 -86H-51L-48 -35L-25 -47V-32L-3 -45V-29L23 -43V-32L43 -44L68 -23V0Z" fill="#f3e9d4"/>
+      <path d="M-54 -27L67 -22V-5H-56ZM-58 -85H-52V-29H-60Z" fill="url(#windows)"/>
+      <path d="M-74 0L76 -1M-45 5L68 3L-12 9"/>
+    </g>
+  </g>
+  <!-- Orientation and handwritten place names on the sheet itself -->
+  <g transform="translate(1465 200) rotate(3)" stroke-width="2">
+    <path d="M-21 0Q-21 -23 2 -21Q21 -20 22 0Q18 22 0 21Q-21 20 -21 0ZM-35 1L36 -1M0 39V-47L-12 12L0 3L12 12L0 -47"/>
+    <path d="M0 -46L12 12L0 3Z" fill="url(#graphite)"/>
+    <path d="M-9 -54L-6 -77L7 -55L10 -80" stroke-width="3"/>
+  </g>
+  <g font-family="Hand,cursive" font-weight="600" font-size="33" fill="#37352f" stroke="#f7edd9" stroke-width="8" paint-order="stroke" text-anchor="middle">
+    <text transform="translate(962 94) rotate(-5)">Calea Lipovei</text>
+    <text transform="translate(245 489) rotate(-6)">Gara de Nord</text>
+    <text transform="translate(102 518) rotate(-6)">ELBA</text>
+    <text transform="translate(498 259) rotate(-4)" font-size="27">Piața 700</text>
+    <text transform="translate(781 221) rotate(-3)">Piața Libertății</text>
+    <text transform="translate(876 387) rotate(-3)">Piața Operei</text>
+    <text transform="translate(807 490) rotate(-5)">Catedrala</text>
+    <text transform="translate(1045 229) rotate(3)">Comitetul Județean</text>
+    <text transform="translate(1296 302) rotate(-6)">Podul Decebal</text>
+    <text transform="translate(1031 631) rotate(-6)">Podul Michelangelo</text>
+    <text transform="translate(300 675) rotate(-9)">Piața Maria</text>
+    <text transform="translate(523 749) rotate(-4)" font-size="29">Str. T. Cipariu</text>
+    <text transform="translate(485 532) rotate(-38)" font-size="24">Podul Traian</text>
+    <text transform="translate(1265 871) rotate(-6)">Spitalul Județean</text>
+    <text transform="translate(1088 1031) rotate(-4)">Calea Girocului</text>
+    <text transform="translate(1464 1008) rotate(-7)" font-size="29">Calea Buziașului</text>
+    <g font-size="28" fill="#2c5365" stroke="#b8cdca" stroke-width="3">
+      <text transform="translate(292 621) rotate(-27)">Bega</text>
+      <text transform="translate(812 621) rotate(-5)">Bega</text>
+      <text transform="translate(1287 199) rotate(-32)">Bega</text>
+    </g>
+    <g font-size="37" font-weight="400" fill="#645844" letter-spacing="5">
+      <text transform="translate(249 807) rotate(-16)">Iosefin</text>
+      <text transform="translate(673 889) rotate(-12)">Elisabetin</text>
+      <text transform="translate(1386 466) rotate(-9)">Fabric</text>
+      <text transform="translate(246 215) rotate(9)">Mehala</text>
+    </g>
+  </g>
+</svg>

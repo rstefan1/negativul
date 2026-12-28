@@ -256,6 +256,7 @@ def run(browser, lang, junior, method='keyboard'):
         assert t['sketch'] not in page.locator('.sketch').inner_text()
         inspect('sketch')
         label('map')
+        assert page.inner_text('.map-title')==t['mapTitle']
         inspect('map')
         click('.pin:nth-of-type(2)')
         click('.row button')
@@ -619,7 +620,27 @@ def run(browser, lang, junior, method='keyboard'):
         assert page.evaluate("Object.keys(JSON.parse(localStorage['negative.save']).runs).length")==0
         page.goto(url+'?dev=1&places=1')
         page.wait_for_selector('.pin')
-        assert page.locator('.pin').count()==sum(p['lat'] is not None for p in json.loads(Path('content/history/places.json').read_text()))
+        places=json.loads(Path('content/history/places.json').read_text())
+        assert page.locator('.pin:visible').count()==len(places)
+        # Check the actual hit targets at the overview scale, including the two
+        # nearest locations, and ensure the numbers still follow the drawing.
+        def check_map():
+            assert page.locator('.plan').evaluate('''(plan,places)=>{
+                const matrix=plan.querySelector('svg').getScreenCTM()
+                return [...plan.querySelectorAll('button')].every((button,i)=>{
+                    if(button.hidden)return true
+                    const {x,y}=DOMPoint.fromPoint(places[i].point).matrixTransform(matrix)
+                    const box=button.getBoundingClientRect()
+                    return Math.abs(x-box.left-box.width/2)<1 && Math.abs(y-box.top-box.height/2)<1 &&
+                        document.elementFromPoint(x,y)===button
+                })
+            }''',places)
+        page.locator('.plan').scroll_into_view_if_needed()
+        check_map()
+        page.locator('.plan').press('+')
+        check_map()
+        page.locator('.plan').press('ArrowRight')
+        check_map()
         assert not errors,errors
         print(lang,junior,method,'OK')
     except Exception:

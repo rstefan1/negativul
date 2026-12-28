@@ -9,11 +9,14 @@ import {recordings,licences} from './credits.mjs'
 const app=document.querySelector('#app')
 const json=async path=>(await fetch(path+'.json')).json()
 const index=rows=>Object.fromEntries(rows.map(row=>[row.id,row]))
-const [ro,en,ids,history,locations,manifest,meta,epilogue,background,words,soundtrack]=await Promise.all([
+const resources=[
   'i18n/ro','i18n/en','content/chapters/index','content/history/facts',
-  'content/history/places','content/images.manifest','assets/map/map-meta','content/epilogue','content/background',
+  'content/history/places','content/images.manifest','content/epilogue','content/background',
   'content/history/glossary','content/audio'
-].map(json))
+]
+const [ro,en,ids,history,locations,manifest,epilogue,background,words,soundtrack,cityPlan]=await Promise.all([
+  ...resources.map(json),fetch('assets/map/timisoara.svg').then(r=>r.text())
+])
 const chapters=index(await Promise.all(ids.map(id=>json('content/chapters/'+id))))
 const facts=index(history),places=index(locations),images=index(manifest)
 const query=new URLSearchParams(location.search)
@@ -249,8 +252,6 @@ function about(){
 }
 const escaped=text=>text.replace(/[&<>"]/g,c=>`&#${c.charCodeAt()};`)
 const link=(url,text)=>`<a href="${escaped(url)}" target="_blank" rel="noopener">${escaped(text)}</a>`
-// OpenStreetMap's licence asks that players can see where the map comes from and reach its terms.
-const osm=()=>link('https://www.openstreetmap.org/copyright','© OpenStreetMap')
 // The list of recordings is loaded the first time the page is opened.
 const soundCredits='assets/audio/CREDITS.md'
 let sounds
@@ -259,7 +260,7 @@ function credits(){
     sounds={rows:recordings(text),terms:licences(text)}
     if(panel==='credits')render(true)
   })
-  return `<h2>${t.creditsMapTitle}</h2><p>${t.creditsMap} ${osm()} contributors, ODbL.</p>
+  return `<h2>${t.creditsMapTitle}</h2><p>${t.creditsMap}</p>
   <h2>${t.creditsSoundTitle}</h2><p>${t.creditsSound} ${link(soundCredits,'CREDITS.md')}</p>
   ${sounds.rows?.length?`<ul class="credits">${sounds.rows.map(r=>
     `<li>${escaped(r.author)} · ${link(r.url,r.title)} · ${link(sounds.terms[r.licence],r.licence)}</li>`).join('')}</ul>`:''}
@@ -271,7 +272,7 @@ function menuPage(){
     ${s?'<p>'+name()+' · '+local(last.date)+'</p>':''}
     ${stack(primary(t.next,resume?(finale()?enterEpilogue:()=>enter()):dismiss)+
       ['chapters','archives','settings','about','reset'].map(id=>button(t[id],()=>openPanel(id))).join(''))}`+
-    foot(`<small>${t.creditsMapTitle}: ${osm()}</small>`,button(t.credits,()=>openPanel('credits'))))
+    foot('',button(t.credits,()=>openPanel('credits'))))
 }
 function panelPage(){
   if(panel==='menu')return menuPage()
@@ -656,7 +657,7 @@ function render(keep=false){
   const map=app.querySelector('#map')
   if(map){
     const c=panel==='archive'?archiveChapter:ch,all=dev||(screen==='epilogue'&&!panel)
-    mountMap(map,{places:all?locations:c.archive.places.map(id=>places[id]),meta,facts,local,t,dev,when:dated,
+    unmount=mountMap(map,{places:all?locations:c.archive.places.map(id=>places[id]),cityPlan,facts,local,t,when:dated,
       shown:all?null:new Set(c.archive.facts),notes:screen==='epilogue'&&!panel?placeNotes:null})
   }
 

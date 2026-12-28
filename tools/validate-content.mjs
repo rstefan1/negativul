@@ -50,7 +50,18 @@ const facts=unique(load('content/history/facts','facts'))
 const places=unique(load('content/history/places','places'))
 const images=unique(load('content/images.manifest','images'))
 const ids=load('content/chapters/index')
-for(const p of Object.values(places))for(const id of p.factIds)assert(facts[id],id)
+const plan=read('assets/map/timisoara.svg')
+// The drawing is inserted inline. References must stay within the SVG.
+assert(!/<(script|foreignObject)\b|\son\w+=|(?:href=["']|url\()(?!#)/i.test(plan),'unexpected active or external map content')
+const [,width,height]=plan.match(/viewBox="0 0 (\d+) (\d+)"/)
+const points=new Set()
+for(const p of Object.values(places)){
+  for(const id of p.factIds)assert(facts[id],id)
+  const {x,y}=p.point
+  assert(x>0&&x<width&&y>0&&y<height,p.id+' outside map')
+  assert(!points.has(x+','+y),p.id+' duplicate map position')
+  points.add(x+','+y)
+}
 // Lists shown to the player run by day and hour. Rumours (Z) follow the facts; facts without an hour are skipped.
 const hour=f=>f.date+' '+f.time.match(/^\d+:\d+/)[0].padStart(5,'0')
 const chronological=(ids,where)=>ids.map(id=>facts[id]).filter(f=>f.id.startsWith('F')&&f.date&&f.time)
@@ -66,9 +77,9 @@ for(const img of Object.values(images)){
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)
-// The page loads nothing from other sites. The one address in the code is the map credit players can open.
+// The page loads nothing from other sites.
 for(const file of ['index.html','js/game.js','js/epilogue.mjs','js/glossary.mjs','js/credits.mjs','js/walk.js','js/street.js','js/people.js','js/transport.js','js/pavement.js','js/map.js','js/state.mjs','js/audio.js','style.css']){
-  assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file).replace('https://www.openstreetmap.org/copyright','')),file)
+  assert(!/[şŞţŢ]|https?:\/\/|(?:href|src)=["']\/|mailto:/i.test(read(file)),file)
 }
 function validate(ch){
   const times=ch.times.map(t=>t.fact)

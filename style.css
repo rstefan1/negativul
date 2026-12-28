@@ -42,10 +42,22 @@ input[type=checkbox]{min-width:23px}
 .card,article{border-top:1px solid #9a8b71;padding:.85rem 0;break-inside:avoid}
 .card p,article p{margin:.4em 0}
 time,.red{color:var(--red);font-weight:bold}
-.plan{position:relative;overflow:hidden;aspect-ratio:2400/2205;width:min(100%,calc(75vh * 2400 / 2205));margin:1rem auto;background:#e3cda2;touch-action:none;cursor:grab;border:1px solid}
-.plan img,.pin{position:absolute;left:50%;top:50%;transform-origin:0 0}
-.plan img{max-width:none;pointer-events:none}
-.pin{background:var(--red);border:2px solid #fff9db;box-shadow:0 3px 4px #0006;color:white;border-radius:100%;width:44px;height:44px;padding:0}
+.map-title{font:600 clamp(1.45rem,3vw,2rem) Hand,cursive;text-align:center;margin-top:.55rem}
+.plan{position:relative;overflow:hidden;aspect-ratio:40/27;width:min(100%,115vh);margin:.35rem auto .8rem;
+  background:linear-gradient(95deg,#dcc6a94d,transparent 30%,#fff5 65%,#dbc6a638),#f6edd8;
+  box-shadow:inset 0 0 12px #85603628,0 1px 3px #4e391936;touch-action:none;cursor:grab;isolation:isolate}
+.plan:active{cursor:grabbing}
+.plan>svg,.plan:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.plan:after{content:'';background:url(assets/grain.png);mix-blend-mode:multiply;opacity:.065}
+.plan .pin{position:absolute;left:50%;top:50%;width:44px;height:44px;padding:0;
+  background:none;border:0;color:var(--red);font:700 calc(26px * var(--mark))/1 Hand,cursive}
+.plan .pin:not(:focus-visible){clip-path:circle(22px)}
+.pin:before,.pin:after{content:'';position:absolute;inset:calc(22px - 17px * var(--mark));z-index:-1;
+  border:2px solid;border-radius:49% 53% 46% 52%;transform:rotate(-16deg);background:#fff5daed}
+.pin:after{background:none;transform:rotate(25deg) translate(1px,-1px);border-width:1px;opacity:.78}
+.plan .pin:is(:hover,[aria-pressed=true]){color:#fff9eb}
+.pin:is(:hover,[aria-pressed=true]):before{background:var(--red);border-color:var(--red)}
+.pin:is(:hover,[aria-pressed=true]):after{border-color:var(--red);transform:rotate(17deg) scale(1.15)}
 .legend{margin-top:.65rem}
 .compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.4rem}
 .compare h4{margin:.8rem 0 .2rem}.compare ul{margin:0;padding-left:1.1rem}

@@ -36,7 +36,7 @@ Jocul nu cere să ții minte date. Te pune să faci ce face un reporter: compari
   </tr>
   <tr>
     <td><img src=".github/images/carnet.jpg" alt="Carnetul reporterului, cu afirmații neconfirmate și sursele lor"><br><sub>Compari sursele în carnet</sub></td>
-    <td><img src=".github/images/harta.jpg" alt="Harta desenată a centrului Timișoarei"><br><sub>Urmărești locurile pe hartă</sub></td>
+    <td><img src=".github/images/harta.jpg" alt="Harta Timișoarei din carnet, cu 13 locuri încercuite în roșu"><br><sub>Urmărești locurile pe hartă</sub></td>
   </tr>
 </table>
 
@@ -114,7 +114,7 @@ Jocul se poate parcurge de la prolog la epilog, în română și engleză. Urmea
 | Codul: `js/`, `tools/`, `tests/`, `index.html`, `style.css`, `Makefile` | [MIT](LICENSE) |
 | Povestea, textele și imaginile: `content/`, `i18n/`, `assets/images/`, `assets/materials/`, `assets/grain.png`, `.github/images/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
 | Montajele sonore: `assets/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cu [înregistrări CC0 și CC BY](assets/audio/CREDITS.md) |
-| Harta: `assets/map/` | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) |
+| Harta: `assets/map/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
 | Fonturile Courier Prime și Caveat: `assets/fonts/` | [SIL OFL 1.1](assets/fonts/courierprime-OFL.txt) |
 | Three.js: `vendor/three/` | [MIT](vendor/three/LICENSE) |
 
