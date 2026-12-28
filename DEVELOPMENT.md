@@ -1,6 +1,6 @@
 # Development
 
-Negative is a static site: plain JavaScript modules, HTML and CSS. There is no build step, backend or API key. To play, serve the repository root with any static server, such as `python3 -m http.server 8000`.
+Negativul is a static site: plain JavaScript modules, HTML and CSS. There is no build step, backend or API key. To play, serve the repository root with any static server, such as `python3 -m http.server 8000`.
 
 ## Structure
 

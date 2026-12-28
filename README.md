@@ -2,96 +2,106 @@
 
 # Negativul
 
-**Timișoara, decembrie 1989. Ești reporter. Ce poți dovedi?**
+### Timișoara, December 1989. You are a reporter. What can you prove?
 
-Joc educativ în browser despre Revoluția de la Timișoara, pentru elevi de gimnaziu și de liceu.
+An educational game about the Revolution in Timișoara, for middle and high school students.<br>
+Free to play in the browser, in Romanian and English.
 
-[**▶ Joacă acum**](https://rstefan1.github.io/negativul/) · [English](README.en.md) · [Dezvoltare](DEVELOPMENT.md) · [Licențe](#licențe)
+[![Play now](https://img.shields.io/badge/▶_Play_now-8c2f24?style=for-the-badge)](https://rstefan1.github.io/negativul/)
 
-<img src=".github/images/opera.jpg" width="840" alt="Scenă din joc: oameni cu steaguri decupate pe un blindat, în fața Operei din Timișoara">
+[How to play](#how-to-play) · [For teachers](#for-teachers) · [Development](DEVELOPMENT.md) · [Licences](#licences)
+
+<img src=".github/images/opera.jpg" width="880" alt="Game scene: people with cut-out flags on an armoured carrier in front of the Timișoara Opera">
 
 </div>
 
-## Despre joc
+## About
 
-Ești Andrei sau Ana Mureșan, reporter la un ziar din Timișoara. Între 14 și 22 decembrie 1989 mergi prin oraș, vorbești cu oamenii, faci fotografii și notezi ce ai văzut. Seara hotărăști ce scrii, ce ascunzi și pe cine protejezi.
+You are Andrei or Ana Mureșan, a reporter at a newspaper in Timișoara. Between 14 and 22 December 1989 you walk the city, talk to people, take photographs and write down what you saw. In the evening you decide what to write, what to hide and whom to protect.
 
-Jocul nu cere să ții minte date. Te pune să faci ce face un reporter: compari sursele, deosebești o mărturie de un zvon și răspunzi pentru ce publici.
+*Negativul* is Romanian for “the negative”, as in photographic film. The game does not ask you to memorise dates. It asks you to do a reporter's work: compare sources, tell testimony from rumour and answer for what you publish.
 
 > [!IMPORTANT]
-> Jocul tratează evenimente reale în care au murit oameni. Violența nu este arătată: se citește în text și se aude doar din depărtare.
+> The game deals with real events in which people died. Violence is not shown: it is told in text and heard only from far away.
 
-## Ce faci în joc
-
-- **Verifici informații.** O afirmație devine confirmată numai dacă ai două surse independente sau un document.
-- **Fotografiezi cu măsură.** Ai 24 de cadre pentru toate zilele. O față în cadru poate pune pe cineva în pericol.
-- **Ai grijă la Ochi.** Atenția Securității crește după ce faci, iar urmările se văd a doua zi.
-- **Câștigi sau pierzi încredere.** Oamenii spun mai mult sau mai puțin, după cum te-ai purtat cu ei.
-- **Scrii articolul.** La final, redacția îl notează pentru exactitate, protecția oamenilor și curaj. Există patru finaluri.
+## How to play
 
 <table>
   <tr>
-    <td width="50%"><img src=".github/images/piata-maria.jpg" alt="Tramvai oprit de mulțime în Piața Maria, seara"><br><sub>Explorezi locul și alegi ce fotografiezi</sub></td>
-    <td width="50%"><img src=".github/images/dialog.jpg" alt="Dialog cu o tânără cu steag, pe treptele Catedralei"><br><sub>Vorbești cu martorii</sub></td>
+    <td width="50%" valign="top"><img src=".github/images/piata-maria.jpg" alt="A tram stopped by the crowd in Maria Square at night"><br><b>Explore.</b> Look for clues in the places where the events happened.</td>
+    <td width="50%" valign="top"><img src=".github/images/dialog.jpg" alt="Talking to a young woman with a flag on the Cathedral steps"><br><b>Ask.</b> Witnesses tell you more or less, depending on how you treat them.</td>
   </tr>
   <tr>
-    <td><img src=".github/images/carnet.jpg" alt="Carnetul reporterului, cu afirmații neconfirmate și sursele lor"><br><sub>Compari sursele în carnet</sub></td>
-    <td><img src=".github/images/harta.jpg" alt="Harta Timișoarei din carnet, cu 13 locuri încercuite în roșu"><br><sub>Urmărești locurile pe hartă</sub></td>
+    <td width="50%" valign="top"><img src=".github/images/carnet.jpg" alt="The reporter's notebook, with unconfirmed claims and their sources"><br><b>Check.</b> The notebook shows what each source supports and what is still unconfirmed.</td>
+    <td width="50%" valign="top"><img src=".github/images/harta.jpg" alt="Notebook sketch of Timișoara with 13 places circled in red"><br><b>Find your way.</b> The map links your notes to the places and to the archive.</td>
   </tr>
 </table>
 
-## Zilele
+<sub>The screenshots show the Romanian version. The whole game is also available in English.</sub>
 
-| | Data | Titlu |
-| --- | --- | --- |
-| Prolog | 14 decembrie | „Epoca de aur” |
-| Capitolul 1 | 15 decembrie | Lumânările din Piața Maria |
-| Capitolul 2 | 16 decembrie | „Jos Ceaușescu!” |
-| Capitolul 3 | 17 decembrie | Ziua în care s-a tras |
-| Capitolul 4 | 18 decembrie | Orașul tăcut |
-| Capitolul 5 | 19 decembrie | Fabricile se opresc |
-| Capitolul 6 | 20 decembrie | Primul oraș liber |
-| Capitolul 7 | 21–22 decembrie | Ediția liberă |
-| Epilog | după 22 decembrie | Ce rămâne |
+Four rules give weight to every choice:
 
-## Ce e istorie și ce e poveste
-
-| Istorie | Poveste |
+| Rule | What it means |
 | --- | --- |
-| Datele, orele, locurile și evenimentele din Arhivă, din glosar și din pagina „Developarea” | Reporterul, personajele, conversațiile, alegerile și ziarul |
+| **Evidence** | A claim is confirmed only with two independent sources or a document. |
+| **Film** | You have 24 frames for all the days. A face in the frame can put someone in danger. |
+| **The Eye** | The Securitate's attention rises with what you do, and the consequences show the next day. |
+| **The article** | At the end, the newsroom marks accuracy, protecting people and courage. There are four endings. |
 
-- **Faptele au surse.** Cele 77 de fișe istorice citează sursele în [`facts.json`](content/history/facts.json). Cele mai multe pornesc de la cronologia Asociației Memorialul Revoluției 16–22 Decembrie 1989.
-- **Zvonurile rămân zvonuri.** Unde sursele se contrazic, jocul spune acest lucru.
-- **Imaginile nu sunt fotografii de arhivă.** Sunt reconstituiri care pornesc de la fotografii reale ale locurilor. Nu arată fețele oamenilor.
-- **Sunetele nu sunt din 1989.** Vocile nu se pot înțelege, iar lozincile apar numai ca text.
+## The story, day by day
 
-Ai găsit o greșeală istorică? [Deschide o sesizare](https://github.com/rstefan1/negativul/issues) și adaugă sursa.
-
-## Pentru profesori
-
-- **Două niveluri.** Gimnaziu are texte mai scurte și un traseu mai blând în ziua de 17 decembrie. Liceu are mai multe surse și estimări contradictorii.
-- **Pe zile.** Fiecare capitol se încheie cu o fișă de arhivă. O zi terminată se poate juca din nou.
-- **Pornește ușor în clasă.** Nu cere cont sau instalare.
-- **Fără date personale.** Progresul rămâne în browserul elevului. Jocul nu are reclame și nu urmărește jucătorii.
-
-Întrebări bune pentru discuție: Ce ai văzut și ce ți s-a povestit? Ce ai fi publicat fără a doua sursă? Pe cine ar fi pus în pericol fotografia ta?
-
-## Comenzi
-
-| Acțiune | Tastatură | Mouse sau ecran tactil |
+| | Date | Title |
 | --- | --- | --- |
-| Întoarce privirea | <kbd>A</kbd> <kbd>D</kbd> sau <kbd>←</kbd> <kbd>→</kbd> | Butoanele ‹ › sau glisare |
-| Alege o acțiune | <kbd>Tab</kbd>, apoi <kbd>Enter</kbd> | Clic sau atingere |
-| Alege o replică | <kbd>1</kbd>–<kbd>4</kbd> | Clic sau atingere |
-| Închide un panou | <kbd>Esc</kbd> | Butonul „Închide” |
+| Prologue | 14 December | “The Golden Age” |
+| Chapter 1 | 15 December | Candles in Maria Square |
+| Chapter 2 | 16 December | “Down with Ceaușescu!” |
+| Chapter 3 | 17 December | The day they opened fire |
+| Chapter 4 | 18 December | The silent city |
+| Chapter 5 | 19 December | The factories stop |
+| Chapter 6 | 20 December | The first free city |
+| Chapter 7 | 21–22 December | The free edition |
+| Epilogue | after 22 December | What remains |
 
-Pe telefon și tabletă, ține ecranul pe orizontală. Butonul ◎ arată sau ascunde punctele de interes.
+## History and fiction
 
-**Accesibilitate:** joc complet din tastatură, text mărit, subtitrări pentru sunete, mișcare redusă și efect de film care se poate opri. Limba și nivelul se schimbă oricând din meniu.
+| History | Fiction |
+| --- | --- |
+| The dates, times, places and events in the Archive, the glossary and the “Developing” page | The reporter, the characters, the conversations, the choices and the newspaper |
 
-## Rulare locală
+- **Facts have sources.** The [77 historical records](content/history/facts.json) cite their sources. Most draw on the chronology of the Memorial of the Revolution 16–22 December 1989 Association.
+- **Rumours stay rumours.** Where sources disagree, the game says so.
+- **The images are reconstructions**, not archive photographs. They are based on real photographs of the places and do not show people's faces.
+- **The sounds are not from 1989.** Voices are unintelligible and slogans appear only as text.
 
-Ai nevoie de un server static. Nu există pas de build.
+## For teachers
+
+- **Two levels.** Middle school has shorter texts and a gentler route on 17 December. High school has more sources and conflicting estimates.
+- **Suited to separate lessons.** Each chapter covers one stage and ends with an archive file. A finished chapter can be played again.
+- **No preparation.** The game opens from a link, with no account and no installation.
+- **No personal data.** Progress stays in the student's browser. The game has no advertising and does not track players.
+
+**Questions for class discussion**
+
+1. What did you see with your own eyes, and what were you told?
+2. What would you have published without a second source?
+3. Whom would your photograph have put in danger?
+
+## Controls and accessibility
+
+| Action | Keyboard | Mouse or touch |
+| --- | --- | --- |
+| Look around | <kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd> | The ‹ › buttons or a swipe |
+| Choose an action | <kbd>Tab</kbd>, then <kbd>Enter</kbd> | Click or tap |
+| Choose a reply | <kbd>1</kbd>–<kbd>4</kbd> | Click or tap |
+| Close a panel | <kbd>Esc</kbd> | The “Close” button |
+
+The ◎ button shows or hides the points of interest. On phones and tablets, hold the screen horizontally.
+
+The whole game can be played from the keyboard. In the settings you can enlarge the text, reduce motion and turn off the film effect. Sounds have captions. Language and level can be changed at any time from the menu.
+
+## Running locally
+
+The game is a static site written in JavaScript, HTML and CSS, with no framework and no build step. All you need is a static server:
 
 ```sh
 git clone https://github.com/rstefan1/negativul.git
@@ -99,28 +109,28 @@ cd negativul
 python3 -m http.server 8000
 ```
 
-Deschide http://localhost:8000. Fișierul `index.html` nu funcționează deschis direct de pe disc.
+Then open http://localhost:8000. Opening `index.html` directly from disk does not work.
 
-Jocul e scris în JavaScript, HTML și CSS, fără framework. Structura proiectului, testele și uneltele sunt descrise în [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](DEVELOPMENT.md) for the project structure, tests and tools.
 
-## Stadiu
+## Status and contributions
 
-Jocul se poate parcurge de la prolog la epilog, în română și engleză. Urmează revizia cu un profesor de istorie și proba pe calculatoare școlare și tablete.
+The game can be played from the prologue to the epilogue in Romanian and English. A review with a history teacher and trials on school computers and tablets come next.
 
-## Licențe
+Found a historical mistake or a problem in the game? [Open an issue](https://github.com/rstefan1/negativul/issues). For historical corrections, please include the source.
 
-| Ce | Licență |
+## Licences
+
+| Component | Licence |
 | --- | --- |
-| Codul: `js/`, `tools/`, `tests/`, `index.html`, `style.css`, `Makefile` | [MIT](LICENSE) |
-| Povestea și textele: `content/`, `i18n/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
-| Imaginile: `assets/images/`, `assets/materials/`, `assets/grain.png`, `.github/images/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT), cu [fotografiile de referință](assets/images/CREDITS.md) menționate separat |
-| Harta: `assets/map/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
-| Montajele sonore: `assets/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), din [înregistrări CC0 și CC BY](assets/audio/CREDITS.md) |
-| Fonturile: `assets/fonts/` | SIL OFL 1.1: [Courier Prime](assets/fonts/courierprime-OFL.txt), [Caveat](assets/fonts/caveat-OFL.txt) |
-| Three.js, pentru prototipul 3D: `vendor/three/` | [MIT](vendor/three/LICENSE) |
+| Code | [MIT](LICENSE) |
+| Story, texts, images and map | [CC BY-NC-SA 4.0](LICENSE-CONTENT) · [reference photographs](assets/images/CREDITS.md) |
+| Sound mixes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [recordings used](assets/audio/CREDITS.md) |
+| Fonts | SIL OFL 1.1 · [Courier Prime](assets/fonts/courierprime-OFL.txt), [Caveat](assets/fonts/caveat-OFL.txt) |
+| Three.js, for the 3D prototype | [MIT](vendor/three/LICENSE) |
 
-Lista completă este în [LICENSES.md](LICENSES.md).
+The files covered by each licence are listed in [LICENSES.md](LICENSES.md).
 
-**Pe scurt:** poți folosi, copia și adapta jocul gratuit la școală, în muzee și în proiecte necomerciale. Menționează autorul și păstrează aceeași licență pentru conținutul adaptat. Pentru folosirea comercială a poveștii sau a imaginilor, cere acordul autorului. Citatele din documente și din presă rămân ale autorilor lor.
+You may use, copy and adapt the game free of charge in schools, museums and other non-commercial projects. Credit the author and keep the same licence for adapted content. For commercial use of the story, texts, images or map, ask the author. Quotations from documents and the press remain their authors' own.
 
-Mențiune sugerată: *„Negativul”, de Robert Ștefan, CC BY-NC-SA 4.0, https://github.com/rstefan1/negativul*
+> **Suggested credit:** “Negativul”, by Robert Ștefan, CC BY-NC-SA 4.0, https://github.com/rstefan1/negativul
