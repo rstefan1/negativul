@@ -38,14 +38,6 @@
       "height": {
         "type": "number"
       },
-      "prompt": {
-        "type": "string",
-        "minLength": 1
-      },
-      "negative": {
-        "type": "string",
-        "minLength": 1
-      },
       "alt": {
         "type": "object",
         "properties": {
@@ -66,7 +58,7 @@
       "status": {
         "enum": [
           "placeholder",
-          "generated",
+          "final",
           "planned"
         ]
       }
@@ -81,8 +73,6 @@
       "timeOfDay",
       "width",
       "height",
-      "prompt",
-      "negative",
       "alt",
       "status"
     ]

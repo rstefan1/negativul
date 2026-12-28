@@ -95,7 +95,7 @@ const menu=()=>button(t.menu,()=>openPanel('menu'))
 const book=()=>button('▤ '+t.book,()=>openPanel('book'))
 const close=()=>button(t.close+' ×',dismiss)
 const pathFor=img=>img.status==='placeholder' && prefs.lang==='en'?img.path.replace('.webp','.en.webp'):img.path
-const mark=img=>img.status==='generated'?t[img.type]:t[img.status]
+const mark=img=>img.status==='final'?t[img.type]:t[img.status]
 // A planned scene has no file yet: show its description on a blank card instead.
 const picture=(img,attrs='',cls='')=>img.status==='planned'?
   `<div class="planned ${cls}" role="img" aria-label="${local(img.alt)}" ${attrs}><p>${local(img.alt)}</p></div>`:
@@ -454,7 +454,7 @@ function sketch(c){
   // A sketch of a place that is not on the map carries its own margin note.
   const note=c.archive.note?local(c.archive.note):local(places[fact.place].name1989)+(fact.time?' · '+(several(c)?dated(fact):fact.time):'')
   return `<figure class="sketch">${picture(img)}
-    <i>${note}</i>${img.status==='generated'?'':`
+    <i>${note}</i>${img.status==='final'?'':`
     <figcaption>${mark(img)}</figcaption>`}</figure>`
 }
 const centre=polygon=>[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
