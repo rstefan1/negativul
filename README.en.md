@@ -64,7 +64,7 @@ The game does not ask you to memorise dates. It asks you to do a reporter's work
 
 - **Facts have sources.** The 77 historical records cite their sources in [`facts.json`](content/history/facts.json). Most draw on the chronology of the Memorial of the Revolution 16–22 December 1989 Association.
 - **Rumours stay rumours.** Where sources disagree, the game says so.
-- **The images are not archive photographs.** They are AI-generated reconstructions based on real photographs of the places. They do not show people's faces.
+- **The images are not archive photographs.** They are reconstructions based on real photographs of the places. They do not show people's faces.
 - **The sounds are not from 1989.** Voices are unintelligible and slogans appear only as text.
 
 Found a historical mistake? [Open an issue](https://github.com/rstefan1/negativul/issues) and include the source.
@@ -114,11 +114,14 @@ The game can be played from the prologue to the epilogue in Romanian and English
 | What | Licence |
 | --- | --- |
 | Code: `js/`, `tools/`, `tests/`, `index.html`, `style.css`, `Makefile` | [MIT](LICENSE) |
-| Story, texts and images: `content/`, `i18n/`, `assets/images/`, `assets/materials/`, `assets/grain.png`, `.github/images/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
-| Sound mixes: `assets/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), made from [CC0 and CC BY recordings](assets/audio/CREDITS.md) |
+| Story and texts: `content/`, `i18n/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
+| Images: `assets/images/`, `assets/materials/`, `assets/grain.png`, `.github/images/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT), with [reference photographs](assets/images/CREDITS.md) credited separately |
 | Map: `assets/map/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
-| Courier Prime and Caveat fonts: `assets/fonts/` | [SIL OFL 1.1](assets/fonts/courierprime-OFL.txt) |
-| Three.js: `vendor/three/` | [MIT](vendor/three/LICENSE) |
+| Sound mixes: `assets/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), made from [CC0 and CC BY recordings](assets/audio/CREDITS.md) |
+| Fonts: `assets/fonts/` | SIL OFL 1.1: [Courier Prime](assets/fonts/courierprime-OFL.txt), [Caveat](assets/fonts/caveat-OFL.txt) |
+| Three.js, for the 3D prototype: `vendor/three/` | [MIT](vendor/three/LICENSE) |
+
+The full list is in [LICENSES.md](LICENSES.md).
 
 **In short:** you may use, copy and adapt the game free of charge in schools, museums and non-commercial projects. Credit the author and keep the same licence for adapted content. For commercial use of the story or images, ask the author. Quotations from documents and the press remain their authors' own.
 

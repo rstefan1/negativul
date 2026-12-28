@@ -59,6 +59,8 @@ A hotspot's `polygon` is a list of points in percent of the 16:9 image. When an 
 
 Images are 2560×1440 WebP files of at most 350 KB, shared by both languages. They follow photographs of the real buildings and vehicles. People are seen from behind, without recognisable faces.
 
+List every reference photograph used directly for an image in [`assets/images/CREDITS.md`](assets/images/CREDITS.md), with its author and licence. The game's Credits page is built from it.
+
 The tools need Node.js 22+ and ImageMagick with WebP support. They use `convert`, or the command set in `MAGICK`.
 
 ```sh

@@ -4,7 +4,7 @@ import {start,available,allows,apply,imageAt,trust,choicesFor} from '../js/state
 import {review,notes} from '../js/epilogue.mjs'
 import {matcher} from '../js/glossary.mjs'
 import {needs} from '../js/audio.js'
-import {recordings,licences} from '../js/credits.mjs'
+import {sources,licences} from '../js/credits.mjs'
 
 const read=file=>readFileSync(file,'utf8')
 function schema(v,r,path){
@@ -177,11 +177,16 @@ for(const name of heard){
   assert(credits.includes('`'+name+'.mp3`'),name+' has no credit')
 }
 assert.deepEqual(readdirSync('assets/audio').filter(f=>f.endsWith('.mp3')&&!heard.has(f.slice(0,-4))),[],'unused sounds')
-// The credits page in the game shows every recording and the terms of its licence.
-const listed=recordings(credits),terms=licences(credits)
-const cited=new Set([...credits.matchAll(/\]\((https:\/\/(?:freesound|commons\.wikimedia)\S+?)\)[,. ]/g)].map(m=>m[1]))
-assert.deepEqual(listed.map(r=>r.url).sort(),[...cited].sort(),'recordings missing from the credits page')
-for(const r of listed)assert(terms[r.licence],r.licence)
+// The credits page in the game shows every recording and reference photograph, with the terms of its licence.
+const photographs=read('assets/images/CREDITS.md'),terms=licences(photographs+credits)
+for(const text of [credits,photographs]){
+  const listed=sources(text)
+  const cited=new Set([...text.matchAll(/\]\((https:\/\/(?:freesound|commons\.wikimedia)\S+?)\)[,. ]/g)].map(m=>m[1]))
+  assert.deepEqual(listed.map(r=>r.url).sort(),[...cited].sort(),'sources missing from the credits page')
+  for(const r of listed)assert(terms[r.licence],r.licence)
+}
+for(const t of [ro,en])for(const id of ['CC BY-NC-SA 4.0','CC BY 4.0'])
+  assert(terms[id]&&Object.values(t).some(text=>text.includes(id)),id+' missing from the credits page')
 // The epilogue: facts exist, each question has one right answer and every ending can be reached.
 const chapters={}
 for(const id of ids)chapters[id]=JSON.parse(read('content/chapters/'+id+'.json'))

@@ -4,7 +4,7 @@ import {cards as allCards,photos as allPhotos,review as reviewArticle,notes as n
 import {matcher} from './glossary.mjs'
 import {typeset} from './type.js'
 import {createAudio} from './audio.js'
-import {recordings,licences} from './credits.mjs'
+import {sources,licences,mentions} from './credits.mjs'
 
 const app=document.querySelector('#app')
 const json=async path=>(await fetch(path+'.json')).json()
@@ -252,19 +252,20 @@ function about(){
 }
 const escaped=text=>text.replace(/[&<>"]/g,c=>`&#${c.charCodeAt()};`)
 const link=(url,text)=>`<a href="${escaped(url)}" target="_blank" rel="noopener">${escaped(text)}</a>`
-// The list of recordings is loaded the first time the page is opened.
-const soundCredits='assets/audio/CREDITS.md'
-let sounds
+// The lists of photographs and recordings are loaded the first time the page is opened.
+const creditFiles=['assets/images/CREDITS.md','assets/audio/CREDITS.md']
+let credited
 function credits(){
-  sounds??=fetch(soundCredits).then(r=>r.ok?r.text():'').catch(()=>'').then(text=>{
-    sounds={rows:recordings(text),terms:licences(text)}
+  credited??=Promise.all(creditFiles.map(file=>fetch(file).then(r=>r.ok?r.text():'').catch(()=>''))).then(texts=>{
+    credited={lists:texts.map(sources),terms:licences(texts.join('\n'))}
     if(panel==='credits')render(true)
   })
-  return `<h2>${t.creditsMapTitle}</h2><p>${t.creditsMap}</p>
-  <h2>${t.creditsSoundTitle}</h2><p>${t.creditsSound} ${link(soundCredits,'CREDITS.md')}</p>
-  ${sounds.rows?.length?`<ul class="credits">${sounds.rows.map(r=>
-    `<li>${escaped(r.author)} · ${link(r.url,r.title)} · ${link(sounds.terms[r.licence],r.licence)}</li>`).join('')}</ul>`:''}
-  <h2>${t.creditsFontsTitle}</h2><p>${t.creditsFonts}</p>`
+  const {lists=[],terms={}}=credited
+  const licence=id=>terms[id]?link(terms[id],id):id
+  const section=id=>`<h2>${t['credits'+id+'Title']}</h2><p>${mentions(t['credits'+id]).map(licence).join('')}</p>`
+  const list=i=>lists[i]?.length?`<ul class="credits">${lists[i].map(r=>
+    `<li>${escaped(r.author)} · ${link(r.url,r.title)} · ${licence(r.licence)}</li>`).join('')}</ul>`:''
+  return section('Game')+section('Images')+list(0)+section('Map')+section('Sound')+list(1)+section('Fonts')+section('Code')
 }
 function menuPage(){
   const resume=screen==='resume',last=finale()?epilogue:ch

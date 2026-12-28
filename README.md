@@ -62,7 +62,7 @@ Jocul nu cere să ții minte date. Te pune să faci ce face un reporter: compari
 
 - **Faptele au surse.** Cele 77 de fișe istorice citează sursele în [`facts.json`](content/history/facts.json). Cele mai multe pornesc de la cronologia Asociației Memorialul Revoluției 16–22 Decembrie 1989.
 - **Zvonurile rămân zvonuri.** Unde sursele se contrazic, jocul spune acest lucru.
-- **Imaginile nu sunt fotografii de arhivă.** Sunt reconstituiri generate cu inteligență artificială, pornind de la fotografii reale ale locurilor. Nu arată fețele oamenilor.
+- **Imaginile nu sunt fotografii de arhivă.** Sunt reconstituiri care pornesc de la fotografii reale ale locurilor. Nu arată fețele oamenilor.
 - **Sunetele nu sunt din 1989.** Vocile nu se pot înțelege, iar lozincile apar numai ca text.
 
 Ai găsit o greșeală istorică? [Deschide o sesizare](https://github.com/rstefan1/negativul/issues) și adaugă sursa.
@@ -112,11 +112,14 @@ Jocul se poate parcurge de la prolog la epilog, în română și engleză. Urmea
 | Ce | Licență |
 | --- | --- |
 | Codul: `js/`, `tools/`, `tests/`, `index.html`, `style.css`, `Makefile` | [MIT](LICENSE) |
-| Povestea, textele și imaginile: `content/`, `i18n/`, `assets/images/`, `assets/materials/`, `assets/grain.png`, `.github/images/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
-| Montajele sonore: `assets/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cu [înregistrări CC0 și CC BY](assets/audio/CREDITS.md) |
+| Povestea și textele: `content/`, `i18n/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
+| Imaginile: `assets/images/`, `assets/materials/`, `assets/grain.png`, `.github/images/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT), cu [fotografiile de referință](assets/images/CREDITS.md) menționate separat |
 | Harta: `assets/map/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT) |
-| Fonturile Courier Prime și Caveat: `assets/fonts/` | [SIL OFL 1.1](assets/fonts/courierprime-OFL.txt) |
-| Three.js: `vendor/three/` | [MIT](vendor/three/LICENSE) |
+| Montajele sonore: `assets/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), din [înregistrări CC0 și CC BY](assets/audio/CREDITS.md) |
+| Fonturile: `assets/fonts/` | SIL OFL 1.1: [Courier Prime](assets/fonts/courierprime-OFL.txt), [Caveat](assets/fonts/caveat-OFL.txt) |
+| Three.js, pentru prototipul 3D: `vendor/three/` | [MIT](vendor/three/LICENSE) |
+
+Lista completă este în [LICENSES.md](LICENSES.md).
 
 **Pe scurt:** poți folosi, copia și adapta jocul gratuit la școală, în muzee și în proiecte necomerciale. Menționează autorul și păstrează aceeași licență pentru conținutul adaptat. Pentru folosirea comercială a poveștii sau a imaginilor, cere acordul autorului. Citatele din documente și din presă rămân ale autorilor lor.
 
