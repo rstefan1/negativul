@@ -40,6 +40,8 @@ let stored,volatile=false
 try { stored=JSON.parse(localStorage.getItem(key)) } catch { volatile=true }
 const data=stored?.version===1 && (chapters[stored.active]||stored.active==='epilogue') ? stored :
   {version:1,active:ids[0],runs:{},settings:defaults,person:'Andrei'}
+// Saves from before the images of the first day were renamed.
+for(const p of data.runs.ch1?.photos??[])if(!images[p.image])p.image='ch1_'+p.image
 if(jump){
   data.active=jump
   // Earlier days count as finished. Carried choices can be set in the address, e.g. &article=write.

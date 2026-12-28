@@ -105,9 +105,9 @@
     }
   },
   {
-    "id": "maria_square_0_morning",
+    "id": "ch1_maria_square_0_morning",
     "type": "scene",
-    "path": "assets/images/maria_square_0_morning.webp",
+    "path": "assets/images/ch1_maria_square_0_morning.webp",
     "chapter": "ch1",
     "node": "maria_square",
     "view": 0,
@@ -120,9 +120,9 @@
     }
   },
   {
-    "id": "maria_square_1_morning",
+    "id": "ch1_maria_square_1_morning",
     "type": "scene",
-    "path": "assets/images/maria_square_1_morning.webp",
+    "path": "assets/images/ch1_maria_square_1_morning.webp",
     "chapter": "ch1",
     "node": "maria_square",
     "view": 1,
@@ -132,13 +132,12 @@
     "alt": {
       "ro": "Dimineață · Tramvai Timiș 2 în curbă",
       "en": "Morning · A Timiș 2 tram rounding the bend"
-    },
-    "reference": "maria_square_0_morning"
+    }
   },
   {
-    "id": "maria_square_2_morning",
+    "id": "ch1_maria_square_2_morning",
     "type": "scene",
-    "path": "assets/images/maria_square_2_morning.webp",
+    "path": "assets/images/ch1_maria_square_2_morning.webp",
     "chapter": "ch1",
     "node": "maria_square",
     "view": 2,
@@ -148,13 +147,12 @@
     "alt": {
       "ro": "Dimineață · Piața Maria, spre case",
       "en": "Morning · Maria Square facing old townhouses"
-    },
-    "reference": "maria_square_0_morning"
+    }
   },
   {
-    "id": "cipariu_street_0_morning",
+    "id": "ch1_cipariu_street_0_morning",
     "type": "scene",
-    "path": "assets/images/cipariu_street_0_morning.webp",
+    "path": "assets/images/ch1_cipariu_street_0_morning.webp",
     "chapter": "ch1",
     "node": "cipariu_street",
     "view": 0,
@@ -167,9 +165,9 @@
     }
   },
   {
-    "id": "cipariu_street_1_morning",
+    "id": "ch1_cipariu_street_1_morning",
     "type": "scene",
-    "path": "assets/images/cipariu_street_1_morning.webp",
+    "path": "assets/images/ch1_cipariu_street_1_morning.webp",
     "chapter": "ch1",
     "node": "cipariu_street",
     "view": 1,
@@ -182,9 +180,9 @@
     }
   },
   {
-    "id": "parish_house_0_morning",
+    "id": "ch1_parish_house_0_morning",
     "type": "scene",
-    "path": "assets/images/parish_house_0_morning_palace.webp",
+    "path": "assets/images/ch1_parish_house_0_morning.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 0,
@@ -197,9 +195,9 @@
     }
   },
   {
-    "id": "parish_house_1_morning",
+    "id": "ch1_parish_house_1_morning",
     "type": "scene",
-    "path": "assets/images/parish_house_1_morning_palace.webp",
+    "path": "assets/images/ch1_parish_house_1_morning.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 1,
@@ -212,9 +210,9 @@
     }
   },
   {
-    "id": "parish_house_0_afternoon",
+    "id": "ch1_parish_house_0_afternoon",
     "type": "scene",
-    "path": "assets/images/parish_house_0_afternoon.webp",
+    "path": "assets/images/ch1_parish_house_0_afternoon.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 0,
@@ -227,9 +225,9 @@
     }
   },
   {
-    "id": "parish_house_1_afternoon",
+    "id": "ch1_parish_house_1_afternoon",
     "type": "scene",
-    "path": "assets/images/parish_house_1_afternoon.webp",
+    "path": "assets/images/ch1_parish_house_1_afternoon.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 1,
@@ -242,9 +240,9 @@
     }
   },
   {
-    "id": "maria_square_0_evening",
+    "id": "ch1_maria_square_0_evening",
     "type": "scene",
-    "path": "assets/images/maria_square_0_evening.webp",
+    "path": "assets/images/ch1_maria_square_0_evening.webp",
     "chapter": "ch1",
     "node": "maria_square",
     "view": 0,
@@ -257,9 +255,9 @@
     }
   },
   {
-    "id": "maria_square_1_evening",
+    "id": "ch1_maria_square_1_evening",
     "type": "scene",
-    "path": "assets/images/maria_square_1_evening.webp",
+    "path": "assets/images/ch1_maria_square_1_evening.webp",
     "chapter": "ch1",
     "node": "maria_square",
     "view": 1,
@@ -272,9 +270,9 @@
     }
   },
   {
-    "id": "maria_square_2_evening",
+    "id": "ch1_maria_square_2_evening",
     "type": "scene",
-    "path": "assets/images/maria_square_2_evening.webp",
+    "path": "assets/images/ch1_maria_square_2_evening.webp",
     "chapter": "ch1",
     "node": "maria_square",
     "view": 2,
@@ -287,9 +285,9 @@
     }
   },
   {
-    "id": "cipariu_street_0_evening",
+    "id": "ch1_cipariu_street_0_evening",
     "type": "scene",
-    "path": "assets/images/cipariu_street_0_evening.webp",
+    "path": "assets/images/ch1_cipariu_street_0_evening.webp",
     "chapter": "ch1",
     "node": "cipariu_street",
     "view": 0,
@@ -302,9 +300,9 @@
     }
   },
   {
-    "id": "cipariu_street_1_evening",
+    "id": "ch1_cipariu_street_1_evening",
     "type": "scene",
-    "path": "assets/images/cipariu_street_1_evening.webp",
+    "path": "assets/images/ch1_cipariu_street_1_evening.webp",
     "chapter": "ch1",
     "node": "cipariu_street",
     "view": 1,
@@ -317,9 +315,9 @@
     }
   },
   {
-    "id": "parish_house_0_evening",
+    "id": "ch1_parish_house_0_evening",
     "type": "scene",
-    "path": "assets/images/parish_house_0_evening.webp",
+    "path": "assets/images/ch1_parish_house_0_evening.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 0,
@@ -332,9 +330,9 @@
     }
   },
   {
-    "id": "parish_house_1_evening",
+    "id": "ch1_parish_house_1_evening",
     "type": "scene",
-    "path": "assets/images/parish_house_1_evening.webp",
+    "path": "assets/images/ch1_parish_house_1_evening.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 1,
@@ -347,9 +345,9 @@
     }
   },
   {
-    "id": "parish_house_0_night",
+    "id": "ch1_parish_house_0_night",
     "type": "scene",
-    "path": "assets/images/parish_house_0_night.webp",
+    "path": "assets/images/ch1_parish_house_0_night.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 0,
@@ -362,9 +360,9 @@
     }
   },
   {
-    "id": "parish_house_1_night",
+    "id": "ch1_parish_house_1_night",
     "type": "scene",
-    "path": "assets/images/parish_house_1_night.webp",
+    "path": "assets/images/ch1_parish_house_1_night.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 1,
@@ -377,9 +375,9 @@
     }
   },
   {
-    "id": "newsroom_0_night",
+    "id": "ch1_newsroom_0_night",
     "type": "scene",
-    "path": "assets/images/newsroom_0_night.webp",
+    "path": "assets/images/ch1_newsroom_0_night.webp",
     "chapter": "ch1",
     "node": "newsroom",
     "view": 0,
@@ -392,9 +390,9 @@
     }
   },
   {
-    "id": "home_kitchen_0_night",
+    "id": "ch1_home_kitchen_0_night",
     "type": "scene",
-    "path": "assets/images/home_kitchen_0_night.webp",
+    "path": "assets/images/ch1_home_kitchen_0_night.webp",
     "chapter": "ch1",
     "node": "home_kitchen",
     "view": 0,
@@ -407,9 +405,9 @@
     }
   },
   {
-    "id": "parish_house_0_sketch",
+    "id": "ch1_parish_house_0_sketch",
     "type": "sketch",
-    "path": "assets/images/parish_house_0_sketch.webp",
+    "path": "assets/images/ch1_parish_house_0_sketch.webp",
     "chapter": "ch1",
     "node": "parish_house",
     "view": 0,

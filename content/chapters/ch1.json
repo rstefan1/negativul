@@ -33,8 +33,8 @@
       "views": [
         {
           "images": {
-            "morning": "maria_square_0_morning",
-            "evening": "maria_square_0_evening"
+            "morning": "ch1_maria_square_0_morning",
+            "evening": "ch1_maria_square_0_evening"
           },
           "spots": [
             {
@@ -73,8 +73,8 @@
         },
         {
           "images": {
-            "morning": "maria_square_1_morning",
-            "evening": "maria_square_1_evening"
+            "morning": "ch1_maria_square_1_morning",
+            "evening": "ch1_maria_square_1_evening"
           },
           "spots": [
             {
@@ -113,8 +113,8 @@
         },
         {
           "images": {
-            "morning": "maria_square_2_morning",
-            "evening": "maria_square_2_evening"
+            "morning": "ch1_maria_square_2_morning",
+            "evening": "ch1_maria_square_2_evening"
           },
           "spots": [
             {
@@ -166,8 +166,8 @@
       "views": [
         {
           "images": {
-            "morning": "cipariu_street_0_morning",
-            "evening": "cipariu_street_0_evening"
+            "morning": "ch1_cipariu_street_0_morning",
+            "evening": "ch1_cipariu_street_0_evening"
           },
           "spots": [
             {
@@ -238,8 +238,8 @@
         },
         {
           "images": {
-            "morning": "cipariu_street_1_morning",
-            "evening": "cipariu_street_1_evening"
+            "morning": "ch1_cipariu_street_1_morning",
+            "evening": "ch1_cipariu_street_1_evening"
           },
           "spots": [
             {
@@ -319,10 +319,10 @@
       "views": [
         {
           "images": {
-            "morning": "parish_house_0_morning",
-            "afternoon": "parish_house_0_afternoon",
-            "evening": "parish_house_0_evening",
-            "night": "parish_house_0_night"
+            "morning": "ch1_parish_house_0_morning",
+            "afternoon": "ch1_parish_house_0_afternoon",
+            "evening": "ch1_parish_house_0_evening",
+            "night": "ch1_parish_house_0_night"
           },
           "spots": [
             {
@@ -801,10 +801,10 @@
         },
         {
           "images": {
-            "morning": "parish_house_1_morning",
-            "afternoon": "parish_house_1_afternoon",
-            "evening": "parish_house_1_evening",
-            "night": "parish_house_1_night"
+            "morning": "ch1_parish_house_1_morning",
+            "afternoon": "ch1_parish_house_1_afternoon",
+            "evening": "ch1_parish_house_1_evening",
+            "night": "ch1_parish_house_1_night"
           },
           "spots": [
             {
@@ -1010,7 +1010,7 @@
       "views": [
         {
           "images": {
-            "night": "newsroom_0_night"
+            "night": "ch1_newsroom_0_night"
           },
           "spots": [
             {
@@ -1092,7 +1092,7 @@
       "views": [
         {
           "images": {
-            "night": "home_kitchen_0_night"
+            "night": "ch1_home_kitchen_0_night"
           },
           "spots": [
             {
@@ -1912,7 +1912,7 @@
       "square",
       "house"
     ],
-    "sketch": "parish_house_0_sketch",
+    "sketch": "ch1_parish_house_0_sketch",
     "annotation": "F-1.3"
   },
   "timeline": [

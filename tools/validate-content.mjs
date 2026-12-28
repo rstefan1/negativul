@@ -69,7 +69,8 @@ const chronological=(ids,where)=>ids.map(id=>facts[id]).filter(f=>f.id.startsWit
 for(const p of Object.values(places))chronological(p.factIds,p.id)
 for(const f of Object.values(facts))if(f.place)assert(places[f.place],f.id)
 for(const img of Object.values(images)){
-  assert(/^assets\/images\/[\w-]+\.webp$/.test(img.path),img.id)
+  assert(img.id.startsWith(img.chapter+'_'),img.id+' needs its chapter')
+  assert.equal(img.path,'assets/images/'+img.id+'.webp')
   assert(statSync(img.path).size<=350000,img.id)
   assert(ids.includes(img.chapter) && img.width===2560 && img.height===1440,img.id)
 }
