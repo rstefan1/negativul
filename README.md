@@ -1,86 +1,104 @@
 <div align="center">
 
-# Negativul
+<a href="https://rstefan1.github.io/negativul/"><img src=".github/images/banner.jpg" alt="Negativul. Timișoara, December 1989. You are a reporter. What can you prove? A tram stopped by a crowd at night, framed as a strip of film."></a>
 
-### Timișoara, December 1989. You are a reporter. What can you prove?
+<h1>Negativul</h1>
 
-An educational game about the Revolution in Timișoara, for middle and high school students.<br>
-Free to play in the browser, in Romanian and English.
+**A browser game about the Timișoara Revolution, where every claim needs proof.**<br>
+For middle and high school students, and for anyone curious about December 1989.
 
-[![Play now](https://img.shields.io/badge/▶_Play_now-8c2f24?style=for-the-badge)](https://rstefan1.github.io/negativul/)
+[![Play now](https://img.shields.io/badge/▶_Play_now-922e20?style=for-the-badge)](https://rstefan1.github.io/negativul/)
 
-[How to play](#how-to-play) · [For teachers](#for-teachers) · [Licences](#licences)
+![Languages: Romanian and English](https://img.shields.io/badge/languages-Romanian_|_English-172624)
+[![Code licence: MIT](https://img.shields.io/badge/code-MIT-172624)](LICENSE)
+[![Content licence: CC BY-NC-SA 4.0](https://img.shields.io/badge/content-CC_BY--NC--SA_4.0-172624)](LICENSE-CONTENT)
 
-<img src=".github/images/opera.jpg" width="880" alt="Game scene: people with cut-out flags on an armoured carrier in front of the Timișoara Opera">
+[How it plays](#how-it-plays) · [The days](#day-by-day) · [History](#what-is-real) · [Classroom](#in-the-classroom) · [Development](#development) · [Licences](#licences)
 
 </div>
 
-## About
+## Why this game
 
-You are Andrei or Ana Mureșan, a reporter at a newspaper in Timișoara. Between 14 and 22 December 1989 you walk the city, talk to people, take photographs and write down what you saw. In the evening you decide what to write, what to hide and whom to protect.
+In December 1989, a vigil to stop the eviction of a pastor grew into the uprising that began the Romanian Revolution. On 17 December, troops opened fire on the people of Timișoara. Five days later, Nicolae Ceaușescu fled Bucharest.
 
-*Negativul* is Romanian for “the negative”, as in photographic film. The game does not ask you to memorise dates. It asks you to do a reporter's work: compare sources, tell testimony from rumour and answer for what you publish.
+The Timișoara trial recorded **72 people killed** by gunfire between 17 and 20 December. The figure that spread through the press and by word of mouth was **4,632**.
+
+*Negativul* takes place in the gap between those two numbers. You are Andrei or Ana Mureșan, a reporter at a local newspaper. You walk the city, talk to people, take photographs and decide what is solid enough to print, and whom it could hurt.
 
 > [!IMPORTANT]
-> The game deals with real events in which people died. Violence is not shown: it is told in text and heard only from far away.
+> The game deals with real events in which people died. Violence is never shown: it is told in text and heard only from far away.
 
-## How to play
+## How it plays
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src=".github/images/piata-maria.jpg" alt="A tram stopped by the crowd in Maria Square at night"><br><b>Explore.</b> Look for clues in the places where the events happened.</td>
-    <td width="50%" valign="top"><img src=".github/images/dialog.jpg" alt="Talking to a young woman with a flag on the Cathedral steps"><br><b>Ask.</b> Witnesses tell you more or less, depending on how you treat them.</td>
+    <td width="50%" valign="top"><img src=".github/images/explore.jpg" alt="Opera Square on 20 December: people with flags sit on an armoured carrier, with two actions to choose from"><br><b>Explore.</b> Look for clues in the places where it happened.</td>
+    <td width="50%" valign="top"><img src=".github/images/ask.jpg" alt="Dialogue with a young woman holding a flag on the Cathedral steps, with two possible replies"><br><b>Ask.</b> What people tell you depends on how you treat them.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src=".github/images/carnet.jpg" alt="The reporter's notebook, with unconfirmed claims and their sources"><br><b>Check.</b> The notebook shows what each source supports and what is still unconfirmed.</td>
-    <td width="50%" valign="top"><img src=".github/images/harta.jpg" alt="Notebook sketch of Timișoara with 13 places circled in red"><br><b>Find your way.</b> The map links your notes to the places and to the archive.</td>
+    <td width="50%" valign="top"><img src=".github/images/check.jpg" alt="The verification board in the notebook, with one confirmed claim and one rumour, each with its sources"><br><b>Check.</b> The notebook shows who said what, and what they stand to gain.</td>
+    <td width="50%" valign="top"><img src=".github/images/map.jpg" alt="Hand-drawn map of Timișoara with 13 numbered places"><br><b>Connect.</b> The map ties your notes to 13 real places.</td>
   </tr>
 </table>
 
-<sub>The screenshots show the Romanian version. The whole game is also available in English.</sub>
+### One rule: two sources or a document
 
-Four rules give weight to every choice:
+These claims, sources and verdicts come from the game:
 
-| Rule | What it means |
-| --- | --- |
-| **Evidence** | A claim is confirmed only with two independent sources or a document. |
-| **Film** | You have 24 frames for all the days. A face in the frame can put someone in danger. |
-| **The Eye** | The Securitate's attention rises with what you do, and the consequences show the next day. |
-| **The article** | At the end, the newsroom marks accuracy, protecting people and courage. There are four endings. |
-
-## The story, day by day
-
-| | Date | Title |
+| What you hear | Who says it | Verdict in your notebook |
 | --- | --- | --- |
-| Prologue | 14 December | “The Golden Age” |
-| Chapter 1 | 15 December | Candles in Maria Square |
-| Chapter 2 | 16 December | “Down with Ceaușescu!” |
-| Chapter 3 | 17 December | The day they opened fire |
-| Chapter 4 | 18 December | The silent city |
-| Chapter 5 | 19 December | The factories stop |
-| Chapter 6 | 20 December | The first free city |
-| Chapter 7 | 21–22 December | The free edition |
-| Epilogue | after 22 December | What remains |
+| “People in the crowd shout *Jos Ceaușescu!*” | The tram driver, and you heard it yourself | **Confirmed** |
+| “Ceaușescu has fled Bucharest by helicopter.” | The newsroom telex | **Confirmed** by a document |
+| “There are 100,000 people in the square.” | Two men at the same window, who disagree | **Unconfirmed**, sources disagree |
+| “There are thousands dead and mass graves in Timișoara.” | A neighbour, repeating a foreign radio station | **Rumour** |
 
-## History and fiction
+You can still print the rumour. The epilogue will show you what that does.
+
+### Every choice has a price
+
+- **24 frames** of film have to last for all the days. A face in the frame can put someone in danger.
+- **The Eye** is the Securitate's attention. It rises with what you do, and the consequences arrive the next day.
+- **Trust** is earned or lost in every conversation.
+- **The article** is marked for accuracy, protecting people and courage. It leads to one of four endings.
+
+## Day by day
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><img src=".github/images/day-0.jpg" alt="People queue outside a nearly empty food shop"><br><b>14 December</b><br>“The Golden Age”</td>
+    <td width="25%" valign="top"><img src=".github/images/day-1.jpg" alt="A crowd with candles outside the parish house"><br><b>15 December</b><br>Candles in Maria Square</td>
+    <td width="25%" valign="top"><img src=".github/images/day-2.jpg" alt="Maria Square on the evening of 16 December"><br><b>16 December</b><br>“Down with Ceaușescu!”</td>
+    <td width="25%" valign="top"><img src=".github/images/day-3.jpg" alt="Soldiers march down a boulevard, seen from behind"><br><b>17 December</b><br>The day they opened fire</td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><img src=".github/images/day-4.jpg" alt="Candles and a flag on the Cathedral steps"><br><b>18 December</b><br>The silent city</td>
+    <td width="25%" valign="top"><img src=".github/images/day-5.jpg" alt="Workers gathered at the ELBA factory gate"><br><b>19 December</b><br>The factories stop</td>
+    <td width="25%" valign="top"><img src=".github/images/day-6.jpg" alt="Opera Square full of people, seen from the balcony"><br><b>20 December</b><br>The first free city</td>
+    <td width="25%" valign="top"><img src=".github/images/day-7.jpg" alt="People read a manifesto in front of the Opera"><br><b>21–22 December</b><br>The free edition</td>
+  </tr>
+</table>
+
+An epilogue, *What remains*, follows: you write your article, see what it did, and compare your notes with the archive.
+
+## What is real
 
 | History | Fiction |
 | --- | --- |
 | The dates, times, places and events in the Archive, the glossary and the “Developing” page | The reporter, the characters, the conversations, the choices and the newspaper |
 
-- **Facts have sources.** The [77 historical records](content/history/facts.json) cite their sources. Most draw on the chronology of the Memorial of the Revolution 16–22 December 1989 Association.
-- **Rumours stay rumours.** Where sources disagree, the game says so.
-- **The images are reconstructions**, not archive photographs. They are based on real photographs of the places and do not show people's faces.
-- **The sounds are not from 1989.** Voices are unintelligible and slogans appear only as text.
+- **Every fact has a source.** The [77 historical records](content/history/facts.json) cite theirs. Most draw on the chronology of the Memorial of the Revolution 16–22 December 1989 Association.
+- **Doubt stays visible.** Where sources disagree on a time or a number, the game says so.
+- **The images are reconstructions**, not archive photographs. They are based on real photographs of the places and show no faces.
+- **The sounds are not from 1989.** Voices are unintelligible, and slogans appear only as text.
 
-## For teachers
+## In the classroom
 
-- **Two levels.** Middle school has shorter texts and a gentler route on 17 December. High school has more sources and conflicting estimates.
-- **Suited to separate lessons.** Each chapter covers one stage and ends with an archive file. A finished chapter can be played again.
-- **No preparation.** The game opens from a link, with no account and no installation.
-- **No personal data.** Progress stays in the student's browser. The game has no advertising and does not track players.
+- **Two levels.** Middle school has shorter texts and a gentler route on 17 December. High school adds more sources and conflicting estimates.
+- **One stage at a time.** Each chapter ends with an archive file and can be replayed once finished.
+- **Nothing to install.** The game opens from a link, with no account.
+- **No personal data.** Progress stays in the student's browser. There are no ads and no tracking.
 
-**Questions for class discussion**
+Three questions to start the discussion:
 
 1. What did you see with your own eyes, and what were you told?
 2. What would you have published without a second source?
@@ -95,34 +113,54 @@ Four rules give weight to every choice:
 | Choose a reply | <kbd>1</kbd>–<kbd>4</kbd> | Click or tap |
 | Close a panel | <kbd>Esc</kbd> | The “Close” button |
 
-The ◎ button shows or hides the points of interest. On phones and tablets, hold the screen horizontally.
+The whole game can be played from the keyboard. Settings include larger text, reduced motion, captions for sounds and a switch for the film effect. On phones and tablets, hold the screen horizontally.
 
-The whole game can be played from the keyboard. In the settings you can enlarge the text, reduce motion and turn off the film effect. Sounds have captions. Language and level can be changed at any time from the menu.
+## Development
 
-## Running locally
-
-The game is a static site written in JavaScript, HTML and CSS, with no framework and no build step. All you need is a static server:
+Plain JavaScript modules, HTML and CSS. No framework, no build step, no backend. Any static server will do:
 
 ```sh
 git clone https://github.com/rstefan1/negativul.git
 cd negativul
-python3 -m http.server 8000
+python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
-Then open http://localhost:8000. Opening `index.html` directly from disk does not work.
+<details>
+<summary><b>Project structure</b></summary>
 
-The chapters and historical records are JSON files in `content/`, and the interface texts are in `i18n/`. After changing them, run the checks (you need `make` and Python 3):
+| Path | Content |
+| --- | --- |
+| `js/game.js`, `js/state.mjs` | Screens and input; rules for time, trust, the Eye, film and evidence |
+| `content/chapters/` | One JSON file per chapter: places, dialogues, choices |
+| `content/history/` | Facts with sources, places, glossary |
+| `i18n/` | Interface texts in Romanian and English |
+| `assets/` | Images, sounds, map, fonts |
+| `tools/`, `tests/` | Content validator and browser tests |
+
+</details>
+
+<details>
+<summary><b>Tests</b></summary>
+
+You need `make` and Python 3. Everything is installed into `bin/`, which Git ignores.
 
 ```sh
-make tools          # once: installs the test tools into bin/
-make test-content   # validates the content, in seconds
+make tools          # once: Node, Playwright and Chromium
+make test-content   # seconds: sources, both languages, credits, order of events
+make test-chapters  # about 20 minutes: plays every chapter in a browser
 ```
 
-## Status and contributions
+`make test-content` also explores every reachable state of every chapter, so that no choice leads to a dead end.
 
-The game can be played from the prologue to the epilogue in Romanian and English. A review with a history teacher and trials on school computers and tablets come next.
+</details>
 
-Found a historical mistake or a problem in the game? [Open an issue](https://github.com/rstefan1/negativul/issues). For historical corrections, please include the source.
+To jump straight to a chapter while testing, add `?dev=true&chapter=3` to the address. It uses a separate save.
+
+## Status and contributing
+
+The game is complete from prologue to epilogue, in both languages. Next come a review with a history teacher and trials on school computers and tablets.
+
+**Found a historical mistake?** That is the most useful thing you can report. [Open an issue](https://github.com/rstefan1/negativul/issues) and include your source. Bug reports and classroom feedback are welcome too.
 
 ## Licences
 
@@ -134,8 +172,6 @@ Found a historical mistake or a problem in the game? [Open an issue](https://git
 | Fonts | SIL OFL 1.1 · [Courier Prime](assets/fonts/courierprime-OFL.txt), [Caveat](assets/fonts/caveat-OFL.txt) |
 | Three.js, for the 3D prototype | [MIT](vendor/three/LICENSE) |
 
-The files covered by each licence are listed in [LICENSES.md](LICENSES.md).
-
-You may use, copy and adapt the game free of charge in schools, museums and other non-commercial projects. Credit the author and keep the same licence for adapted content. For commercial use of the story, texts, images or map, ask the author. Quotations from documents and the press remain their authors' own.
+Schools, museums and other non-commercial projects may use, copy and adapt the game free of charge, with credit and under the same licence. For commercial use of the story, texts, images or map, ask the author. Quotations from documents and the press remain their authors' own. [LICENSES.md](LICENSES.md) lists the files under each licence.
 
 > **Suggested credit:** “Negativul”, by Robert Ștefan, CC BY-NC-SA 4.0, https://github.com/rstefan1/negativul
