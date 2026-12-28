@@ -9,7 +9,7 @@ Free to play in the browser, in Romanian and English.
 
 [![Play now](https://img.shields.io/badge/▶_Play_now-8c2f24?style=for-the-badge)](https://rstefan1.github.io/negativul/)
 
-[How to play](#how-to-play) · [For teachers](#for-teachers) · [Development](DEVELOPMENT.md) · [Licences](#licences)
+[How to play](#how-to-play) · [For teachers](#for-teachers) · [Licences](#licences)
 
 <img src=".github/images/opera.jpg" width="880" alt="Game scene: people with cut-out flags on an armoured carrier in front of the Timișoara Opera">
 
@@ -111,7 +111,12 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. Opening `index.html` directly from disk does not work.
 
-See [DEVELOPMENT.md](DEVELOPMENT.md) for the project structure, tests and tools.
+The chapters and historical records are JSON files in `content/`, and the interface texts are in `i18n/`. After changing them, run the checks (you need `make` and Python 3):
+
+```sh
+make tools          # once: installs the test tools into bin/
+make test-content   # validates the content, in seconds
+```
 
 ## Status and contributions
 
