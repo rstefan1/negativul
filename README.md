@@ -30,7 +30,7 @@ The Timișoara trial recorded **72 people killed** by gunfire between 17 and 20 
 
 ## Play on your computer
 
-The game runs locally, in your browser. You need Python 3 and [the game archive](https://github.com/rstefan1/negativul/archive/refs/heads/master.zip) (about 34 MB).
+The game runs locally, in your browser. You need Python 3 and [the game archive](https://github.com/rstefan1/negativul/archive/refs/heads/master.zip).
 
 ### Windows
 
