@@ -54,13 +54,6 @@
           "ro",
           "en"
         ]
-      },
-      "status": {
-        "enum": [
-          "placeholder",
-          "final",
-          "planned"
-        ]
       }
     },
     "required": [
@@ -73,8 +66,7 @@
       "timeOfDay",
       "width",
       "height",
-      "alt",
-      "status"
+      "alt"
     ]
   },
   "minItems": 1

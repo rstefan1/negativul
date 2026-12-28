@@ -69,11 +69,12 @@ const chronological=(ids,where)=>ids.map(id=>facts[id]).filter(f=>f.id.startsWit
 for(const p of Object.values(places))chronological(p.factIds,p.id)
 for(const f of Object.values(facts))if(f.place)assert(places[f.place],f.id)
 for(const img of Object.values(images)){
-  if(img.status==='placeholder')assert(statSync(img.path.replace('.webp','.en.webp')).size<=350000,img.id)
   assert(/^assets\/images\/[\w-]+\.webp$/.test(img.path),img.id)
-  if(img.status!=='planned')assert(statSync(img.path).size<=350000,img.id)
+  assert(statSync(img.path).size<=350000,img.id)
   assert(ids.includes(img.chapter) && img.width===2560 && img.height===1440,img.id)
 }
+assert.deepEqual(readdirSync('assets/images').filter(f=>f.endsWith('.webp')).map(f=>'assets/images/'+f).sort(),
+  Object.values(images).map(img=>img.path).sort(),'unused images')
 const ro=load('i18n/ro'),en=load('i18n/en')
 assert.deepEqual(Object.keys(ro).sort(),Object.keys(en).sort())
 for(const key of Object.keys(ro))assert(ro[key].trim()&&en[key].trim(),key)

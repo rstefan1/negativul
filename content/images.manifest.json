@@ -12,8 +12,7 @@
     "alt": {
       "ro": "Seara în redacție. Bârsan stă cu spatele la tine, aplecat peste birou, sub lampa verde.",
       "en": "Evening in the newsroom. Bârsan sits with his back to you, bent over his desk under a green lamp."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch0_newsroom_1_evening",
@@ -28,8 +27,7 @@
     "alt": {
       "ro": "Cealaltă parte a redacției: fereastra spre stradă, cuierul cu paltoane și ușa spre hol.",
       "en": "The other side of the newsroom: the window onto the street, a coat stand and the door to the corridor."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch0_queue_0_evening",
@@ -44,8 +42,7 @@
     "alt": {
       "ro": "Coada de seară la alimentară. Oamenii stau cu spatele, în paltoane. În vitrină sunt doar câteva borcane.",
       "en": "An evening queue outside the food shop. People in coats stand with their backs to you. Only a few jars sit in the window."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch0_living_room_0_evening",
@@ -60,8 +57,7 @@
     "alt": {
       "ro": "Sufrageria bunicii. Bunica stă cu spatele, aplecată spre radio. În dreapta, ușa spre bucătărie.",
       "en": "Grandmother’s living room. She sits with her back to you, leaning towards the radio. The kitchen door is on the right."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch0_living_room_1_evening",
@@ -76,8 +72,7 @@
     "alt": {
       "ro": "Cealaltă parte a sufrageriei: televizorul cu purici pe ecran, ziarul pe măsuță și caloriferul de sub fereastră.",
       "en": "The other side of the living room: the television showing static, a newspaper on the side table and the radiator under the window."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch0_home_kitchen_0_evening",
@@ -92,8 +87,7 @@
     "alt": {
       "ro": "Bucătăria bunicii seara: borcanul de zahăr pe bufet și icoana de pe perete.",
       "en": "Grandmother’s kitchen in the evening: the sugar jar on the counter and the icon on the wall."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch0_queue_0_sketch",
@@ -108,8 +102,7 @@
     "alt": {
       "ro": "Coada de la alimentară, seara",
       "en": "The food shop queue in the evening"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "maria_square_0_morning",
@@ -124,8 +117,7 @@
     "alt": {
       "ro": "Dimineață · Piața Maria, stația de tramvai",
       "en": "Morning · Maria Square, tram stop"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "maria_square_1_morning",
@@ -141,7 +133,6 @@
       "ro": "Dimineață · Tramvai Timiș 2 în curbă",
       "en": "Morning · A Timiș 2 tram rounding the bend"
     },
-    "status": "final",
     "reference": "maria_square_0_morning"
   },
   {
@@ -158,7 +149,6 @@
       "ro": "Dimineață · Piața Maria, spre case",
       "en": "Morning · Maria Square facing old townhouses"
     },
-    "status": "final",
     "reference": "maria_square_0_morning"
   },
   {
@@ -174,8 +164,7 @@
     "alt": {
       "ro": "Dimineață pe strada Timotei Cipariu. Un grup mic așteaptă la poarta clădirii de cărămidă cu două turnuri.",
       "en": "Morning on Timotei Cipariu Street. A small group waits at the entrance to the twin-towered brick building."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "cipariu_street_1_morning",
@@ -190,8 +179,7 @@
     "alt": {
       "ro": "Dinspre biserică, patru trecători se îndreaptă spre stație. Un tramvai galben trece prin piață.",
       "en": "Four pedestrians walk from the church towards the stop as a yellow tram crosses the square."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_0_morning",
@@ -206,8 +194,7 @@
     "alt": {
       "ro": "Dimineață, la casa parohială. Enoriașa cu basma vișinie stă în stânga. În dreapta, un bărbat în civil scrie în carnet.",
       "en": "Morning at the parish house. The parishioner in a burgundy headscarf stands on the left. On the right a man in plain clothes writes in a notebook."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_1_morning",
@@ -222,8 +209,7 @@
     "alt": {
       "ro": "De-a lungul trotuarului se văd oamenii de la poartă. Doi bărbați în civil stau deoparte, în dreapta.",
       "en": "Looking down the pavement at the group by the gate. Two men in plain clothes stand apart on the right."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_0_afternoon",
@@ -238,8 +224,7 @@
     "alt": {
       "ro": "După-amiază, mulțimea a crescut. În stânga e un trecător cu șapcă gri. În dreapta, o mână înmănușată ține un bilet.",
       "en": "The crowd has grown by afternoon. A passerby in a grey cap stands on the left. A gloved hand holds a note on the right."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_1_afternoon",
@@ -254,8 +239,7 @@
     "alt": {
       "ro": "În mijlocul imaginii, o mână întinde un bilet împăturit. În spate, oamenii așteaptă de-a lungul trotuarului.",
       "en": "A hand offers a folded note in the centre of the frame. Behind it people wait along the pavement."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "maria_square_0_evening",
@@ -270,8 +254,7 @@
     "alt": {
       "ro": "Seară în Piața Maria. În stânga, tramvaiul e slab luminat. Dincolo de șine se deschide strada Cipariu.",
       "en": "Evening in Maria Square. A dimly lit tram stands to the left. Cipariu Street opens across the tracks."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "maria_square_1_evening",
@@ -286,8 +269,7 @@
     "alt": {
       "ro": "Un tramvai Timiș 2 intră în curbă. În stânga, o mașină bej e parcată lângă copacii desfrunziți.",
       "en": "A Timiș 2 tram rounds the bend. A beige car is parked by the bare trees on the left."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "maria_square_2_evening",
@@ -302,8 +284,7 @@
     "alt": {
       "ro": "Din dreptul tramvaiului se văd fațadele de peste drum și șinele pe pavajul ud.",
       "en": "Beside the tram, the view takes in the houses across the street and the rails in the wet cobbles."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "cipariu_street_0_evening",
@@ -318,8 +299,7 @@
     "alt": {
       "ro": "Seară pe strada Timotei Cipariu. Mulțimea cu lumânări se întinde de la poarta bisericii de-a lungul trotuarului.",
       "en": "Evening on Timotei Cipariu Street. The candlelit crowd stretches down the pavement from the church gate."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "cipariu_street_1_evening",
@@ -334,8 +314,7 @@
     "alt": {
       "ro": "Dinspre biserică se vede tramvaiul care trece prin Piața Maria, între clădirile de la colț.",
       "en": "Looking back from the church, a tram crosses Maria Square between the corner buildings."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_0_evening",
@@ -350,8 +329,7 @@
     "alt": {
       "ro": "Seara, o studentă cu căciulă deschisă la culoare stă în stânga. În dreapta ard lumânări pe bordură, sub fereastra luminată.",
       "en": "In the evening a student in a cream hat stands on the left. Candles burn along the kerb on the right, below a lit window."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_1_evening",
@@ -366,8 +344,7 @@
     "alt": {
       "ro": "Oameni văzuți din spate stau umăr la umăr cu lumânări aprinse de-a lungul fațadei.",
       "en": "Seen from behind, people stand shoulder to shoulder holding lit candles along the building."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_0_night",
@@ -382,8 +359,7 @@
     "alt": {
       "ro": "Noapte. Câteva siluete se îndepărtează. În fața porții au rămas urme de ceară și două lumânări aprinse.",
       "en": "Night. A few people walk away. Wax and two burning candles remain in front of the gate."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_1_night",
@@ -398,8 +374,7 @@
     "alt": {
       "ro": "Pe trotuarul aproape gol, lumina felinarelor se reflectă printre resturile de lumânări.",
       "en": "Streetlights reflect on the nearly empty pavement among the candle stubs."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "newsroom_0_night",
@@ -414,8 +389,7 @@
     "alt": {
       "ro": "Noaptea în redacție. Bârsan stă cu spatele la tine, între mașinile de scris, lângă lampa aprinsă și telefonul cu disc.",
       "en": "Night in the newsroom. Bârsan sits with his back to you among typewriters, a desk lamp and a rotary phone."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "home_kitchen_0_night",
@@ -430,8 +404,7 @@
     "alt": {
       "ro": "Bunica stă la aragaz. În stânga e borcanul cu zahăr, iar în dreapta se vede icoana deasupra radioului.",
       "en": "Grandma stands at the stove. The sugar jar is on the left and the icon hangs above the radio on the right."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "parish_house_0_sketch",
@@ -446,8 +419,7 @@
     "alt": {
       "ro": "Schiță în creion cu ferestrele înalte ale bisericii, siluetele de la poartă și lumânările de pe trotuar.",
       "en": "Pencil sketch of tall church windows, figures at the gate and candles along the pavement."
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_maria_square_0_dusk",
@@ -462,8 +434,7 @@
     "alt": {
       "ro": "Amurg · Piața Maria, oameni adunați lângă stație",
       "en": "Dusk · Maria Square, people gathering by the tram stop"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_maria_square_1_dusk",
@@ -478,8 +449,7 @@
     "alt": {
       "ro": "Amurg · Spre casa parohială, fereastra luminată",
       "en": "Dusk · Towards the parish house, a lit window"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_maria_square_0_evening",
@@ -494,8 +464,7 @@
     "alt": {
       "ro": "Seară · Tramvai oprit în stație, mulțime în jur",
       "en": "Evening · A stopped tram at the stop, crowd all around"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_maria_square_1_evening",
@@ -510,8 +479,7 @@
     "alt": {
       "ro": "Seară · Piața plină, tramvaie oprite la rând",
       "en": "Evening · The square is full, trams stopped in a line"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_bridge_0_evening",
@@ -526,8 +494,7 @@
     "alt": {
       "ro": "Seară · Coloana trece Podul Michelangelo",
       "en": "Evening · The column crosses Michelangelo Bridge"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_committee_0_night",
@@ -542,8 +509,7 @@
     "alt": {
       "ro": "Noapte · Fața Comitetului Județean, mulțime în față",
       "en": "Night · The County Committee front, crowd outside"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_committee_1_night",
@@ -558,8 +524,7 @@
     "alt": {
       "ro": "Noapte · Vitrina spartă a unei librării",
       "en": "Night · The smashed window of a bookshop"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_side_street_0_night",
@@ -574,8 +539,7 @@
     "alt": {
       "ro": "Noapte · Stradă laterală, o mașină de miliție la colț",
       "en": "Night · A side street, a militia car at the corner"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_darkroom_0_night",
@@ -590,8 +554,7 @@
     "alt": {
       "ro": "Noapte · Baia Ilonei, lumină roșie și filme la uscat",
       "en": "Night · Ilona’s bathroom, red light and film drying"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch2_maria_square_0_sketch",
@@ -606,8 +569,7 @@
     "alt": {
       "ro": "Tramvai oprit în Piața Maria, mulțime în jur",
       "en": "A stopped tram in Maria Square, crowd around it"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_boulevard_0_morning",
@@ -622,8 +584,7 @@
     "alt": {
       "ro": "Dimineață · Militari defilează pe bulevard",
       "en": "Morning · Soldiers parading down the boulevard"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_boulevard_1_morning",
@@ -638,8 +599,7 @@
     "alt": {
       "ro": "Dimineață · Oameni pe trotuar privesc defilarea",
       "en": "Morning · People on the pavement watch the parade"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_continental_0_afternoon",
@@ -654,8 +614,7 @@
     "alt": {
       "ro": "După-amiază · Lângă Hotelul Continental",
       "en": "Afternoon · Near the Hotel Continental"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_giroc_0_evening",
@@ -670,8 +629,7 @@
     "alt": {
       "ro": "Seară · Tancuri oprite pe Calea Girocului",
       "en": "Evening · Tanks stopped on Calea Girocului"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_giroc_1_evening",
@@ -686,8 +644,7 @@
     "alt": {
       "ro": "Seară · Tramvai și troleibuz oprite, un tanc în depărtare",
       "en": "Evening · A stopped tram and trolleybus, a tank in the distance"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_empty_street_0_dawn",
@@ -702,8 +659,7 @@
     "alt": {
       "ro": "Zori · Stradă goală, tramvai și troleibuz cu geamuri sparte",
       "en": "Dawn · Empty street, a tram and trolleybus with broken windows"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_home_kitchen_0_dawn",
@@ -718,8 +674,7 @@
     "alt": {
       "ro": "Zori · Bucătăria bunicii",
       "en": "Dawn · Grandmother’s kitchen"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch3_giroc_0_sketch",
@@ -734,8 +689,7 @@
     "alt": {
       "ro": "Calea Girocului, tancuri oprite văzute de departe",
       "en": "Calea Girocului, stopped tanks seen from afar"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_patrol_street_0_morning",
@@ -750,8 +704,7 @@
     "alt": {
       "ro": "Dimineață · Stradă goală, soldați la colț",
       "en": "Morning · Empty street, soldiers at the corner"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_hospital_gate_0_morning",
@@ -766,8 +719,7 @@
     "alt": {
       "ro": "Dimineață · Poarta spitalului, acces blocat",
       "en": "Morning · Hospital gate, entry blocked"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_cathedral_0_dusk",
@@ -782,8 +734,7 @@
     "alt": {
       "ro": "Amurg · Lumânări pe treptele Catedralei",
       "en": "Dusk · Candles on the Cathedral steps"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_cathedral_1_dusk",
@@ -798,8 +749,7 @@
     "alt": {
       "ro": "Amurg · Steagul cu stema decupată",
       "en": "Dusk · The flag with the emblem cut out"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_hospital_hall_0_evening",
@@ -814,8 +764,7 @@
     "alt": {
       "ro": "Seară · Holul spitalului, o asistentă lângă o ușă",
       "en": "Evening · Hospital corridor, a nurse by a door"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_service_corridor_0_evening",
@@ -830,8 +779,7 @@
     "alt": {
       "ro": "Seară · Coridor gol, o ușă închisă și un registru",
       "en": "Evening · Empty corridor, a closed door and a register"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_home_kitchen_0_evening",
@@ -846,8 +794,7 @@
     "alt": {
       "ro": "Seară · Bucătăria bunicii, televizorul aprins",
       "en": "Evening · Grandmother’s kitchen, the television on"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch4_cathedral_0_sketch",
@@ -862,8 +809,7 @@
     "alt": {
       "ro": "Treptele Catedralei cu lumânări",
       "en": "The Cathedral steps with candles"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch5_elba_gate_0_morning",
@@ -878,8 +824,7 @@
     "alt": {
       "ro": "Dimineață · Muncitorii în fața porții ELBA",
       "en": "Morning · Workers outside the ELBA gate"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch5_elba_hall_0_morning",
@@ -894,8 +839,7 @@
     "alt": {
       "ro": "Dimineață · Hala cu utilaje oprite",
       "en": "Morning · Workshop with idle machines"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch5_elba_hall_1_morning",
@@ -910,8 +854,7 @@
     "alt": {
       "ro": "Dimineață · Camionul militar în curte",
       "en": "Morning · The army lorry in the yard"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch5_newsroom_0_afternoon",
@@ -926,8 +869,7 @@
     "alt": {
       "ro": "După-amiază · Redacția, omul cu căciulă așteaptă",
       "en": "Afternoon · Newsroom, the man in the fur hat waits"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch5_home_search_0_evening",
@@ -942,8 +884,7 @@
     "alt": {
       "ro": "Seară · Apartamentul răvășit după percheziție",
       "en": "Evening · The flat turned over after the search"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch5_elba_hall_0_sketch",
@@ -958,8 +899,7 @@
     "alt": {
       "ro": "Hala ELBA cu utilaje oprite",
       "en": "The ELBA workshop with idle machines"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch6_column_0_morning",
@@ -974,8 +914,7 @@
     "alt": {
       "ro": "Dimineață · Coloana muncitorilor pe bulevard",
       "en": "Morning · The workers’ column on the boulevard"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch6_opera_edge_0_afternoon",
@@ -990,8 +929,7 @@
     "alt": {
       "ro": "După-amiază · Oameni pe blindate în fața Operei",
       "en": "Afternoon · People on armoured carriers in front of the Opera"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch6_opera_edge_1_afternoon",
@@ -1006,8 +944,7 @@
     "alt": {
       "ro": "După-amiază · Steaguri cu stema decupată",
       "en": "Afternoon · Flags with the emblem cut out"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch6_foyer_0_afternoon",
@@ -1022,8 +959,7 @@
     "alt": {
       "ro": "După-amiază · Foaierul Operei, organizatorii la o masă",
       "en": "Afternoon · The Opera foyer, organisers at a table"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch6_balcony_0_afternoon",
@@ -1038,8 +974,7 @@
     "alt": {
       "ro": "După-amiază · Piața plină, văzută de lângă balcon",
       "en": "Afternoon · The full square, seen from beside the balcony"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch6_square_evening_0_evening",
@@ -1054,8 +989,7 @@
     "alt": {
       "ro": "Seară · Piața Operei cu lumânări",
       "en": "Evening · Opera Square with candles"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch6_opera_edge_0_sketch",
@@ -1070,8 +1004,7 @@
     "alt": {
       "ro": "Piața Operei cu oameni pe blindate",
       "en": "Opera Square with people on armoured carriers"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_platform_0_dawn",
@@ -1086,8 +1019,7 @@
     "alt": {
       "ro": "Zori · Peronul gării, oameni care coboară din tren",
       "en": "Dawn · The station platform, men getting off a train"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_square_food_0_morning",
@@ -1102,8 +1034,7 @@
     "alt": {
       "ro": "Dimineață · Piața Operei, oameni care împart pâine",
       "en": "Morning · Opera Square, people handing out bread"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_square_food_1_morning",
@@ -1118,8 +1049,7 @@
     "alt": {
       "ro": "Dimineață · Bâte lăsate lângă zidul Operei",
       "en": "Morning · Clubs left by the Opera wall"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_printing_0_evening",
@@ -1134,8 +1064,7 @@
     "alt": {
       "ro": "Seara · Mulțimea în fața porții tipografiei",
       "en": "Evening · The crowd at the printing works gate"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_printing_1_evening",
@@ -1150,8 +1079,7 @@
     "alt": {
       "ro": "Seara · Strada plină, în spatele tipografiei",
       "en": "Evening · The crowded street behind the printing works"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_square_manifesto_0_morning",
@@ -1166,8 +1094,7 @@
     "alt": {
       "ro": "Dimineață · Piața Operei, oameni care citesc manifestul",
       "en": "Morning · Opera Square, people reading the leaflet"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_square_manifesto_1_morning",
@@ -1182,8 +1109,7 @@
     "alt": {
       "ro": "Prânz · Piața plină, văzută de la margine",
       "en": "Midday · The full square, seen from the edge"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_newsroom_0_afternoon",
@@ -1198,8 +1124,7 @@
     "alt": {
       "ro": "După-amiază · Redacția, telexul și fereastra",
       "en": "Afternoon · The newsroom, the telex and the window"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_desk_0_evening",
@@ -1214,8 +1139,7 @@
     "alt": {
       "ro": "Seara · Masa de scris cu mașina de scris",
       "en": "Evening · The writing desk with the typewriter"
-    },
-    "status": "final"
+    }
   },
   {
     "id": "ch7_square_manifesto_0_sketch",
@@ -1230,7 +1154,6 @@
     "alt": {
       "ro": "Piața Operei cu oameni care citesc manifestul",
       "en": "Opera Square with people reading the leaflet"
-    },
-    "status": "final"
+    }
   }
 ]

@@ -94,12 +94,7 @@ const opening=()=>heading()+' · '+typed(local(ch.date),ch.id+':date')
 const menu=()=>button(t.menu,()=>openPanel('menu'))
 const book=()=>button('▤ '+t.book,()=>openPanel('book'))
 const close=()=>button(t.close+' ×',dismiss)
-const pathFor=img=>img.status==='placeholder' && prefs.lang==='en'?img.path.replace('.webp','.en.webp'):img.path
-const mark=img=>img.status==='final'?t[img.type]:t[img.status]
-// A planned scene has no file yet: show its description on a blank card instead.
-const picture=(img,attrs='',cls='')=>img.status==='planned'?
-  `<div class="planned ${cls}" role="img" aria-label="${local(img.alt)}" ${attrs}><p>${local(img.alt)}</p></div>`:
-  `<img class="${cls}" src="${pathFor(img)}" alt="${local(img.alt)}" ${attrs}>`
+const picture=(img,attrs='',cls='')=>`<img class="${cls}" src="${img.path}" alt="${local(img.alt)}" ${attrs}>`
 const name=()=>data.person+' Mureșan'
 // Period words are underlined once per text; selecting one explains it without closing what is open.
 const glossary=index(words),matchers={ro:matcher(words,'ro'),en:matcher(words,'en')}
@@ -357,7 +352,7 @@ function overlay(){
 function negatives(){
   return s.photos.length?`<div class="negatives">${s.photos.map(({id,image,polygon},i)=>{
     const [x,y]=centre(polygon)
-    return `<div style="--i:${i}"><img src="${pathFor(images[image])}" alt="${local(ch.photos[id].title)}" style="transform-origin:${x}% ${y}%"></div>`
+    return `<div style="--i:${i}"><img src="${images[image].path}" alt="${local(ch.photos[id].title)}" style="transform-origin:${x}% ${y}%"></div>`
   }).join('')}</div>`:''
 }
 function turn(delta){
@@ -418,7 +413,7 @@ function play(){
       if(fx.op==='gotoNode')neighbors.push(imageAt(ch,{...s,time},fx.value,0))
     }
   }
-  for(const id of new Set(neighbors))if(id&&id!==img.id&&images[id].status!=='planned')new Image().src=pathFor(images[id])
+  for(const id of new Set(neighbors))if(id&&id!==img.id)new Image().src=images[id].path
   const show=prefs.points
   const step=Math.floor(s.eye/25)
   const active=prefs.film!=='off'
@@ -429,7 +424,7 @@ function play(){
     ${n.dark?`<div class="view dark"><p>${local(n.text)}</p></div>`:picture(img,'','view')}<div class="shade"></div>${n.safelight?'<div class="glow"></div>':''}<div class="grain"></div>
     ${leak?'<div class="leak"></div>':''}<div class="flash"></div>
     ${hud(line,local(n.name))}
-    <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${n.dark?t.darkTag:mark(img)}</small>
+    <small class="tag">${requested&&!walk&&ch.walk?.time===s.time?t.noGL+' · ':''}${n.dark?t.darkTag:t[img.type]}</small>
     ${!layer && hybrid()?button('E · '+t.resumeWalk,inspectStreet,'inspect'):''}
     ${!layer?`<div class="targets">${spots.map(spot).join('')}</div>`:''}
     ${!layer&&n.views.length>1?[-1,1].map(d=>button(d<0?'‹':'›',()=>turn(d),'turn '+(d<0?'prev':'next'),'aria-label="'+(d<0?t.left:t.right)+'"')).join(''):''}
@@ -454,8 +449,7 @@ function sketch(c){
   // A sketch of a place that is not on the map carries its own margin note.
   const note=c.archive.note?local(c.archive.note):local(places[fact.place].name1989)+(fact.time?' · '+(several(c)?dated(fact):fact.time):'')
   return `<figure class="sketch">${picture(img)}
-    <i>${note}</i>${img.status==='final'?'':`
-    <figcaption>${mark(img)}</figcaption>`}</figure>`
+    <i>${note}</i></figure>`
 }
 const centre=polygon=>[0,1].map(k=>polygon.reduce((sum,p)=>sum+p[k],0)/polygon.length)
 function prints(){
@@ -463,7 +457,7 @@ function prints(){
     const img=images[image]
     const [x,y]=centre(polygon)
     return `<figure class="print"><div>${picture(img,`style="transform-origin:${x}% ${y}%"`)}</div><figcaption>${t.frame} ${i+1} · ${clock(time)} · ${local(ch.photos[id].title)}
-      <br><small>${mark(img)}</small></figcaption></figure>`
+      <br><small>${t[img.type]}</small></figcaption></figure>`
   }).join('')||t.empty
 }
 const mapHTML='<div id="map"></div>'
