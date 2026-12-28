@@ -1,19 +1,19 @@
 <div align="center">
 
-<a href="https://rstefan1.github.io/negativul/"><img src=".github/images/banner.jpg" alt="Negativul. Timișoara, December 1989. You are a reporter. What can you prove? A tram stopped by a crowd at night, framed as a strip of film."></a>
+<img src=".github/images/banner.jpg" alt="Negativul. Timișoara, December 1989. You are a reporter. What can you prove? A tram stopped by a crowd at night, framed as a strip of film.">
 
 <h1>Negativul</h1>
 
 **A browser game about the Timișoara Revolution, where every claim needs proof.**<br>
 For middle and high school students, and for anyone curious about December 1989.
 
-[![Play now](https://img.shields.io/badge/▶_Play_now-922e20?style=for-the-badge)](https://rstefan1.github.io/negativul/)
+[![Play on your computer](https://img.shields.io/badge/▶_Play_on_your_computer-922e20?style=for-the-badge)](#play-on-your-computer)
 
 ![Languages: Romanian and English](https://img.shields.io/badge/languages-Romanian_|_English-172624)
 [![Code licence: MIT](https://img.shields.io/badge/code-MIT-172624)](LICENSE)
 [![Content licence: CC BY-NC-SA 4.0](https://img.shields.io/badge/content-CC_BY--NC--SA_4.0-172624)](LICENSE-CONTENT)
 
-[How it plays](#how-it-plays) · [The days](#day-by-day) · [History](#what-is-real) · [Classroom](#in-the-classroom) · [Development](#development) · [Licences](#licences)
+[Play](#play-on-your-computer) · [How it plays](#how-it-plays) · [The days](#day-by-day) · [History](#what-is-real) · [Classroom](#in-the-classroom) · [Development](#development) · [Licences](#licences)
 
 </div>
 
@@ -27,6 +27,55 @@ The Timișoara trial recorded **72 people killed** by gunfire between 17 and 20 
 
 > [!IMPORTANT]
 > The game deals with real events in which people died. Violence is never shown: it is told in text and heard only from far away.
+
+## Play on your computer
+
+The game runs locally, in your browser. You need Python 3 and [the game archive](https://github.com/rstefan1/negativul/archive/refs/heads/master.zip) (about 34 MB).
+
+### Windows
+
+1. Install Python 3 from [python.org](https://www.python.org/downloads/windows/).
+2. Download [the game archive](https://github.com/rstefan1/negativul/archive/refs/heads/master.zip), right-click it and choose **Extract All**.
+3. Open the extracted folder, down to the one that contains `index.html`. Click the address bar of the window, type `cmd` and press <kbd>Enter</kbd>.
+4. In the window that opens, run:
+
+   ```bat
+   py -m http.server 8000
+   ```
+
+### macOS
+
+1. Install Python 3 from [python.org](https://www.python.org/downloads/macos/).
+2. Download [the game archive](https://github.com/rstefan1/negativul/archive/refs/heads/master.zip). If your browser does not unzip it, double-click it.
+3. Open **Terminal** and run:
+
+   ```sh
+   cd ~/Downloads/negativul-master
+   python3 -m http.server 8000
+   ```
+
+### Linux
+
+Most distributions already include Python 3. On Debian or Ubuntu, this installs everything you need:
+
+```sh
+sudo apt install python3 curl unzip
+```
+
+Then download and start the game:
+
+```sh
+curl -L -o negativul.zip https://github.com/rstefan1/negativul/archive/refs/heads/master.zip
+unzip negativul.zip
+cd negativul-master
+python3 -m http.server 8000
+```
+
+### Then, on any system
+
+Open <http://localhost:8000> in your browser. Keep the terminal window open while you play, and press <kbd>Ctrl</kbd>+<kbd>C</kbd> in it to stop the game. To play again, only the last command is needed, run from the game folder.
+
+Opening `index.html` with a double click does not work: browsers block the game's files without a local server. Once downloaded, the game needs no internet connection.
 
 ## How it plays
 
@@ -95,7 +144,7 @@ An epilogue, *What remains*, follows: you write your article, see what it did, a
 
 - **Two levels.** Middle school has shorter texts and a gentler route on 17 December. High school adds more sources and conflicting estimates.
 - **One stage at a time.** Each chapter ends with an archive file and can be replayed once finished.
-- **Nothing to install.** The game opens from a link, with no account.
+- **Runs locally.** Each computer needs [the game folder and Python 3](#play-on-your-computer). There are no accounts, and no internet connection is needed while playing.
 - **No personal data.** Progress stays in the student's browser. There are no ads and no tracking.
 
 Three questions to start the discussion:
@@ -117,13 +166,7 @@ The whole game can be played from the keyboard. Settings include larger text, re
 
 ## Development
 
-Plain JavaScript modules, HTML and CSS. No framework, no build step, no backend. Any static server will do:
-
-```sh
-git clone https://github.com/rstefan1/negativul.git
-cd negativul
-python3 -m http.server 8000   # then open http://localhost:8000
-```
+Plain JavaScript modules, HTML and CSS. No framework, no build step, no backend. Any static server will do, as in [Play on your computer](#play-on-your-computer).
 
 <details>
 <summary><b>Project structure</b></summary>
